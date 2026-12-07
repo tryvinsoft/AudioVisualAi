@@ -129,6 +129,110 @@
       "sha256": "1469eb1c55ce738af9893671d88f5680f12ca0459a63578fb889ea717f66a12f",
       "source": "Pasta Identidade Visual do Drive enviada pelo usuário, 2026-12-07",
       "license": "Marca tryvinsoft; uso autorizado pelo usuário nesta produção"
+    },
+    {
+      "id": "visual-r2",
+      "kind": "video",
+      "path": "media/visual-r2.mp4",
+      "sha256": "7ab58d0b64529976731ea2a0d0a928d088ae4aeea7b79aac49a7d9948b2b659f",
+      "source": "Canvas 2D no Chrome, fonte/cena.html e fonte/render.mjs",
+      "license": "Original do estúdio; marca tryvinsoft fornecida pelo usuário"
+    },
+    {
+      "id": "musica-r2",
+      "kind": "audio",
+      "path": "media/musica-r2.wav",
+      "sha256": "a1cf54b0e9956b26e2e955152ccf94cd95e290ae57641d5b9edb10c5f588a99d",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "voz-1-r2",
+      "kind": "audio",
+      "path": "media/voz-1-r2.wav",
+      "sha256": "c4b116dcae63f8ed54566b1eba58df86e7ad0dbcf757afc81017a09f5387f6ba",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-2-r2",
+      "kind": "audio",
+      "path": "media/voz-2-r2.wav",
+      "sha256": "705454bbf2dc0669ee895598bde7ea00b4313bbb7ec3420a05fb278c71e6b4b1",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-3-r2",
+      "kind": "audio",
+      "path": "media/voz-3-r2.wav",
+      "sha256": "37d70abca92c17bc00276aff6126806c16cc93defdd795b70dafa5db98410531",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-4-r2",
+      "kind": "audio",
+      "path": "media/voz-4-r2.wav",
+      "sha256": "8aa9584b37105563257c538088c642825fc956cab522c2f42ba3d5ad799f4b28",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-5-r2",
+      "kind": "audio",
+      "path": "media/voz-5-r2.wav",
+      "sha256": "ccb9a52d045a6b9af9a5c4f21e757aed97151a83a929cd712866a62ad88f08cc",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-6-r2",
+      "kind": "audio",
+      "path": "media/voz-6-r2.wav",
+      "sha256": "65a8dc3c016d631b6d14aa2c38d4af418067aaff3431d72497724ad0d3977113",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "clique-r2",
+      "kind": "audio",
+      "path": "media/clique-r2.wav",
+      "sha256": "7d2199bc8b62883acb6920669fb2d5a7ec6f115b24b56b51fbcbe2e2c45c8a8d",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "ideia-r2",
+      "kind": "audio",
+      "path": "media/ideia-r2.wav",
+      "sha256": "ec148b0d9e30d297551411af84624e8dad2f6c15292f16595302bc95e1b5d524",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "impacto-r2",
+      "kind": "audio",
+      "path": "media/impacto-r2.wav",
+      "sha256": "8d24d70a31360a60cf41132cd1204e755937ffc237edc20b0bb492433f53daec",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "tecla-r2",
+      "kind": "audio",
+      "path": "media/tecla-r2.wav",
+      "sha256": "8f75e55e09b9bb0206b4a889461b9d8c6c989bdd03ae900a484690a81f8deb11",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "whoosh-r2",
+      "kind": "audio",
+      "path": "media/whoosh-r2.wav",
+      "sha256": "dd4bc5c4408cfa6534db7578058de07af3f47aec363bbebd2267cb37eb7670bb",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
     }
   ]
 }

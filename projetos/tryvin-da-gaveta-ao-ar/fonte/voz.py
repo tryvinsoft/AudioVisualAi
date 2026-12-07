@@ -1,9 +1,9 @@
 """Gera as falas no Piper local e alinha as palavras com o Whisper local.
-Uso, na raiz: .venv/bin/python projetos/tryvin-da-gaveta-ao-ar/fonte/voz.py PASTA_NOVA
-Grava v1.wav... na pasta e fonte/tempos.json (cenas, falas e palavras em frames de 30 fps)."""
+Uso, na raiz: .venv/bin/python projetos/tryvin-da-gaveta-ao-ar/fonte/voz.py PASTA
+Se a pasta já tiver v1.wav... (por exemplo, de voice-generate), só alinha. Grava fonte/tempos.json (cenas, falas e palavras em frames de 30 fps)."""
 import difflib, json, math, re, subprocess, sys, wave
 from pathlib import Path
-here = Path(__file__).resolve().parent; root = here.parents[2]; out = Path(sys.argv[1]); out.mkdir(parents=True)
+here = Path(__file__).resolve().parent; root = here.parents[2]; out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
 FPS = 30
 # respiro antes e depois da fala, em frames
 MARGEM = [(6, 22), (14, 20), (14, 20), (14, 22), (14, 26), (20, 62)]
@@ -11,10 +11,12 @@ limpa = lambda s: re.sub(r"\W", "", s.lower())
 cenas, inicio = [], 0
 for i, (fala, (antes, depois)) in enumerate(zip(json.loads((here / "narracao.json").read_text()), MARGEM), 1):
     txt, wav = out / f"v{i}.txt", out / f"v{i}.wav"
-    txt.write_text(fala.get("voz", fala["texto"]))
-    subprocess.run([root / "ferramentas/vendor/piper-1.9.0/bin/python", "-m", "piper", "-m", root / "ferramentas/models/piper/pt_BR-faber-medium.onnx",
-                    "-i", txt, "-f", wav, "--length-scale", "1.02"], check=True)
-    subprocess.run([sys.executable, "-m", "studio", "transcribe", wav, out / f"t{i}"], cwd=root, check=True, stdout=subprocess.DEVNULL)
+    if not wav.exists():
+        txt.write_text(fala.get("voz", fala["texto"]))
+        subprocess.run([root / "ferramentas/vendor/piper-1.9.0/bin/python", "-m", "piper", "-m", root / "ferramentas/models/piper/pt_BR-faber-medium.onnx",
+                        "-i", txt, "-f", wav, "--length-scale", "1.02"], check=True)
+    if not (out / f"t{i}").exists():
+        subprocess.run([sys.executable, "-m", "studio", "transcribe", wav, out / f"t{i}"], cwd=root, check=True, stdout=subprocess.DEVNULL)
     ouvido = json.loads((out / f"t{i}" / "transcript.json").read_text())["words"]
     certo = fala["texto"].split()
     # O texto vem do roteiro; o Whisper só empresta os tempos das palavras que reconheceu.
@@ -27,7 +29,7 @@ for i, (fala, (antes, depois)) in enumerate(zip(json.loads((here / "narracao.jso
         if tempo[k]: k += 1; continue
         j = k
         while j < len(certo) and not tempo[j]: j += 1
-        a = tempo[k - 1][1] if k else .22
+        a = tempo[k - 1][1] if k else .03 if (out / "voz.json").exists() else .22  # o Piper começa com silêncio
         b = tempo[j][0] if j < len(certo) else dur - .28
         total = sum(len(w) + 1 for w in certo[k:j]); x = a
         for m in range(k, j): y = x + (b - a) * (len(certo[m]) + 1) / total; tempo[m] = [x, y]; x = y

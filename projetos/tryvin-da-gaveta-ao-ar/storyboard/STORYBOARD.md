@@ -1,10 +1,10 @@
-# Storyboard — revisão r1, aguardando aprovação
+# Storyboard — revisão r2, aguardando aprovação
 
-30.5s · 30fps · entrega 1080×1920 · voz Piper local · [Animatic](../previews/animatic-r1.mp4), em 360×640
+31.7s · 30fps · entrega 1080×1920 · voz Eduardo (Fish Audio, s3-pro) · [Animatic](../previews/animatic-r2.mp4), em 360×640
 
 ![Visão geral](CONTACT_SHEET.jpg)
 
-## s01 · frames [0, 105) · 0.0s–3.5s
+## s01 · frames [0, 109) · 0.0s–3.6s
 
 ![s01](keyframes/s01.jpg)
 
@@ -16,7 +16,7 @@
 - **Som:** Passagem de ar e batida leve da gaveta
 - **Transição:** contínua: a folha leva à próxima cena
 
-## s02 · frames [105, 239) · 3.5s–8.0s
+## s02 · frames [109, 255) · 3.6s–8.5s
 
 ![s02](keyframes/s02.jpg)
 
@@ -28,7 +28,7 @@
 - **Som:** Um som por balão; a música entra
 - **Transição:** contínua: os balões entram na folha
 
-## s03 · frames [239, 406) · 8.0s–13.5s
+## s03 · frames [255, 444) · 8.5s–14.8s
 
 ![s03](keyframes/s03.jpg)
 
@@ -40,7 +40,7 @@
 - **Som:** Passagem no desenho, clique na escolha, sino no selo
 - **Transição:** contínua: o celular vai para a esquerda
 
-## s04 · frames [406, 569) · 13.5s–19.0s
+## s04 · frames [444, 611) · 14.8s–20.4s
 
 ![s04](keyframes/s04.jpg)
 
@@ -52,7 +52,7 @@
 - **Som:** Teclas e um clique por ciclo; entra a percussão
 - **Transição:** íris a partir do celular
 
-## s05 · frames [569, 732) · 19.0s–24.4s
+## s05 · frames [611, 775) · 20.4s–25.8s
 
 ![s05](keyframes/s05.jpg)
 
@@ -64,7 +64,7 @@
 - **Som:** Clique, sino e avisos
 - **Transição:** painel coral
 
-## s06 · frames [732, 915) · 24.4s–30.5s
+## s06 · frames [775, 951) · 25.8s–31.7s
 
 ![s06](keyframes/s06.jpg)
 

@@ -3,8 +3,8 @@
   "id": "tryvin-da-gaveta-ao-ar",
   "title": "Da gaveta ao ar",
   "created_at": "2026-12-07T17:06:41+00:00",
-  "updated_at": "2026-12-07T17:14:56+00:00",
-  "revision": 1,
+  "updated_at": "2026-12-07T17:31:29+00:00",
+  "revision": 2,
   "stage": "approval",
   "history": [
     {
@@ -13,7 +13,14 @@
       "stage": "approval",
       "summary": "Animatic r1 de 30,5s com voz, trilha, legendas e marca; QC técnico aprovado, sem audição humana.",
       "next_action": "Usuário assistir ao animatic e aprovar ou pedir ajustes; depois registrar a aprovação e exportar em 1080x1920."
+    },
+    {
+      "at": "2026-12-07T17:31:29+00:00",
+      "agent": "claude",
+      "stage": "approval",
+      "summary": "Animatic r2 de 31,7s com a voz Eduardo; animações e legendas realinhadas; QC técnico passou, sem audição humana.",
+      "next_action": "Usuário aprovar a r2; depois registrar a aprovação e exportar em 1080x1920. Antes de publicar, confirmar a licença da voz."
     }
   ],
-  "next_action": "Usuário assistir ao animatic e aprovar ou pedir ajustes; depois registrar a aprovação e exportar em 1080x1920."
+  "next_action": "Usuário aprovar a r2; depois registrar a aprovação e exportar em 1080x1920. Antes de publicar, confirmar a licença da voz."
 }

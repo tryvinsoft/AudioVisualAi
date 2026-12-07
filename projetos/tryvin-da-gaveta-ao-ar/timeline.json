@@ -6,55 +6,55 @@
     "width": 1080,
     "height": 1920
   },
-  "duration_frames": 915,
+  "duration_frames": 951,
   "scenes": [
     {
       "id": "s01",
       "start_frame": 0,
-      "end_frame": 105,
+      "end_frame": 109,
       "source": "video",
-      "asset_id": "visual-r1",
+      "asset_id": "visual-r2",
       "source_in_frame": 0
     },
     {
       "id": "s02",
-      "start_frame": 105,
-      "end_frame": 239,
+      "start_frame": 109,
+      "end_frame": 255,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 105
+      "asset_id": "visual-r2",
+      "source_in_frame": 109
     },
     {
       "id": "s03",
-      "start_frame": 239,
-      "end_frame": 406,
+      "start_frame": 255,
+      "end_frame": 444,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 239
+      "asset_id": "visual-r2",
+      "source_in_frame": 255
     },
     {
       "id": "s04",
-      "start_frame": 406,
-      "end_frame": 569,
+      "start_frame": 444,
+      "end_frame": 611,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 406
+      "asset_id": "visual-r2",
+      "source_in_frame": 444
     },
     {
       "id": "s05",
-      "start_frame": 569,
-      "end_frame": 732,
+      "start_frame": 611,
+      "end_frame": 775,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 569
+      "asset_id": "visual-r2",
+      "source_in_frame": 611
     },
     {
       "id": "s06",
-      "start_frame": 732,
-      "end_frame": 915,
+      "start_frame": 775,
+      "end_frame": 951,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 732
+      "asset_id": "visual-r2",
+      "source_in_frame": 775
     }
   ],
   "events": [
@@ -62,17 +62,17 @@
       "id": "voz-1",
       "kind": "narration",
       "start_frame": 6,
-      "end_frame": 82,
+      "end_frame": 86,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-1-r1"
+      "asset_id": "voz-1-r2"
     },
     {
       "id": "legenda-1",
       "kind": "motion-graphic",
       "start_frame": 6,
-      "end_frame": 85,
+      "end_frame": 90,
       "params": {
         "effect": "legenda-palavra",
         "options": {
@@ -83,22 +83,22 @@
           "palavras": [
             {
               "text": "Sabe",
-              "start": 0.0,
+              "start": 0.067,
               "end": 0.267
             },
             {
               "text": "aquela",
               "start": 0.267,
-              "end": 0.633
+              "end": 0.567
             },
             {
               "text": "ideia",
-              "start": 0.633,
-              "end": 0.9
+              "start": 0.667,
+              "end": 0.867
             },
             {
               "text": "que",
-              "start": 0.933,
+              "start": 0.967,
               "end": 1.133
             },
             {
@@ -108,7 +108,7 @@
             },
             {
               "text": "parada",
-              "start": 1.4,
+              "start": 1.367,
               "end": 1.767
             },
             {
@@ -118,8 +118,8 @@
             },
             {
               "text": "gaveta?",
-              "start": 1.933,
-              "end": 2.233
+              "start": 1.867,
+              "end": 2.4
             }
           ],
           "por_grupo": 3,
@@ -131,8 +131,8 @@
     {
       "id": "texto-1-0",
       "kind": "subtitle",
-      "start_frame": 6,
-      "end_frame": 79,
+      "start_frame": 8,
+      "end_frame": 84,
       "params": {
         "text": "Sabe aquela ideia que está parada na gaveta?",
         "burn_in": false
@@ -141,18 +141,18 @@
     {
       "id": "voz-2",
       "kind": "narration",
-      "start_frame": 119,
-      "end_frame": 218,
+      "start_frame": 123,
+      "end_frame": 234,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-2-r1"
+      "asset_id": "voz-2-r2"
     },
     {
       "id": "legenda-2",
       "kind": "motion-graphic",
-      "start_frame": 119,
-      "end_frame": 217,
+      "start_frame": 123,
+      "end_frame": 235,
       "params": {
         "effect": "legenda-palavra",
         "options": {
@@ -163,53 +163,53 @@
           "palavras": [
             {
               "text": "Primeiro,",
-              "start": 0.267,
-              "end": 0.467
+              "start": 0.033,
+              "end": 0.4
             },
             {
               "text": "a",
-              "start": 0.567,
-              "end": 0.633
+              "start": 0.667,
+              "end": 0.733
             },
             {
               "text": "gente",
-              "start": 0.633,
-              "end": 0.9
+              "start": 0.733,
+              "end": 1.1
             },
             {
               "text": "conversa",
-              "start": 0.9,
-              "end": 1.367
+              "start": 1.1,
+              "end": 1.6
             },
             {
               "text": "e",
-              "start": 1.367,
-              "end": 1.433
+              "start": 1.667,
+              "end": 1.7
             },
             {
               "text": "entende",
-              "start": 1.433,
-              "end": 1.833
+              "start": 1.7,
+              "end": 2.2
             },
             {
               "text": "o",
-              "start": 1.833,
-              "end": 1.833
+              "start": 2.2,
+              "end": 2.267
             },
             {
               "text": "que",
-              "start": 1.9,
-              "end": 2.033
+              "start": 2.267,
+              "end": 2.433
             },
             {
               "text": "precisa",
-              "start": 2.033,
-              "end": 2.467
+              "start": 2.5,
+              "end": 2.933
             },
             {
               "text": "existir.",
-              "start": 2.467,
-              "end": 2.867
+              "start": 2.933,
+              "end": 3.333
             }
           ],
           "por_grupo": 3,
@@ -221,8 +221,8 @@
     {
       "id": "texto-2-0",
       "kind": "subtitle",
-      "start_frame": 127,
-      "end_frame": 162,
+      "start_frame": 124,
+      "end_frame": 174,
       "params": {
         "text": "Primeiro, a gente conversa e",
         "burn_in": false
@@ -231,8 +231,8 @@
     {
       "id": "texto-2-5",
       "kind": "subtitle",
-      "start_frame": 162,
-      "end_frame": 211,
+      "start_frame": 174,
+      "end_frame": 229,
       "params": {
         "text": "entende o que precisa existir.",
         "burn_in": false
@@ -241,18 +241,18 @@
     {
       "id": "voz-3",
       "kind": "narration",
-      "start_frame": 253,
-      "end_frame": 385,
+      "start_frame": 269,
+      "end_frame": 423,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-3-r1"
+      "asset_id": "voz-3-r2"
     },
     {
       "id": "legenda-3",
       "kind": "motion-graphic",
-      "start_frame": 253,
-      "end_frame": 384,
+      "start_frame": 269,
+      "end_frame": 420,
       "params": {
         "effect": "legenda-palavra",
         "options": {
@@ -263,58 +263,58 @@
           "palavras": [
             {
               "text": "Depois,",
-              "start": 0.267,
+              "start": 0.067,
               "end": 0.5
             },
             {
               "text": "ela",
               "start": 0.667,
-              "end": 0.9
+              "end": 0.8
             },
             {
               "text": "vira",
-              "start": 0.9,
-              "end": 1.233
+              "start": 0.8,
+              "end": 1.067
             },
             {
               "text": "protótipo.",
-              "start": 1.233,
-              "end": 2.367
+              "start": 1.167,
+              "end": 1.867
             },
             {
               "text": "Você",
-              "start": 2.367,
-              "end": 2.367
+              "start": 2.3,
+              "end": 2.433
             },
             {
               "text": "valida",
-              "start": 2.367,
-              "end": 2.8
-            },
-            {
-              "text": "as",
-              "start": 2.8,
+              "start": 2.467,
               "end": 2.967
             },
             {
-              "text": "telas",
+              "text": "as",
               "start": 2.967,
-              "end": 3.167
+              "end": 3.1
+            },
+            {
+              "text": "telas",
+              "start": 3.3,
+              "end": 3.533
             },
             {
               "text": "antes",
-              "start": 3.2,
-              "end": 3.533
+              "start": 3.533,
+              "end": 3.967
             },
             {
               "text": "do",
-              "start": 3.533,
-              "end": 3.533
+              "start": 3.967,
+              "end": 4.133
             },
             {
               "text": "código.",
-              "start": 3.667,
-              "end": 3.967
+              "start": 4.133,
+              "end": 4.633
             }
           ],
           "por_grupo": 3,
@@ -326,8 +326,8 @@
     {
       "id": "texto-3-0",
       "kind": "subtitle",
-      "start_frame": 261,
-      "end_frame": 324,
+      "start_frame": 271,
+      "end_frame": 338,
       "params": {
         "text": "Depois, ela vira protótipo.",
         "burn_in": false
@@ -336,8 +336,8 @@
     {
       "id": "texto-3-4",
       "kind": "subtitle",
-      "start_frame": 324,
-      "end_frame": 378,
+      "start_frame": 338,
+      "end_frame": 414,
       "params": {
         "text": "Você valida as telas antes do código.",
         "burn_in": false
@@ -346,18 +346,18 @@
     {
       "id": "voz-4",
       "kind": "narration",
-      "start_frame": 420,
-      "end_frame": 546,
+      "start_frame": 458,
+      "end_frame": 588,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-4-r1"
+      "asset_id": "voz-4-r2"
     },
     {
       "id": "legenda-4",
       "kind": "motion-graphic",
-      "start_frame": 420,
-      "end_frame": 548,
+      "start_frame": 458,
+      "end_frame": 588,
       "params": {
         "effect": "legenda-palavra",
         "options": {
@@ -368,53 +368,53 @@
           "palavras": [
             {
               "text": "Aí",
-              "start": 0.067,
+              "start": 0.033,
               "end": 0.133
             },
             {
               "text": "começa",
-              "start": 0.267,
-              "end": 0.567
+              "start": 0.133,
+              "end": 0.533
             },
             {
               "text": "o",
-              "start": 0.567,
-              "end": 0.667
+              "start": 0.6,
+              "end": 0.633
             },
             {
               "text": "desenvolvimento,",
-              "start": 0.667,
-              "end": 1.667
+              "start": 0.633,
+              "end": 1.5
             },
             {
               "text": "em",
-              "start": 1.833,
-              "end": 1.9
+              "start": 1.7,
+              "end": 1.833
             },
             {
               "text": "ciclos",
-              "start": 1.9,
-              "end": 2.3
+              "start": 1.833,
+              "end": 2.2
             },
             {
               "text": "curtos,",
-              "start": 2.3,
-              "end": 2.7
+              "start": 2.333,
+              "end": 2.633
             },
             {
               "text": "com",
-              "start": 2.7,
-              "end": 2.833
+              "start": 2.633,
+              "end": 2.767
             },
             {
               "text": "você",
               "start": 2.933,
-              "end": 3.167
+              "end": 3.133
             },
             {
               "text": "acompanhando.",
-              "start": 3.167,
-              "end": 3.867
+              "start": 3.267,
+              "end": 3.933
             }
           ],
           "por_grupo": 3,
@@ -426,8 +426,8 @@
     {
       "id": "texto-4-0",
       "kind": "subtitle",
-      "start_frame": 422,
-      "end_frame": 477,
+      "start_frame": 459,
+      "end_frame": 513,
       "params": {
         "text": "Aí começa o desenvolvimento, em",
         "burn_in": false
@@ -436,8 +436,8 @@
     {
       "id": "texto-4-5",
       "kind": "subtitle",
-      "start_frame": 477,
-      "end_frame": 542,
+      "start_frame": 513,
+      "end_frame": 582,
       "params": {
         "text": "ciclos curtos, com você acompanhando.",
         "burn_in": false
@@ -446,18 +446,18 @@
     {
       "id": "voz-5",
       "kind": "narration",
-      "start_frame": 583,
-      "end_frame": 705,
+      "start_frame": 625,
+      "end_frame": 748,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-5-r1"
+      "asset_id": "voz-5-r2"
     },
     {
       "id": "legenda-5",
       "kind": "motion-graphic",
-      "start_frame": 583,
-      "end_frame": 709,
+      "start_frame": 625,
+      "end_frame": 746,
       "params": {
         "effect": "legenda-palavra",
         "options": {
@@ -469,13 +469,13 @@
           "palavras": [
             {
               "text": "E",
-              "start": 0.0,
+              "start": 0.033,
               "end": 0.067
             },
             {
               "text": "pronto:",
-              "start": 0.267,
-              "end": 0.5
+              "start": 0.067,
+              "end": 0.367
             },
             {
               "text": "o",
@@ -484,48 +484,48 @@
             },
             {
               "text": "produto",
-              "start": 0.733,
-              "end": 1.233
+              "start": 0.7,
+              "end": 1.167
             },
             {
               "text": "está",
               "start": 1.267,
-              "end": 1.533
+              "end": 1.467
             },
             {
               "text": "no",
-              "start": 1.533,
-              "end": 1.667
+              "start": 1.467,
+              "end": 1.6
             },
             {
               "text": "ar,",
-              "start": 1.667,
-              "end": 1.8
+              "start": 1.6,
+              "end": 1.633
             },
             {
               "text": "com",
-              "start": 2.0,
-              "end": 2.167
+              "start": 1.9,
+              "end": 2.033
             },
             {
               "text": "suporte",
-              "start": 2.167,
-              "end": 2.6
+              "start": 2.067,
+              "end": 2.367
             },
             {
               "text": "para",
-              "start": 2.6,
-              "end": 2.833
+              "start": 2.467,
+              "end": 2.667
             },
             {
               "text": "continuar",
-              "start": 2.833,
-              "end": 3.367
+              "start": 2.667,
+              "end": 3.133
             },
             {
               "text": "evoluindo.",
-              "start": 3.367,
-              "end": 3.8
+              "start": 3.133,
+              "end": 3.633
             }
           ],
           "por_grupo": 3,
@@ -537,8 +537,8 @@
     {
       "id": "texto-5-0",
       "kind": "subtitle",
-      "start_frame": 583,
-      "end_frame": 633,
+      "start_frame": 626,
+      "end_frame": 673,
       "params": {
         "text": "E pronto: o produto está no",
         "burn_in": false
@@ -547,8 +547,8 @@
     {
       "id": "texto-5-6",
       "kind": "subtitle",
-      "start_frame": 633,
-      "end_frame": 703,
+      "start_frame": 673,
+      "end_frame": 740,
       "params": {
         "text": "ar, com suporte para continuar evoluindo.",
         "burn_in": false
@@ -557,18 +557,18 @@
     {
       "id": "voz-6",
       "kind": "narration",
-      "start_frame": 752,
-      "end_frame": 852,
+      "start_frame": 795,
+      "end_frame": 888,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-6-r1"
+      "asset_id": "voz-6-r2"
     },
     {
       "id": "texto-6-0",
       "kind": "subtitle",
-      "start_frame": 759,
-      "end_frame": 814,
+      "start_frame": 796,
+      "end_frame": 847,
       "params": {
         "text": "Ideias que viram software.",
         "burn_in": false
@@ -577,8 +577,8 @@
     {
       "id": "texto-6-4",
       "kind": "subtitle",
-      "start_frame": 814,
-      "end_frame": 849,
+      "start_frame": 847,
+      "end_frame": 878,
       "params": {
         "text": "Manda a sua pra gente.",
         "burn_in": false
@@ -587,8 +587,8 @@
     {
       "id": "iris-entrega",
       "kind": "transition",
-      "start_frame": 569,
-      "end_frame": 585,
+      "start_frame": 611,
+      "end_frame": 627,
       "params": {
         "effect": "transicao-iris",
         "options": {
@@ -600,8 +600,8 @@
     {
       "id": "painel-marca",
       "kind": "transition",
-      "start_frame": 732,
-      "end_frame": 750,
+      "start_frame": 775,
+      "end_frame": 793,
       "params": {
         "effect": "transicao-painel",
         "options": {
@@ -621,7 +621,7 @@
       "params": {
         "gain_db": -15.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-02-impacto",
@@ -631,458 +631,458 @@
       "params": {
         "gain_db": -15.2
       },
-      "asset_id": "impacto-r1"
+      "asset_id": "impacto-r2"
     },
     {
       "id": "sfx-03-whoosh",
       "kind": "sfx",
-      "start_frame": 91,
-      "end_frame": 100,
+      "start_frame": 95,
+      "end_frame": 104,
       "params": {
         "gain_db": -13.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-04-clique",
       "kind": "sfx",
-      "start_frame": 136,
-      "end_frame": 137,
+      "start_frame": 146,
+      "end_frame": 147,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-05-ideia",
       "kind": "sfx",
-      "start_frame": 160,
-      "end_frame": 178,
+      "start_frame": 172,
+      "end_frame": 190,
       "params": {
         "gain_db": -17.2
       },
-      "asset_id": "ideia-r1"
+      "asset_id": "ideia-r2"
     },
     {
       "id": "sfx-06-clique",
       "kind": "sfx",
-      "start_frame": 180,
-      "end_frame": 181,
+      "start_frame": 198,
+      "end_frame": 199,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-07-ideia",
       "kind": "sfx",
-      "start_frame": 198,
-      "end_frame": 216,
+      "start_frame": 216,
+      "end_frame": 234,
       "params": {
         "gain_db": -17.2
       },
-      "asset_id": "ideia-r1"
+      "asset_id": "ideia-r2"
     },
     {
       "id": "sfx-08-whoosh",
       "kind": "sfx",
-      "start_frame": 284,
-      "end_frame": 293,
+      "start_frame": 297,
+      "end_frame": 306,
       "params": {
         "gain_db": -12.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-09-clique",
       "kind": "sfx",
-      "start_frame": 324,
-      "end_frame": 325,
+      "start_frame": 343,
+      "end_frame": 344,
       "params": {
         "gain_db": -6.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-10-ideia",
       "kind": "sfx",
-      "start_frame": 342,
-      "end_frame": 360,
+      "start_frame": 368,
+      "end_frame": 386,
       "params": {
         "gain_db": -12.2
       },
-      "asset_id": "ideia-r1"
+      "asset_id": "ideia-r2"
     },
     {
       "id": "sfx-11-whoosh",
       "kind": "sfx",
-      "start_frame": 404,
-      "end_frame": 413,
+      "start_frame": 442,
+      "end_frame": 451,
       "params": {
         "gain_db": -15.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-12-tecla",
       "kind": "sfx",
-      "start_frame": 416,
-      "end_frame": 417,
+      "start_frame": 454,
+      "end_frame": 455,
       "params": {
         "gain_db": -17.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-13-tecla",
       "kind": "sfx",
-      "start_frame": 420,
-      "end_frame": 421,
+      "start_frame": 458,
+      "end_frame": 459,
       "params": {
         "gain_db": -18.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-14-tecla",
       "kind": "sfx",
-      "start_frame": 424,
-      "end_frame": 425,
+      "start_frame": 462,
+      "end_frame": 463,
       "params": {
         "gain_db": -19.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-15-tecla",
       "kind": "sfx",
-      "start_frame": 428,
-      "end_frame": 429,
+      "start_frame": 466,
+      "end_frame": 467,
       "params": {
         "gain_db": -17.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-16-tecla",
       "kind": "sfx",
-      "start_frame": 432,
-      "end_frame": 433,
+      "start_frame": 470,
+      "end_frame": 471,
       "params": {
         "gain_db": -18.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-17-tecla",
       "kind": "sfx",
-      "start_frame": 436,
-      "end_frame": 437,
+      "start_frame": 474,
+      "end_frame": 475,
       "params": {
         "gain_db": -19.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-18-tecla",
       "kind": "sfx",
-      "start_frame": 440,
-      "end_frame": 441,
+      "start_frame": 478,
+      "end_frame": 479,
       "params": {
         "gain_db": -17.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-19-tecla",
       "kind": "sfx",
-      "start_frame": 444,
-      "end_frame": 445,
+      "start_frame": 482,
+      "end_frame": 483,
       "params": {
         "gain_db": -18.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-20-tecla",
       "kind": "sfx",
-      "start_frame": 448,
-      "end_frame": 449,
+      "start_frame": 486,
+      "end_frame": 487,
       "params": {
         "gain_db": -19.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-21-tecla",
       "kind": "sfx",
-      "start_frame": 452,
-      "end_frame": 453,
+      "start_frame": 490,
+      "end_frame": 491,
       "params": {
         "gain_db": -17.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-22-tecla",
       "kind": "sfx",
-      "start_frame": 456,
-      "end_frame": 457,
+      "start_frame": 494,
+      "end_frame": 495,
       "params": {
         "gain_db": -18.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-23-tecla",
       "kind": "sfx",
-      "start_frame": 460,
-      "end_frame": 461,
+      "start_frame": 498,
+      "end_frame": 499,
       "params": {
         "gain_db": -19.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-24-tecla",
       "kind": "sfx",
-      "start_frame": 464,
-      "end_frame": 465,
+      "start_frame": 502,
+      "end_frame": 503,
       "params": {
         "gain_db": -17.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-25-tecla",
       "kind": "sfx",
-      "start_frame": 468,
-      "end_frame": 469,
+      "start_frame": 506,
+      "end_frame": 507,
       "params": {
         "gain_db": -18.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-26-tecla",
       "kind": "sfx",
-      "start_frame": 472,
-      "end_frame": 473,
+      "start_frame": 510,
+      "end_frame": 511,
       "params": {
         "gain_db": -19.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-27-tecla",
       "kind": "sfx",
-      "start_frame": 476,
-      "end_frame": 477,
+      "start_frame": 514,
+      "end_frame": 515,
       "params": {
         "gain_db": -17.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-28-tecla",
       "kind": "sfx",
-      "start_frame": 480,
-      "end_frame": 481,
+      "start_frame": 518,
+      "end_frame": 519,
       "params": {
         "gain_db": -18.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-29-tecla",
       "kind": "sfx",
-      "start_frame": 484,
-      "end_frame": 485,
+      "start_frame": 522,
+      "end_frame": 523,
       "params": {
         "gain_db": -19.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-30-tecla",
       "kind": "sfx",
-      "start_frame": 488,
-      "end_frame": 489,
+      "start_frame": 526,
+      "end_frame": 527,
       "params": {
         "gain_db": -17.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-31-tecla",
       "kind": "sfx",
-      "start_frame": 492,
-      "end_frame": 493,
+      "start_frame": 530,
+      "end_frame": 531,
       "params": {
         "gain_db": -18.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-32-tecla",
       "kind": "sfx",
-      "start_frame": 496,
-      "end_frame": 497,
+      "start_frame": 534,
+      "end_frame": 535,
       "params": {
         "gain_db": -19.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-33-tecla",
       "kind": "sfx",
-      "start_frame": 500,
-      "end_frame": 501,
+      "start_frame": 538,
+      "end_frame": 539,
       "params": {
         "gain_db": -17.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-34-tecla",
       "kind": "sfx",
-      "start_frame": 504,
-      "end_frame": 505,
+      "start_frame": 542,
+      "end_frame": 543,
       "params": {
         "gain_db": -18.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-35-tecla",
       "kind": "sfx",
-      "start_frame": 508,
-      "end_frame": 509,
+      "start_frame": 546,
+      "end_frame": 547,
       "params": {
         "gain_db": -19.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-36-clique",
       "kind": "sfx",
-      "start_frame": 448,
-      "end_frame": 449,
+      "start_frame": 486,
+      "end_frame": 487,
       "params": {
         "gain_db": -9.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-37-clique",
       "kind": "sfx",
-      "start_frame": 499,
-      "end_frame": 500,
+      "start_frame": 535,
+      "end_frame": 536,
       "params": {
         "gain_db": -9.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-38-clique",
       "kind": "sfx",
-      "start_frame": 531,
-      "end_frame": 532,
+      "start_frame": 572,
+      "end_frame": 573,
       "params": {
         "gain_db": -9.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-39-whoosh",
       "kind": "sfx",
-      "start_frame": 567,
-      "end_frame": 576,
+      "start_frame": 609,
+      "end_frame": 618,
       "params": {
         "gain_db": -9.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-40-clique",
       "kind": "sfx",
-      "start_frame": 608,
-      "end_frame": 609,
+      "start_frame": 649,
+      "end_frame": 650,
       "params": {
         "gain_db": -6.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-41-ideia",
       "kind": "sfx",
-      "start_frame": 629,
-      "end_frame": 647,
+      "start_frame": 669,
+      "end_frame": 687,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "ideia-r1"
+      "asset_id": "ideia-r2"
     },
     {
       "id": "sfx-42-clique",
       "kind": "sfx",
-      "start_frame": 648,
-      "end_frame": 649,
+      "start_frame": 687,
+      "end_frame": 688,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-43-clique",
       "kind": "sfx",
-      "start_frame": 668,
-      "end_frame": 669,
+      "start_frame": 705,
+      "end_frame": 706,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-44-whoosh",
       "kind": "sfx",
-      "start_frame": 729,
-      "end_frame": 738,
+      "start_frame": 772,
+      "end_frame": 781,
       "params": {
         "gain_db": -9.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-45-impacto",
       "kind": "sfx",
-      "start_frame": 755,
-      "end_frame": 771,
+      "start_frame": 798,
+      "end_frame": 814,
       "params": {
         "gain_db": -8.2
       },
-      "asset_id": "impacto-r1"
+      "asset_id": "impacto-r2"
     },
     {
       "id": "sfx-46-clique",
       "kind": "sfx",
-      "start_frame": 814,
-      "end_frame": 815,
+      "start_frame": 847,
+      "end_frame": 848,
       "params": {
         "gain_db": -9.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "musica",
       "kind": "music",
       "start_frame": 0,
-      "end_frame": 915,
+      "end_frame": 951,
       "params": {
         "gain_db": -7.2,
         "duck_db": -7
       },
-      "asset_id": "musica-r1"
+      "asset_id": "musica-r2"
     }
   ]
 }

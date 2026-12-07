@@ -6,7 +6,7 @@ Pedido do usuário em 2026-12-07: um vídeo de teste sobre algum assunto da tryv
 
 ## Briefing
 
-Reel vertical para quem tem uma ideia de produto e não sabe por onde começar. 30s, tom próximo. Mensagem: existe um caminho claro e você acompanha. Ação: mandar mensagem para @tryvin.soft. Sem custo; nada será publicado.
+Reel vertical para quem tem uma ideia de produto e não sabe por onde começar. 30s, tom próximo. Mensagem: existe um caminho claro e você acompanha. Ação: mandar mensagem para @tryvin.soft. Nada será publicado.
 
 ## Fatos e fontes
 
@@ -17,7 +17,7 @@ Reel vertical para quem tem uma ideia de produto e não sabe por onde começar. 
 
 ## Reproduzir
 
-Na raiz, com PASTA fora do projeto:
+Na raiz, com PASTA fora do projeto. A r2 usa as falas de `voice-generate` em PASTA/voz; sem elas, `voz.py` gera com o Piper:
 
 ```bash
 .venv/bin/python projetos/tryvin-da-gaveta-ao-ar/fonte/voz.py PASTA/voz

@@ -15,10 +15,15 @@ add(musica, "musica", "audio", "Síntese original, fonte/audio.py", "Original do
 events = []
 def ev(i, kind, a, b, params, asset=None): events.append({"id": i, "kind": kind, "start_frame": a, "end_frame": min(b, FIM), "params": params, **({"asset_id": f"{asset}-{rev}"} if asset else {})})
 cores = lambda: {"fundo": ident["cores"]["fundo"], "destaque": ident["cores"]["destaque"], "fonte": ident["fontes"]["arquivo"], "texto_cor": ident["cores"]["texto"]}
+origem = ("Piper 1.9.0, pt_BR-faber-medium, length-scale 1.02", "Dados da voz CC0; modelo rhasspy/piper-voices")
+if (voz / "voz.json").exists():  # gravado por voice-generate
+    v = json.loads((voz / "voz.json").read_text())
+    origem = (f"{v['provider']}, modelo {v['model']}, voz {v['voice_id']}", f"Termos da conta {v['provider']} e da voz; confirmar antes de publicar")
+GANHO_VOZ = 2.0 if (voz / "voz.json").exists() else 1.8  # medido em cada voz: pico perto de -1 dBFS
 claro = {"texto_cor": ident["cores"]["fundo"], "destaque": ident["cores"]["apoio"], "contorno": ident["cores"]["texto"]}  # cena 5, sobre papel
 for n, c in enumerate(C, 1):
-    add(voz / f"v{n}.wav", f"voz-{n}", "audio", "Piper 1.9.0, pt_BR-faber-medium, length-scale 1.02", "Dados da voz CC0; modelo rhasspy/piper-voices")
-    ev(f"voz-{n}", "narration", c["voz"], c["voz"] + c["voz_frames"], {"gain_db": 1.8}, f"voz-{n}")
+    add(voz / f"v{n}.wav", f"voz-{n}", "audio", *origem)
+    ev(f"voz-{n}", "narration", c["voz"], c["voz"] + c["voz_frames"], {"gain_db": GANHO_VOZ}, f"voz-{n}")
     a, p = c["voz"], c["palavras"]
     if n < 6:  # na assinatura a frase já é o título
         ev(f"legenda-{n}", "motion-graphic", a, min(c["inicio"] + c["dur"], p[-1]["b"] + 12),

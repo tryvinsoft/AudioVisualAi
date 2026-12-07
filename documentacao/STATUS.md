@@ -18,7 +18,7 @@ Fundação funcional, 47 skills compartilhadas e quatro demonstrativos aprovados
 
 ## Produções
 
-`proposta-e-se-gravidade`, `proposta-pov-estufa`, `proposta-comercial-lume` e `proposta-edicao-bancada` foram aprovadas pelo usuário para exportação local e passaram no QC técnico. São vídeos de cerca de 9s em 640×360, com voz-guia sintética e visuais procedurais. [Detalhes](DEMONSTRATIVOS.md) e [arquivos](exportacoes-locais.json). `e-se-um-real-por-segundo` é um Reel 3D de 28s com personagem articulado, voz Piper e trilha original, aprovado pelo usuário e exportado em 1080×1920. `tryvin-da-gaveta-ao-ar` é um Reel de marca de 30,5s, com voz Piper, em animatic e aguardando aprovação. Os cinco `demo-*` são fixtures técnicos sem aprovação.
+`proposta-e-se-gravidade`, `proposta-pov-estufa`, `proposta-comercial-lume` e `proposta-edicao-bancada` foram aprovadas pelo usuário para exportação local e passaram no QC técnico. São vídeos de cerca de 9s em 640×360, com voz-guia sintética e visuais procedurais. [Detalhes](DEMONSTRATIVOS.md) e [arquivos](exportacoes-locais.json). `e-se-um-real-por-segundo` é um Reel 3D de 28s com personagem articulado, voz Piper e trilha original, aprovado pelo usuário e exportado em 1080×1920. `tryvin-da-gaveta-ao-ar` é um Reel de marca de 31,7s, com a voz Eduardo da Fish, em animatic (r2) e aguardando aprovação. Os cinco `demo-*` são fixtures técnicos sem aprovação.
 
 ## Problemas e limites
 
