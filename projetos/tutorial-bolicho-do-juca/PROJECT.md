@@ -6,8 +6,8 @@ Sátira em estética própria de jogo de mundo aberto: Juca abre uma casa de apo
 
 ## Briefing
 
-Vídeo de teste, vertical, cerca de 43s, humor, público geral com sabor gaúcho. Sem publicação prevista e sem chamada comercial. Voz pedida: Eduardo (Fish). Final pedido: ele é preso.
+Vídeo de teste, vertical, cerca de 47s, humor, público geral com sabor gaúcho. Sem publicação prevista e sem chamada comercial. Voz escolhida: "gaucho" (Fish), por ter sotaque. Final pedido: ele é preso.
 
 ## Reproduzir
 
-Na raiz, com `F=projetos/tutorial-bolicho-do-juca/fonte`: `.venv/bin/python $F/voz.py VOZ` (Piper, ou só alinha se a pasta já tiver os WAV de `voice-generate`), `python3 $F/audio.py AUDIO` (requer numpy), `node $F/render.mjs VIDEO.mp4` e `.venv/bin/python $F/montar.py VOZ AUDIO VIDEO.mp4 REVISAO`.
+As falas da Fish foram aparadas e aceleradas com FFmpeg (`silenceremove` no fim, `atempo=1.12`) antes do alinhamento. Na raiz, com `F=projetos/tutorial-bolicho-do-juca/fonte`: `.venv/bin/python $F/voz.py VOZ` (Piper, ou só alinha se a pasta já tiver os WAV de `voice-generate`), `python3 $F/audio.py AUDIO` (requer numpy), `node $F/render.mjs VIDEO.mp4` e `.venv/bin/python $F/montar.py VOZ AUDIO VIDEO.mp4 REVISAO`.

@@ -1,4 +1,13 @@
 {
   "schema_version": "1.0",
-  "approvals": []
+  "approvals": [
+    {
+      "subject": "storyboard",
+      "decision": "approved",
+      "by": "human",
+      "reference": "Mensagem do usuário de 2026-12-07 20:42 UTC, \"Sim\", em resposta à pergunta se aprova as cenas e as nove falas da prévia r1, com gasto de até US$ 0,05 na Fish e a voz \"gaucho\" escolhida por ele.",
+      "at": "2026-12-07T20:42:23+00:00",
+      "artifact_sha256": "14885d3b1ab727f4d542be721025d0de2185bd1735d53d64c3a4c294a629dfb5"
+    }
+  ]
 }

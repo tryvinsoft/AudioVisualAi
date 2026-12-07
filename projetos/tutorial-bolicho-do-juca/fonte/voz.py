@@ -6,7 +6,7 @@ from pathlib import Path
 here = Path(__file__).resolve().parent; root = here.parents[2]; out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
 FPS = 30
 # respiro antes e depois da fala, em frames
-MARGEM = [(5, 9), (6, 14), (8, 12), (5, 18), (7, 14), (7, 28), (6, 26), (12, 26), (16, 72)]
+MARGEM = [(4, 9), (5, 14), (6, 12), (4, 16), (5, 14), (5, 28), (4, 26), (8, 28), (14, 74)]
 limpa = lambda s: re.sub(r"\W", "", s.lower())
 cenas, inicio = [], 0
 for i, (fala, (antes, depois)) in enumerate(zip(json.loads((here / "narracao.json").read_text()), MARGEM), 1):

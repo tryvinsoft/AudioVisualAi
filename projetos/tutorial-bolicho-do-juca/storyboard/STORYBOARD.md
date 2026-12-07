@@ -1,12 +1,14 @@
-# Storyboard — revisão r1, aguardando aprovação
+# Storyboard — revisão r2, aguardando aprovação para exportar
 
-43.2s · 30fps · entrega 1080×1920 · voz provisória Piper; voz Eduardo (Fish Audio) proposta para a r2 · [Animatic](../previews/animatic-r1.mp4)
+47.1s · 30fps · entrega 1080×1920 · voz "gaucho" (Fish Audio) · [Animatic](../previews/animatic-r2.mp4)
+
+Cenas e falas aprovadas pelo usuário na r1; a r2 troca a voz e os tempos.
 
 Trocar a voz muda a duração das cenas; as ações acompanham as palavras pelos marcos de `fonte/voz.py`.
 
 ![Visão geral](CONTACT_SHEET.jpg)
 
-## s01 · frames [0, 150) · 0.0s–5.0s
+## s01 · frames [0, 133) · 0.0s–4.4s
 
 ![s01](keyframes/s01.jpg)
 
@@ -20,7 +22,7 @@ Trocar a voz muda a duração das cenas; as ações acompanham as palavras pelos
 - **Som:** Passos; vanera original; aviso do HUD
 - **Transição:** corte seco
 
-## s02 · frames [150, 292) · 5.0s–9.7s
+## s02 · frames [133, 292) · 4.4s–9.7s
 
 ![s02](keyframes/s02.jpg)
 
@@ -34,7 +36,7 @@ Trocar a voz muda a duração das cenas; as ações acompanham as palavras pelos
 - **Som:** Caixa registradora, rangido, tábuas, neon
 - **Transição:** corte seco
 
-## s03 · frames [292, 440) · 9.7s–14.7s
+## s03 · frames [292, 459) · 9.7s–15.3s
 
 ![s03](keyframes/s03.jpg)
 
@@ -48,7 +50,7 @@ Trocar a voz muda a duração das cenas; as ações acompanham as palavras pelos
 - **Som:** Corneta, galope, ronco
 - **Transição:** corte seco
 
-## s04 · frames [440, 581) · 14.7s–19.4s
+## s04 · frames [459, 638) · 15.3s–21.3s
 
 ![s04](keyframes/s04.jpg)
 
@@ -62,7 +64,7 @@ Trocar a voz muda a duração das cenas; as ações acompanham as palavras pelos
 - **Som:** Caixa registradora, butiás quicando
 - **Transição:** corte seco
 
-## s05 · frames [581, 722) · 19.4s–24.1s
+## s05 · frames [638, 806) · 21.3s–26.9s
 
 ![s05](keyframes/s05.jpg)
 
@@ -76,7 +78,7 @@ Trocar a voz muda a duração das cenas; as ações acompanham as palavras pelos
 - **Som:** Motor, molas, corrente, brilho
 - **Transição:** corte seco
 
-## s06 · frames [722, 857) · 24.1s–28.6s
+## s06 · frames [806, 957) · 26.9s–31.9s
 
 ![s06](keyframes/s06.jpg)
 
@@ -90,7 +92,7 @@ Trocar a voz muda a duração das cenas; as ações acompanham as palavras pelos
 - **Som:** A música para; pancada; sirene
 - **Transição:** corte seco
 
-## s07 · frames [857, 1009) · 28.6s–33.6s
+## s07 · frames [957, 1118) · 31.9s–37.3s
 
 ![s07](keyframes/s07.jpg)
 
@@ -104,7 +106,7 @@ Trocar a voz muda a duração das cenas; as ações acompanham as palavras pelos
 - **Som:** Vanera acelerada, galope, freio, mastigação
 - **Transição:** corte seco
 
-## s08 · frames [1009, 1124) · 33.6s–37.5s
+## s08 · frames [1118, 1228) · 37.3s–40.9s
 
 ![s08](keyframes/s08.jpg)
 
@@ -118,7 +120,7 @@ Trocar a voz muda a duração das cenas; as ações acompanham as palavras pelos
 - **Som:** Carimbo; gaita em queda cômica
 - **Transição:** escurecimento rápido para a próxima
 
-## s09 · frames [1124, 1296) · 37.5s–43.2s
+## s09 · frames [1228, 1412) · 40.9s–47.1s
 
 ![s09](keyframes/s09.jpg)
 

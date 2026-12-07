@@ -1,4 +1,4 @@
-# Roteiro — r1, proposta
+# Roteiro — aprovado pelo usuário em 2026-12-07
 
 1. Bah, tchê! Quer abrir uma casa de apostas? Te liga no tutorial.
 2. Primeiro, arruma um ponto. Esse bolicho caindo aos pedaços tá tri!
@@ -16,4 +16,4 @@
 - **Me caiu os butiá do bolso:** fiquei pasmo. A concordância popular é proposital.
 - **Capaz:** aqui, "imagina, de jeito nenhum". **Abobado:** bobo. **Vivente:** pessoa. **Te some:** vai embora. **Deu pra ti:** acabou para você. **Magrão:** cara.
 
-As gírias vêm do repertório do agente e aguardam conferência do usuário. A história não ensina nada aplicável: o negócio é corrida de capivara e termina em prisão.
+As gírias vêm do repertório do agente; o usuário aprovou as falas. A história não ensina nada aplicável: o negócio é corrida de capivara e termina em prisão.

@@ -6,97 +6,97 @@
     "width": 1080,
     "height": 1920
   },
-  "duration_frames": 1296,
+  "duration_frames": 1412,
   "scenes": [
     {
       "id": "s01",
       "start_frame": 0,
-      "end_frame": 150,
+      "end_frame": 133,
       "source": "video",
-      "asset_id": "visual-r1",
+      "asset_id": "visual-r2",
       "source_in_frame": 0
     },
     {
       "id": "s02",
-      "start_frame": 150,
+      "start_frame": 133,
       "end_frame": 292,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 150
+      "asset_id": "visual-r2",
+      "source_in_frame": 133
     },
     {
       "id": "s03",
       "start_frame": 292,
-      "end_frame": 440,
+      "end_frame": 459,
       "source": "video",
-      "asset_id": "visual-r1",
+      "asset_id": "visual-r2",
       "source_in_frame": 292
     },
     {
       "id": "s04",
-      "start_frame": 440,
-      "end_frame": 581,
+      "start_frame": 459,
+      "end_frame": 638,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 440
+      "asset_id": "visual-r2",
+      "source_in_frame": 459
     },
     {
       "id": "s05",
-      "start_frame": 581,
-      "end_frame": 722,
+      "start_frame": 638,
+      "end_frame": 806,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 581
+      "asset_id": "visual-r2",
+      "source_in_frame": 638
     },
     {
       "id": "s06",
-      "start_frame": 722,
-      "end_frame": 857,
+      "start_frame": 806,
+      "end_frame": 957,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 722
+      "asset_id": "visual-r2",
+      "source_in_frame": 806
     },
     {
       "id": "s07",
-      "start_frame": 857,
-      "end_frame": 1009,
+      "start_frame": 957,
+      "end_frame": 1118,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 857
+      "asset_id": "visual-r2",
+      "source_in_frame": 957
     },
     {
       "id": "s08",
-      "start_frame": 1009,
-      "end_frame": 1124,
+      "start_frame": 1118,
+      "end_frame": 1228,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 1009
+      "asset_id": "visual-r2",
+      "source_in_frame": 1118
     },
     {
       "id": "s09",
-      "start_frame": 1124,
-      "end_frame": 1296,
+      "start_frame": 1228,
+      "end_frame": 1412,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 1124
+      "asset_id": "visual-r2",
+      "source_in_frame": 1228
     }
   ],
   "events": [
     {
       "id": "voz-1",
       "kind": "narration",
-      "start_frame": 5,
-      "end_frame": 140,
+      "start_frame": 4,
+      "end_frame": 123,
       "params": {
-        "gain_db": 1.0
+        "gain_db": 3.0
       },
-      "asset_id": "voz-1-r1"
+      "asset_id": "voz-1-r2"
     },
     {
       "id": "texto-1-0",
       "kind": "subtitle",
-      "start_frame": 12,
-      "end_frame": 39,
+      "start_frame": 5,
+      "end_frame": 24,
       "params": {
         "text": "Bah, tchê!",
         "burn_in": false
@@ -105,8 +105,8 @@
     {
       "id": "texto-1-2",
       "kind": "subtitle",
-      "start_frame": 39,
-      "end_frame": 94,
+      "start_frame": 24,
+      "end_frame": 89,
       "params": {
         "text": "Quer abrir uma casa de apostas?",
         "burn_in": false
@@ -115,8 +115,8 @@
     {
       "id": "texto-1-8",
       "kind": "subtitle",
-      "start_frame": 94,
-      "end_frame": 143,
+      "start_frame": 89,
+      "end_frame": 125,
       "params": {
         "text": "Te liga no tutorial.",
         "burn_in": false
@@ -125,18 +125,18 @@
     {
       "id": "voz-2",
       "kind": "narration",
-      "start_frame": 156,
+      "start_frame": 138,
       "end_frame": 277,
       "params": {
-        "gain_db": 1.0
+        "gain_db": 3.0
       },
-      "asset_id": "voz-2-r1"
+      "asset_id": "voz-2-r2"
     },
     {
       "id": "texto-2-0",
       "kind": "subtitle",
-      "start_frame": 164,
-      "end_frame": 198,
+      "start_frame": 138,
+      "end_frame": 193,
       "params": {
         "text": "Primeiro, arruma um ponto.",
         "burn_in": false
@@ -145,7 +145,7 @@
     {
       "id": "texto-2-4",
       "kind": "subtitle",
-      "start_frame": 198,
+      "start_frame": 193,
       "end_frame": 275,
       "params": {
         "text": "Esse bolicho caindo aos pedaços tá tri!",
@@ -155,18 +155,18 @@
     {
       "id": "voz-3",
       "kind": "narration",
-      "start_frame": 300,
-      "end_frame": 427,
+      "start_frame": 298,
+      "end_frame": 446,
       "params": {
-        "gain_db": 1.0
+        "gain_db": 3.0
       },
-      "asset_id": "voz-3-r1"
+      "asset_id": "voz-3-r2"
     },
     {
       "id": "texto-3-0",
       "kind": "subtitle",
-      "start_frame": 307,
-      "end_frame": 374,
+      "start_frame": 299,
+      "end_frame": 401,
       "params": {
         "text": "Agora, o esporte: corrida de capivara.",
         "burn_in": false
@@ -175,8 +175,8 @@
     {
       "id": "texto-3-6",
       "kind": "subtitle",
-      "start_frame": 374,
-      "end_frame": 428,
+      "start_frame": 401,
+      "end_frame": 443,
       "params": {
         "text": "Capaz que vai dar errado!",
         "burn_in": false
@@ -185,18 +185,18 @@
     {
       "id": "voz-4",
       "kind": "narration",
-      "start_frame": 445,
-      "end_frame": 562,
+      "start_frame": 463,
+      "end_frame": 621,
       "params": {
-        "gain_db": 1.0
+        "gain_db": 3.0
       },
-      "asset_id": "voz-4-r1"
+      "asset_id": "voz-4-r2"
     },
     {
       "id": "texto-4-0",
       "kind": "subtitle",
-      "start_frame": 452,
-      "end_frame": 467,
+      "start_frame": 468,
+      "end_frame": 514,
       "params": {
         "text": "Barbaridade!",
         "burn_in": false
@@ -205,8 +205,8 @@
     {
       "id": "texto-4-1",
       "kind": "subtitle",
-      "start_frame": 467,
-      "end_frame": 511,
+      "start_frame": 514,
+      "end_frame": 570,
       "params": {
         "text": "Entrou tanto pila que me",
         "burn_in": false
@@ -215,8 +215,8 @@
     {
       "id": "texto-4-6",
       "kind": "subtitle",
-      "start_frame": 511,
-      "end_frame": 557,
+      "start_frame": 570,
+      "end_frame": 625,
       "params": {
         "text": "caiu os butiá do bolso!",
         "burn_in": false
@@ -225,18 +225,18 @@
     {
       "id": "voz-5",
       "kind": "narration",
-      "start_frame": 588,
-      "end_frame": 707,
+      "start_frame": 643,
+      "end_frame": 791,
       "params": {
-        "gain_db": 1.0
+        "gain_db": 3.0
       },
-      "asset_id": "voz-5-r1"
+      "asset_id": "voz-5-r2"
     },
     {
       "id": "texto-5-0",
       "kind": "subtitle",
-      "start_frame": 592,
-      "end_frame": 655,
+      "start_frame": 644,
+      "end_frame": 729,
       "params": {
         "text": "Aí o guri se achou: carrão, corrente",
         "burn_in": false
@@ -245,8 +245,8 @@
     {
       "id": "texto-5-7",
       "kind": "subtitle",
-      "start_frame": 655,
-      "end_frame": 705,
+      "start_frame": 729,
+      "end_frame": 784,
       "params": {
         "text": "de ouro e até cuia cromada.",
         "burn_in": false
@@ -255,18 +255,18 @@
     {
       "id": "voz-6",
       "kind": "narration",
-      "start_frame": 729,
-      "end_frame": 828,
+      "start_frame": 811,
+      "end_frame": 928,
       "params": {
-        "gain_db": 1.0
+        "gain_db": 3.0
       },
-      "asset_id": "voz-6-r1"
+      "asset_id": "voz-6-r2"
     },
     {
       "id": "texto-6-0",
       "kind": "subtitle",
-      "start_frame": 733,
-      "end_frame": 763,
+      "start_frame": 813,
+      "end_frame": 853,
       "params": {
         "text": "Só que o abobado botou o",
         "burn_in": false
@@ -275,8 +275,8 @@
     {
       "id": "texto-6-6",
       "kind": "subtitle",
-      "start_frame": 763,
-      "end_frame": 825,
+      "start_frame": 853,
+      "end_frame": 923,
       "params": {
         "text": "anúncio bem na frente da delegacia.",
         "burn_in": false
@@ -285,18 +285,18 @@
     {
       "id": "voz-7",
       "kind": "narration",
-      "start_frame": 863,
-      "end_frame": 982,
+      "start_frame": 961,
+      "end_frame": 1091,
       "params": {
-        "gain_db": 1.0
+        "gain_db": 3.0
       },
-      "asset_id": "voz-7-r1"
+      "asset_id": "voz-7-r2"
     },
     {
       "id": "texto-7-0",
       "kind": "subtitle",
-      "start_frame": 870,
-      "end_frame": 919,
+      "start_frame": 962,
+      "end_frame": 1006,
       "params": {
         "text": "Te some, vivente!",
         "burn_in": false
@@ -305,8 +305,8 @@
     {
       "id": "texto-7-3",
       "kind": "subtitle",
-      "start_frame": 919,
-      "end_frame": 942,
+      "start_frame": 1006,
+      "end_frame": 1047,
       "params": {
         "text": "Fugiu de capivara...",
         "burn_in": false
@@ -315,8 +315,8 @@
     {
       "id": "texto-7-6",
       "kind": "subtitle",
-      "start_frame": 942,
-      "end_frame": 980,
+      "start_frame": 1047,
+      "end_frame": 1087,
       "params": {
         "text": "e ela parou pra pastar.",
         "burn_in": false
@@ -325,18 +325,18 @@
     {
       "id": "voz-8",
       "kind": "narration",
-      "start_frame": 1021,
-      "end_frame": 1097,
+      "start_frame": 1126,
+      "end_frame": 1199,
       "params": {
-        "gain_db": 1.0
+        "gain_db": 3.0
       },
-      "asset_id": "voz-8-r1"
+      "asset_id": "voz-8-r2"
     },
     {
       "id": "texto-8-0",
       "kind": "subtitle",
-      "start_frame": 1026,
-      "end_frame": 1073,
+      "start_frame": 1127,
+      "end_frame": 1179,
       "params": {
         "text": "Deu pra ti, magrão.",
         "burn_in": false
@@ -345,8 +345,8 @@
     {
       "id": "texto-8-4",
       "kind": "subtitle",
-      "start_frame": 1073,
-      "end_frame": 1099,
+      "start_frame": 1179,
+      "end_frame": 1201,
       "params": {
         "text": "Tá preso!",
         "burn_in": false
@@ -355,18 +355,18 @@
     {
       "id": "voz-9",
       "kind": "narration",
-      "start_frame": 1140,
-      "end_frame": 1223,
+      "start_frame": 1242,
+      "end_frame": 1337,
       "params": {
-        "gain_db": 1.0
+        "gain_db": 3.0
       },
-      "asset_id": "voz-9-r1"
+      "asset_id": "voz-9-r2"
     },
     {
       "id": "texto-9-0",
       "kind": "subtitle",
-      "start_frame": 1147,
-      "end_frame": 1185,
+      "start_frame": 1243,
+      "end_frame": 1300,
       "params": {
         "text": "Crime não compensa, tchê.",
         "burn_in": false
@@ -375,8 +375,8 @@
     {
       "id": "texto-9-4",
       "kind": "subtitle",
-      "start_frame": 1185,
-      "end_frame": 1222,
+      "start_frame": 1300,
+      "end_frame": 1335,
       "params": {
         "text": "Nem de capivara.",
         "burn_in": false
@@ -390,7 +390,7 @@
       "params": {
         "gain_db": -17
       },
-      "asset_id": "passo-r1"
+      "asset_id": "passo-r2"
     },
     {
       "id": "sfx-02-passo",
@@ -400,7 +400,7 @@
       "params": {
         "gain_db": -17
       },
-      "asset_id": "passo-r1"
+      "asset_id": "passo-r2"
     },
     {
       "id": "sfx-03-passo",
@@ -410,7 +410,7 @@
       "params": {
         "gain_db": -17
       },
-      "asset_id": "passo-r1"
+      "asset_id": "passo-r2"
     },
     {
       "id": "sfx-04-passo",
@@ -420,7 +420,7 @@
       "params": {
         "gain_db": -17
       },
-      "asset_id": "passo-r1"
+      "asset_id": "passo-r2"
     },
     {
       "id": "sfx-05-passo",
@@ -430,418 +430,418 @@
       "params": {
         "gain_db": -17
       },
-      "asset_id": "passo-r1"
+      "asset_id": "passo-r2"
     },
     {
       "id": "sfx-06-passo",
       "kind": "sfx",
-      "start_frame": 55,
-      "end_frame": 58,
+      "start_frame": 136,
+      "end_frame": 139,
       "params": {
-        "gain_db": -17
+        "gain_db": -19
       },
-      "asset_id": "passo-r1"
+      "asset_id": "passo-r2"
     },
     {
       "id": "sfx-07-passo",
       "kind": "sfx",
-      "start_frame": 65,
-      "end_frame": 68,
+      "start_frame": 146,
+      "end_frame": 149,
       "params": {
-        "gain_db": -17
+        "gain_db": -19
       },
-      "asset_id": "passo-r1"
+      "asset_id": "passo-r2"
     },
     {
       "id": "sfx-08-passo",
       "kind": "sfx",
-      "start_frame": 153,
-      "end_frame": 156,
+      "start_frame": 156,
+      "end_frame": 159,
       "params": {
         "gain_db": -19
       },
-      "asset_id": "passo-r1"
+      "asset_id": "passo-r2"
     },
     {
       "id": "sfx-09-passo",
       "kind": "sfx",
-      "start_frame": 163,
-      "end_frame": 166,
+      "start_frame": 166,
+      "end_frame": 169,
       "params": {
         "gain_db": -19
       },
-      "asset_id": "passo-r1"
+      "asset_id": "passo-r2"
     },
     {
       "id": "sfx-10-passo",
       "kind": "sfx",
-      "start_frame": 173,
-      "end_frame": 176,
+      "start_frame": 176,
+      "end_frame": 179,
       "params": {
         "gain_db": -19
       },
-      "asset_id": "passo-r1"
+      "asset_id": "passo-r2"
     },
     {
-      "id": "sfx-11-passo",
-      "kind": "sfx",
-      "start_frame": 183,
-      "end_frame": 186,
-      "params": {
-        "gain_db": -19
-      },
-      "asset_id": "passo-r1"
-    },
-    {
-      "id": "sfx-12-hud",
+      "id": "sfx-11-hud",
       "kind": "sfx",
       "start_frame": 14,
       "end_frame": 21,
       "params": {
         "gain_db": -17
       },
-      "asset_id": "hud-r1"
+      "asset_id": "hud-r2"
     },
     {
-      "id": "sfx-13-hud",
+      "id": "sfx-12-hud",
       "kind": "sfx",
-      "start_frame": 156,
-      "end_frame": 163,
+      "start_frame": 139,
+      "end_frame": 146,
       "params": {
         "gain_db": -17
       },
-      "asset_id": "hud-r1"
+      "asset_id": "hud-r2"
     },
     {
-      "id": "sfx-14-hud",
+      "id": "sfx-13-hud",
       "kind": "sfx",
       "start_frame": 298,
       "end_frame": 305,
       "params": {
         "gain_db": -17
       },
-      "asset_id": "hud-r1"
+      "asset_id": "hud-r2"
+    },
+    {
+      "id": "sfx-14-hud",
+      "kind": "sfx",
+      "start_frame": 646,
+      "end_frame": 653,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "hud-r2"
     },
     {
       "id": "sfx-15-hud",
       "kind": "sfx",
-      "start_frame": 589,
-      "end_frame": 596,
+      "start_frame": 810,
+      "end_frame": 817,
       "params": {
         "gain_db": -17
       },
-      "asset_id": "hud-r1"
+      "asset_id": "hud-r2"
     },
     {
       "id": "sfx-16-hud",
       "kind": "sfx",
-      "start_frame": 726,
-      "end_frame": 733,
+      "start_frame": 960,
+      "end_frame": 967,
       "params": {
         "gain_db": -17
       },
-      "asset_id": "hud-r1"
+      "asset_id": "hud-r2"
     },
     {
       "id": "sfx-17-hud",
       "kind": "sfx",
-      "start_frame": 860,
-      "end_frame": 867,
+      "start_frame": 1339,
+      "end_frame": 1346,
       "params": {
         "gain_db": -17
       },
-      "asset_id": "hud-r1"
+      "asset_id": "hud-r2"
     },
     {
-      "id": "sfx-18-hud",
+      "id": "sfx-18-caixa",
       "kind": "sfx",
-      "start_frame": 1226,
-      "end_frame": 1233,
-      "params": {
-        "gain_db": -17
-      },
-      "asset_id": "hud-r1"
-    },
-    {
-      "id": "sfx-19-caixa",
-      "kind": "sfx",
-      "start_frame": 198,
-      "end_frame": 231,
+      "start_frame": 185,
+      "end_frame": 218,
       "params": {
         "gain_db": -11
       },
-      "asset_id": "caixa-r1"
+      "asset_id": "caixa-r2"
     },
     {
-      "id": "sfx-20-rangido",
+      "id": "sfx-19-rangido",
       "kind": "sfx",
-      "start_frame": 247,
-      "end_frame": 265,
+      "start_frame": 234,
+      "end_frame": 252,
       "params": {
         "gain_db": -9
       },
-      "asset_id": "rangido-r1"
+      "asset_id": "rangido-r2"
     },
     {
-      "id": "sfx-21-tabuas",
+      "id": "sfx-20-tabuas",
       "kind": "sfx",
-      "start_frame": 269,
-      "end_frame": 296,
+      "start_frame": 256,
+      "end_frame": 283,
       "params": {
         "gain_db": -11
       },
-      "asset_id": "tabuas-r1"
+      "asset_id": "tabuas-r2"
     },
     {
-      "id": "sfx-22-neon",
+      "id": "sfx-21-neon",
       "kind": "sfx",
-      "start_frame": 266,
-      "end_frame": 293,
+      "start_frame": 257,
+      "end_frame": 284,
       "params": {
         "gain_db": -15
       },
-      "asset_id": "neon-r1"
+      "asset_id": "neon-r2"
     },
     {
-      "id": "sfx-23-corneta",
+      "id": "sfx-22-corneta",
       "kind": "sfx",
-      "start_frame": 329,
-      "end_frame": 351,
+      "start_frame": 344,
+      "end_frame": 366,
       "params": {
         "gain_db": -13
       },
-      "asset_id": "corneta-r1"
+      "asset_id": "corneta-r2"
     },
     {
-      "id": "sfx-24-galope",
+      "id": "sfx-23-galope",
       "kind": "sfx",
-      "start_frame": 335,
-      "end_frame": 386,
+      "start_frame": 350,
+      "end_frame": 401,
       "params": {
         "gain_db": -11
       },
-      "asset_id": "galope-r1"
+      "asset_id": "galope-r2"
+    },
+    {
+      "id": "sfx-24-ronco",
+      "kind": "sfx",
+      "start_frame": 407,
+      "end_frame": 446,
+      "params": {
+        "gain_db": -9
+      },
+      "asset_id": "ronco-r2"
     },
     {
       "id": "sfx-25-ronco",
       "kind": "sfx",
-      "start_frame": 380,
-      "end_frame": 419,
-      "params": {
-        "gain_db": -9
-      },
-      "asset_id": "ronco-r1"
-    },
-    {
-      "id": "sfx-26-ronco",
-      "kind": "sfx",
-      "start_frame": 416,
-      "end_frame": 455,
+      "start_frame": 443,
+      "end_frame": 482,
       "params": {
         "gain_db": -11
       },
-      "asset_id": "ronco-r1"
+      "asset_id": "ronco-r2"
+    },
+    {
+      "id": "sfx-26-caixa",
+      "kind": "sfx",
+      "start_frame": 514,
+      "end_frame": 547,
+      "params": {
+        "gain_db": -10
+      },
+      "asset_id": "caixa-r2"
     },
     {
       "id": "sfx-27-caixa",
       "kind": "sfx",
-      "start_frame": 467,
-      "end_frame": 500,
-      "params": {
-        "gain_db": -10
-      },
-      "asset_id": "caixa-r1"
-    },
-    {
-      "id": "sfx-28-caixa",
-      "kind": "sfx",
-      "start_frame": 483,
-      "end_frame": 516,
+      "start_frame": 530,
+      "end_frame": 563,
       "params": {
         "gain_db": -13
       },
-      "asset_id": "caixa-r1"
+      "asset_id": "caixa-r2"
     },
     {
-      "id": "sfx-29-butias",
+      "id": "sfx-28-butias",
       "kind": "sfx",
-      "start_frame": 517,
-      "end_frame": 565,
+      "start_frame": 579,
+      "end_frame": 627,
       "params": {
         "gain_db": -8
       },
-      "asset_id": "butias-r1"
+      "asset_id": "butias-r2"
     },
     {
-      "id": "sfx-30-motor",
+      "id": "sfx-29-motor",
       "kind": "sfx",
-      "start_frame": 581,
-      "end_frame": 626,
+      "start_frame": 638,
+      "end_frame": 683,
       "params": {
         "gain_db": -12
       },
-      "asset_id": "motor-r1"
+      "asset_id": "motor-r2"
+    },
+    {
+      "id": "sfx-30-mola",
+      "kind": "sfx",
+      "start_frame": 684,
+      "end_frame": 696,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "mola-r2"
     },
     {
       "id": "sfx-31-mola",
       "kind": "sfx",
-      "start_frame": 623,
-      "end_frame": 635,
-      "params": {
-        "gain_db": -11
-      },
-      "asset_id": "mola-r1"
-    },
-    {
-      "id": "sfx-32-mola",
-      "kind": "sfx",
-      "start_frame": 642,
-      "end_frame": 654,
+      "start_frame": 703,
+      "end_frame": 715,
       "params": {
         "gain_db": -14
       },
-      "asset_id": "mola-r1"
+      "asset_id": "mola-r2"
     },
     {
-      "id": "sfx-33-corrente",
+      "id": "sfx-32-corrente",
       "kind": "sfx",
-      "start_frame": 640,
-      "end_frame": 658,
+      "start_frame": 706,
+      "end_frame": 724,
       "params": {
         "gain_db": -12
       },
-      "asset_id": "corrente-r1"
+      "asset_id": "corrente-r2"
     },
     {
-      "id": "sfx-34-brilho",
+      "id": "sfx-33-brilho",
       "kind": "sfx",
-      "start_frame": 685,
-      "end_frame": 715,
+      "start_frame": 761,
+      "end_frame": 791,
       "params": {
         "gain_db": -12
       },
-      "asset_id": "brilho-r1"
+      "asset_id": "brilho-r2"
     },
     {
-      "id": "sfx-35-vento",
+      "id": "sfx-34-vento",
       "kind": "sfx",
-      "start_frame": 777,
-      "end_frame": 792,
+      "start_frame": 871,
+      "end_frame": 886,
       "params": {
         "gain_db": -12
       },
-      "asset_id": "vento-r1"
+      "asset_id": "vento-r2"
     },
     {
-      "id": "sfx-36-letreiro",
+      "id": "sfx-35-letreiro",
       "kind": "sfx",
-      "start_frame": 800,
-      "end_frame": 836,
+      "start_frame": 897,
+      "end_frame": 933,
       "params": {
         "gain_db": -7
       },
-      "asset_id": "letreiro-r1"
+      "asset_id": "letreiro-r2"
     },
     {
-      "id": "sfx-37-sirene",
+      "id": "sfx-36-sirene",
       "kind": "sfx",
-      "start_frame": 810,
-      "end_frame": 957,
+      "start_frame": 907,
+      "end_frame": 1060,
       "params": {
         "gain_db": -21
       },
-      "asset_id": "sirene-r1"
+      "asset_id": "sirene-r2"
+    },
+    {
+      "id": "sfx-37-galope",
+      "kind": "sfx",
+      "start_frame": 959,
+      "end_frame": 1010,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "galope-r2"
     },
     {
       "id": "sfx-38-galope",
       "kind": "sfx",
-      "start_frame": 859,
-      "end_frame": 910,
+      "start_frame": 1010,
+      "end_frame": 1061,
       "params": {
         "gain_db": -13
       },
-      "asset_id": "galope-r1"
+      "asset_id": "galope-r2"
     },
     {
       "id": "sfx-39-freio",
       "kind": "sfx",
-      "start_frame": 950,
-      "end_frame": 972,
+      "start_frame": 1053,
+      "end_frame": 1075,
       "params": {
         "gain_db": -13
       },
-      "asset_id": "freio-r1"
+      "asset_id": "freio-r2"
     },
     {
       "id": "sfx-40-mastiga",
       "kind": "sfx",
-      "start_frame": 962,
-      "end_frame": 1007,
+      "start_frame": 1068,
+      "end_frame": 1113,
       "params": {
         "gain_db": -9
       },
-      "asset_id": "mastiga-r1"
+      "asset_id": "mastiga-r2"
     },
     {
       "id": "sfx-41-assobio",
       "kind": "sfx",
-      "start_frame": 958,
-      "end_frame": 980,
+      "start_frame": 1061,
+      "end_frame": 1083,
       "params": {
         "gain_db": -15
       },
-      "asset_id": "assobio-r1"
+      "asset_id": "assobio-r2"
     },
     {
       "id": "sfx-42-carimbo",
       "kind": "sfx",
-      "start_frame": 1076,
-      "end_frame": 1100,
+      "start_frame": 1184,
+      "end_frame": 1208,
       "params": {
         "gain_db": -6
       },
-      "asset_id": "carimbo-r1"
+      "asset_id": "carimbo-r2"
     },
     {
       "id": "sfx-43-grade",
       "kind": "sfx",
-      "start_frame": 1132,
-      "end_frame": 1186,
+      "start_frame": 1236,
+      "end_frame": 1290,
       "params": {
         "gain_db": -8
       },
-      "asset_id": "grade-r1"
+      "asset_id": "grade-r2"
     },
     {
       "id": "sfx-44-mastiga",
       "kind": "sfx",
-      "start_frame": 1189,
-      "end_frame": 1234,
+      "start_frame": 1304,
+      "end_frame": 1349,
       "params": {
         "gain_db": -14
       },
-      "asset_id": "mastiga-r1"
+      "asset_id": "mastiga-r2"
     },
     {
       "id": "sfx-45-hud",
       "kind": "sfx",
-      "start_frame": 1252,
-      "end_frame": 1259,
+      "start_frame": 1365,
+      "end_frame": 1372,
       "params": {
         "gain_db": -13
       },
-      "asset_id": "hud-r1"
+      "asset_id": "hud-r2"
     },
     {
       "id": "musica",
       "kind": "music",
       "start_frame": 0,
-      "end_frame": 1296,
+      "end_frame": 1412,
       "params": {
         "gain_db": -9,
         "duck_db": -6
       },
-      "asset_id": "musica-r1"
+      "asset_id": "musica-r2"
     }
   ]
 }
