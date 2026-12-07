@@ -1,4 +1,4 @@
-# Storyboard — revisão r2, aguardando aprovação para exportar
+# Storyboard — revisão r2 (aprovação em approvals.json)
 
 47.1s · 30fps · entrega 1080×1920 · voz "gaucho" (Fish Audio) · [Animatic](../previews/animatic-r2.mp4)
 
