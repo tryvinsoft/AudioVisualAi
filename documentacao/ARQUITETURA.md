@@ -70,6 +70,7 @@ gravação + transcrição → cutting → semantic → editing → timeline com
 
 - `styles.py`: folhas, identidades, ajustes e medição de referências. `cutting.py`: plano de cortes. `semantic.py`: inserções pela fala. `editing.py`: produção e storyboard. `sfx.py`: sons sintetizados. `effects/`: registro e composição.
 - Eventos `motion-graphic`, `vfx`, `transition`, `counter` e `camera` renderizam quando `params.effect` aponta um efeito registrado; sem isso, continuam recusados. `matte_asset` e `plate_asset` trazem máscara e fundo.
+- `angles.py`: ângulos por recorte e preparo de refilmagem, sem chamada externa. Planos com giro viram eventos `camera` com `angulo-virtual`.
 - `scene.framing` recorta a imagem (`scale`, `x`, `y`). Narração aceita `fade_ms` nas emendas.
 - Limites: composição até 1080p; gravação até 30 min; edição até 120 s; arquivo importado até 100 MiB.
 

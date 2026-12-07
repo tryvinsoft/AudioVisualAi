@@ -15,6 +15,7 @@ ferramentas:
 fontes:
 - https://fernandods.com.br/centraldeMateriais/estilos/
 - https://fernandods.com.br/centraldeMateriais/efeitos/
+- https://app.kairogen.ai/blog/video-parado-vira-dinamico-varios-angulos
 criado_em: '2026-12-07'
 ultima_revisao: '2026-12-07'
 versao: 1.0.0
@@ -25,6 +26,7 @@ dependencias:
 projetos: []
 testes:
 - testes/test_effects.py
+- testes/test_angles.py
 limitacoes:
 - Testado em cena sintética; acabamento em gravação real é avaliado por produção.
 - Máscaras de sujeito não são geradas pelo estúdio.
@@ -65,6 +67,11 @@ efeitos:
 - aproximacao
 - tremor
 - vertigem
+- angulo-virtual
+- camera-na-mao
+- camera-segue
+- mudanca-de-luz
+- troca-de-cenario
 - troca-de-foco
 - clones
 - adesivo-congelado
@@ -86,7 +93,7 @@ efeitos:
 
 # Biblioteca de efeitos
 
-São 48 efeitos programáticos. Parâmetros, limitações e status: `effect-show ID`. Código em [effects](../../core/studio/effects/), previews e `catalogo.json` em `biblioteca/{efeitos-visuais,transicoes,componentes-animados}/`. O mesmo efeito roda isolado ou como evento da timeline.
+São 53 efeitos programáticos. Parâmetros, limitações e status: `effect-show ID`. Código em [effects](../../core/studio/effects/), previews e `catalogo.json` em `biblioteca/{efeitos-visuais,transicoes,componentes-animados}/`. O mesmo efeito roda isolado ou como evento da timeline.
 
 ## Animações de entrada e saída
 
@@ -122,6 +129,7 @@ São 48 efeitos programáticos. Parâmetros, limitações e status: `effect-show
 - [`transformacao`](../../biblioteca/efeitos-visuais/transformacao.webp): O estado inicial é varrido e vira o estado final, no mesmo lugar.
 - [`adesivo-congelado`](../../biblioteca/efeitos-visuais/adesivo-congelado.webp): O vídeo congela num gesto, o fundo fica cinza e o sujeito vira um adesivo com nome. Inspiração: Adesivo congelado, de Fernando DS. Exige máscara.
 - [`antes-depois`](../../biblioteca/efeitos-visuais/antes-depois.webp): Uma linha atravessa o quadro e revela a versão tratada. Inspiração: Antes e depois da cor, de Fernando DS.
+- [`troca-de-cenario`](../../biblioteca/efeitos-visuais/troca-de-cenario.webp): O ambiente atrás da pessoa é trocado por outro, revelado em onda a partir dela. Inspiração: artigo de Gabriel Adamuchi. Exige máscara.
 
 ## Transições
 
@@ -147,6 +155,9 @@ São 48 efeitos programáticos. Parâmetros, limitações e status: `effect-show
 - [`aproximacao`](../../biblioteca/efeitos-visuais/aproximacao.webp): Zoom lento ou rápido para um ponto do quadro.
 - [`tremor`](../../biblioteca/efeitos-visuais/tremor.webp): Deslocamento curto que decai, para marcar um impacto.
 - [`vertigem`](../../biblioteca/efeitos-visuais/vertigem.webp): O fundo se aproxima enquanto o sujeito mantém o tamanho. Inspiração: Vertigem, de Fernando DS. Exige máscara.
+- [`angulo-virtual`](../../biblioteca/efeitos-visuais/angulo-virtual.webp): Gira a perspectiva do quadro para sugerir câmera de lado, de cima ou de baixo, parada ou em arco. Inspiração: artigo de Gabriel Adamuchi.
+- [`camera-na-mao`](../../biblioteca/efeitos-visuais/camera-na-mao.webp): Balanço lento e irregular que tira a rigidez do tripé.
+- [`camera-segue`](../../biblioteca/efeitos-visuais/camera-segue.webp): O recorte acompanha a pessoa ou o objeto, com atraso suave de operador. Inspiração: artigo de Gabriel Adamuchi.
 
 ## Contadores
 
@@ -175,6 +186,7 @@ São 48 efeitos programáticos. Parâmetros, limitações e status: `effect-show
 
 ## Tratamentos de imagem
 
+- [`mudanca-de-luz`](../../biblioteca/efeitos-visuais/mudanca-de-luz.webp): A mesma gravação passa de dia para noite, lâmpada ou azul frio nos tempos marcados. Inspiração: artigo de Gabriel Adamuchi.
 - [`gravura`](../../biblioteca/efeitos-visuais/gravura.webp): A imagem vira linhas horizontais que engrossam nas sombras, como em papel impresso. Inspiração: Cédula e Manchete, de Fernando DS.
 - [`gibi`](../../biblioteca/efeitos-visuais/gibi.webp): Sombras chapadas, contorno e raios atrás da cabeça, com uma onomatopeia. Inspiração: Gibi, de Fernando DS.
 - [`retrato-de-codigo`](../../biblioteca/efeitos-visuais/retrato-de-codigo.webp): A imagem é redesenhada com caracteres, mais claros onde há luz. Inspiração: Matrix, de Fernando DS.
@@ -187,4 +199,4 @@ São 48 efeitos programáticos. Parâmetros, limitações e status: `effect-show
 - Componentes no centro cobriam o rosto; os padrões foram para as faixas superior e inferior.
 - Linhas de gravura abaixo de 6 px apagam a imagem na compressão.
 
-Conexões: [[motion-design/TECNICAS]] · [[animacao-de-interface/ESTADOS]] · [[tecnicas-de-edicao/EDICAO-SEMANTICA]] · [[analise-de-referencias/FERNANDO-DS]] · [[ferramentas/hyperframes]] · [[ferramentas/threejs]] · [[HOME]].
+Conexões: [[motion-design/TECNICAS]] · [[animacao-de-interface/ESTADOS]] · [[tecnicas-de-edicao/EDICAO-SEMANTICA]] · [[tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS]] · [[analise-de-referencias/FERNANDO-DS]] · [[ferramentas/hyperframes]] · [[ferramentas/threejs]] · [[HOME]].

@@ -23,13 +23,22 @@ def semantic_rules(sheet):
     return {"conceitos": motion["conceitos"], "intervalo_minimo_s": motion["intervalo_minimo_s"], "maximo_por_minuto": motion["maximo_por_minuto"]}
 
 
-def plan_edit(video, transcript, sheet="reels-educativo", identity="neutro-grafite", changes=None, cues=None, apps=None, broll=None):
+def styled_cuts(video, transcript, sheet, angles=None):
+    """Cortes com os enquadramentos da folha ou, com `angle-plan`, os desta gravação."""
+    if not angles:
+        framings = [{k: f[k] for k in ("nome", "escala", "x", "y")} for f in sheet["enquadramentos"]]
+        return cut_plan(video, transcript, sheet["formato"]["fps"], sheet["corte"], framings)
+    from .angles import apply_marks, check_angles
+    cycle, named = check_angles(angles, sheet["formato"]["largura"], sheet["formato"]["altura"])
+    return apply_marks(cut_plan(video, transcript, sheet["formato"]["fps"], sheet["corte"], cycle), angles, named)
+
+
+def plan_edit(video, transcript, sheet="reels-educativo", identity="neutro-grafite", changes=None, cues=None, apps=None, broll=None, angles=None):
     """Plano completo sem criar arquivos. B-roll entra só na palavra indicada."""
     style = resolve_style(sheet, identity, changes)
     sheet = style["folha"]
     fps = sheet["formato"]["fps"]
-    framings = [{k: f[k] for k in ("nome", "escala", "x", "y")} for f in sheet["enquadramentos"]]
-    cuts = cut_plan(video, transcript, fps, sheet["corte"], framings)
+    cuts = styled_cuts(video, transcript, sheet, angles)
     visuals = plan_visuals(cuts["words"], fps, cuts["duration_frames"], semantic_rules(sheet), cues, apps, style["opcoes_de_efeito"]) if cuts["words"] else {"fps": fps, "insercoes": [], "descartadas": [], "limitations": []}
     inserts = []
     from .semantic import _find
@@ -65,11 +74,24 @@ def _scenes(plan):
         else:
             segment = next(s for s in plan["cuts"]["segments"] if s["start_frame"] <= start < s["end_frame"])
             frame = segment["framing"]
-            scene.update(source="video", asset_id="gravacao", source_in_frame=segment["source_in"] + start - segment["start_frame"], framing={"scale": frame["escala"], "x": frame["x"], "y": frame["y"]}, notes=f"{segment['id']}, plano {frame['nome']}")
+            scene.update(source="video", asset_id="gravacao", source_in_frame=segment["source_in"] + start - segment["start_frame"], framing={"scale": frame["escala"], "x": frame["x"], "y": frame["y"]}, notes=f"{segment['id']}, plano {frame['nome']}" + (f": {segment['motivo']}" if segment.get("motivo") else ""))
         scenes.append(scene)
     for n, scene in enumerate(scenes, 1):
         scene["id"] = f"s{n:03}"
     return scenes
+
+
+def _perspectives(plan):
+    """Um evento de câmera por plano com giro; o B-roll fica como foi filmado."""
+    events = []
+    for scene in _scenes(plan):
+        if scene["asset_id"] != "gravacao":
+            continue
+        frame = next(s["framing"] for s in plan["cuts"]["segments"] if s["start_frame"] <= scene["start_frame"] < s["end_frame"])
+        if frame.get("giro") or frame.get("inclinacao"):
+            events.append({"id": f"angulo{len(events) + 1:03}", "kind": "camera", "start_frame": scene["start_frame"], "end_frame": scene["end_frame"],
+                           "params": {"effect": "angulo-virtual", "options": {"giro": frame["giro"], "inclinacao": frame["inclinacao"], "arco": False}}})
+    return events
 
 
 def _captions(plan, events, resolve):
@@ -153,6 +175,7 @@ def _events(plan, available, resolve):
             words = [{"text": " ".join(w["text"] for w in v).strip(" ,;:."), "start": max(0, round(v[0]["start"] - a / fps, 3)), "end": max(0, round(v[-1]["end"] - a / fps, 3))} for v in blocks]
             c.setdefault("coberto", []).append([a, b])
             events.append({"id": f"cobertura{sum(e['id'].startswith('cobertura') for e in events) + 1:03}", "kind": "motion-graphic", "start_frame": a, "end_frame": b, "params": {"effect": "palavras-cineticas", "options": {**options, "palavras": words}}})
+    events += _perspectives(plan)
     if sheet["legendas"]["ativas"] and cuts["words"]:
         events += _captions(plan, events, resolve)
     from .effects.text import _groups
@@ -192,7 +215,7 @@ def storyboard(title, plan, timeline):
     return "\n".join(lines)
 
 
-def init_edit(base, slug, title, video, transcript, origin, license, sheet="reels-educativo", identity="neutro-grafite", changes=None, cues=None, apps=None, broll=None):
+def init_edit(base, slug, title, video, transcript, origin, license, sheet="reels-educativo", identity="neutro-grafite", changes=None, cues=None, apps=None, broll=None, angles=None):
     """Cria uma produção com timeline pronta para preview. O original não é alterado."""
     video = Path(video).resolve(strict=True)
     if not origin.strip() or not license.strip():
@@ -200,7 +223,7 @@ def init_edit(base, slug, title, video, transcript, origin, license, sheet="reel
     if not any(s["codec_type"] == "video" for s in probe(video)["streams"]):
         raise ValueError("Gravação precisa conter vídeo")
     pictures = {f"app{n:02}": Path(path).resolve(strict=True) for n, path in enumerate((apps or {}).values(), 1)}
-    plan = plan_edit(video, transcript, sheet, identity, changes, cues, dict(zip(apps or {}, pictures)), broll)
+    plan = plan_edit(video, transcript, sheet, identity, changes, cues, dict(zip(apps or {}, pictures)), broll, angles)
     sheet = plan["style"]["folha"]
     if any(k in v for v in plan["visuals"]["insercoes"] for k in ("matte_asset", "plate_asset")):
         raise ValueError("Máscara deve acompanhar a imagem já cortada e reenquadrada: gere o preview, extraia a máscara dele e acrescente o evento à timeline")

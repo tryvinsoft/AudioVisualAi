@@ -79,6 +79,8 @@ A análise gera frames, contact sheet, cortes candidatos e propostas de storyboa
 
 O resultado é uma proposta com storyboard, motivos e pendências. O [workflow de fala](workflows/talking-head/README.md) explica cada etapa. Efeitos: `effect-list` e [previews](biblioteca/efeitos-visuais/).
 
+Gravou com uma câmera parada? `angle-plan` calcula vários ângulos por recorte e `edit-init --angles` monta com eles. `refilm-plan` prepara trechos e prompts para refilmagem por IA, sem enviar nada. Detalhes na skill [multi-angle-editing](shared-skills/multi-angle-editing/SKILL.md).
+
 ## Conhecimento e Obsidian
 
 Abra a pasta `conhecimento/` como Vault no Obsidian e comece por [HOME](conhecimento/HOME.md). Os arquivos também funcionam sem Obsidian. [Configuração e avaliação de plugins](documentacao/OBSIDIAN.md); nenhum plugin comunitário é obrigatório.
