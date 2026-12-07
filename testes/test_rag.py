@@ -41,10 +41,11 @@ class RagTests(unittest.TestCase):
         self.sound = note(self.vault / "som.md", "som", title="Passos", body="## Foley\n\nSons de passos.", categoria="som")
 
     def paths(self, query, **options):
+        options.setdefault("model", None)  # o modelo padrão exigiria o Ollama do host
         return [r["path"] for r in rag.search(query, self.root, **options)["results"]]
 
     def test_results_carry_provenance_and_links(self):
-        result = rag.search("denoiser", self.root)["results"][0]
+        result = rag.search("denoiser", self.root, model=None)["results"][0]
         start, end = result["lines"]
         self.assertEqual("\n".join(self.light.read_text().splitlines()[start - 1:end]), result["text"])
         self.assertEqual((result["id"], result["status"], result["heading"]), ("luz", "experimental", "Causa"))
@@ -114,7 +115,7 @@ class RagTests(unittest.TestCase):
         body = "\n\n".join(f"## Parte {i}\n\n" + "cavalo " * 60 for i in range(6))
         note(self.vault / "longa.md", "longa", title="Longa", body=body)
         self.assertEqual(len(self.paths("cavalo", limit=20)), 2)
-        found = rag.search("cavalo", self.root, max_chars=200)["results"]
+        found = rag.search("cavalo", self.root, model=None, max_chars=200)["results"]
         self.assertEqual(sum(len(r["text"]) for r in found), 200)
         self.assertTrue(found[-1]["truncated"])
 
@@ -132,7 +133,7 @@ class RagTests(unittest.TestCase):
         rag.index_path(self.root).write_bytes(b"corrompido" * 200)
         with self.assertRaisesRegex(ValueError, "rag-index"):
             self.paths("denoiser")
-        rag.build_index(self.root, rebuild=True)
+        rag.build_index(self.root, None, rebuild=True)
         self.assertEqual(self.paths("denoiser"), ["conhecimento/luz.md"])
 
     def test_ollama_contract_on_loopback(self):

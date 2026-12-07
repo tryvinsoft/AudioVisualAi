@@ -29,8 +29,8 @@ from .storage import ROOT
 NAMES = ("rag-index", "rag-search", "rag-status", "rag-eval")
 SCHEMA_VERSION = "1"
 MODES = ("auto", "bm25", "vector", "hybrid")
-# Definido somente depois de comparação em rag-eval; None mantém a busca em BM25.
-DEFAULT_MODEL = None
+# Escolhido por comparação em rag-eval; veja documentacao/RAG_STRATEGY.md.
+DEFAULT_MODEL = "bge-m3"
 CHUNK_CHARS = 1400
 CANDIDATES = 50
 RRF_K = 60

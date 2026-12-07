@@ -1,17 +1,18 @@
 # Evolução da recuperação de conhecimento
 
-Estado em 7 de dezembro de 2026: etapas 1 e 2 **em piloto**. Ingestão, índice local, BM25, busca vetorial, busca híbrida e avaliação estão implementados. Nenhum modelo de embeddings foi baixado ou medido; por isso a busca padrão usa BM25. Reranking, Graph RAG e multimodal continuam **planejados**. Este documento não autoriza downloads de modelos ou serviços pagos.
+Estado em 7 de dezembro de 2026: etapas 1 e 2 **em piloto**. Ingestão, índice local, BM25, busca vetorial, busca híbrida e avaliação estão implementados. A busca padrão é híbrida, com `bge-m3` no Ollama local, e volta ao BM25 se o modelo faltar. Reranking, Graph RAG e multimodal continuam **planejados**. Este documento não autoriza downloads de modelos ou serviços pagos.
 
 ## Piloto textual
 
 O usuário decidiu começar antes dos sinais de necessidade previstos abaixo, para não acumular uma base difícil de migrar.
 
 ```bash
-python3 -m studio rag-search "fundo desfocado com o produto nítido" --limit 5
+python3 -m studio rag-search "pergunta em linguagem comum" --limit 5
 python3 -m studio rag-search "voz" --source projeto
-python3 -m studio rag-index --model MODELO   # exige modelo já instalado no Ollama
+ollama pull bge-m3   # uma vez por máquina, 1,2 GB, com autorização
+python3 -m studio rag-index
 python3 -m studio rag-status
-python3 -m studio rag-eval --model MODELO
+python3 -m studio rag-eval --model bge-m3
 ```
 
 - **Fontes:** notas do Vault, `shared-skills/*/SKILL.md`, Markdown de `biblioteca/`, `documentacao/` e `workflows/`, e PROJECT, DECISIONS e STORYBOARD das produções. Ficam de fora `biblioteca/vozes/`, pacotes de terceiros, templates e projetos `demo-*`. Uma nota nova que siga [METADADOS](../conhecimento/METADADOS.md) entra sozinha, inclusive com propriedades extras. Nota com YAML inválido não entra e gera aviso.
@@ -22,23 +23,29 @@ python3 -m studio rag-eval --model MODELO
 
 Foram escolhidos SQLite e Python próprio porque não acrescentam dependências nem serviço. Qdrant, Chroma, LanceDB e FAISS não foram testados. Reavaliar se a latência incomodar.
 
-### Primeira medição
+### Medição e escolha do modelo
 
-São 44 consultas em `testes/rag_eval.json`, 42 com resposta esperada, escritas pelo agente antes de ver resultados. **Não são consultas reais do usuário.** Corpus do commit inicial do piloto:
+São 44 consultas em `testes/rag_eval.json`, 42 com resposta esperada, escritas pelo agente antes de ver resultados. **Não são consultas reais do usuário.** Medição de 2026-12-07, com os modelos 100% na RTX 3050, em todas as fontes:
 
-| Escopo | Busca | Consultas | Certo em 1º | Certo entre os 5 | MRR@10 | p50 |
-|---|---|---|---|---|---|---|
-| Vault | `knowledge-search` | 33 | 45,5% | 72,7% | 0,545 | 74 ms |
-| Vault | BM25 | 33 | 45,5% | 69,7% | 0,564 | 0,8 ms |
-| Todas as fontes | BM25 | 42 | 38,1% | 66,7% | 0,481 | 1,0 ms |
+| Busca | Certo em 1º | Certo entre os 5 | MRR@10 | p50 |
+|---|---|---|---|---|
+| BM25 | 15/42 | 28/42 | 0,465 | 1 ms |
+| Vetorial `qwen3-embedding:0.6b` | 24/42 | 32/42 | 0,654 | 126 ms |
+| Híbrida `qwen3-embedding:0.6b` | 25/42 | 33/42 | 0,681 | 124 ms |
+| Vetorial `embeddinggemma:300m` | 22/42 | 35/42 | 0,659 | 126 ms |
+| Híbrida `embeddinggemma:300m` | 24/42 | 35/42 | 0,678 | 137 ms |
+| Vetorial `bge-m3` | 20/42 | 33/42 | 0,614 | 172 ms |
+| **Híbrida `bge-m3`** | 21/42 | **37/42** | 0,633 | 168 ms |
 
-No Vault, BM25 empata com a busca atual em qualidade: a diferença é de uma consulta. O que ele acrescenta é velocidade e cobertura das outras fontes. A maioria das falhas usa palavras diferentes das notas, como “gerar narração de graça sem internet” para Piper. Os embeddings precisam melhorar esses casos para serem adotados. Os tempos excluem a conferência de arquivos.
+O critério, definido antes do download, pedia pelo menos quatro acertos a mais que BM25 entre os cinco primeiros, sem piorar o grupo `reserva`, em até 1 s. As três buscas híbridas passaram. `bge-m3` foi adotado por ter mais acertos entre os cinco, que é o que o agente recebe por padrão, e por ter licença MIT. No grupo `reserva`, fez 17/21 contra 14/21 do BM25, empatado com `embeddinggemma`. A diferença de duas consultas entre esses dois não é conclusiva; `embeddinggemma` ordena melhor o primeiro resultado.
+
+Só no Vault, com 33 consultas, a busca `knowledge-search` acertou 24 entre os cinco, a híbrida `bge-m3` 26 e a vetorial `bge-m3` 29. Ali a fusão com BM25 perdeu para o vetor isolado; pesos diferentes são um experimento futuro.
+
+A primeira indexação levou 22 s para os 336 trechos e cerca de 660 MB de memória de vídeo. Depois, só mudanças são processadas. A primeira consulta após o modelo sair da memória leva alguns segundos. Não houve medição só em CPU. Os tempos da tabela excluem a conferência de arquivos.
 
 Em notas sintéticas, com vetores aleatórios de 1.024 dimensões, 10 mil trechos ocuparam 64 MB. A busca BM25 com conferência de arquivos levou 38 ms; a híbrida sem ela, 274 ms, sem contar o embedding da consulta. Isso mede escala, não qualidade.
 
-### Critério para adotar um modelo
-
-Adotar se a busca híbrida acertar, entre os cinco primeiros, pelo menos quatro consultas a mais que o BM25 em todas as fontes, sem piorar o grupo `reserva`, com resposta em até 1 s com o modelo carregado. Se nenhum passar, manter BM25. Consultas reais que falharem devem entrar em `rag_eval.json`.
+**Limites:** a busca vetorial sempre devolve os trechos mais próximos, mesmo quando a base não tem a resposta; o agente precisa conferir se o trecho responde. Consultas reais que falharem devem entrar em `rag_eval.json`. Trocar modelo, trechos ou ranking exige nova comparação.
 
 ## Fonte de verdade e etapa atual
 
@@ -116,7 +123,7 @@ O ciclo permanece receber tarefa → buscar → verificar → reutilizar/testar 
 
 1. **Ingestão:** ler somente notas e recursos autorizados; validar YAML, IDs, estado e vínculos; produzir manifesto com hashes. Processar somente mudanças e exclusões. Obsidian e Git permanecem a interface e a fonte.
 2. **Chunking:** segmentar por títulos e unidades úteis; manter comandos com contexto, tabelas e parâmetros juntos. Experimentar tamanhos e pequena sobreposição, sem fixá-los como receita. Herde os metadados e preserve relações com nota e seção originais. Um trecho não deve separar um resultado da limitação que o qualifica.
-3. **Representações:** comparar BM25 para termos, comandos e IDs com embeddings para paráfrases e relações em português. Registrar modelo, revisão, dimensão, normalização e requisitos de prefixo do modelo escolhido. Os candidatos preparados são `qwen3-embedding:0.6b`, `embeddinggemma:300m` e `bge-m3`; nenhum está escolhido ou baixado.
+3. **Representações:** comparar BM25 para termos, comandos e IDs com embeddings para paráfrases e relações em português. Registrar modelo, revisão, dimensão, normalização e requisitos de prefixo do modelo escolhido. No piloto, `bge-m3` superou os outros dois candidatos na comparação acima.
 4. **Recuperação híbrida:** aplicar filtros por estado, categoria, ferramenta e permissões ao conjunto candidato. Comparar rankings lexical, vetorial e combinados. Fusão por ranking é um experimento possível para sinais em escalas diferentes, descrito na [documentação de busca híbrida do Qdrant](https://qdrant.tech/documentation/hybrid-queries/); usar esse exemplo não seleciona Qdrant como backend.
 5. **Reranking e expansão:** comparar reordenação de poucos candidatos com seu custo. Expandir somente seções vizinhas ou notas relacionadas necessárias, evitando carregar o vault inteiro. Retornar trechos, fonte, estado e limites dentro de um orçamento explícito de contexto.
 6. **Índice e cache:** armazenamento local derivado, reconstrução testada, invalidação por conteúdo e política de filtros. Cache deve incluir revisão do corpus, modelo e filtros na chave; uma resposta antiga não deve ressuscitar conhecimento removido ou desatualizado.
@@ -155,8 +162,8 @@ Após a validação do RAG textual, proponha uma avaliação multimodal separada
 ## Decisões, experimentos e próximos passos
 
 - Decisão inicial: manter Markdown, Obsidian, Git, YAML e busca textual como infraestrutura atual; preparar metadados e avaliação sem implementar RAG.
-- Experimentos de RAG realizados: BM25 comparado à busca textual e teste de escala com dados sintéticos. Embeddings reais, reranking, Graph RAG e multimodal não foram testados.
+- Experimentos de RAG realizados: busca textual, BM25, vetorial e híbrida com três modelos, e teste de escala com dados sintéticos. Reranking, Graph RAG e multimodal não foram testados.
 - Teste da etapa textual: busca e filtros retornaram trechos e links; numa cópia temporária, ausência de gravação por padrão, registro optado com hash e salvamento explícito do relatório foram verificados. O vault real passou no teste de integridade. Esses resultados validam o procedimento local, sem demonstrar vantagem de RAG.
 - Decisão do snapshot inicial: continuar com recuperação textual. Substituída no mesmo dia pela decisão do usuário de iniciar o piloto.
-- Próximo passo: com autorização do usuário, baixar e comparar os modelos candidatos; depois, acrescentar consultas reais à avaliação.
+- Próximo passo: acrescentar consultas reais à avaliação e, com elas, testar expansão pelos links do Vault, primeiro experimento da etapa de grafo.
 - Após cada reavaliação, registrar data, escopo, versão do corpus, métricas observadas, desconhecidos, decisão e próximo marco. Persistir somente o relatório solicitado; nenhum agendamento externo é criado.
