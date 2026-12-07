@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "e-se-um-real-por-segundo",
+  "title": "E se você ganhasse R$ 1 por segundo?",
+  "created_at": "2026-12-07T05:24:14+00:00",
+  "updated_at": "2026-12-07T05:37:08+00:00",
+  "revision": 2,
+  "stage": "export",
+  "history": [
+    {
+      "at": "2026-12-07T05:34:53+00:00",
+      "agent": "claude",
+      "stage": "preview",
+      "summary": "Animatic 3D de 28s com voz, trilha, efeitos e legendas; QC técnico passou; sem audição humana nem aprovação.",
+      "next_action": "Apresentar ao usuário, aplicar ajustes e registrar aprovação somente se recebida; então exportar em 1080x1920."
+    },
+    {
+      "at": "2026-12-07T05:37:08+00:00",
+      "agent": "claude",
+      "stage": "export",
+      "summary": "Aprovado pelo usuário e exportado em 1080x1920, 840 frames a 30fps; QC técnico passou. Narração confirmada por transcrição e medição.",
+      "next_action": "Colher avaliação do usuário sobre voz e mixagem; mudanças geram nova revisão."
+    }
+  ],
+  "next_action": "Colher avaliação do usuário sobre voz e mixagem; mudanças geram nova revisão."
+}

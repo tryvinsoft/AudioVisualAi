@@ -470,7 +470,7 @@
       "pinned_revision": null,
       "installed": true,
       "research_confirmed": true,
-      "integration_status": "runtime_executes_render_black_open_issue",
+      "integration_status": "cpu_product_frame_tested",
       "requirements": [
         "Linux64 glibc2.28+",
         "SSE4.2",
@@ -480,8 +480,8 @@
       "license": "GPL",
       "cost": "Sem tarifa do software",
       "limitations": [
-        "render registrado preto, máximo 1/255",
-        "RAM disponível limitada",
+        "sem OpenImageDenoise e sem Filmic neste pacote",
+        "RAM limitada",
         "API Python específica da versão"
       ],
       "agents_compatible": [
@@ -491,10 +491,10 @@
       "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
       "tests_performed": [
         "Consulta documental oficial; não constitui execução real.",
-        "Runtime executado; documentacao/blender-produto.png reprovado na inspeção visual"
+        "Frame 960x540, 128 amostras, inspecionado; testes/test_blender_scene.py"
       ],
       "tests_pending": [
-        "Corrigir render preto e inspecionar."
+        "Animação completa e revisão em produção."
       ],
       "observed_version": "3.0.1"
     },
@@ -507,7 +507,7 @@
       "pinned_revision": null,
       "installed": true,
       "research_confirmed": true,
-      "integration_status": "minimal_local_render_tested",
+      "integration_status": "gpu_animation_tested",
       "requirements": [
         "versão exata e lock npm",
         "browser WebGL2",
@@ -516,7 +516,7 @@
       "license": "MIT",
       "cost": "Sem tarifa local",
       "limitations": [
-        "teste de 2s em 480x270; sem produção real"
+        "cena específica do projeto, sem adaptador genérico de timeline"
       ],
       "agents_compatible": [
         "codex",
@@ -525,7 +525,8 @@
       "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
       "tests_performed": [
         "Consulta documental oficial; não constitui execução real.",
-        "Clipe 24frames/12fps 480x270; documentacao/motion-web-test.json"
+        "Clipe 24frames/12fps 480x270; documentacao/motion-web-test.json",
+        "840 frames 1080x1920 a 30fps na RTX 3050; projetos/e-se-um-real-por-segundo/fonte"
       ],
       "tests_pending": [
         "Uso em produção e revisão visual em resolução de entrega."
@@ -685,6 +686,35 @@
       ],
       "tests_pending": [
         "Publicação, leitura Apify, geração Pixfaro e qualidade em português"
+      ]
+    },
+    {
+      "name": "piper",
+      "purpose": "TTS local em português",
+      "repository": "https://github.com/OHF-Voice/piper1-gpl",
+      "observed_version": "1.9.0",
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "local_narration_tested",
+      "license": "GPL-3.0-or-later; dados da voz faber CC0",
+      "requirements": [
+        "CPU",
+        "onnxruntime"
+      ],
+      "cost": "Sem tarifa",
+      "limitations": [
+        "pouco controle emocional",
+        "sem audição humana"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "tests_performed": [
+        "Sete falas pt-BR em produção"
+      ],
+      "tests_pending": [
+        "Avaliação auditiva"
       ]
     }
   ]

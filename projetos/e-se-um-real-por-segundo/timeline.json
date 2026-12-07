@@ -1,0 +1,551 @@
+{
+  "schema_version": "1.0",
+  "project_id": "e-se-um-real-por-segundo",
+  "fps": 30,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "duration_frames": 840,
+  "scenes": [
+    {
+      "id": "s01",
+      "start_frame": 0,
+      "end_frame": 102,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 0
+    },
+    {
+      "id": "s02",
+      "start_frame": 102,
+      "end_frame": 222,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 102
+    },
+    {
+      "id": "s03",
+      "start_frame": 222,
+      "end_frame": 318,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 222
+    },
+    {
+      "id": "s04",
+      "start_frame": 318,
+      "end_frame": 429,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 318
+    },
+    {
+      "id": "s05",
+      "start_frame": 429,
+      "end_frame": 549,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 429
+    },
+    {
+      "id": "s06",
+      "start_frame": 549,
+      "end_frame": 648,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 549
+    },
+    {
+      "id": "s07",
+      "start_frame": 648,
+      "end_frame": 840,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 648
+    }
+  ],
+  "events": [
+    {
+      "id": "voz-1",
+      "kind": "narration",
+      "start_frame": 3,
+      "end_frame": 72,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-1-r2"
+    },
+    {
+      "id": "voz-2",
+      "kind": "narration",
+      "start_frame": 105,
+      "end_frame": 211,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-2-r2"
+    },
+    {
+      "id": "voz-3",
+      "kind": "narration",
+      "start_frame": 225,
+      "end_frame": 295,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-3-r2"
+    },
+    {
+      "id": "voz-4",
+      "kind": "narration",
+      "start_frame": 321,
+      "end_frame": 395,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-4-r2"
+    },
+    {
+      "id": "voz-5",
+      "kind": "narration",
+      "start_frame": 432,
+      "end_frame": 506,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-5-r2"
+    },
+    {
+      "id": "voz-6",
+      "kind": "narration",
+      "start_frame": 558,
+      "end_frame": 614,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-6-r2"
+    },
+    {
+      "id": "voz-7",
+      "kind": "narration",
+      "start_frame": 654,
+      "end_frame": 739,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-7-r2"
+    },
+    {
+      "id": "sfx-01-moeda",
+      "kind": "sfx",
+      "start_frame": 54,
+      "end_frame": 84,
+      "params": {
+        "gain_db": -7
+      },
+      "asset_id": "moeda-r2"
+    },
+    {
+      "id": "sfx-02-chuva",
+      "kind": "sfx",
+      "start_frame": 112,
+      "end_frame": 181,
+      "params": {
+        "gain_db": -19
+      },
+      "asset_id": "chuva-r2"
+    },
+    {
+      "id": "sfx-03-baque",
+      "kind": "sfx",
+      "start_frame": 183,
+      "end_frame": 198,
+      "params": {
+        "gain_db": -7
+      },
+      "asset_id": "baque-r2"
+    },
+    {
+      "id": "sfx-04-chuva",
+      "kind": "sfx",
+      "start_frame": 225,
+      "end_frame": 294,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "chuva-r2"
+    },
+    {
+      "id": "sfx-05-pulo",
+      "kind": "sfx",
+      "start_frame": 354,
+      "end_frame": 367,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "pulo-r2"
+    },
+    {
+      "id": "sfx-06-impacto",
+      "kind": "sfx",
+      "start_frame": 376,
+      "end_frame": 421,
+      "params": {
+        "gain_db": -5
+      },
+      "asset_id": "impacto-r2"
+    },
+    {
+      "id": "sfx-07-surge",
+      "kind": "sfx",
+      "start_frame": 386,
+      "end_frame": 404,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "surge-r2"
+    },
+    {
+      "id": "sfx-08-surge",
+      "kind": "sfx",
+      "start_frame": 436,
+      "end_frame": 454,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "surge-r2"
+    },
+    {
+      "id": "sfx-09-surge",
+      "kind": "sfx",
+      "start_frame": 446,
+      "end_frame": 464,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "surge-r2"
+    },
+    {
+      "id": "sfx-10-confete",
+      "kind": "sfx",
+      "start_frame": 500,
+      "end_frame": 548,
+      "params": {
+        "gain_db": -8
+      },
+      "asset_id": "confete-r2"
+    },
+    {
+      "id": "sfx-11-parada",
+      "kind": "sfx",
+      "start_frame": 549,
+      "end_frame": 576,
+      "params": {
+        "gain_db": -10
+      },
+      "asset_id": "parada-r2"
+    },
+    {
+      "id": "sfx-12-vento",
+      "kind": "sfx",
+      "start_frame": 566,
+      "end_frame": 602,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "vento-r2"
+    },
+    {
+      "id": "sfx-13-moeda",
+      "kind": "sfx",
+      "start_frame": 774,
+      "end_frame": 804,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "moeda-r2"
+    },
+    {
+      "id": "sfx-14-moeda",
+      "kind": "sfx",
+      "start_frame": 792,
+      "end_frame": 822,
+      "params": {
+        "gain_db": -6
+      },
+      "asset_id": "moeda-r2"
+    },
+    {
+      "id": "sfx-15-tique",
+      "kind": "sfx",
+      "start_frame": 658,
+      "end_frame": 660,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "sfx-16-tique",
+      "kind": "sfx",
+      "start_frame": 673,
+      "end_frame": 675,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "sfx-17-tique",
+      "kind": "sfx",
+      "start_frame": 687,
+      "end_frame": 689,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "sfx-18-tique",
+      "kind": "sfx",
+      "start_frame": 700,
+      "end_frame": 702,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "sfx-19-tique",
+      "kind": "sfx",
+      "start_frame": 712,
+      "end_frame": 714,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "sfx-20-tique",
+      "kind": "sfx",
+      "start_frame": 723,
+      "end_frame": 725,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "sfx-21-tique",
+      "kind": "sfx",
+      "start_frame": 734,
+      "end_frame": 736,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "sfx-22-tique",
+      "kind": "sfx",
+      "start_frame": 743,
+      "end_frame": 745,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "sfx-23-tique",
+      "kind": "sfx",
+      "start_frame": 752,
+      "end_frame": 754,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "sfx-24-tique",
+      "kind": "sfx",
+      "start_frame": 761,
+      "end_frame": 763,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "sfx-25-tique",
+      "kind": "sfx",
+      "start_frame": 769,
+      "end_frame": 771,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r2"
+    },
+    {
+      "id": "musica",
+      "kind": "music",
+      "start_frame": 0,
+      "end_frame": 840,
+      "params": {
+        "gain_db": -9,
+        "duck_db": -6
+      },
+      "asset_id": "musica-r2"
+    },
+    {
+      "id": "legenda-01",
+      "kind": "subtitle",
+      "start_frame": 0,
+      "end_frame": 39,
+      "params": {
+        "text": "E se você ganhasse",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-02",
+      "kind": "subtitle",
+      "start_frame": 39,
+      "end_frame": 93,
+      "params": {
+        "text": "R$ 1 por segundo?",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-03",
+      "kind": "subtitle",
+      "start_frame": 111,
+      "end_frame": 133,
+      "params": {
+        "text": "Em um minuto,",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-04",
+      "kind": "subtitle",
+      "start_frame": 133,
+      "end_frame": 178,
+      "params": {
+        "text": "60 reais.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-05",
+      "kind": "subtitle",
+      "start_frame": 178,
+      "end_frame": 219,
+      "params": {
+        "text": "Dá uma pizza!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-06",
+      "kind": "subtitle",
+      "start_frame": 231,
+      "end_frame": 251,
+      "params": {
+        "text": "Em uma hora,",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-07",
+      "kind": "subtitle",
+      "start_frame": 251,
+      "end_frame": 313,
+      "params": {
+        "text": "3.600.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-08",
+      "kind": "subtitle",
+      "start_frame": 327,
+      "end_frame": 350,
+      "params": {
+        "text": "Em um dia,",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-09",
+      "kind": "subtitle",
+      "start_frame": 350,
+      "end_frame": 420,
+      "params": {
+        "text": "mais de 86 mil!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-10",
+      "kind": "subtitle",
+      "start_frame": 438,
+      "end_frame": 472,
+      "params": {
+        "text": "E em menos de 12 dias...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-11",
+      "kind": "subtitle",
+      "start_frame": 472,
+      "end_frame": 540,
+      "params": {
+        "text": "você é milionário!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-12",
+      "kind": "subtitle",
+      "start_frame": 564,
+      "end_frame": 575,
+      "params": {
+        "text": "Mas,",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-13",
+      "kind": "subtitle",
+      "start_frame": 575,
+      "end_frame": 618,
+      "params": {
+        "text": "e pra chegar a 1 bilhão?",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-14",
+      "kind": "subtitle",
+      "start_frame": 660,
+      "end_frame": 696,
+      "params": {
+        "text": "Aí você ia esperar...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-15",
+      "kind": "subtitle",
+      "start_frame": 696,
+      "end_frame": 771,
+      "params": {
+        "text": "quase 32 anos.",
+        "burn_in": false
+      }
+    }
+  ]
+}

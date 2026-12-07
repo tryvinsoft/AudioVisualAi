@@ -58,6 +58,18 @@ Licença base MIT; arquivos derivados, modelos e workflows mantêm licenças pr�
 
 Projeto correto: [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes), Apache-2.0. HTML/animações buscáveis → vídeo via CLI/browser/FFmpeg. Comandos documentados: `hyperframes init my-video`, `hyperframes preview`, `hyperframes render`; a execução via `npx` baixa pacotes, por isso preferir binário local instalado em versão fixa. O [pacote CLI consultado](https://raw.githubusercontent.com/heygen-com/hyperframes/main/packages/cli/package.json) declara versão 0.10.17, Node>=22.19 e Puppeteer. O Node do host atende. A versão 0.10.17 está fixada em `ferramentas/browser-motion/` e gerou um clipe de 48 frames a 24fps, 480×270 ([evidência](motion-web-test.json)). Local não requer assinatura; cloud e geração de mídia podem custar. Próximo teste: composição de produção em resolução de entrega; alternativa FFmpeg procedural ou Blender.
 
+### Piper
+
+[Piper](https://github.com/OHF-Voice/piper1-gpl) 1.9.0, GPL-3.0, TTS local em CPU. Ambiente isolado em `ferramentas/vendor/piper-1.9.0`; voz `pt_BR-faber-medium` (61 MB, dados CC0) em `ferramentas/models/piper`, SHA-256 do modelo `75e913eb463db0b6ac7ddf68d3e4c9ac19ace36dc3b710a81039b448352b8ffc`.
+
+```bash
+uv venv --python /usr/bin/python3 ferramentas/vendor/piper-1.9.0
+uv pip install --python ferramentas/vendor/piper-1.9.0/bin/python --only-binary=:all: piper-tts==1.9.0
+ferramentas/vendor/piper-1.9.0/bin/python -m piper -m ferramentas/models/piper/pt_BR-faber-medium.onnx -i fala.txt -f fala.wav
+```
+
+**Executado:** sete falas do projeto `e-se-um-real-por-segundo`; Whisper tiny transcreveu a mixagem com pequenas trocas. Sem audição humana. Pouco controle emocional.
+
 ## Edição, inspeção e referências
 
 ### FFmpeg e FFprobe
@@ -105,7 +117,7 @@ Instalação, modelos e teste adiados. Preferir uma rota ComfyUI I2V isolada e a
 
 ### Blender
 
-[Blender](https://www.blender.org/download/) é GPL e gratuito, com [requisitos Linux](https://www.blender.org/download/requirements/) publicados de 8GB RAM mínimo, 32GB recomendado, SSE4.2 e APIs gráficas compatíveis. O host tem RAM próxima do mínimo total e bem menos disponível. Versão 3.0.1 isolada por `ferramentas/blender/install-local.sh`. **Problema aberto:** o render registrado, `blender-produto.png`, está preto (máximo 1 de 255); a execução avisa sobre gerenciamento de cor, sem causa diagnosticada. Corrigir antes de rig/POV. API Python é específica da versão; não presumir compatibilidade de scripts antigos. Teste futuro: cena com câmera, objeto animado e luz, importar MP4/frames para timeline. Alternativa: Three.js para cenários leves ou prévias procedurais; render CPU pode ser lento.
+[Blender](https://www.blender.org/download/) é GPL e gratuito, com [requisitos Linux](https://www.blender.org/download/requirements/) publicados de 8GB RAM mínimo, 32GB recomendado, SSE4.2 e APIs gráficas compatíveis. O host tem RAM próxima do mínimo total e bem menos disponível. Versão 3.0.1 isolada por `ferramentas/blender/install-local.sh`. **Problema resolvido:** o frame saía preto porque o Cycles liga o denoiser por padrão e este pacote não inclui OpenImageDenoise; a luz já era zero no EXR. `blender_product_scene.py` consulta `_cycles.with_openimagedenoise`, desliga o recurso e rejeita frames uniformes. Os avisos de cor não causavam o preto; Filmic segue indisponível. API Python é específica da versão; não presumir compatibilidade de scripts antigos. Teste futuro: cena com câmera, objeto animado e luz, importar MP4/frames para timeline. Alternativa: Three.js para cenários leves ou prévias procedurais; render CPU pode ser lento.
 
 ### Three.js
 

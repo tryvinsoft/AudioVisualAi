@@ -57,7 +57,7 @@ Saídas únicas em previews/exportacoes incluem MP4, `.qc.json`, SRT e VTT. QC v
 
 Seleção por regras locais transparentes retorna candidatos/motivo/confiança; um empate ou briefing genérico exige revisão criativa. Override explícito vence a recomendação. `motion-init` grava o motivo em motion-selection.json e um storyboard rascunho; não baixa logotipos, produtos ou vídeos.
 
-Os quatro previews usam fontes editáveis e recursos sintéticos identificados. Mapa não é geografia histórica; UI não representa funcionalidades de produto real; mesh projetado não é um render PBR. Script Blender de produto foi executado no host, mas o render registrado saiu preto e precisa de correção. Referências originais mantêm crédito e licença/autorização não inferida.
+Os quatro previews usam fontes editáveis e recursos sintéticos identificados. Mapa não é geografia histórica; UI não representa funcionalidades de produto real; mesh projetado não é um render PBR. Script Blender de produto foi executado no host e gera frames válidos em CPU, sem denoiser. Referências originais mantêm crédito e licença/autorização não inferida.
 
 `reference-analyze` inspeciona no máximo 120s, extrai até 12 frames, contact sheet, cortes candidatos por limiar, metadata e proposta external de storyboard/timeline. Não faz download, transcrição ou interpretação automática de câmera/voz/cores. Um falso corte por movimento deve ser corrigido pelo agente. URLs de marca são analisadas com ferramentas disponíveis da sessão e registradas em BRAND.md, sem crawler ou login implícito.
 

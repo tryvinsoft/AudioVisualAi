@@ -1,0 +1,10 @@
+{"fps":30,"width":1080,"height":1920,
+ "scenes":[
+  {"id":"s01","dur":102,"voice":3},
+  {"id":"s02","dur":120,"voice":3},
+  {"id":"s03","dur":96,"voice":3},
+  {"id":"s04","dur":111,"voice":3},
+  {"id":"s05","dur":120,"voice":3},
+  {"id":"s06","dur":99,"voice":9},
+  {"id":"s07","dur":192,"voice":6}],
+ "cues":{"coin1":54,"pizza":183,"m60":157,"m3600":280,"jump":354,"land":376,"m86400":388,"rise":432,"m1mi":500,"stop":549,"tank":580,"wait":654,"m1bi":774,"coin2":792}}

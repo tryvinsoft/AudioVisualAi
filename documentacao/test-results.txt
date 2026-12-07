@@ -15,6 +15,8 @@ test_timeout_and_subprocess_errors_are_sanitized (test_adapters.AdapterTests) ..
 test_voice_search_uses_account_and_preserves_pagination (test_adapters.AdapterTests) ... ok
 test_whisper_requires_existing_checkpoint_and_never_downloads (test_adapters.AdapterTests) ... ok
 test_whisper_zero_exit_without_output_is_failure (test_adapters.AdapterTests) ... ok
+test_black_frame_is_rejected (test_blender_scene.BlenderSceneTests) ... ok
+test_product_frame_is_not_black (test_blender_scene.BlenderSceneTests) ... ok
 test_frame_por_formato (test_delivery_formats.FormatosDeEntrega) ... ok
 test_http_loopback_is_explicit_and_remote_http_stays_blocked (test_essential_tools.EssentialContractsTests) ... ok
 test_transcribe_cli_passes_explicit_backend_options (test_essential_tools.EssentialContractsTests) ... ok
@@ -73,6 +75,7 @@ test_partial_render_ignores_other_backend_events_and_rebases_subtitles (test_ren
 test_raw_video_cut_and_audio_asset_preserve_sources (test_render.RenderTests) ... ok
 test_render_decode_frames_subtitles_and_audio_event_sync (test_render.RenderTests) ... ok
 test_storyboard_image_change_invalidates_approval (test_render.RenderTests) ... ok
+test_subtitle_without_burn_in_stays_only_in_sidecar (test_render.RenderTests) ... ok
 test_uneven_cuts_remain_on_frame_boundaries (test_render.RenderTests) ... ok
 test_unknown_cut_params_fail_instead_of_being_ignored (test_render.RenderTests) ... ok
 test_sidecars_sort_cues_and_use_exclusive_frame_end (test_render.SubtitleTests) ... ok
@@ -92,6 +95,6 @@ test_symlink_destination_is_not_followed (test_skills.SkillInstallationTests) ..
 test_untrusted_name_cannot_escape_skill_source (test_skills.SkillInstallationTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 92 tests in 15.540s
+Ran 95 tests in 19.599s
 
 OK

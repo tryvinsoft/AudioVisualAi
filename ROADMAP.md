@@ -7,7 +7,7 @@ Atualização: 2026-12-07. Estados: planejado → implementado → testado → v
 | 1 Fundação | Implementada e testada | 42 skills reconhecidas pelos dois clientes; continuidade criativa em sessões reais consecutivas ainda pendente |
 | 2 Essenciais | FFmpeg validado em fixtures; Whisper.cpp e yt-dlp com testes mínimos | Transcrição de fala real mais longa e TTS real pendentes |
 | 3 Direção | Skills e planejamento implementados | Quatro estudos e templates; produção criativa com pesquisa 3–5 fontes/Story Bible/storyboard aprovado ainda pendente; Lemo/Higgsfield pesquisados |
-| 4 Visual | Motion CPU testado; Three.js, HyperFrames e ComfyUI com testes mínimos | Render do Blender saiu preto; FLUX/LTX, rigs, personagens, uso da GPU e câmera avançada pendentes |
+| 4 Visual | Motion CPU testado; Three.js, HyperFrames e ComfyUI com testes mínimos | Blender corrigido com um frame de produto; Three.js validado na GPU; FLUX/LTX, biblioteca de rigs e câmera avançada pendentes |
 | 5 Engenharia | Timeline, montagem, mixagem inicial, legendas e QC técnico testados; lip sync 2D experimental | Ducking, correção de cor, alinhamento com fala gravada, qualidade perceptual e export longo pendentes |
 | 6 Demonstrações | Quatro demonstrativos aprovados e exportados em 640×360 | Referências, resolução de entrega, voz natural, audição e material bruto real pendentes |
 | 7 Aprimoramento | Vault e busca textual iniciais; evolução contínua | Reuso medido, otimização, novas skills/adaptadores e revisão periódica de recuperação |
@@ -24,7 +24,8 @@ Atualização: 2026-12-07. Estados: planejado → implementado → testado → v
 - [ ] Validar continuidade criativa em sessões reais consecutivas dos dois clientes.
 - [x] Obter aprovação do usuário e exportar localmente os quatro demonstrativos.
 - [ ] Levar uma produção ao acabamento final, com referências, voz e revisão perceptual.
-- [ ] Corrigir o render preto do Blender e confrontar PBR/luz/DOF com referências e registrar limitações.
+- [x] Corrigir o render preto do Blender.
+- [ ] Confrontar PBR/luz/DOF com referências e registrar limitações.
 - [x] Instalar Whisper.cpp isolado e transcrever uma fala curta conhecida.
 - [ ] Avaliar transcrição e alinhamento com fala humana mais longa; o modelo tiny falhou na amostra sintética.
 - [ ] Estimar custo e validar Fish/ElevenLabs com voz autorizada; confirmar disponibilidade de Mario na conta.

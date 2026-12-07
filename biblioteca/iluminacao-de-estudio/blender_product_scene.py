@@ -27,7 +27,7 @@ def arguments():
     parser.add_argument("--fps", type=int, default=30)
     parser.add_argument("--width", type=int, default=360)
     parser.add_argument("--height", type=int, default=640)
-    parser.add_argument("--samples", type=int, default=32)
+    parser.add_argument("--samples", type=int, default=128)
     parser.add_argument("--render-frame", type=int)
     script_args = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
     args = parser.parse_args(script_args)
@@ -44,6 +44,16 @@ def arguments():
     if args.render_frame is not None and not 1 <= args.render_frame <= args.frames:
         parser.error("--render-frame must be inside the requested frame range")
     return args
+
+
+def check_visible(bpy, path, minimum_range=0.1):
+    """Reject black or flat frames; this does not assess artistic quality."""
+    image = bpy.data.images.load(str(path))
+    pixels = image.pixels[:]
+    values = [max(pixels[i:i + 3]) for i in range(0, len(pixels), 4)]
+    bpy.data.images.remove(image)
+    if max(values) - min(values) < minimum_range:
+        raise RuntimeError(f"Rendered frame is black or flat: {path}")
 
 
 def main():
@@ -71,6 +81,13 @@ def main():
     scene.render.engine = "CYCLES"
     scene.cycles.device = "CPU"
     scene.cycles.samples = args.samples
+    # Denoising is on by default, but a build without OpenImageDenoise (such as
+    # Ubuntu's 3.0.1 package) writes a black frame instead of reporting an error.
+    import _cycles
+    denoise = bool(getattr(_cycles, "with_openimagedenoise", False))
+    scene.cycles.use_denoising = denoise
+    # Ubuntu's build only offers the Standard view, which clips this light rig.
+    scene.view_settings.exposure = -1.1
     scene.render.resolution_x = args.width
     scene.render.resolution_y = args.height
     scene.render.resolution_percentage = 100
@@ -193,8 +210,9 @@ def main():
     if args.render_frame is not None:
         scene.render.filepath = str(image_output)
         bpy.ops.render.render(write_still=True, scene=scene.name)
+        check_visible(bpy, image_output)
     print(json.dumps({"blend":str(output),"png":str(image_output) if args.render_frame is not None else None,
-                      "blender_version":bpy.app.version_string,"scope":"preview","runtime_review":"pending"}))
+                      "blender_version":bpy.app.version_string,"denoise":denoise,"scope":"preview","runtime_review":"pending"}))
 
 
 if __name__ == "__main__":

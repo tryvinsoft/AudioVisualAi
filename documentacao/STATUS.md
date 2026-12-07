@@ -16,17 +16,17 @@ Fundação funcional, 42 skills compartilhadas e quatro demonstrativos aprovados
 
 ## Produções
 
-`proposta-e-se-gravidade`, `proposta-pov-estufa`, `proposta-comercial-lume` e `proposta-edicao-bancada` foram aprovadas pelo usuário para exportação local e passaram no QC técnico. São vídeos de cerca de 9s em 640×360, com voz-guia sintética e visuais procedurais. [Detalhes](DEMONSTRATIVOS.md) e [arquivos](exportacoes-locais.json). Os cinco `demo-*` são fixtures técnicos sem aprovação.
+`proposta-e-se-gravidade`, `proposta-pov-estufa`, `proposta-comercial-lume` e `proposta-edicao-bancada` foram aprovadas pelo usuário para exportação local e passaram no QC técnico. São vídeos de cerca de 9s em 640×360, com voz-guia sintética e visuais procedurais. [Detalhes](DEMONSTRATIVOS.md) e [arquivos](exportacoes-locais.json). `e-se-um-real-por-segundo` é um Reel 3D de 28s com personagem articulado, voz Piper e trilha original, aprovado pelo usuário e exportado em 1080×1920. Os cinco `demo-*` são fixtures técnicos sem aprovação.
 
 ## Problemas e limites
 
-- **Blender 3.0.1 executa, mas o render registrado está preto:** `blender-produto.png` tem valor máximo 1 de 255. O `passed` do teste conjunto verifica montagem e frames, não conteúdo visual. Corrigir antes de usar.
-- Disco com cerca de 2 GiB livres; RAM de 7,5 GiB.
-- Driver NVIDIA 595.112.07 responde: RTX 3050 com 4 GiB de VRAM. Nenhum render ou modelo foi testado na GPU.
+- **Blender 3.0.1 corrigido:** o render saía preto porque o denoiser vinha ligado num pacote compilado sem OpenImageDenoise. O script agora o desliga quando falta suporte e rejeita imagens pretas. Sem denoiser, o ruído exige mais amostras; só a visualização Standard está disponível.
+- Disco com cerca de 149 GiB livres; RAM de 7,5 GiB.
+- RTX 3050 com 4 GiB de VRAM: Three.js renderizou 840 frames 1080×1920 via Chrome/Vulkan. Modelos de IA ainda não testados na GPU.
 - Fish Audio e ElevenLabs sem áudio real; FLUX e LTX sem pesos instalados.
 - Instagram somente em rascunho/manual; Publora, Apify e Pixfaro não configurados.
 - Nenhuma avaliação por audição. QC técnico não certifica qualidade artística.
 
 ## Próximo marco
 
-Corrigir o render do Blender, liberar disco e escolher uma produção para acabamento em resolução de entrega, com referências analisadas, voz autorizada e revisão humana.
+Colher a avaliação do usuário sobre voz e mixagem de `e-se-um-real-por-segundo` e preparar a publicação manual.

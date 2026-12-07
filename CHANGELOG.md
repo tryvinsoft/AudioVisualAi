@@ -13,3 +13,5 @@
 - Adicionadas nove skills `ig-*` de sergebulaev/instagram-skills 1.0.36 (MIT), com lock de hashes e suporte a pacotes de terceiros no instalador. Total: 42 skills, 84 links. Publicação automática não configurada.
 - Exportados localmente quatro demonstrativos aprovados; registrados testes mínimos de Whisper.cpp, yt-dlp, Real SFX, Three.js, HyperFrames e ComfyUI.
 - Corrigidos STATUS, HANDOFF, ROADMAP e manifesto; registrado o render preto do Blender como problema aberto.
+- Corrigido o render preto do Blender, com teste real e rejeição de frames uniformes.
+- Criado, aprovado e exportado em 1080×1920 o Reel `e-se-um-real-por-segundo`; adicionados voz local Piper e `burn_in` nas legendas.

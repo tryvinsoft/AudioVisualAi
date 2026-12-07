@@ -97,8 +97,11 @@ def _render(project, scene_id, final):
             for j, event in enumerate(events):
                 if event["kind"] != "subtitle" or event["start_frame"] >= scene["end_frame"] or event["end_frame"] <= scene["start_frame"]:
                     continue
-                if set(event["params"]) != {"text"} or not isinstance(event["params"]["text"], str):
-                    raise ValueError("subtitle aceita somente params.text string")
+                if (set(event["params"]) - {"burn_in"} != {"text"} or not isinstance(event["params"]["text"], str)
+                        or not isinstance(event["params"].get("burn_in", True), bool)):
+                    raise ValueError("subtitle aceita somente params.text string e burn_in booleano")
+                if not event["params"].get("burn_in", True):
+                    continue  # Texto já desenhado na cena; permanece em SRT/VTT.
                 (work / f"caption{n}-{j}.txt").write_text(event["params"]["text"], encoding="utf-8")
                 a = max(0, event["start_frame"] - scene["start_frame"])
                 b = min(length, event["end_frame"] - scene["start_frame"])

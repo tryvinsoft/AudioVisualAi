@@ -59,6 +59,18 @@ class RenderTests(unittest.TestCase):
         rendered = render_project(self.project)
         self.assertEqual(probe(rendered["output"])["streams"][0]["avg_frame_rate"], "24/1")
 
+    def test_subtitle_without_burn_in_stays_only_in_sidecar(self):
+        def mutate(t):
+            t["scenes"] = [{"id": "s01", "source": "color", "color": "#000000", "start_frame": 0, "end_frame": 96}]
+            t["events"] = [{"id": "legenda", "kind": "subtitle", "start_frame": 0, "end_frame": 96,
+                            "params": {"text": "Texto da cena", "burn_in": False}}]
+        self.edit(mutate)
+        output = Path(render_project(self.project)["output"])
+        self.assertIn("Texto da cena", output.with_suffix(".srt").read_text())
+        pixels = subprocess.run(["ffmpeg", "-v", "error", "-ss", "1", "-i", str(output), "-frames:v", "1", "-f", "rawvideo",
+                                 "-pix_fmt", "gray", "-"], check=True, capture_output=True).stdout
+        self.assertLess(max(pixels) - min(pixels), 8)
+
     def test_storyboard_image_change_invalidates_approval(self):
         from core.studio.project import require_approval
         keyframe = self.project / "storyboard/keyframe.png"

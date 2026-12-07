@@ -1,0 +1,77 @@
+[
+ {
+  "a": 0,
+  "b": 39,
+  "html": "E se você ganhasse"
+ },
+ {
+  "a": 39,
+  "b": 93,
+  "html": "<b>R$ 1 por segundo?</b>"
+ },
+ {
+  "a": 111,
+  "b": 133,
+  "html": "Em um minuto,"
+ },
+ {
+  "a": 133,
+  "b": 178,
+  "html": "<b>60 reais.</b>"
+ },
+ {
+  "a": 178,
+  "b": 219,
+  "html": "Dá uma <b>pizza!</b>"
+ },
+ {
+  "a": 231,
+  "b": 251,
+  "html": "Em uma hora,"
+ },
+ {
+  "a": 251,
+  "b": 313,
+  "html": "<b>3.600.</b>"
+ },
+ {
+  "a": 327,
+  "b": 350,
+  "html": "Em um dia,"
+ },
+ {
+  "a": 350,
+  "b": 420,
+  "html": "mais de <b>86 mil!</b>"
+ },
+ {
+  "a": 438,
+  "b": 472,
+  "html": "E em menos de<br><b>12 dias...</b>"
+ },
+ {
+  "a": 472,
+  "b": 540,
+  "html": "você é <b>milionário!</b>"
+ },
+ {
+  "a": 564,
+  "b": 575,
+  "html": "Mas,"
+ },
+ {
+  "a": 575,
+  "b": 618,
+  "html": "e pra chegar a<br><b>1 bilhão?</b>"
+ },
+ {
+  "a": 660,
+  "b": 696,
+  "html": "Aí você ia esperar..."
+ },
+ {
+  "a": 696,
+  "b": 771,
+  "html": "quase <b>32 anos.</b>"
+ }
+]

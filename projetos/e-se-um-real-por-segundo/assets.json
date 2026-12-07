@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "project_id": "e-se-um-real-por-segundo",
+  "assets": [
+    {
+      "id": "visual-r1",
+      "kind": "video",
+      "path": "media/visual-r1.mp4",
+      "sha256": "5fa518f65cf84bc39399abae43afa1de658b05655fa6ecdc706b5c76da42b376",
+      "source": "Three.js 0.187.0, fonte/cena.html e fonte/render.mjs",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "voz-1-r1",
+      "kind": "audio",
+      "path": "media/voz-1-r1.wav",
+      "sha256": "1536506b6b05dab912954a49d3a46a00131684da62cf89dc5822f6e7aed4530a",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-2-r1",
+      "kind": "audio",
+      "path": "media/voz-2-r1.wav",
+      "sha256": "39449554029ddf93f85eaaeeb296dbca6156f74c1ff85aec566a93a663aa3d5a",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-3-r1",
+      "kind": "audio",
+      "path": "media/voz-3-r1.wav",
+      "sha256": "a992ced58c5b6ae3ca3f1322535f01b0cf11987787220127ce872c7ac6f81c3d",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-4-r1",
+      "kind": "audio",
+      "path": "media/voz-4-r1.wav",
+      "sha256": "807475ebe4ec9e7543fc270854bcb098dee7fecf95b105fa8c7419d07b5d34f6",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-5-r1",
+      "kind": "audio",
+      "path": "media/voz-5-r1.wav",
+      "sha256": "f3d75ae113158f5a8e3e62c43a677768e4b4ffee44ef9683abd092a0d3454c48",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-6-r1",
+      "kind": "audio",
+      "path": "media/voz-6-r1.wav",
+      "sha256": "bb64e31fbd4de0180535d97bda132257004744e5fce73c724309d87b0358db10",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-7-r1",
+      "kind": "audio",
+      "path": "media/voz-7-r1.wav",
+      "sha256": "7cda7b6ab9185979e3ede201d7995b3e040e63503bb8f634eb3e5ea70fe1a143",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "baque-r1",
+      "kind": "audio",
+      "path": "media/baque-r1.wav",
+      "sha256": "75254aa2b0c51cd96296a0aa0ec32f39dd7c8d9dfc70bbb07b99b04039b27f8f",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "chuva-r1",
+      "kind": "audio",
+      "path": "media/chuva-r1.wav",
+      "sha256": "2913fdb3ca69a605ad116ee1b2bf1d4b58cb8d3fb28ca1c0536216af96679e45",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "confete-r1",
+      "kind": "audio",
+      "path": "media/confete-r1.wav",
+      "sha256": "c1e6d9fc21d6365ba9c7f519a33d0528252a66dbee9e444a114fc8d21c4a95a0",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "impacto-r1",
+      "kind": "audio",
+      "path": "media/impacto-r1.wav",
+      "sha256": "0f40eda6ec8c32fe727b8f8a8fd114b9be223096ff609dacc22eae36f254fb9c",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "moeda-r1",
+      "kind": "audio",
+      "path": "media/moeda-r1.wav",
+      "sha256": "8317de3e43b5fe101fe7fd2451585b087180436fd2d74b7fe37f326fe643afb4",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "musica-r1",
+      "kind": "audio",
+      "path": "media/musica-r1.wav",
+      "sha256": "3884ef217c4886080fdf121908405ccb955f646f4618c83bf7068938927bd538",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "parada-r1",
+      "kind": "audio",
+      "path": "media/parada-r1.wav",
+      "sha256": "ae131447731806b8a269811f32efeeb6a19d4331bb73d97e173edaca120ee1cf",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "pulo-r1",
+      "kind": "audio",
+      "path": "media/pulo-r1.wav",
+      "sha256": "82f91da6c7178e28bd39e3db390f8be5901a61ebb7b17eeeab74f2dbe5a0dd8f",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "surge-r1",
+      "kind": "audio",
+      "path": "media/surge-r1.wav",
+      "sha256": "9b55acfa444b742a662aadde4e5ca8c5ab0a0c175a9cfe94a9139c5d280b96b6",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "tique-r1",
+      "kind": "audio",
+      "path": "media/tique-r1.wav",
+      "sha256": "b509138aff7c575378386d790644f8d3600fdae41a15bce41e248fd088712caf",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "vento-r1",
+      "kind": "audio",
+      "path": "media/vento-r1.wav",
+      "sha256": "74d3b374d022f2527500a09254b1939b8b1048861004a6fc11184e66a38665a2",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "visual-r2",
+      "kind": "video",
+      "path": "media/visual-r2.mp4",
+      "sha256": "86df1a4d2a0f0d523a59b31cb4180901571c1c14e3b9efe23a59a22138e5a076",
+      "source": "Three.js 0.187.0, fonte/cena.html e fonte/render.mjs",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "voz-1-r2",
+      "kind": "audio",
+      "path": "media/voz-1-r2.wav",
+      "sha256": "1536506b6b05dab912954a49d3a46a00131684da62cf89dc5822f6e7aed4530a",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-2-r2",
+      "kind": "audio",
+      "path": "media/voz-2-r2.wav",
+      "sha256": "39449554029ddf93f85eaaeeb296dbca6156f74c1ff85aec566a93a663aa3d5a",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-3-r2",
+      "kind": "audio",
+      "path": "media/voz-3-r2.wav",
+      "sha256": "a992ced58c5b6ae3ca3f1322535f01b0cf11987787220127ce872c7ac6f81c3d",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-4-r2",
+      "kind": "audio",
+      "path": "media/voz-4-r2.wav",
+      "sha256": "807475ebe4ec9e7543fc270854bcb098dee7fecf95b105fa8c7419d07b5d34f6",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-5-r2",
+      "kind": "audio",
+      "path": "media/voz-5-r2.wav",
+      "sha256": "f3d75ae113158f5a8e3e62c43a677768e4b4ffee44ef9683abd092a0d3454c48",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-6-r2",
+      "kind": "audio",
+      "path": "media/voz-6-r2.wav",
+      "sha256": "bb64e31fbd4de0180535d97bda132257004744e5fce73c724309d87b0358db10",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-7-r2",
+      "kind": "audio",
+      "path": "media/voz-7-r2.wav",
+      "sha256": "7cda7b6ab9185979e3ede201d7995b3e040e63503bb8f634eb3e5ea70fe1a143",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "baque-r2",
+      "kind": "audio",
+      "path": "media/baque-r2.wav",
+      "sha256": "75254aa2b0c51cd96296a0aa0ec32f39dd7c8d9dfc70bbb07b99b04039b27f8f",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "chuva-r2",
+      "kind": "audio",
+      "path": "media/chuva-r2.wav",
+      "sha256": "2913fdb3ca69a605ad116ee1b2bf1d4b58cb8d3fb28ca1c0536216af96679e45",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "confete-r2",
+      "kind": "audio",
+      "path": "media/confete-r2.wav",
+      "sha256": "c1e6d9fc21d6365ba9c7f519a33d0528252a66dbee9e444a114fc8d21c4a95a0",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "impacto-r2",
+      "kind": "audio",
+      "path": "media/impacto-r2.wav",
+      "sha256": "0f40eda6ec8c32fe727b8f8a8fd114b9be223096ff609dacc22eae36f254fb9c",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "moeda-r2",
+      "kind": "audio",
+      "path": "media/moeda-r2.wav",
+      "sha256": "8317de3e43b5fe101fe7fd2451585b087180436fd2d74b7fe37f326fe643afb4",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "musica-r2",
+      "kind": "audio",
+      "path": "media/musica-r2.wav",
+      "sha256": "3884ef217c4886080fdf121908405ccb955f646f4618c83bf7068938927bd538",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "parada-r2",
+      "kind": "audio",
+      "path": "media/parada-r2.wav",
+      "sha256": "ae131447731806b8a269811f32efeeb6a19d4331bb73d97e173edaca120ee1cf",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "pulo-r2",
+      "kind": "audio",
+      "path": "media/pulo-r2.wav",
+      "sha256": "82f91da6c7178e28bd39e3db390f8be5901a61ebb7b17eeeab74f2dbe5a0dd8f",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "surge-r2",
+      "kind": "audio",
+      "path": "media/surge-r2.wav",
+      "sha256": "9b55acfa444b742a662aadde4e5ca8c5ab0a0c175a9cfe94a9139c5d280b96b6",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "tique-r2",
+      "kind": "audio",
+      "path": "media/tique-r2.wav",
+      "sha256": "b509138aff7c575378386d790644f8d3600fdae41a15bce41e248fd088712caf",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "vento-r2",
+      "kind": "audio",
+      "path": "media/vento-r2.wav",
+      "sha256": "74d3b374d022f2527500a09254b1939b8b1048861004a6fc11184e66a38665a2",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ Leia STUDIO.md, STATUS.md e ROADMAP.md. Nenhuma decisão necessária à continui
 3. Consulte `knowledge-search`, HOME e notas relevantes antes de adicionar técnicas ou ferramentas. `knowledge-check` e `knowledge-maturity` verificam a base; RAG é plano, não dependência implementada.
 4. Para projetos existentes, execute status/validate/plan e leia os dez arquivos. Os cinco `demo-*` são fixtures sem aprovação. As quatro `proposta-*` foram aprovadas e exportadas localmente; mudanças em storyboard, timeline ou assets exigem nova aprovação. Essa aprovação não autoriza publicação.
 5. `.venv/bin/python -m unittest discover -s testes -v` é a verificação do núcleo. VALIDACAO.md descreve o último resultado e os limites; não trocar testes mock por alegação de validação remota.
-6. Próximas tarefas: corrigir o render preto do Blender (`biblioteca/iluminacao-de-estudio/blender_product_scene.py`, `ferramentas/blender/run`; a execução avisa sobre gerenciamento de cor, causa ainda não diagnosticada), liberar disco e levar uma produção ao acabamento final. Não baixar modelos grandes ou ativar despesas sem autorização.
+6. `projetos/e-se-um-real-por-segundo` foi aprovado e exportado. Próxima tarefa: colher a avaliação de voz e mixagem; trocar a voz exige nova revisão e aprovação. O player do VS Code não reproduz AAC: para revisar nele, gerar uma cópia com áudio MP3. Não baixar modelos grandes ou ativar despesas sem autorização.
 
 ## Decisões e cuidados
 
@@ -15,8 +15,8 @@ MASTER_PROMPT preserva o original como prefixo integral e anexa as extensões. `
 
 Não sobrescrever produção existente. `checkpoint` preserva PROJECT/TASKS/DECISIONS/storyboard, mas atualiza STATUS/HANDOFF gerados. Em falha, conferir lock/PID e recuperar journal com recover. Assets e previews são ignorados pelo Git; para outra máquina transportar mídia separadamente e validar hashes.
 
-O driver NVIDIA responde, com 4 GiB de VRAM, mas nada foi validado na GPU. Relatórios de ambiente anteriores registram a falha antiga. Runtimes isolados ficam em `ferramentas/vendor/`, fora do Git; em outra máquina, reinstale pelos scripts de `ferramentas/` e `scripts/`. Não atualizar o FFmpeg do sistema nem executar setup upstream com reset automático.
+O driver NVIDIA responde, com 4 GiB de VRAM, validado com Three.js no Chrome/Vulkan, sem teste de modelos de IA. Relatórios de ambiente anteriores registram a falha antiga. Runtimes isolados ficam em `ferramentas/vendor/`, fora do Git; em outra máquina, reinstale pelos scripts de `ferramentas/` e `scripts/`. Não atualizar o FFmpeg do sistema nem executar setup upstream com reset automático.
 
-O Blender foi executado, mas a imagem registrada está preta e não comprova materiais ou luz. O renderer CPU usa geometria própria, não materiais físicos. Análise de vídeo só extrai evidências e cortes candidatos; câmera, estética e áudio exigem interpretação explícita.
+O Blender renderiza em CPU sem denoiser; a causa do antigo frame preto está em INTEGRACOES. O renderer CPU de motion usa geometria própria, não materiais físicos. Análise de vídeo só extrai evidências e cortes candidatos; câmera, estética e áudio exigem interpretação explícita.
 
 Maturidade: corpus pequeno, sem métricas reais de dificuldade/tokens, recomendação de continuar texto. Atualize estratégia/relatório ao concluir cada fase ou crescer a base. Nenhum cron, banco vetorial, embedding ou plugin comunitário foi instalado.

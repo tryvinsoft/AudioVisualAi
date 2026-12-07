@@ -62,5 +62,21 @@
     "video": "h264",
     "audio": "aac",
     "quality_control": "passed"
+  },
+  {
+    "project": "e-se-um-real-por-segundo",
+    "file": "projetos/e-se-um-real-por-segundo/exportacoes/final-all-6dfb3898cd.mp4",
+    "sha256": "242748f6b148a9b53f7d292e5f6d2976fd0c1c663bb800c527c8f7a1e9564127",
+    "qc": "projetos/e-se-um-real-por-segundo/exportacoes/final-all-6dfb3898cd.qc.json",
+    "approval_sha256": "eceabd215fcd93c4c753d3e7e823d040896c6fbc6c7fb0c6ecad1d850867eda6",
+    "frames": 840,
+    "fps": "30/1",
+    "size": [
+      1080,
+      1920
+    ],
+    "video": "h264",
+    "audio": "aac",
+    "quality_control": "passed"
   }
 ]
