@@ -13,3 +13,9 @@
 - Adicionadas nove skills `ig-*` de sergebulaev/instagram-skills 1.0.36 (MIT), com lock de hashes e suporte a pacotes de terceiros no instalador. Total: 42 skills, 84 links. Publicação automática não configurada.
 - Exportados localmente quatro demonstrativos aprovados; registrados testes mínimos de Whisper.cpp, yt-dlp, Real SFX, Three.js, HyperFrames e ComfyUI.
 - Corrigidos STATUS, HANDOFF, ROADMAP e manifesto; registrado o render preto do Blender como problema aberto.
+- Corrigido o render preto do Blender, com teste real e rejeição de frames uniformes.
+- Criado, aprovado e exportado em 1080×1920 o Reel `e-se-um-real-por-segundo`; adicionados voz local Piper e `burn_in` nas legendas.
+- Adicionados `voice-status`, `voice-list`, `voice-estimate` e `voice-generate` para Fish Audio e ElevenLabs. Fish testada com síntese real; ElevenLabs só com consultas.
+- Adicionada a regra de fala natural nos roteiros, com propostas de novas falas para os demonstrativos. Reel remontado na revisão r3 com a voz Eduardo, aprovado e exportado.
+- Adicionadas 18 folhas de estilo, quatro identidades neutras, 48 efeitos programáticos, cortes por fala, edição semântica e aprendizado de estilo, com cinco skills (47 no total, 94 links) e cinco workflows. Estudo de Fernando DS registrado com créditos.
+- A timeline aceita efeitos da biblioteca e enquadramento por cena; a transcrição local passa a ter tempos estimados por palavra.

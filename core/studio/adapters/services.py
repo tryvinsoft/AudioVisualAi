@@ -25,7 +25,9 @@ def _open(request, timeout):
     try:
         return urllib.request.build_opener(_NoRedirect()).open(request, timeout=timeout)
     except urllib.error.HTTPError as exc:
-        raise AdapterError(f"Fornecedor recusou o pedido (HTTP {exc.code})") from None
+        hint = {401: ": chave inválida ou sem permissão", 402: ": saldo ou plano insuficiente",
+                403: ": acesso negado", 429: ": limite de uso atingido"}.get(exc.code, "")
+        raise AdapterError(f"Fornecedor recusou o pedido (HTTP {exc.code}){hint}") from None
     except (urllib.error.URLError, TimeoutError, OSError):
         raise AdapterError("Falha de rede; nenhuma tentativa automática foi realizada") from None
 

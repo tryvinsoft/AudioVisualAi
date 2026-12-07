@@ -1,9 +1,9 @@
 {
   "valid": true,
   "vault": "/home/thxssio/AudioVisualAi/conhecimento",
-  "documents": 33,
+  "documents": 34,
   "canvases": 1,
-  "links": 154,
+  "links": 157,
   "errors": [],
   "limitations": [
     "Evidência em testes é um registro; este comando não reexecuta testes nem valida afirmações externas."

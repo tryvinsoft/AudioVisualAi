@@ -17,3 +17,11 @@ Câmera: Avanço reduzido; mão em primeiro plano e câmera concentra na porta.
 Narração-guia fora de quadro: E o lugar volta a respirar.
 
 Câmera: Travelling para dentro com aumento gradual de luz quente.
+
+## Proposta de fala natural — não aprovada
+
+O vídeo exportado usa as falas anteriores.
+
+1. Eita... tinha uma estufa aqui, é?
+2. Pera, deixa eu encostar... opa, abriu!
+3. Caramba. Tá tudo vivo aqui dentro.

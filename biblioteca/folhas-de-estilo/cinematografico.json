@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "cinematografico",
+  "nome": "Vídeo cinematográfico",
+  "uso": "Criar atmosfera por imagem, luz e som.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 24,
+    "duracao_s": [
+      30,
+      180
+    ]
+  },
+  "identidade_visual": "Paleta restrita, luz motivada e textura discreta.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    }
+  ],
+  "composicao": "Profundidade em três planos, linhas que conduzem e espaço negativo.",
+  "ritmo": {
+    "descricao": "Planos duram até a informação emocional chegar.",
+    "novidade_maxima_s": 10
+  },
+  "corte": {
+    "pausa_maxima_s": 2,
+    "folga_antes_s": 0.3,
+    "folga_depois_s": 0.6,
+    "pausa_dramatica_s": 2,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.85,
+    "remover_muletas": false,
+    "alternar_enquadramento": false,
+    "plano_minimo_s": 3,
+    "plano_maximo_s": 25
+  },
+  "camera": "Movimento lento com começo e fim motivados.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 6,
+    "y": 0.9,
+    "tamanho": 0.028,
+    "realce": false,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Quase ausente: título e lugar.",
+    "componentes": [
+      "titulo-fixo"
+    ],
+    "conceitos": [],
+    "intervalo_minimo_s": 15,
+    "maximo_por_minuto": 1
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-atravessar",
+    "regra": "Corte por ação, olhar ou som antecipado."
+  },
+  "efeitos_visuais": [
+    "vinheta-e-grao",
+    "troca-de-foco"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "nenhum",
+    "entrada_de_item": "nenhum",
+    "digitacao": "nenhum",
+    "impacto": "impacto",
+    "ganho_db": -24
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Tema que nasce da ambiência.",
+    "ganho_db": -18,
+    "duck_db": -8
+  },
+  "mixagem": {
+    "lufs_alvo": -18,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "mundo",
+      "fracao": 0.2,
+      "funcao": "lugar e clima"
+    },
+    {
+      "etapa": "perturbação",
+      "fracao": 0.2,
+      "funcao": "algo fora do lugar"
+    },
+    {
+      "etapa": "busca",
+      "fracao": 0.35,
+      "funcao": "ação com obstáculos"
+    },
+    {
+      "etapa": "revelação",
+      "fracao": 0.25,
+      "funcao": "imagem que responde"
+    }
+  ],
+  "gancho": "Uma imagem com pergunta.",
+  "encerramento": "Plano final que muda o sentido do primeiro.",
+  "cta": "Nenhum dentro da obra.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Cor contínua entre planos",
+    "Som ambiente sem buracos",
+    "Texto mínimo e dentro da área segura"
+  ],
+  "workflow": "workflows/universal.json",
+  "fontes": [
+    "Direção própria do estúdio"
+  ],
+  "evidencias": []
+}

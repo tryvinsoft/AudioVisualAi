@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "id": "talking-head",
+  "nome": "Talking head",
+  "uso": "Opinião ou explicação de uma pessoa para a câmera.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao_s": [
+      30,
+      90
+    ]
+  },
+  "identidade_visual": "A pessoa é o visual principal; gráficos são pontuais e discretos.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    },
+    {
+      "nome": "médio",
+      "escala": 1.15,
+      "x": 0.5,
+      "y": 0.3,
+      "quando": "explicação"
+    },
+    {
+      "nome": "fechado",
+      "escala": 1.32,
+      "x": 0.5,
+      "y": 0.25,
+      "quando": "ênfase e opinião"
+    }
+  ],
+  "composicao": "Olhos no terço superior, legenda abaixo do queixo, componentes no peito ou ao lado da cabeça.",
+  "ritmo": {
+    "descricao": "Respira com a fala: acelera no argumento e desacelera na conclusão.",
+    "novidade_maxima_s": 4
+  },
+  "corte": {
+    "pausa_maxima_s": 0.45,
+    "folga_antes_s": 0.12,
+    "folga_depois_s": 0.2,
+    "pausa_dramatica_s": 0.5,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.74,
+    "remover_muletas": false,
+    "alternar_enquadramento": true,
+    "plano_minimo_s": 1.6,
+    "plano_maximo_s": 6
+  },
+  "camera": "Aproximação lenta em frase importante; plano fechado só na tese.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 3,
+    "y": 0.68,
+    "tamanho": 0.065,
+    "realce": true,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Só entra o que a fala não mostra sozinha: número, comparação ou nome.",
+    "componentes": [
+      "contador",
+      "cartoes-comparacao",
+      "marca-texto",
+      "cartao-informativo",
+      "lista-progressiva"
+    ],
+    "conceitos": [
+      "comentario",
+      "comparacao",
+      "transformacao",
+      "valor"
+    ],
+    "intervalo_minimo_s": 2,
+    "maximo_por_minuto": 8
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-clarao",
+    "regra": "Cortes ficam escondidos pela mudança de enquadramento."
+  },
+  "efeitos_visuais": [
+    "aproximacao",
+    "texto-atras",
+    "troca-de-foco"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "nenhum",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "impacto",
+    "ganho_db": -24
+  },
+  "trilha": {
+    "usar": false,
+    "descricao": "Opcional e quase imperceptível, só com fala limpa.",
+    "ganho_db": -34,
+    "duck_db": -12
+  },
+  "mixagem": {
+    "lufs_alvo": -14,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "tese",
+      "fracao": 0.12,
+      "funcao": "a conclusão primeiro"
+    },
+    {
+      "etapa": "tensão",
+      "fracao": 0.28,
+      "funcao": "crença que será contestada"
+    },
+    {
+      "etapa": "argumento",
+      "fracao": 0.42,
+      "funcao": "exemplo vivido"
+    },
+    {
+      "etapa": "fecho",
+      "fracao": 0.18,
+      "funcao": "frase que se sustenta sozinha"
+    }
+  ],
+  "gancho": "A primeira frase é a tese, sem saudação.",
+  "encerramento": "Volta à tese com uma consequência prática.",
+  "cta": "Pergunta específica que dê vontade de responder.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Respirações e pausas de sentido preservadas",
+    "Emendas não parecem salto de imagem"
+  ],
+  "workflow": "workflows/talking-head",
+  "fontes": [
+    "Direção própria do estúdio",
+    "https://fernandods.com.br/centraldeMateriais/efeitos/ — posicionamento em relação a rosto e ombros"
+  ],
+  "evidencias": []
+}

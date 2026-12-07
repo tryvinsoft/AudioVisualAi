@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "id": "comercial-saas",
+  "nome": "Comercial de SaaS",
+  "uso": "Vender um software mostrando o que ele faz.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30,
+    "duracao_s": [
+      20,
+      60
+    ]
+  },
+  "identidade_visual": "Interface real ampliada sobre fundo calmo, com tokens da marca do cliente.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    }
+  ],
+  "composicao": "Um estado de interface por plano e muito espaço livre.",
+  "ritmo": {
+    "descricao": "Batidas curtas no problema e plano contínuo na demonstração.",
+    "novidade_maxima_s": 2
+  },
+  "corte": {
+    "pausa_maxima_s": 0.3,
+    "folga_antes_s": 0.1,
+    "folga_depois_s": 0.15,
+    "pausa_dramatica_s": 0.35,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.75,
+    "remover_muletas": true,
+    "alternar_enquadramento": false,
+    "plano_minimo_s": 1,
+    "plano_maximo_s": 5
+  },
+  "camera": "Avança pela interface até o elemento que resolve o problema.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 4,
+    "y": 0.88,
+    "tamanho": 0.034,
+    "realce": false,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Clique, digitação e mudança de estado que existem no produto.",
+    "componentes": [
+      "janela-de-app",
+      "cursor-selecao",
+      "maquina-de-escrever",
+      "contador",
+      "transformacao"
+    ],
+    "conceitos": [
+      "aplicativo",
+      "transformacao",
+      "valor",
+      "digitacao"
+    ],
+    "intervalo_minimo_s": 0.8,
+    "maximo_por_minuto": 16
+  },
+  "transicoes": {
+    "padrao": "transicao-atravessar",
+    "capitulo": "transicao-iris",
+    "regra": "O botão clicado abre o plano seguinte."
+  },
+  "efeitos_visuais": [
+    "aproximacao"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "whoosh",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "impacto",
+    "ganho_db": -22
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Pulso que entra na solução e fecha com a marca.",
+    "ganho_db": -18,
+    "duck_db": -10
+  },
+  "mixagem": {
+    "lufs_alvo": -14,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "atrito",
+      "fracao": 0.2,
+      "funcao": "tarefa chata reconhecível"
+    },
+    {
+      "etapa": "entrada",
+      "fracao": 0.15,
+      "funcao": "o produto aparece fazendo"
+    },
+    {
+      "etapa": "demonstração",
+      "fracao": 0.45,
+      "funcao": "uma funcionalidade até o resultado"
+    },
+    {
+      "etapa": "assinatura",
+      "fracao": 0.2,
+      "funcao": "marca e ação"
+    }
+  ],
+  "gancho": "Mostrar a tarefa repetida que o público odeia.",
+  "encerramento": "Resultado na interface, depois a marca.",
+  "cta": "Uma ação com endereço real.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Só aparecem funcionalidades existentes",
+    "Preço e prazo têm fonte vigente"
+  ],
+  "workflow": "workflows/motion-graphics/software-advertisement",
+  "fontes": [
+    "Direção própria do estúdio",
+    "referencias/prompts/motion-graphics/03-software-advertisement.md"
+  ],
+  "evidencias": []
+}

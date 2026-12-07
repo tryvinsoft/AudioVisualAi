@@ -17,3 +17,11 @@ Câmera: Detalhe; entrada em 7s do bruto.
 Narração-guia fora de quadro: Termine no detalhe que fica.
 
 Câmera: Hero aberto; entrada em 14s do bruto.
+
+## Proposta de fala natural — não aprovada
+
+O vídeo exportado usa as falas anteriores.
+
+1. Ó, primeiro cê acha o gesto.
+2. Aí chega mais perto. Mais um pouquinho...
+3. E fecha naquele detalhe que fica na cabeça, sabe?

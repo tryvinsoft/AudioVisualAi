@@ -11,6 +11,12 @@ from .project import require_approval
 
 AUDIO_KINDS = {"narration", "dialogue", "sfx", "music", "foley", "ambience"}
 SUPPORTED = AUDIO_KINDS | {"tone", "subtitle", "cut"}
+# Estes tipos só têm backend quando nomeiam um efeito da biblioteca.
+EFFECT_KINDS = {"motion-graphic", "vfx", "transition", "counter", "camera"}
+
+
+def is_effect(event):
+    return event["kind"] in EFFECT_KINDS and "effect" in event["params"]
 
 
 def finite_number(value, lower, upper):
@@ -55,8 +61,12 @@ def _render(project, scene_id, final):
     label = "final" if final else "preview"
     output = output_dir / f"{label}-{scene_id or 'all'}-{uuid.uuid4().hex[:10]}.mp4"
     events = [e for e in timeline["events"] if e["start_frame"] < end and e["end_frame"] > start]
-    if any(e["kind"] not in SUPPORTED for e in events):
-        raise ValueError("Trecho contém eventos sem backend implementado: " + ", ".join(sorted({e["kind"] for e in events if e["kind"] not in SUPPORTED})))
+    missing = sorted({e["kind"] for e in events if e["kind"] not in SUPPORTED and not is_effect(e)})
+    if missing:
+        raise ValueError("Trecho contém eventos sem backend implementado: " + ", ".join(missing))
+    effects = [e for e in events if is_effect(e)]
+    if effects and width * height > 1920 * 1080:
+        raise ValueError("Efeitos da biblioteca são limitados a 1080p")
     boundaries = {s["start_frame"] for s in timeline["scenes"][1:]}
     for event in events:
         if event["kind"] == "cut" and (event["params"] or event["start_frame"] not in boundaries or event["end_frame"] != event["start_frame"] + 1):
@@ -87,7 +97,13 @@ def _render(project, scene_id, final):
                     if float(meta["format"]["duration"]) + 1 / fps < (scene.get("source_in_frame", 0) + length) / fps:
                         raise ValueError("Vídeo fonte menor que o trecho solicitado")
                 args += ["-i", str(source)]
-            filters = [f"scale={width}:{height}:force_original_aspect_ratio=decrease", f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2", f"fps={fps}", "setsar=1", "setpts=PTS-STARTPTS"]
+            filters = []
+            if scene.get("framing"):
+                if scene["source"] not in {"video", "image"}:
+                    raise ValueError("framing exige cena de vídeo ou imagem")
+                f = scene["framing"]
+                filters.append(f"crop=w='min(iw,ih*{width}/{height})/{f['scale']}':h='min(ih,iw*{height}/{width})/{f['scale']}':x='(iw-ow)*{f['x']}':y='(ih-oh)*{f['y']}'")
+            filters += [f"scale={width}:{height}:force_original_aspect_ratio=decrease", f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2", f"fps={fps}", "setsar=1", "setpts=PTS-STARTPTS"]
             if scene.get("color_grade"):
                 grade = scene["color_grade"]
                 filters.append("eq=" + ":".join(f"{name}={value}" for name, value in grade.items()))
@@ -97,8 +113,11 @@ def _render(project, scene_id, final):
             for j, event in enumerate(events):
                 if event["kind"] != "subtitle" or event["start_frame"] >= scene["end_frame"] or event["end_frame"] <= scene["start_frame"]:
                     continue
-                if set(event["params"]) != {"text"} or not isinstance(event["params"]["text"], str):
-                    raise ValueError("subtitle aceita somente params.text string")
+                if (set(event["params"]) - {"burn_in"} != {"text"} or not isinstance(event["params"]["text"], str)
+                        or not isinstance(event["params"].get("burn_in", True), bool)):
+                    raise ValueError("subtitle aceita somente params.text string e burn_in booleano")
+                if not event["params"].get("burn_in", True):
+                    continue  # Texto já desenhado na cena; permanece em SRT/VTT.
                 (work / f"caption{n}-{j}.txt").write_text(event["params"]["text"], encoding="utf-8")
                 a = max(0, event["start_frame"] - scene["start_frame"])
                 b = min(length, event["end_frame"] - scene["start_frame"])
@@ -113,14 +132,26 @@ def _render(project, scene_id, final):
             playlist.append(f"file 'scene{n}.mp4'\nduration {seconds:.9f}\n")
         (work / "concat.txt").write_text("".join(playlist))
         run(["ffmpeg", "-v", "error", "-nostdin", "-n", "-f", "concat", "-safe", "1", "-i", "concat.txt", "-c", "copy", "joined.mp4"], cwd=work)
-        args = ["ffmpeg", "-v", "error", "-nostdin", "-n", "-filter_complex_threads", "1", "-i", "joined.mp4",
+        picture = "joined.mp4"
+        if effects:
+            from .effects import apply_events
+            from .effects.engine import read_frames, writer
+            def resolve(name):
+                if name not in assets:
+                    raise ValueError(f"Efeito referencia asset inexistente: {name}")
+                return local_path(project, assets[name]["path"])
+            picture = "composed.mp4"
+            with writer(work / picture, width, height, fps) as write:
+                for image in apply_events(read_frames(work / "joined.mp4", width, height, fps, frames=end - start), effects, width, height, fps, resolve, start):
+                    write(image)
+        args = ["ffmpeg", "-v", "error", "-nostdin", "-n", "-filter_complex_threads", "1", "-i", picture,
                 "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
         graph = [f"[1:a]atrim=duration={duration},asetpts=PTS-STARTPTS[base]"]
         labels = ["[base]"]
         audio_events = [e for e in events if e["kind"] in AUDIO_KINDS | {"tone"}]
         for n, event in enumerate(audio_events, start=2):
             params = event["params"]
-            permitted = {"frequency", "gain_db"} if event["kind"] == "tone" else {"gain_db", "source_in_frame"}
+            permitted = {"frequency", "gain_db"} if event["kind"] == "tone" else {"gain_db", "source_in_frame", "fade_ms"}
             if event["kind"] == "music":
                 permitted.add("duck_db")
             if set(params) - permitted:
@@ -155,7 +186,10 @@ def _render(project, scene_id, final):
                            for e in overlaps]
                 if windows:
                     attenuation = f",volume={db}dB:enable='" + "+".join(windows) + "'"
-            graph.append(f"[{n}:a]atrim=start={source_start}:duration={actual},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume={gain}dB,adelay={delay}S:all=1{attenuation}[a{n}]")
+            fade = finite_number(params.get("fade_ms", 0), 0, 1000) / 1000
+            # Evita estalo na emenda; não muda a duração do evento.
+            fades = f",afade=t=in:d={fade},afade=t=out:st={max(0, actual - fade)}:d={fade}" if fade else ""
+            graph.append(f"[{n}:a]atrim=start={source_start}:duration={actual},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo{fades},volume={gain}dB,adelay={delay}S:all=1{attenuation}[a{n}]")
             labels.append(f"[a{n}]")
         graph.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0,alimiter=limit=0.95:level=0[mix]")
         args += ["-filter_complex", ";".join(graph), "-map", "0:v:0", "-map", "[mix]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-t", str(duration), "-movflags", "+faststart", "result.mp4"]

@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "id": "produto-3d",
+  "nome": "Apresentação de produto 3D",
+  "uso": "Mostrar forma, material e detalhe de um produto.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 24,
+    "duracao_s": [
+      10,
+      40
+    ]
+  },
+  "identidade_visual": "Estúdio escuro ou neutro, luz que desenha a silhueta e pouco texto.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    }
+  ],
+  "composicao": "Produto isolado, horizonte baixo e respiro de um lado para texto.",
+  "ritmo": {
+    "descricao": "Contemplativo, com uma revelação por plano.",
+    "novidade_maxima_s": 4
+  },
+  "corte": {
+    "pausa_maxima_s": 1,
+    "folga_antes_s": 0.2,
+    "folga_depois_s": 0.4,
+    "pausa_dramatica_s": 1,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.8,
+    "remover_muletas": true,
+    "alternar_enquadramento": false,
+    "plano_minimo_s": 2,
+    "plano_maximo_s": 10
+  },
+  "camera": "Órbita curta, macro e parada; nunca gira sem mostrar algo novo.",
+  "legendas": {
+    "ativas": false,
+    "palavras_por_grupo": 5,
+    "y": 0.9,
+    "tamanho": 0.03,
+    "realce": false,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Linhas e medidas só quando apontam um detalhe real.",
+    "componentes": [
+      "titulo-fixo",
+      "rotulo-rastreado",
+      "contador"
+    ],
+    "conceitos": [
+      "valor"
+    ],
+    "intervalo_minimo_s": 4,
+    "maximo_por_minuto": 4
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-atravessar",
+    "regra": "Corte por forma ou reflexo equivalente."
+  },
+  "efeitos_visuais": [
+    "troca-de-foco",
+    "vinheta-e-grao"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "whoosh",
+    "entrada_de_item": "clique",
+    "digitacao": "nenhum",
+    "impacto": "impacto",
+    "ganho_db": -22
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Grave contínuo, com silêncio antes da revelação.",
+    "ganho_db": -16,
+    "duck_db": -8
+  },
+  "mixagem": {
+    "lufs_alvo": -16,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "silhueta",
+      "fracao": 0.2,
+      "funcao": "curiosidade"
+    },
+    {
+      "etapa": "detalhe",
+      "fracao": 0.45,
+      "funcao": "material e encaixe"
+    },
+    {
+      "etapa": "função",
+      "fracao": 0.2,
+      "funcao": "o que o detalhe resolve"
+    },
+    {
+      "etapa": "herói",
+      "fracao": 0.15,
+      "funcao": "produto inteiro"
+    }
+  ],
+  "gancho": "Silhueta que ainda não revela o objeto.",
+  "encerramento": "Produto inteiro, parado e bem iluminado.",
+  "cta": "Nome e onde ver, sem urgência falsa.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Geometria fiel às medidas fornecidas",
+    "Reflexos não escondem a forma",
+    "Proxy identificado quando não for render físico"
+  ],
+  "workflow": "workflows/motion-graphics/product-3d",
+  "fontes": [
+    "Direção própria do estúdio",
+    "referencias/prompts/motion-graphics/04-product-3d.md"
+  ],
+  "evidencias": []
+}

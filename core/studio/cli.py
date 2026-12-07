@@ -5,8 +5,8 @@ from pathlib import Path
 import re
 import shutil
 import sys
-from . import graphs
-from .adapters import commands as adapter_commands, transcription_cli, AdapterError
+from . import editing_cli, graphs
+from .adapters import commands as adapter_commands, transcription_cli, voice, AdapterError
 from .doctor import doctor
 from .media import probe, inspect_media
 from .project import init_project, checkpoint, approve, plan, STAGES, OUTPUT_FORMATS
@@ -96,8 +96,10 @@ def parser():
     d.add_argument("source", choices=("lemo", "higgsfield"))
     d.add_argument("query", nargs="?", default="")
     graphs.register(sub)
+    editing_cli.register(sub)
     transcription_cli.register(sub)
     adapter_commands.register(sub)
+    voice.register(sub)
     return p
 
 
@@ -184,7 +186,9 @@ def main(argv=None):
             from .reference import analyze_reference
             result = analyze_reference(args.file, args.output_dir, args.max_seconds, args.interval)
         elif cmd in ("graph-global", "graph-local"): result = graphs.execute(args)
+        elif cmd in editing_cli.NAMES: result = editing_cli.execute(args)
         elif cmd == "transcribe": result = transcription_cli.execute(args)
+        elif cmd in voice.NAMES: result = voice.execute(args)
         elif cmd in adapter_commands.NAMES: result = adapter_commands.execute(args)
         elif cmd == "knowledge-search":
             from .knowledge import search_knowledge

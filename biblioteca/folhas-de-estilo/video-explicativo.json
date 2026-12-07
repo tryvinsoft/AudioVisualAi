@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "id": "video-explicativo",
+  "nome": "Vídeo explicativo",
+  "uso": "Tornar um conceito abstrato compreensível.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30,
+    "duracao_s": [
+      60,
+      180
+    ]
+  },
+  "identidade_visual": "Formas simples e o mesmo símbolo para a mesma ideia do início ao fim.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    }
+  ],
+  "composicao": "Um conceito por quadro, com entrada da esquerda para a direita.",
+  "ritmo": {
+    "descricao": "Uma ideia por vez, com pausa após cada definição.",
+    "novidade_maxima_s": 4
+  },
+  "corte": {
+    "pausa_maxima_s": 0.6,
+    "folga_antes_s": 0.15,
+    "folga_depois_s": 0.3,
+    "pausa_dramatica_s": 0.7,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.75,
+    "remover_muletas": true,
+    "alternar_enquadramento": false,
+    "plano_minimo_s": 2.5,
+    "plano_maximo_s": 10
+  },
+  "camera": "Quase fixa; o movimento pertence aos elementos.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 6,
+    "y": 0.88,
+    "tamanho": 0.032,
+    "realce": false,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "O diagrama cresce com a explicação; não troca de metáfora no meio.",
+    "componentes": [
+      "fluxograma",
+      "transformacao",
+      "cartao-informativo",
+      "grafico-barras",
+      "contador"
+    ],
+    "conceitos": [
+      "processo",
+      "transformacao",
+      "comparacao",
+      "valor"
+    ],
+    "intervalo_minimo_s": 1.5,
+    "maximo_por_minuto": 12
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-iris",
+    "regra": "A íris parte do objeto que continua na cena seguinte."
+  },
+  "efeitos_visuais": [
+    "marca-texto"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "nenhum",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "ideia",
+    "ganho_db": -24
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Leve e regular, sem melodia sob definições.",
+    "ganho_db": -28,
+    "duck_db": -12
+  },
+  "mixagem": {
+    "lufs_alvo": -16,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "pergunta",
+      "fracao": 0.12,
+      "funcao": "dúvida comum"
+    },
+    {
+      "etapa": "modelo",
+      "fracao": 0.3,
+      "funcao": "analogia simples"
+    },
+    {
+      "etapa": "mecanismo",
+      "fracao": 0.38,
+      "funcao": "passo a passo do porquê"
+    },
+    {
+      "etapa": "aplicação",
+      "fracao": 0.2,
+      "funcao": "exemplo real"
+    }
+  ],
+  "gancho": "Pergunta que o público já fez.",
+  "encerramento": "Repetir o modelo completo em um quadro.",
+  "cta": "Sugerir um teste prático.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "A analogia não contradiz o mecanismo real",
+    "Quem vê sem som entende a ordem"
+  ],
+  "workflow": "workflows/universal.json",
+  "fontes": [
+    "Direção própria do estúdio"
+  ],
+  "evidencias": []
+}

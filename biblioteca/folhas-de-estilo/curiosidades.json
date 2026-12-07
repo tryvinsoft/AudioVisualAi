@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "id": "curiosidades",
+  "nome": "Vídeo de curiosidades",
+  "uso": "Abrir uma pergunta e responder com uma surpresa verdadeira.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao_s": [
+      20,
+      50
+    ]
+  },
+  "identidade_visual": "Objeto curioso em destaque e contraste alto.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    },
+    {
+      "nome": "médio",
+      "escala": 1.15,
+      "x": 0.5,
+      "y": 0.3,
+      "quando": "explicação"
+    }
+  ],
+  "composicao": "Objeto grande, texto curto e detalhe ampliado.",
+  "ritmo": {
+    "descricao": "Pergunta, pista, pista, resposta.",
+    "novidade_maxima_s": 2
+  },
+  "corte": {
+    "pausa_maxima_s": 0.3,
+    "folga_antes_s": 0.08,
+    "folga_depois_s": 0.12,
+    "pausa_dramatica_s": 0.6,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.75,
+    "remover_muletas": true,
+    "alternar_enquadramento": true,
+    "plano_minimo_s": 0.9,
+    "plano_maximo_s": 3.5
+  },
+  "camera": "Aproximação até o detalhe que responde.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 3,
+    "y": 0.68,
+    "tamanho": 0.07,
+    "realce": true,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Pistas visuais antes da resposta, sem entregar cedo.",
+    "componentes": [
+      "marca-texto",
+      "contador",
+      "rotulo-rastreado",
+      "transformacao",
+      "grafico-linha"
+    ],
+    "conceitos": [
+      "valor",
+      "comparacao",
+      "transformacao"
+    ],
+    "intervalo_minimo_s": 0.8,
+    "maximo_por_minuto": 14
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-iris",
+    "regra": "Íris revela a resposta."
+  },
+  "efeitos_visuais": [
+    "gibi",
+    "gravura",
+    "aproximacao"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "whoosh",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "ideia",
+    "ganho_db": -20
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Suspense leve que para na resposta.",
+    "ganho_db": -24,
+    "duck_db": -10
+  },
+  "mixagem": {
+    "lufs_alvo": -14,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "pergunta",
+      "fracao": 0.12,
+      "funcao": "contradição"
+    },
+    {
+      "etapa": "pistas",
+      "fracao": 0.48,
+      "funcao": "duas evidências"
+    },
+    {
+      "etapa": "resposta",
+      "fracao": 0.25,
+      "funcao": "mecanismo"
+    },
+    {
+      "etapa": "extra",
+      "fracao": 0.15,
+      "funcao": "detalhe que fecha"
+    }
+  ],
+  "gancho": "Fato estranho visível antes da explicação.",
+  "encerramento": "Detalhe extra ligado à pergunta inicial.",
+  "cta": "Perguntar qual dúvida vem depois.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Resposta com fonte confiável",
+    "Título não promete mais que o vídeo"
+  ],
+  "workflow": "workflows/reels",
+  "fontes": [
+    "Direção própria do estúdio"
+  ],
+  "evidencias": []
+}

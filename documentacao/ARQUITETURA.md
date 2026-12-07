@@ -57,9 +57,32 @@ Saídas únicas em previews/exportacoes incluem MP4, `.qc.json`, SRT e VTT. QC v
 
 Seleção por regras locais transparentes retorna candidatos/motivo/confiança; um empate ou briefing genérico exige revisão criativa. Override explícito vence a recomendação. `motion-init` grava o motivo em motion-selection.json e um storyboard rascunho; não baixa logotipos, produtos ou vídeos.
 
-Os quatro previews usam fontes editáveis e recursos sintéticos identificados. Mapa não é geografia histórica; UI não representa funcionalidades de produto real; mesh projetado não é um render PBR. Script Blender de produto foi executado no host, mas o render registrado saiu preto e precisa de correção. Referências originais mantêm crédito e licença/autorização não inferida.
+Os quatro previews usam fontes editáveis e recursos sintéticos identificados. Mapa não é geografia histórica; UI não representa funcionalidades de produto real; mesh projetado não é um render PBR. Script Blender de produto foi executado no host e gera frames válidos em CPU, sem denoiser. Referências originais mantêm crédito e licença/autorização não inferida.
 
 `reference-analyze` inspeciona no máximo 120s, extrai até 12 frames, contact sheet, cortes candidatos por limiar, metadata e proposta external de storyboard/timeline. Não faz download, transcrição ou interpretação automática de câmera/voz/cores. Um falso corte por movimento deve ser corrigido pelo agente. URLs de marca são analisadas com ferramentas disponíveis da sessão e registradas em BRAND.md, sem crawler ou login implícito.
+
+## Estilos, efeitos e edição por fala
+
+```text
+gravação + transcrição → cutting → semantic → editing → timeline comum → render
+                            folha de estilo + identidade ↑   efeitos ↑ (frames)
+```
+
+- `styles.py`: folhas, identidades, ajustes e medição de referências. `cutting.py`: plano de cortes. `semantic.py`: inserções pela fala. `editing.py`: produção e storyboard. `sfx.py`: sons sintetizados. `effects/`: registro e composição.
+- Eventos `motion-graphic`, `vfx`, `transition`, `counter` e `camera` renderizam quando `params.effect` aponta um efeito registrado; sem isso, continuam recusados. `matte_asset` e `plate_asset` trazem máscara e fundo.
+- `scene.framing` recorta a imagem (`scale`, `x`, `y`). Narração aceita `fade_ms` nas emendas.
+- Limites: composição até 1080p; gravação até 30 min; edição até 120 s; arquivo importado até 100 MiB.
+
+### Ligação com o restante do pipeline
+
+| Ferramenta | Como participa | Situação nesta expansão |
+|---|---|---|
+| FFmpeg, Whisper | Medição, cortes, transcrição, montagem | Executados |
+| Fish Audio, ElevenLabs | Narração gerada entra como gravação ou áudio da timeline | Contrato existente; nada foi gerado |
+| HyperFrames, Three.js, Blender | Clipes entram como vídeo, B-roll ou fundo dos efeitos | Importação comum; combinação não testada |
+| ComfyUI, FLUX, LTX | Imagens e clipes entram como B-roll com origem e licença | Sem pesos instalados |
+| Real SFX, Earshot, Openverse | Alternativas aos sons próprios, como assets licenciados | Não usados aqui |
+| Lemo-Opuscar, Open Higgsfield Skills | Referência de direção | Só pesquisa |
 
 ## Extensão
 

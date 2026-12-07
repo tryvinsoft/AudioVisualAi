@@ -1,0 +1,601 @@
+{
+  "schema_version": "1.0",
+  "project_id": "e-se-um-real-por-segundo",
+  "fps": 30,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "duration_frames": 1044,
+  "scenes": [
+    {
+      "id": "s01",
+      "start_frame": 0,
+      "end_frame": 135,
+      "source": "video",
+      "asset_id": "visual-r3",
+      "source_in_frame": 0
+    },
+    {
+      "id": "s02",
+      "start_frame": 135,
+      "end_frame": 270,
+      "source": "video",
+      "asset_id": "visual-r3",
+      "source_in_frame": 135
+    },
+    {
+      "id": "s03",
+      "start_frame": 270,
+      "end_frame": 405,
+      "source": "video",
+      "asset_id": "visual-r3",
+      "source_in_frame": 270
+    },
+    {
+      "id": "s04",
+      "start_frame": 405,
+      "end_frame": 546,
+      "source": "video",
+      "asset_id": "visual-r3",
+      "source_in_frame": 405
+    },
+    {
+      "id": "s05",
+      "start_frame": 546,
+      "end_frame": 696,
+      "source": "video",
+      "asset_id": "visual-r3",
+      "source_in_frame": 546
+    },
+    {
+      "id": "s06",
+      "start_frame": 696,
+      "end_frame": 825,
+      "source": "video",
+      "asset_id": "visual-r3",
+      "source_in_frame": 696
+    },
+    {
+      "id": "s07",
+      "start_frame": 825,
+      "end_frame": 1044,
+      "source": "video",
+      "asset_id": "visual-r3",
+      "source_in_frame": 825
+    }
+  ],
+  "events": [
+    {
+      "id": "voz-1",
+      "kind": "narration",
+      "start_frame": 3,
+      "end_frame": 119,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-1-r3"
+    },
+    {
+      "id": "voz-2",
+      "kind": "narration",
+      "start_frame": 138,
+      "end_frame": 254,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-2-r3"
+    },
+    {
+      "id": "voz-3",
+      "kind": "narration",
+      "start_frame": 273,
+      "end_frame": 403,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-3-r3"
+    },
+    {
+      "id": "voz-4",
+      "kind": "narration",
+      "start_frame": 408,
+      "end_frame": 524,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-4-r3"
+    },
+    {
+      "id": "voz-5",
+      "kind": "narration",
+      "start_frame": 549,
+      "end_frame": 685,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-5-r3"
+    },
+    {
+      "id": "voz-6",
+      "kind": "narration",
+      "start_frame": 705,
+      "end_frame": 787,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-6-r3"
+    },
+    {
+      "id": "voz-7",
+      "kind": "narration",
+      "start_frame": 845,
+      "end_frame": 992,
+      "params": {
+        "gain_db": -1
+      },
+      "asset_id": "voz-7-r3"
+    },
+    {
+      "id": "sfx-01-vento",
+      "kind": "sfx",
+      "start_frame": 65,
+      "end_frame": 101,
+      "params": {
+        "gain_db": -20
+      },
+      "asset_id": "vento-r3"
+    },
+    {
+      "id": "sfx-02-moeda",
+      "kind": "sfx",
+      "start_frame": 99,
+      "end_frame": 129,
+      "params": {
+        "gain_db": -7
+      },
+      "asset_id": "moeda-r3"
+    },
+    {
+      "id": "sfx-03-chuva",
+      "kind": "sfx",
+      "start_frame": 145,
+      "end_frame": 224,
+      "params": {
+        "gain_db": -19
+      },
+      "asset_id": "chuva-r3"
+    },
+    {
+      "id": "sfx-04-baque",
+      "kind": "sfx",
+      "start_frame": 228,
+      "end_frame": 243,
+      "params": {
+        "gain_db": -7
+      },
+      "asset_id": "baque-r3"
+    },
+    {
+      "id": "sfx-05-chuva",
+      "kind": "sfx",
+      "start_frame": 273,
+      "end_frame": 352,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "chuva-r3"
+    },
+    {
+      "id": "sfx-06-pulo",
+      "kind": "sfx",
+      "start_frame": 470,
+      "end_frame": 483,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "pulo-r3"
+    },
+    {
+      "id": "sfx-07-impacto",
+      "kind": "sfx",
+      "start_frame": 492,
+      "end_frame": 537,
+      "params": {
+        "gain_db": -5
+      },
+      "asset_id": "impacto-r3"
+    },
+    {
+      "id": "sfx-08-surge",
+      "kind": "sfx",
+      "start_frame": 502,
+      "end_frame": 520,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "surge-r3"
+    },
+    {
+      "id": "sfx-09-surge",
+      "kind": "sfx",
+      "start_frame": 553,
+      "end_frame": 571,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "surge-r3"
+    },
+    {
+      "id": "sfx-10-surge",
+      "kind": "sfx",
+      "start_frame": 563,
+      "end_frame": 581,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "surge-r3"
+    },
+    {
+      "id": "sfx-11-confete",
+      "kind": "sfx",
+      "start_frame": 609,
+      "end_frame": 657,
+      "params": {
+        "gain_db": -8
+      },
+      "asset_id": "confete-r3"
+    },
+    {
+      "id": "sfx-12-pato",
+      "kind": "sfx",
+      "start_frame": 677,
+      "end_frame": 687,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "pato-r3"
+    },
+    {
+      "id": "sfx-13-parada",
+      "kind": "sfx",
+      "start_frame": 742,
+      "end_frame": 769,
+      "params": {
+        "gain_db": -10
+      },
+      "asset_id": "parada-r3"
+    },
+    {
+      "id": "sfx-14-vento",
+      "kind": "sfx",
+      "start_frame": 749,
+      "end_frame": 785,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "vento-r3"
+    },
+    {
+      "id": "sfx-15-moeda",
+      "kind": "sfx",
+      "start_frame": 938,
+      "end_frame": 968,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "moeda-r3"
+    },
+    {
+      "id": "sfx-16-moeda",
+      "kind": "sfx",
+      "start_frame": 996,
+      "end_frame": 1026,
+      "params": {
+        "gain_db": -6
+      },
+      "asset_id": "moeda-r3"
+    },
+    {
+      "id": "sfx-17-tique",
+      "kind": "sfx",
+      "start_frame": 837,
+      "end_frame": 839,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r3"
+    },
+    {
+      "id": "sfx-18-tique",
+      "kind": "sfx",
+      "start_frame": 852,
+      "end_frame": 854,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r3"
+    },
+    {
+      "id": "sfx-19-tique",
+      "kind": "sfx",
+      "start_frame": 866,
+      "end_frame": 868,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r3"
+    },
+    {
+      "id": "sfx-20-tique",
+      "kind": "sfx",
+      "start_frame": 879,
+      "end_frame": 881,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r3"
+    },
+    {
+      "id": "sfx-21-tique",
+      "kind": "sfx",
+      "start_frame": 891,
+      "end_frame": 893,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r3"
+    },
+    {
+      "id": "sfx-22-tique",
+      "kind": "sfx",
+      "start_frame": 902,
+      "end_frame": 904,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r3"
+    },
+    {
+      "id": "sfx-23-tique",
+      "kind": "sfx",
+      "start_frame": 913,
+      "end_frame": 915,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r3"
+    },
+    {
+      "id": "sfx-24-tique",
+      "kind": "sfx",
+      "start_frame": 922,
+      "end_frame": 924,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r3"
+    },
+    {
+      "id": "sfx-25-tique",
+      "kind": "sfx",
+      "start_frame": 931,
+      "end_frame": 933,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "tique-r3"
+    },
+    {
+      "id": "musica",
+      "kind": "music",
+      "start_frame": 0,
+      "end_frame": 1043,
+      "params": {
+        "gain_db": -9,
+        "duck_db": -6
+      },
+      "asset_id": "musica-r3"
+    },
+    {
+      "id": "legenda-01",
+      "kind": "subtitle",
+      "start_frame": 3,
+      "end_frame": 46,
+      "params": {
+        "text": "Cara, imagina cair",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-02",
+      "kind": "subtitle",
+      "start_frame": 46,
+      "end_frame": 86,
+      "params": {
+        "text": "R$ 1 por segundo",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-03",
+      "kind": "subtitle",
+      "start_frame": 86,
+      "end_frame": 128,
+      "params": {
+        "text": "na sua cabeça.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-04",
+      "kind": "subtitle",
+      "start_frame": 138,
+      "end_frame": 171,
+      "params": {
+        "text": "Em um minuto,",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-05",
+      "kind": "subtitle",
+      "start_frame": 171,
+      "end_frame": 219,
+      "params": {
+        "text": "já deu 60 conto.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-06",
+      "kind": "subtitle",
+      "start_frame": 219,
+      "end_frame": 264,
+      "params": {
+        "text": "Ó a pizza aí!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-07",
+      "kind": "subtitle",
+      "start_frame": 273,
+      "end_frame": 300,
+      "params": {
+        "text": "Uma hora,",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-08",
+      "kind": "subtitle",
+      "start_frame": 300,
+      "end_frame": 356,
+      "params": {
+        "text": "3.600.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-09",
+      "kind": "subtitle",
+      "start_frame": 356,
+      "end_frame": 402,
+      "params": {
+        "text": "Ele nem tá acreditando!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-10",
+      "kind": "subtitle",
+      "start_frame": 408,
+      "end_frame": 437,
+      "params": {
+        "text": "Um dia?",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-11",
+      "kind": "subtitle",
+      "start_frame": 437,
+      "end_frame": 491,
+      "params": {
+        "text": "86 mil.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-12",
+      "kind": "subtitle",
+      "start_frame": 491,
+      "end_frame": 538,
+      "params": {
+        "text": "Tchau, quartinho!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-13",
+      "kind": "subtitle",
+      "start_frame": 549,
+      "end_frame": 580,
+      "params": {
+        "text": "Nem 12 dias",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-14",
+      "kind": "subtitle",
+      "start_frame": 580,
+      "end_frame": 630,
+      "params": {
+        "text": "e o cara tá milionário.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-15",
+      "kind": "subtitle",
+      "start_frame": 630,
+      "end_frame": 690,
+      "params": {
+        "text": "Tem até pato na piscina!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-16",
+      "kind": "subtitle",
+      "start_frame": 705,
+      "end_frame": 736,
+      "params": {
+        "text": "Aí ele pensa:",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-17",
+      "kind": "subtitle",
+      "start_frame": 736,
+      "end_frame": 792,
+      "params": {
+        "text": "ah, 1 bilhão é rapidinho...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-18",
+      "kind": "subtitle",
+      "start_frame": 845,
+      "end_frame": 897,
+      "params": {
+        "text": "É... rapidinho nada.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-19",
+      "kind": "subtitle",
+      "start_frame": 897,
+      "end_frame": 939,
+      "params": {
+        "text": "Quase 32 anos.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "legenda-20",
+      "kind": "subtitle",
+      "start_frame": 948,
+      "end_frame": 990,
+      "params": {
+        "text": "Olha a barba do homem!",
+        "burn_in": false
+      }
+    }
+  ]
+}

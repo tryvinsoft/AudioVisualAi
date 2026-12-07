@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "id": "tutorial-em-passos",
+  "nome": "Tutorial em passos",
+  "uso": "Ensinar uma tarefa falada em 3 a 5 passos numerados.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao_s": [
+      60,
+      90
+    ]
+  },
+  "identidade_visual": "Objeto nomeado em primeiro plano, fundo limpo e numeração constante.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    },
+    {
+      "nome": "médio",
+      "escala": 1.15,
+      "x": 0.5,
+      "y": 0.3,
+      "quando": "explicação"
+    }
+  ],
+  "composicao": "Rosto inteiro no gancho, na opinião e na chamada. Quando a frase aponta para algo, o objeto ocupa a metade de cima. Quando o objeto importa mais, ele ocupa a tela.",
+  "ritmo": {
+    "descricao": "Algo novo a cada um ou dois segundos, sempre ligado à frase; nada parado por mais de três.",
+    "novidade_maxima_s": 2.5
+  },
+  "corte": {
+    "pausa_maxima_s": 0.35,
+    "folga_antes_s": 0.15,
+    "folga_depois_s": 0.15,
+    "pausa_dramatica_s": 0.3,
+    "tomada_repetida": "ultima",
+    "similaridade": 0.72,
+    "remover_muletas": false,
+    "alternar_enquadramento": true,
+    "plano_minimo_s": 1.2,
+    "plano_maximo_s": 5
+  },
+  "camera": "Fixa na gravação; a troca de plano é corte seco com recorte digital leve.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 3,
+    "y": 0.62,
+    "tamanho": 0.065,
+    "realce": true,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Cada frase vira o objeto que ela nomeia. Comandos ficam inteiros na tela pelo tempo de leitura.",
+    "componentes": [
+      "passo-numerado",
+      "pasta-animada",
+      "janela-de-app",
+      "maquina-de-escrever",
+      "fluxograma",
+      "barra-de-comentario"
+    ],
+    "conceitos": [
+      "comentario",
+      "comparacao",
+      "transformacao",
+      "processo",
+      "passo",
+      "valor",
+      "pasta",
+      "aplicativo",
+      "digitacao"
+    ],
+    "intervalo_minimo_s": 0.5,
+    "maximo_por_minuto": 20
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-empurrar",
+    "regra": "Corte seco entre planos; empurrar só ao mudar de passo."
+  },
+  "efeitos_visuais": [
+    "cursor-selecao",
+    "barra-de-progresso"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "whoosh",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "impacto",
+    "ganho_db": -20
+  },
+  "trilha": {
+    "usar": false,
+    "descricao": "Sem música sob a fala; efeitos curtos marcam as entradas.",
+    "ganho_db": -30,
+    "duck_db": -12
+  },
+  "mixagem": {
+    "lufs_alvo": -14,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "gancho",
+      "fracao": 0.1,
+      "funcao": "promessa inteira e prova do resultado"
+    },
+    {
+      "etapa": "passos",
+      "fracao": 0.7,
+      "funcao": "um objeto e uma ação por passo"
+    },
+    {
+      "etapa": "resumo",
+      "fracao": 0.12,
+      "funcao": "fluxo inteiro num quadro"
+    },
+    {
+      "etapa": "chamada",
+      "fracao": 0.08,
+      "funcao": "uma ação"
+    }
+  ],
+  "gancho": "Título com a promessa inteira desde o primeiro frame e o resultado pronto visível.",
+  "encerramento": "Fluxograma com todos os passos antes da chamada.",
+  "cta": "Uma palavra digitada numa barra de comentário, só se houver entrega real.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Todo comando na tela pode ser lido inteiro",
+    "Cor de destaque reservada ao passo atual e à chamada"
+  ],
+  "workflow": "workflows/tutorial",
+  "fontes": [
+    "https://fernandods.com.br/centraldeMateriais/motion/ — folha de Fernando DS, adaptada com redação e parâmetros próprios"
+  ],
+  "evidencias": []
+}

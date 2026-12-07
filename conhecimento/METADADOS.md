@@ -40,6 +40,8 @@ Cada nota real mantém YAML no topo com IDs estáveis, campos atômicos e listas
 | `limitacoes` | Lista de incertezas e fronteiras do resultado |
 | `agente_responsavel` | Autor/revisor responsável pela alteração atual |
 
+Notas de edição podem ter também as listas opcionais `folhas`, `efeitos`, `identidades`, `skills` e `workflows`, com os IDs usados no repositório. Elas alimentam filtros do Bases e relações de uma recuperação futura; omita as que não se aplicam.
+
 Estruturas profundamente aninhadas ficam no corpo ou no JSON operacional, porque o editor de Properties não as exibe integralmente. Templates nativos usam variáveis entre aspas para preservar YAML. A documentação oficial descreve [Properties](https://help.obsidian.md/Editing+and+formatting/Properties) e [Templates](https://help.obsidian.md/Plugins/Templates).
 
 Para usar um dos onze templates em `templates/`, inserir numa nova nota, substituir `preencher-id-unico`, categoria, descrição, autor e datas, preencher conteúdo útil e remover instruções não aplicáveis. Começar em `planejado`; nenhum resultado é criado pela inserção. A pasta templates é excluída do inventário/busca de conhecimento para não contaminar maturidade com esqueletos.

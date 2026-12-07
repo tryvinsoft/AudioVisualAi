@@ -152,6 +152,11 @@
           "file": "animacao-de-interface/ESTADOS.md"
         },
         {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
           "id": "product-geometry-light",
           "title": "Geometria, câmera e iluminação de produto",
           "file": "product-animation/GEOMETRIA-E-LUZ.md"
@@ -160,6 +165,11 @@
           "id": "prompt-editorial-documentary",
           "title": "Editorial documental — estudo @o.bonatti",
           "file": "prompts/01-editorial-documentary.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
         }
       ],
       "backlinks": [
@@ -177,6 +187,16 @@
           "id": "art-direction-systems",
           "title": "Sistemas visuais derivados das referências",
           "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "experimento-personagem-threejs",
+          "title": "Personagem 3D articulado em Three.js",
+          "file": "experimentos/personagem-threejs.md"
         },
         {
           "id": "tool-ffmpeg",
@@ -204,12 +224,17 @@
           "file": "prompts/02-ecommerce-commercial.md"
         },
         {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        },
+        {
           "id": "workflow-universal",
           "title": "Conhecimento durante a produção",
           "file": "workflows/PRODUCAO.md"
         }
       ],
-      "degree": 9
+      "degree": 12
     },
     {
       "id": "tool-blender",
@@ -291,12 +316,22 @@
           "file": "FERRAMENTAS.md"
         },
         {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "experimento-personagem-threejs",
+          "title": "Personagem 3D articulado em Three.js",
+          "file": "experimentos/personagem-threejs.md"
+        },
+        {
           "id": "product-geometry-light",
           "title": "Geometria, câmera e iluminação de produto",
           "file": "product-animation/GEOMETRIA-E-LUZ.md"
         }
       ],
-      "degree": 4
+      "degree": 6
     },
     {
       "id": "vault-home",
@@ -325,6 +360,16 @@
           "file": "PROMPTS.md"
         },
         {
+          "id": "tech-aprender-estilo",
+          "title": "Aprender um estilo por referências",
+          "file": "analise-de-referencias/APRENDER-ESTILO.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
           "id": "ui-component-states",
           "title": "Interfaces como componentes e estados",
           "file": "animacao-de-interface/ESTADOS.md"
@@ -333,6 +378,16 @@
           "id": "art-direction-systems",
           "title": "Sistemas visuais derivados das referências",
           "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "experimento-edicao-por-fala-v1",
+          "title": "Edição completa a partir da fala",
+          "file": "experimentos/edicao-por-fala.md"
         },
         {
           "id": "experimento-ffmpeg-timeline-v1",
@@ -395,6 +450,11 @@
           "file": "ferramentas/whisper.md"
         },
         {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
           "id": "tech-motion-design",
           "title": "Movimento determinístico e composição",
           "file": "motion-design/TECNICAS.md"
@@ -408,6 +468,26 @@
           "id": "ads-claims-continuity",
           "title": "Evidência comercial e continuidade",
           "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        },
+        {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
+        },
+        {
+          "id": "story-fala-natural",
+          "title": "Fala natural em português brasileiro",
+          "file": "storytelling/FALA-NATURAL.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
         },
         {
           "id": "workflow-knowledge",
@@ -437,6 +517,16 @@
           "file": "PROMPTS.md"
         },
         {
+          "id": "tech-aprender-estilo",
+          "title": "Aprender um estilo por referências",
+          "file": "analise-de-referencias/APRENDER-ESTILO.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
           "id": "ui-component-states",
           "title": "Interfaces como componentes e estados",
           "file": "animacao-de-interface/ESTADOS.md"
@@ -447,9 +537,24 @@
           "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
         },
         {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "experimento-edicao-por-fala-v1",
+          "title": "Edição completa a partir da fala",
+          "file": "experimentos/edicao-por-fala.md"
+        },
+        {
           "id": "experimento-ffmpeg-timeline-v1",
           "title": "Timeline e montagem verificável com FFmpeg",
           "file": "experimentos/ffmpeg-timeline.md"
+        },
+        {
+          "id": "experimento-personagem-threejs",
+          "title": "Personagem 3D articulado em Three.js",
+          "file": "experimentos/personagem-threejs.md"
         },
         {
           "id": "tool-blender",
@@ -537,6 +642,11 @@
           "file": "ferramentas/yt-dlp.md"
         },
         {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
           "id": "tech-motion-design",
           "title": "Movimento determinístico e composição",
           "file": "motion-design/TECNICAS.md"
@@ -572,6 +682,26 @@
           "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
         },
         {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
+        },
+        {
+          "id": "story-fala-natural",
+          "title": "Fala natural em português brasileiro",
+          "file": "storytelling/FALA-NATURAL.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        },
+        {
           "id": "workflow-knowledge",
           "title": "Ciclo de consulta e reutilização",
           "file": "workflows/CONHECIMENTO.md"
@@ -582,7 +712,7 @@
           "file": "workflows/PRODUCAO.md"
         }
       ],
-      "degree": 32
+      "degree": 42
     },
     {
       "id": "workflow-universal",
@@ -678,12 +808,17 @@
           "file": "prompts/04-product-3d.md"
         },
         {
+          "id": "story-fala-natural",
+          "title": "Fala natural em português brasileiro",
+          "file": "storytelling/FALA-NATURAL.md"
+        },
+        {
           "id": "workflow-knowledge",
           "title": "Ciclo de consulta e reutilização",
           "file": "workflows/CONHECIMENTO.md"
         }
       ],
-      "degree": 14
+      "degree": 15
     }
   ],
   "edges": [

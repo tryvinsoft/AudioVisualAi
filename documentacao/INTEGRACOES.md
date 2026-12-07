@@ -20,7 +20,12 @@ O recurso “AI Coding” é uma coleção oficial de skills, não um novo motor
 
 Preço de referência: `s3-pro` US$15/milhão de bytes UTF-8; `s3-pro-free` US$0 sob limites; `drama-3` US$50/milhão fora de promoção. Contar bytes, não caracteres. Estimar cada requisição e registrar autorização antes do serviço pago. [Preços](https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits.md). API é serviço sujeito aos termos da conta; isso não concede licença aos pesos do [Fish Speech local](https://github.com/fishaudio/fish-speech). Validação pendente de chave, voz autorizada, orçamento e inspeção do áudio. Alternativa: ElevenLabs ou narração fornecida pelo usuário.
 
+**Comandos (Fish e ElevenLabs):** `voice-status`, `voice-list`, `voice-estimate` e `voice-generate`, descritos no [README dos adaptadores](../core/studio/adapters/README.md). Em 2026-12-07 a busca pública de vozes da Fish foi executada de verdade, sem chave; o saldo da Fish também foi consultado. Síntese real executada na Fish: 21 falas em três vozes licenciadas; na ElevenLabs, ainda não. **Cobrança inesperada:** com `model: s3-pro-free`, o saldo caiu de US$ 0,997120 para US$ 0,978805, exatamente o preço do `s3-pro` para 1.221 bytes. O cabeçalho foi conferido e a causa é desconhecida; o débito aparece com atraso. Depois, 391 bytes em `s3-pro` debitaram US$ 0,01173, o dobro da tabela. Os dois casos são compatíveis com um adicional de US$ 15 por milhão de bytes para vozes licenciadas, hipótese não confirmada na documentação. Um terceiro teste, de 390 bytes em `s3-pro-free`, debitou os US$ 0,00585 previstos por ela. O estúdio agora soma esse adicional à estimativa. `voice-list --provider fish --licensed` mostra só vozes cujos direitos a Fish declara ter obtido do titular: 35 em português nessa data. O [plano gratuito](https://fish.audio/plan/) limita o uso a projetos pessoais e não comerciais, e `s3-pro-free` é para testes. Não foi confirmado se crédito avulso de API dá direito comercial. Entre as vozes em português mais usadas da Fish há nomes de pessoas reais e personagens: não usar sem direito comprovado. O `drama-3` está em promoção até 2026-12-14, mas a estimativa usa o preço cheio.
+
 ### ElevenLabs
+
+No plano gratuito, vozes da Voice Library não podem ser usadas pela API. Os [termos](https://elevenlabs.io/terms-of-use) (seção 1(c), atualizados em 2026-10-09) limitam o plano gratuito a uso não comercial; a licença comercial começa no Starter. Não há confirmação de que assinar depois libere áudios gerados no gratuito: gerar a versão comercial já no plano pago. Em 2026-12-07, chave, saldo e lista de vozes foram consultados de verdade; a conta gratuita tem 21 vozes prontas, todas rotuladas em inglês. Síntese ainda não testada. [Preços](https://elevenlabs.io/pricing/api).
+
 
 REST `POST https://api.elevenlabs.io/v1/text-to-speech/{voice_id}` com `xi-api-key`, JSON `text` e `model_id`. SDKs oficiais existem, mas REST evita dependência para a primeira integração. Vozes são referenciadas por ID; **não há ID confirmado para “Mario - Excited”** neste ambiente. Consultar a biblioteca da conta antes de selecionar. [Introdução](https://elevenlabs.io/docs/overview/intro), [endpoint TTS](https://elevenlabs.io/docs/api-reference/text-to-speech/convert).
 
@@ -57,6 +62,18 @@ Licença base MIT; arquivos derivados, modelos e workflows mantêm licenças pr�
 ### HyperFrames
 
 Projeto correto: [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes), Apache-2.0. HTML/animações buscáveis → vídeo via CLI/browser/FFmpeg. Comandos documentados: `hyperframes init my-video`, `hyperframes preview`, `hyperframes render`; a execução via `npx` baixa pacotes, por isso preferir binário local instalado em versão fixa. O [pacote CLI consultado](https://raw.githubusercontent.com/heygen-com/hyperframes/main/packages/cli/package.json) declara versão 0.10.17, Node>=22.19 e Puppeteer. O Node do host atende. A versão 0.10.17 está fixada em `ferramentas/browser-motion/` e gerou um clipe de 48 frames a 24fps, 480×270 ([evidência](motion-web-test.json)). Local não requer assinatura; cloud e geração de mídia podem custar. Próximo teste: composição de produção em resolução de entrega; alternativa FFmpeg procedural ou Blender.
+
+### Piper
+
+[Piper](https://github.com/OHF-Voice/piper1-gpl) 1.9.0, GPL-3.0, TTS local em CPU. Ambiente isolado em `ferramentas/vendor/piper-1.9.0`; voz `pt_BR-faber-medium` (61 MB, dados CC0) em `ferramentas/models/piper`, SHA-256 do modelo `75e913eb463db0b6ac7ddf68d3e4c9ac19ace36dc3b710a81039b448352b8ffc`.
+
+```bash
+uv venv --python /usr/bin/python3 ferramentas/vendor/piper-1.9.0
+uv pip install --python ferramentas/vendor/piper-1.9.0/bin/python --only-binary=:all: piper-tts==1.9.0
+ferramentas/vendor/piper-1.9.0/bin/python -m piper -m ferramentas/models/piper/pt_BR-faber-medium.onnx -i fala.txt -f fala.wav
+```
+
+**Executado:** sete falas do projeto `e-se-um-real-por-segundo`; Whisper tiny transcreveu a mixagem com pequenas trocas. Sem audição humana. Pouco controle emocional.
 
 ## Edição, inspeção e referências
 
@@ -105,7 +122,7 @@ Instalação, modelos e teste adiados. Preferir uma rota ComfyUI I2V isolada e a
 
 ### Blender
 
-[Blender](https://www.blender.org/download/) é GPL e gratuito, com [requisitos Linux](https://www.blender.org/download/requirements/) publicados de 8GB RAM mínimo, 32GB recomendado, SSE4.2 e APIs gráficas compatíveis. O host tem RAM próxima do mínimo total e bem menos disponível. Versão 3.0.1 isolada por `ferramentas/blender/install-local.sh`. **Problema aberto:** o render registrado, `blender-produto.png`, está preto (máximo 1 de 255); a execução avisa sobre gerenciamento de cor, sem causa diagnosticada. Corrigir antes de rig/POV. API Python é específica da versão; não presumir compatibilidade de scripts antigos. Teste futuro: cena com câmera, objeto animado e luz, importar MP4/frames para timeline. Alternativa: Three.js para cenários leves ou prévias procedurais; render CPU pode ser lento.
+[Blender](https://www.blender.org/download/) é GPL e gratuito, com [requisitos Linux](https://www.blender.org/download/requirements/) publicados de 8GB RAM mínimo, 32GB recomendado, SSE4.2 e APIs gráficas compatíveis. O host tem RAM próxima do mínimo total e bem menos disponível. Versão 3.0.1 isolada por `ferramentas/blender/install-local.sh`. **Problema resolvido:** o frame saía preto porque o Cycles liga o denoiser por padrão e este pacote não inclui OpenImageDenoise; a luz já era zero no EXR. `blender_product_scene.py` consulta `_cycles.with_openimagedenoise`, desliga o recurso e rejeita frames uniformes. Os avisos de cor não causavam o preto; Filmic segue indisponível. API Python é específica da versão; não presumir compatibilidade de scripts antigos. Teste futuro: cena com câmera, objeto animado e luz, importar MP4/frames para timeline. Alternativa: Three.js para cenários leves ou prévias procedurais; render CPU pode ser lento.
 
 ### Three.js
 

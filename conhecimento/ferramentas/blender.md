@@ -18,10 +18,10 @@ status: experimental
 dependencias: []
 projetos: []
 testes:
-- 'Runtime executado; documentacao/blender-produto.png reprovado na inspeção visual'
+- 'Frame 960x540, 128 amostras, inspecionado; testes/test_blender_scene.py'
 limitacoes:
-- render registrado preto, máximo 1/255
-- RAM disponível limitada
+- sem OpenImageDenoise e sem Filmic neste pacote
+- RAM limitada
 - API Python específica da versão
 agente_responsavel: codex
 ---
@@ -30,7 +30,7 @@ agente_responsavel: codex
 
 3D, rigs, animação e câmera. Esta nota é uma ponte de navegação do Vault; requisitos, instalação, comandos/API, custos, licenças, alternativas e testes ficam na [ficha canônica de integrações](../../documentacao/INTEGRACOES.md) e no [manifesto executável/inventário](../../ferramentas/manifest.json). Corrigir a ficha canônica antes de atualizar esta síntese, evitando manuais divergentes.
 
-Estado observado: versão `3.0.1` instalada e executada em teste mínimo. Runtime executado; documentacao/blender-produto.png reprovado na inspeção visual. Limitações: render registrado preto, máximo 1/255; RAM disponível limitada; API Python específica da versão.
+Estado observado: versão `3.0.1`. Frame 960x540, 128 amostras, inspecionado; testes/test_blender_scene.py. Limitações: sem OpenImageDenoise e sem Filmic neste pacote; RAM limitada; API Python específica da versão.
 
 Antes de usar: ler a ficha, consultar `doctor`, verificar versão/licença, insumos autorizados e orçamento quando houver API. Registrar comando real, artefato e QC no projeto. A presença desta nota não certifica integração.
 

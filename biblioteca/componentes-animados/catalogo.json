@@ -1,0 +1,1776 @@
+{
+  "gerado_por": "python3 -m studio effect-previews",
+  "efeitos": [
+    {
+      "id": "titulo-fixo",
+      "nome": "Título fixo com entrada e saída",
+      "categoria": "entrada-saida",
+      "descricao": "Promessa do vídeo em até três linhas, com sete entradas possíveis e saída simétrica.",
+      "codigo": "core/studio/effects/text.py::title",
+      "preview": "biblioteca/componentes-animados/titulo-fixo.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "Três passos para editar melhor",
+          "descricao": "Frase completa"
+        },
+        "entrada": {
+          "tipo": "choice",
+          "padrao": "deslizar-cima",
+          "descricao": "Animação de entrada; a saída é simétrica",
+          "opcoes": [
+            "surgir",
+            "deslizar-cima",
+            "deslizar-baixo",
+            "deslizar-esquerda",
+            "deslizar-direita",
+            "salto",
+            "desfoque",
+            "nenhuma"
+          ]
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.14,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "tamanho": {
+          "tipo": "number",
+          "padrao": 0.068,
+          "descricao": "Corpo da fonte em fração da largura",
+          "minimo": 0.01,
+          "maximo": 0.5
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Gancho de tutorial",
+        "Nome de capítulo"
+      ],
+      "limitacoes": [
+        "Não detecta rosto; confira a posição nos frames."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "maquina-de-escrever",
+      "nome": "Máquina de escrever",
+      "categoria": "texto",
+      "descricao": "Texto digitado letra por letra, com cursor e painel legível.",
+      "codigo": "core/studio/effects/text.py::typewriter",
+      "preview": "biblioteca/componentes-animados/maquina-de-escrever.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "Organize estes arquivos por data",
+          "descricao": "Texto inteiro"
+        },
+        "duracao_digitacao": {
+          "tipo": "number",
+          "padrao": 1.0,
+          "descricao": "Segundos para digitar",
+          "minimo": 0.05,
+          "maximo": 60
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.74,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Mostrar um comando",
+        "Citação curta"
+      ],
+      "limitacoes": [
+        "Velocidade uniforme; pausas devem virar eventos separados."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "marca-texto",
+      "nome": "Marca-texto",
+      "categoria": "texto",
+      "descricao": "Uma faixa de destaque atravessa a frase na velocidade da leitura.",
+      "codigo": "core/studio/effects/text.py::highlight",
+      "preview": "biblioteca/componentes-animados/marca-texto.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "o detalhe que muda tudo",
+          "descricao": "Frase curta"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.74,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "tamanho": {
+          "tipo": "number",
+          "padrao": 0.075,
+          "descricao": "Corpo da fonte em fração da largura",
+          "minimo": 0.01,
+          "maximo": 0.5
+        },
+        "atraso": {
+          "tipo": "number",
+          "padrao": 0.3,
+          "descricao": "Segundos até a marca",
+          "minimo": 0,
+          "maximo": 10
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Reforçar conclusão",
+        "Citação de documento"
+      ],
+      "limitacoes": [
+        "Uma linha; textos longos reduzem de tamanho."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "passo-numerado",
+      "nome": "Passo numerado",
+      "categoria": "texto",
+      "descricao": "Número do passo em destaque e o nome do passo ao lado.",
+      "codigo": "core/studio/effects/text.py::step",
+      "preview": "biblioteca/componentes-animados/passo-numerado.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "numero": {
+          "tipo": "integer",
+          "padrao": 1,
+          "descricao": "Número do passo",
+          "minimo": 0,
+          "maximo": 99
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "Monte a pasta",
+          "descricao": "Nome do passo"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.12,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Tutorial em passos",
+        "Demonstração de software"
+      ],
+      "limitacoes": [
+        "Nome curto, de até uma linha."
+      ],
+      "inspirado_em": "Passo numerado da folha de tutorial de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "cartao-informativo",
+      "nome": "Cartão informativo",
+      "categoria": "cards",
+      "descricao": "Cartão com título, apoio e filete de destaque.",
+      "codigo": "core/studio/effects/components.py::card",
+      "preview": "biblioteca/componentes-animados/cartao-informativo.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "titulo": {
+          "tipo": "text",
+          "padrao": "Ideia central",
+          "descricao": "Texto exibido"
+        },
+        "apoio": {
+          "tipo": "text",
+          "padrao": "Uma frase curta que completa a fala.",
+          "descricao": "Texto exibido"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.72,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "entrada": {
+          "tipo": "choice",
+          "padrao": "deslizar-cima",
+          "descricao": "Animação de entrada; a saída é simétrica",
+          "opcoes": [
+            "surgir",
+            "deslizar-cima",
+            "deslizar-baixo",
+            "deslizar-esquerda",
+            "deslizar-direita",
+            "salto",
+            "desfoque",
+            "nenhuma"
+          ]
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Definição",
+        "Dado com fonte no apoio"
+      ],
+      "limitacoes": [
+        "Título de até duas linhas; apoio de até três."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "cartoes-comparacao",
+      "nome": "Cartões de comparação",
+      "categoria": "cards",
+      "descricao": "Dois cartões de vidro, um de cada lado; o segundo conta do valor anterior ao novo e mostra a variação.",
+      "codigo": "core/studio/effects/components.py::comparison",
+      "preview": "biblioteca/componentes-animados/cartoes-comparacao.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "rotulo_a": {
+          "tipo": "text",
+          "padrao": "antes",
+          "descricao": "Texto exibido"
+        },
+        "rotulo_b": {
+          "tipo": "text",
+          "padrao": "depois",
+          "descricao": "Texto exibido"
+        },
+        "valor_a": {
+          "tipo": "number",
+          "padrao": 120,
+          "descricao": "Valor inicial real",
+          "minimo": -1000000000000.0,
+          "maximo": 1000000000000.0
+        },
+        "valor_b": {
+          "tipo": "number",
+          "padrao": 480,
+          "descricao": "Valor final real",
+          "minimo": -1000000000000.0,
+          "maximo": 1000000000000.0
+        },
+        "unidade": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Sufixo, como %"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.42,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "contagem": {
+          "tipo": "number",
+          "padrao": 0.8,
+          "descricao": "Segundos da contagem",
+          "minimo": 0.05,
+          "maximo": 10
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Resultado medido",
+        "Antes e depois de um processo"
+      ],
+      "limitacoes": [
+        "Os valores precisam de fonte; nada é estimado.",
+        "Sem máscara, os cartões ficam na frente do sujeito."
+      ],
+      "inspirado_em": "Cartões no ombro, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "colagem-de-imagens",
+      "nome": "Colagem de imagens",
+      "categoria": "cards",
+      "descricao": "Prints e fotos reais entram um a um, levemente tortos e com sombra.",
+      "codigo": "core/studio/effects/components.py::collage",
+      "preview": "biblioteca/componentes-animados/colagem-de-imagens.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "imagens": {
+          "tipo": "images",
+          "padrao": [],
+          "descricao": "Assets de imagem autorizados"
+        },
+        "tempos": {
+          "tipo": "numbers",
+          "padrao": [],
+          "descricao": "Segundo de entrada de cada imagem",
+          "minimo": 0,
+          "maximo": 600
+        },
+        "largura": {
+          "tipo": "number",
+          "padrao": 0.62,
+          "descricao": "Largura em fração do quadro",
+          "minimo": 0.1,
+          "maximo": 1
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.68,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Prova com print",
+        "Referências visuais"
+      ],
+      "limitacoes": [
+        "Remova dados pessoais de terceiros antes de usar.",
+        "Até cinco imagens."
+      ],
+      "inspirado_em": "Colagem de prints, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "etiquetas-empilhadas",
+      "nome": "Etiquetas empilhadas",
+      "categoria": "cards",
+      "descricao": "Etiquetas entram voando com rastro, pousam tortas e empilham.",
+      "codigo": "core/studio/effects/components.py::labels",
+      "preview": "biblioteca/componentes-animados/etiquetas-empilhadas.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "itens": {
+          "tipo": "texts",
+          "padrao": [
+            "roteiro",
+            "corte",
+            "som"
+          ],
+          "descricao": "Até oito nomes"
+        },
+        "x": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Centro da pilha",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.2,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "intervalo": {
+          "tipo": "number",
+          "padrao": 0.12,
+          "descricao": "Segundos entre pousos",
+          "minimo": 0.02,
+          "maximo": 2
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Acúmulo de tarefas",
+        "Lista rápida"
+      ],
+      "limitacoes": [
+        "Posição manual; confira se não cobre o rosto."
+      ],
+      "inspirado_em": "Cabeça empilhada, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "palavras-cineticas",
+      "nome": "Palavras cinéticas",
+      "categoria": "tipografia",
+      "descricao": "Palavras em tela cheia, empilhadas e escaladas pela ênfase.",
+      "codigo": "core/studio/effects/text.py::kinetic",
+      "preview": "biblioteca/componentes-animados/palavras-cineticas.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "palavras": {
+          "tipo": "words",
+          "padrao": [
+            {
+              "text": "menos",
+              "start": 0,
+              "end": 0.4
+            },
+            {
+              "text": "cortes",
+              "start": 0.4,
+              "end": 0.9
+            },
+            {
+              "text": "MAIS RITMO",
+              "start": 0.9,
+              "end": 1.8
+            }
+          ],
+          "descricao": "Palavras com tempos relativos ao evento"
+        },
+        "cobrir": {
+          "tipo": "bool",
+          "padrao": true,
+          "descricao": "Cobrir o vídeo com a cor de fundo"
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Frase de impacto",
+        "Cobrir problema de imagem"
+      ],
+      "limitacoes": [
+        "Até seis blocos por evento para manter leitura."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "audio-mensagem",
+      "nome": "Mensagem de áudio",
+      "categoria": "interface",
+      "descricao": "Pílula de áudio com onda que é preenchida enquanto toca.",
+      "codigo": "core/studio/effects/components.py::audio_message",
+      "preview": "biblioteca/componentes-animados/audio-mensagem.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "niveis": {
+          "tipo": "numbers",
+          "padrao": [
+            0.3,
+            0.6,
+            0.9,
+            0.5,
+            0.7,
+            0.4,
+            0.8,
+            0.6,
+            0.3,
+            0.5,
+            0.9,
+            0.7,
+            0.4,
+            0.6,
+            0.8,
+            0.3,
+            0.5,
+            0.7,
+            0.4,
+            0.6
+          ],
+          "descricao": "Níveis medidos do áudio, de 0 a 1",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.14,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Citar um áudio",
+        "Depoimento autorizado"
+      ],
+      "limitacoes": [
+        "Use níveis medidos; o padrão é só demonstrativo."
+      ],
+      "inspirado_em": "Áudio, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "barra-de-comentario",
+      "nome": "Barra de comentário",
+      "categoria": "interface",
+      "descricao": "A palavra do CTA é digitada numa barra de comentário e a resposta chega.",
+      "codigo": "core/studio/effects/components.py::comment",
+      "preview": "biblioteca/componentes-animados/barra-de-comentario.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "palavra": {
+          "tipo": "text",
+          "padrao": "GUIA",
+          "descricao": "Palavra-chave"
+        },
+        "resposta": {
+          "tipo": "text",
+          "padrao": "Enviamos o material para você.",
+          "descricao": "Resposta; vazio para omitir"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.16,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "CTA de comentário"
+      ],
+      "limitacoes": [
+        "Só use se a resposta prometida existir de verdade.",
+        "Interface genérica, sem marca de rede social."
+      ],
+      "inspirado_em": "Comentário, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "cursor-selecao",
+      "nome": "Caixa de seleção com cursor",
+      "categoria": "interface",
+      "descricao": "Um cursor arrasta a alça e abre uma caixa de seleção com medidas.",
+      "codigo": "core/studio/effects/components.py::selection",
+      "preview": "biblioteca/componentes-animados/cursor-selecao.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "rotulo": {
+          "tipo": "text",
+          "padrao": "edição",
+          "descricao": "Nome ao lado do cursor"
+        },
+        "x0": {
+          "tipo": "number",
+          "padrao": 0.22,
+          "descricao": "Esquerda",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "y0": {
+          "tipo": "number",
+          "padrao": 0.16,
+          "descricao": "Topo",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "x1": {
+          "tipo": "number",
+          "padrao": 0.78,
+          "descricao": "Direita",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "y1": {
+          "tipo": "number",
+          "padrao": 0.52,
+          "descricao": "Base",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "arraste": {
+          "tipo": "number",
+          "padrao": 0.9,
+          "descricao": "Segundos do arraste",
+          "minimo": 0.1,
+          "maximo": 5
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Apontar uma região",
+        "Mostrar edição em andamento"
+      ],
+      "limitacoes": [
+        "A medida é a da caixa em pixels do vídeo."
+      ],
+      "inspirado_em": "Cursor, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "janela-de-app",
+      "nome": "Janela de aplicativo",
+      "categoria": "interface",
+      "descricao": "Janela com barra de título e captura real da interface; aproxima uma região quando pedido.",
+      "codigo": "core/studio/effects/components.py::app_window",
+      "preview": "biblioteca/componentes-animados/janela-de-app.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "titulo": {
+          "tipo": "text",
+          "padrao": "Aplicativo",
+          "descricao": "Nome do aplicativo"
+        },
+        "captura": {
+          "tipo": "image",
+          "padrao": "",
+          "descricao": "Asset com captura autorizada da interface"
+        },
+        "foco_x": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Centro da aproximação",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "foco_y": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Centro da aproximação",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "aproximacao": {
+          "tipo": "number",
+          "padrao": 1.0,
+          "descricao": "Zoom final dentro da janela",
+          "minimo": 1,
+          "maximo": 4
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.72,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Aplicativo citado na fala",
+        "Tutorial de software"
+      ],
+      "limitacoes": [
+        "Sem captura, mostra um esqueleto identificado como ilustrativo.",
+        "Não reproduz logotipos."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "pasta-animada",
+      "nome": "Pasta animada",
+      "categoria": "interface",
+      "descricao": "Uma pasta abre e mostra folhas com o nome citado na fala.",
+      "codigo": "core/studio/effects/components.py::folder",
+      "preview": "biblioteca/componentes-animados/pasta-animada.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "nome": {
+          "tipo": "text",
+          "padrao": "Projeto",
+          "descricao": "Nome da pasta"
+        },
+        "cor": {
+          "tipo": "color",
+          "padrao": "#4a9fe8",
+          "descricao": "Cor da pasta"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.74,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "tamanho": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Largura da pasta",
+          "minimo": 0.1,
+          "maximo": 0.9
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Organização de arquivos",
+        "Entrega de material"
+      ],
+      "limitacoes": [
+        "Representação genérica, não a interface de um sistema real."
+      ],
+      "inspirado_em": "Regra do objeto nomeado, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "teclado",
+      "nome": "Teclado digitando",
+      "categoria": "interface",
+      "descricao": "Teclado de celular sobe, acende cada tecla e digita a palavra.",
+      "codigo": "core/studio/effects/components.py::keyboard",
+      "preview": "biblioteca/componentes-animados/teclado.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "editar",
+          "descricao": "Palavra digitada"
+        },
+        "por_letra": {
+          "tipo": "number",
+          "padrao": 0.09,
+          "descricao": "Segundos por letra",
+          "minimo": 0.03,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Pesquisa",
+        "Palavra-chave do CTA"
+      ],
+      "limitacoes": [
+        "Letras do teclado básico; acentos aparecem no campo e acendem a letra sem acento."
+      ],
+      "inspirado_em": "Teclado, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "contador",
+      "nome": "Contador",
+      "categoria": "contadores",
+      "descricao": "Número conta até o valor falado, desacelera e assenta.",
+      "codigo": "core/studio/effects/components.py::count",
+      "preview": "biblioteca/componentes-animados/contador.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "de": {
+          "tipo": "number",
+          "padrao": 0,
+          "descricao": "Valor inicial",
+          "minimo": -1000000000000.0,
+          "maximo": 1000000000000.0
+        },
+        "ate": {
+          "tipo": "number",
+          "padrao": 3600,
+          "descricao": "Valor final citado",
+          "minimo": -1000000000000.0,
+          "maximo": 1000000000000.0
+        },
+        "prefixo": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Como R$ "
+        },
+        "sufixo": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Como %"
+        },
+        "rotulo": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "O que está sendo contado"
+        },
+        "casas": {
+          "tipo": "integer",
+          "padrao": 0,
+          "descricao": "Casas decimais",
+          "minimo": 0,
+          "maximo": 4
+        },
+        "duracao_contagem": {
+          "tipo": "number",
+          "padrao": 0.9,
+          "descricao": "Segundos até o valor",
+          "minimo": 0.05,
+          "maximo": 30
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.16,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "tamanho": {
+          "tipo": "number",
+          "padrao": 0.19,
+          "descricao": "Corpo da fonte em fração da largura",
+          "minimo": 0.01,
+          "maximo": 0.5
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Valor citado na fala",
+        "Resultado"
+      ],
+      "limitacoes": [
+        "A curva é visual; não representa evolução real no tempo."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "fluxograma",
+      "nome": "Fluxograma animado",
+      "categoria": "graficos",
+      "descricao": "Cada etapa do processo surge na hora da fala e a seta liga à próxima.",
+      "codigo": "core/studio/effects/components.py::flow",
+      "preview": "biblioteca/componentes-animados/fluxograma.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "etapas": {
+          "tipo": "texts",
+          "padrao": [
+            "gravar",
+            "cortar",
+            "revisar"
+          ],
+          "descricao": "De 2 a 6 etapas"
+        },
+        "tempos": {
+          "tipo": "numbers",
+          "padrao": [
+            0,
+            0.6,
+            1.2
+          ],
+          "descricao": "Segundo de cada etapa",
+          "minimo": 0,
+          "maximo": 600
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.72,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "cobrir": {
+          "tipo": "bool",
+          "padrao": false,
+          "descricao": "Cobrir o vídeo com a cor de fundo"
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Processo falado",
+        "Resumo antes do CTA"
+      ],
+      "limitacoes": [
+        "Fluxo linear; bifurcações exigem composição própria."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "grafico-barras",
+      "nome": "Gráfico de barras em vidro",
+      "categoria": "graficos",
+      "descricao": "Barras sobem em sequência a partir do zero dentro de um painel fosco.",
+      "codigo": "core/studio/effects/components.py::bars",
+      "preview": "biblioteca/componentes-animados/grafico-barras.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "titulo": {
+          "tipo": "text",
+          "padrao": "Horas por etapa",
+          "descricao": "Título com período ou unidade"
+        },
+        "rotulos": {
+          "tipo": "texts",
+          "padrao": [
+            "Roteiro",
+            "Corte",
+            "Som",
+            "Revisão"
+          ],
+          "descricao": "Nome de cada valor"
+        },
+        "valores": {
+          "tipo": "numbers",
+          "padrao": [
+            3,
+            5,
+            2,
+            4
+          ],
+          "descricao": "Valores reais",
+          "minimo": 0,
+          "maximo": 1000000000000.0
+        },
+        "fonte_dados": {
+          "tipo": "text",
+          "padrao": "dados ilustrativos",
+          "descricao": "Origem dos números"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.7,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Comparar categorias",
+        "Métricas de um print"
+      ],
+      "limitacoes": [
+        "De 2 a 8 barras; base sempre zero."
+      ],
+      "inspirado_em": "Gráfico de vidro, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "grafico-linha",
+      "nome": "Gráfico de linha",
+      "categoria": "graficos",
+      "descricao": "A linha é traçada pela ordem dos dados e termina no valor final.",
+      "codigo": "core/studio/effects/components.py::line_chart",
+      "preview": "biblioteca/componentes-animados/grafico-linha.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "titulo": {
+          "tipo": "text",
+          "padrao": "Horas por etapa",
+          "descricao": "Título com período ou unidade"
+        },
+        "rotulos": {
+          "tipo": "texts",
+          "padrao": [
+            "S1",
+            "S2",
+            "S3",
+            "S4"
+          ],
+          "descricao": "Nome de cada ponto"
+        },
+        "valores": {
+          "tipo": "numbers",
+          "padrao": [
+            3,
+            5,
+            2,
+            4
+          ],
+          "descricao": "Valores reais",
+          "minimo": 0,
+          "maximo": 1000000000000.0
+        },
+        "fonte_dados": {
+          "tipo": "text",
+          "padrao": "dados ilustrativos",
+          "descricao": "Origem dos números"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.7,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Evolução no tempo"
+      ],
+      "limitacoes": [
+        "De 2 a 24 pontos em intervalos iguais; base sempre zero."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "ranking",
+      "nome": "Ranking em faixas",
+      "categoria": "graficos",
+      "descricao": "Itens entram nas faixas S a D, do pior para o melhor.",
+      "codigo": "core/studio/effects/components.py::ranking",
+      "preview": "biblioteca/componentes-animados/ranking.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "itens": {
+          "tipo": "texts",
+          "padrao": [
+            "S:Roteiro",
+            "A:Som",
+            "B:Cor",
+            "C:Filtro"
+          ],
+          "descricao": "Faixa e nome, como S:Roteiro"
+        },
+        "intervalo": {
+          "tipo": "number",
+          "padrao": 0.25,
+          "descricao": "Segundos entre itens",
+          "minimo": 0.05,
+          "maximo": 3
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.7,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Opinião comparativa",
+        "Lista de ferramentas"
+      ],
+      "limitacoes": [
+        "Ranking é opinião de quem fala; informe o critério.",
+        "Texto no lugar de logotipos."
+      ],
+      "inspirado_em": "Ranking, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "legenda-palavra",
+      "nome": "Legenda palavra a palavra",
+      "categoria": "fala",
+      "descricao": "Grupos de uma a quatro palavras, com a palavra falada em evidência.",
+      "codigo": "core/studio/effects/text.py::captions",
+      "preview": "biblioteca/componentes-animados/legenda-palavra.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "palavras": {
+          "tipo": "words",
+          "padrao": [
+            {
+              "text": "Cada",
+              "start": 0.0,
+              "end": 0.3
+            },
+            {
+              "text": "palavra",
+              "start": 0.3,
+              "end": 0.8
+            },
+            {
+              "text": "entra",
+              "start": 0.9,
+              "end": 1.2
+            },
+            {
+              "text": "na hora",
+              "start": 1.2,
+              "end": 1.8
+            }
+          ],
+          "descricao": "Transcrição com tempos relativos ao evento"
+        },
+        "por_grupo": {
+          "tipo": "integer",
+          "padrao": 3,
+          "descricao": "Palavras por grupo",
+          "minimo": 1,
+          "maximo": 6
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.66,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "tamanho": {
+          "tipo": "number",
+          "padrao": 0.065,
+          "descricao": "Corpo da fonte em fração da largura",
+          "minimo": 0.01,
+          "maximo": 0.5
+        },
+        "realce": {
+          "tipo": "bool",
+          "padrao": true,
+          "descricao": "Colorir a palavra atual"
+        },
+        "maiusculas": {
+          "tipo": "bool",
+          "padrao": false,
+          "descricao": "Converter para maiúsculas"
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Talking head",
+        "Reels",
+        "Cortes de podcast"
+      ],
+      "limitacoes": [
+        "A precisão é a da transcrição; revise texto e tempos.",
+        "Grupos largos reduzem a fonte."
+      ],
+      "inspirado_em": "Legenda de 1 a 3 palavras da folha de tutorial de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "lista-progressiva",
+      "nome": "Lista progressiva",
+      "categoria": "fala",
+      "descricao": "Cada item aparece no instante em que é falado e fica até o fim.",
+      "codigo": "core/studio/effects/text.py::progressive_list",
+      "preview": "biblioteca/componentes-animados/lista-progressiva.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "itens": {
+          "tipo": "texts",
+          "padrao": [
+            "o medo",
+            "a dúvida",
+            "a decisão"
+          ],
+          "descricao": "Itens em ordem"
+        },
+        "tempos": {
+          "tipo": "numbers",
+          "padrao": [
+            0,
+            0.7,
+            1.4
+          ],
+          "descricao": "Segundo de entrada de cada item",
+          "minimo": 0,
+          "maximo": 600
+        },
+        "x": {
+          "tipo": "number",
+          "padrao": 0.08,
+          "descricao": "Margem esquerda",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.1,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "tamanho": {
+          "tipo": "number",
+          "padrao": 0.065,
+          "descricao": "Corpo da fonte em fração da largura",
+          "minimo": 0.01,
+          "maximo": 0.5
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Enumeração falada",
+        "Checklist"
+      ],
+      "limitacoes": [
+        "Um tempo por item; até oito itens curtos."
+      ],
+      "inspirado_em": "Lista à mão, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    }
+  ]
+}
