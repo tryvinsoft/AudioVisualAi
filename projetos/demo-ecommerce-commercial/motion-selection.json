@@ -1,0 +1,35 @@
+{
+  "template": "ecommerce-commercial",
+  "confidence": "rule-match",
+  "reason": "Termos encontrados: e-commerce, loja, compra, carrinho",
+  "candidates": [
+    {
+      "template": "ecommerce-commercial",
+      "score": 16,
+      "matched_terms": [
+        "e-commerce",
+        "loja",
+        "compra",
+        "carrinho"
+      ]
+    },
+    {
+      "template": "editorial-documentary",
+      "score": 0,
+      "matched_terms": []
+    },
+    {
+      "template": "software-advertisement",
+      "score": 0,
+      "matched_terms": []
+    },
+    {
+      "template": "product-3d",
+      "score": 0,
+      "matched_terms": []
+    }
+  ],
+  "method": "Regras locais transparentes; não equivale a avaliação artística ou análise de marca.",
+  "selected_template": "ecommerce-commercial",
+  "override": false
+}

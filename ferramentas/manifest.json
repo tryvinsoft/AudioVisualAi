@@ -1,0 +1,691 @@
+{
+  "schema_version": "1.0.0",
+  "researched_on": "2026-12-07",
+  "scope": "Inventário e pesquisa documental. research_confirmed não significa integração validada.",
+  "installation_policy": "Ambiente isolado, revisão/versão exata e lock antes de instalar. Sem pesos grandes, cloud pago ou instaladores não inspecionados.",
+  "tools": [
+    {
+      "name": "ffmpeg",
+      "purpose": "Composição, áudio, edição e exportação",
+      "official_docs": "https://ffmpeg.org/ffmpeg.html",
+      "observed_version": "4.4.2-0ubuntu0.22.04.1",
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "validated_local_fixture_scope",
+      "license": "LGPL/GPL conforme build; instalado com --enable-gpl",
+      "requirements": [
+        "CPU",
+        "filtros e codecs consultados no binário"
+      ],
+      "cost": "Sem tarifa de API local",
+      "limitations": [
+        "Lemo atual exige FFmpeg7+",
+        "versão/filtros não uniformes entre máquinas"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real.",
+        "Inventário de versão do binário no host; testes de mídia são mantidos pelo núcleo.",
+        "MP4 H.264/AAC, 96frames24fps640x360; decode/QC, raw cut, audio sync, SRT/VTT, partial scene rendering; testes/test_render.py"
+      ],
+      "tests_pending": [
+        "Qualidade perceptual, pipelines avançados e performance em produções longas/4K."
+      ],
+      "private_test_runtime": {
+        "version": "7.0.2-static",
+        "provider": "imageio-ffmpeg0.6.0 PyPI wheel",
+        "path": "ferramentas/vendor/ffmpeg-imageio-0.6.0/bin/ffmpeg",
+        "scope": "Real SFX subprocess PATH only; no system replacement",
+        "wheel_sha256": "c7e46fcec401dd990405049d2e2f475e2b397779df2519b544b8aab515195282",
+        "license": "GPLv3-enabled build"
+      }
+    },
+    {
+      "name": "ffprobe",
+      "purpose": "Inspeção de mídias em JSON",
+      "official_docs": "https://ffmpeg.org/ffprobe.html",
+      "observed_version": "4.4.2-0ubuntu0.22.04.1",
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "validated_local_fixture_scope",
+      "license": "FFmpeg LGPL/GPL conforme build",
+      "requirements": [
+        "mídia local"
+      ],
+      "cost": "Sem tarifa de API local",
+      "limitations": [
+        "metadata objetiva não comprova qualidade criativa"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real.",
+        "Inventário de versão do binário no host; testes de mídia são mantidos pelo núcleo.",
+        "MP4 H.264/AAC, 96frames24fps640x360; decode/QC, raw cut, audio sync, SRT/VTT, partial scene rendering; testes/test_render.py"
+      ],
+      "tests_pending": [
+        "Qualidade perceptual, pipelines avançados e performance em produções longas/4K."
+      ]
+    },
+    {
+      "name": "fish-audio",
+      "purpose": "TTS expressivo e ASR",
+      "official_docs": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech",
+      "repository": "https://github.com/fishaudio/docs",
+      "installed": false,
+      "research_confirmed": true,
+      "pinned_revision": null,
+      "integration_status": "adapter_tested_live_pending",
+      "requirements": [
+        "FISH_API_KEY",
+        "reference_id autorizado",
+        "modelo explícito",
+        "aprovação de custo se pago"
+      ],
+      "api": "POST https://api.fish.audio/v1/tts; Bearer auth; model header; JSON text/reference_id/format",
+      "cost": "s3-pro US$15/M bytes UTF-8; s3-pro-free US$0 sujeito a fair use; confirmar preços no uso",
+      "license": "Serviço sujeito a termos da conta; Fish Speech local tem licença própria",
+      "limitations": [
+        "sem áudio real gerado",
+        "skills/API apresentam divergência de modelo padrão; enviar model sempre"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real.",
+        "Contratos e guardas exercitados em testes/test_adapters.py; mocks não validam serviço/modelo real."
+      ],
+      "tests_pending": [
+        "Artefato real mínimo, inspeção da saída e evidência registrada."
+      ],
+      "adapter_implemented": true
+    },
+    {
+      "name": "elevenlabs",
+      "purpose": "TTS, STT, alinhamento e SFX complementares",
+      "official_docs": "https://elevenlabs.io/docs/api-reference/text-to-speech/convert",
+      "installed": false,
+      "research_confirmed": true,
+      "pinned_revision": null,
+      "integration_status": "adapter_tested_live_pending",
+      "requirements": [
+        "ELEVENLABS_API_KEY",
+        "voice_id disponível na conta",
+        "modelo explícito",
+        "aprovação de custo"
+      ],
+      "api": "POST https://api.elevenlabs.io/v1/text-to-speech/{voice_id}; xi-api-key; JSON text/model_id",
+      "cost": "Página API anuncia US$0.08/1K caracteres v4/v3 e US$0.04/1K Flash/Turbo; conferir plano no uso",
+      "license": "Serviço/voz/outputs sujeitos a plano e termos",
+      "limitations": [
+        "Mario - Excited sem ID confirmado",
+        "sem chamada real testada"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real.",
+        "Contratos e guardas exercitados em testes/test_adapters.py; mocks não validam serviço/modelo real."
+      ],
+      "tests_pending": [
+        "Artefato real mínimo, inspeção da saída e evidência registrada."
+      ],
+      "adapter_implemented": true
+    },
+    {
+      "name": "lemo-opuscar",
+      "purpose": "Estilos e ferramentas cinematográficas por código",
+      "official_docs": "https://github.com/lemomo-ai/lemo-opuscar",
+      "repository": "https://github.com/lemomo-ai/lemo-opuscar",
+      "observed_release": "v2.0.0",
+      "pinned_revision": null,
+      "installed": false,
+      "research_confirmed": true,
+      "integration_status": "researched_install_blocked_requirements",
+      "requirements": [
+        "Node20+",
+        "Python3.11+ ou uv",
+        "FFmpeg7+",
+        "Chromium",
+        "dependências isoladas"
+      ],
+      "reviewed_files": [
+        "plugin/skills/lemo-opuscar/scripts/setup.sh",
+        "LICENSE"
+      ],
+      "license": "Código MIT; Markdown/prompts CC BY-NC4; demos CC BY4 com exceções; permissão adicional para filmes próprios",
+      "cost": "Código local gratuito; termos comerciais da biblioteca separados",
+      "limitations": [
+        "FFmpeg4.4.2 insuficiente upstream",
+        "setup gerenciado atualiza main com reset --hard",
+        "browser/deps não instalados",
+        "fidelidade Codex não validada"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real."
+      ],
+      "tests_pending": [
+        "Artefato real mínimo, inspeção da saída e evidência registrada."
+      ]
+    },
+    {
+      "name": "open-higgsfield-skills",
+      "purpose": "Direção e workflows audiovisuais em ComfyUI",
+      "official_docs": "https://github.com/mojomast/open-higgsfield-skills",
+      "repository": "https://github.com/mojomast/open-higgsfield-skills",
+      "pinned_revision": null,
+      "installed": false,
+      "research_confirmed": true,
+      "integration_status": "researched_gpu_workflow_pending",
+      "requirements": [
+        "ComfyUI",
+        "nodes revisados",
+        "pesos e VRAM por rota",
+        "Python stdlib para scripts"
+      ],
+      "license": "MIT base; terceiros e pesos por arquivo/rota",
+      "cost": "Local sem tarifa; GPU/cloud pode custar",
+      "limitations": [
+        "upstream declara muitas rotas apenas verificadas estaticamente",
+        "demo usou cerca de99GB modelos e GPU96GB",
+        "nenhuma rota testada aqui"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real."
+      ],
+      "tests_pending": [
+        "Artefato real mínimo, inspeção da saída e evidência registrada."
+      ]
+    },
+    {
+      "name": "hyperframes",
+      "purpose": "Motion graphics HTML para MP4",
+      "official_docs": "https://github.com/heygen-com/hyperframes",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "observed_cli_version": "0.10.17",
+      "pinned_revision": null,
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "minimal_local_render_tested",
+      "requirements": [
+        "Node>=22.19",
+        "FFmpeg",
+        "browser headless"
+      ],
+      "commands": [
+        "hyperframes init my-video",
+        "hyperframes preview",
+        "hyperframes render"
+      ],
+      "license": "Apache-2.0",
+      "cost": "Render local gratuito; cloud/geração mídia separados",
+      "limitations": [
+        "teste de 2s em 480x270; sem produção real"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real.",
+        "Clipe 48frames/24fps 480x270; documentacao/motion-web-test.json"
+      ],
+      "tests_pending": [
+        "Uso em produção e revisão visual em resolução de entrega."
+      ],
+      "observed_version": "0.10.17"
+    },
+    {
+      "name": "whisper",
+      "purpose": "Transcrição local e legendas",
+      "official_docs": "https://github.com/openai/whisper",
+      "repository": "https://github.com/openai/whisper",
+      "package": "openai-whisper",
+      "pinned_revision": "96ec4d9823e9d0211944172da35f9f29134af990",
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "validated_minimal_human_pt_fixture_quality_limited",
+      "requirements": [
+        "CPU AVX2 tested",
+        "CMake3.22/GCC11/Ninja for reproducible source build",
+        "FFmpeg/FFprobe",
+        "78MB tiny checkpoint explicitly installed"
+      ],
+      "license": "MIT código e pesos upstream",
+      "cost": "Local CPU, no paid API",
+      "limitations": [
+        "Minimal 2-word fixture does not validate general Portuguese transcription accuracy",
+        "Synthetic eSpeak sample failed accuracy; all captions require review",
+        "openai-whisper/PyTorch package remains uninstalled; alternative backend only",
+        "Runtime/model ignored by Git; reinstall via scripts/install_essential_tools.py and lock"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "whisper.cpp1.9.6 compiled CPU with 2 build jobs; model SHA256 verified",
+        "Human PT CC0 fixture André Koehne, Bom dia, 2.496s, 2 reference words; output Bom dia!, normalized WER0, segment0–2s, JSON/TXT/SRT/VTT",
+        "Negative experiment: eSpeak PT11.6s, WER1.4286, failed accuracy; documentacao/whisper-tiny-synthetic-experiment.json",
+        "22 tests adapters+essential runtime passed; loopback permission granted; documentacao/essential-tools-live.json"
+      ],
+      "tests_pending": [
+        "Long natural Brazilian Portuguese, noisy audio, accents, speaker diarization, word-level alignment and perceptual review"
+      ],
+      "adapter_implemented": true,
+      "backend": "whisper.cpp",
+      "openai_python_package_installed": false,
+      "observed_version": "1.9.6",
+      "model": {
+        "name": "ggml-tiny multilingual",
+        "bytes": 77691713,
+        "sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21"
+      }
+    },
+    {
+      "name": "yt-dlp",
+      "purpose": "Metadados e obtenção autorizada de referências",
+      "official_docs": "https://github.com/yt-dlp/yt-dlp",
+      "repository": "https://github.com/yt-dlp/yt-dlp",
+      "observed_version": "2026.12.06",
+      "pinned_revision": "release2026.12.06",
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "validated_authorized_local_http_fixture",
+      "requirements": [
+        "versão atual exige Python3.11+",
+        "runtime/binário isolado na atualização",
+        "URL e permissão de conteúdo"
+      ],
+      "commands": [
+        "yt-dlp --version",
+        "yt-dlp --skip-download --dump-single-json URL"
+      ],
+      "license": "Unlicense código principal; componentes opcionais separados",
+      "cost": "Sem tarifa do software",
+      "limitations": [
+        "Local direct MP4 fixture does not validate remote platform extraction",
+        "Bundled runtime is Linuxx86_64 specific; Python3.10 app remains unchanged",
+        "System /usr/bin/yt-dlp preserved; pinned binary preferred only by studio adapters",
+        "HTTP exception requires explicit allow_loopback=True and loopback host; HTTPS remains normal default"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Official Linux binary SHA256 from GitHub release metadata verified; --version2026.12.06",
+        "Real generic metadata extraction + authorized download from127.0.0.1 synthetic1s160x90video; original/downloadedSHA256 equal, 27059bytes",
+        "22 tests adapters+essential runtime passed; documentacao/essential-tools-live.json"
+      ],
+      "tests_pending": [
+        "Remote YouTube/TikTok/Instagram extractors with explicitly authorized references; cookies/JS/platform changes"
+      ],
+      "adapter_implemented": true,
+      "system_version": "2022.04.08",
+      "binary": {
+        "path": "ferramentas/vendor/yt-dlp-2026.12.06/yt-dlp_linux",
+        "bytes": 41146552,
+        "sha256": "babeaad74de6d6457ea026b3934fff8de57e0d65a353d93895957af07c427046"
+      }
+    },
+    {
+      "name": "comfyui",
+      "purpose": "Servidor de workflows generativos",
+      "official_docs": "https://docs.comfy.org/installation/manual_install",
+      "repository": "https://github.com/Comfy-Org/ComfyUI",
+      "pinned_revision": null,
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "server_cpu_job_tested_no_model",
+      "requirements": [
+        "Python isolado",
+        "PyTorch compatível driver",
+        "nodes/workflows/pesos revisados",
+        "espaço de disco"
+      ],
+      "api": "GET /system_stats, GET /object_info, POST /prompt, GET /history/{prompt_id}, /ws",
+      "license": "GPL-3.0; nodes e pesos separados",
+      "cost": "Sem tarifa servidor local; cloud separado",
+      "limitations": [
+        "perfil CPU",
+        "sem modelo generativo",
+        "disco e VRAM 4GB limitam pesos"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real.",
+        "Job EmptyImage/SaveImage 320x180; documentacao/comfyui-palette-test.json"
+      ],
+      "tests_pending": [
+        "Uso em produção e revisão visual em resolução de entrega."
+      ],
+      "observed_version": "0.3.26"
+    },
+    {
+      "name": "flux",
+      "purpose": "Stills e keyframes",
+      "official_docs": "https://help.bfl.ai/articles/7655484417-what-flux-models-are-available",
+      "repository": "https://github.com/black-forest-labs/flux",
+      "pinned_revision": null,
+      "installed": false,
+      "research_confirmed": true,
+      "integration_status": "researched_weights_pending",
+      "requirements": [
+        "variante exata",
+        "workflow ComfyUI ou API BFL",
+        "klein4B ~13GB VRAM conforme documentação",
+        "licença/checksum pesos"
+      ],
+      "license": "FLUX.2 klein4B Apache2.0; 9B/dev FLUX Non-Commercial e termos próprios",
+      "cost": "Local hardware; API klein4B desdeUS$0.014/imagem na consulta",
+      "limitations": [
+        "nenhum peso baixado",
+        "não presumir modelo pelo nome flux3-klein-stills",
+        "quantização requer validação própria"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real."
+      ],
+      "tests_pending": [
+        "Artefato real mínimo, inspeção da saída e evidência registrada."
+      ]
+    },
+    {
+      "name": "ltx",
+      "purpose": "Geração/animação audiovisual",
+      "official_docs": "https://docs.ltx.io/open-source-model/getting-started/system-requirements",
+      "repository": "https://github.com/Lightricks/LTX-2",
+      "legacy_repository": "https://github.com/Lightricks/LTX-Video",
+      "pinned_revision": null,
+      "installed": false,
+      "research_confirmed": true,
+      "integration_status": "researched_resources_pending",
+      "requirements": [
+        "LTX2.5 oficial Python3.12+",
+        "CUDA12.7+",
+        "32GB+ VRAM",
+        "32GB RAM",
+        "100GB disco livre"
+      ],
+      "license": "Código LTX2 Apache2.0; pesos LTX2.x Community conforme variante",
+      "cost": "Local hardware; API/cloud variáveis",
+      "limitations": [
+        "host não atende RAM/disco",
+        "VRAM desconhecida",
+        "sem teste generativo"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real."
+      ],
+      "tests_pending": [
+        "Artefato real mínimo, inspeção da saída e evidência registrada."
+      ]
+    },
+    {
+      "name": "blender",
+      "purpose": "3D, rigs, animação e câmera",
+      "official_docs": "https://www.blender.org/download/requirements/",
+      "repository": "https://projects.blender.org/blender/blender",
+      "pinned_revision": null,
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "runtime_executes_render_black_open_issue",
+      "requirements": [
+        "Linux64 glibc2.28+",
+        "SSE4.2",
+        "8GB RAM mínimo/32GB recomendado",
+        "APIs gráficas conforme motor"
+      ],
+      "license": "GPL",
+      "cost": "Sem tarifa do software",
+      "limitations": [
+        "render registrado preto, máximo 1/255",
+        "RAM disponível limitada",
+        "API Python específica da versão"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real.",
+        "Runtime executado; documentacao/blender-produto.png reprovado na inspeção visual"
+      ],
+      "tests_pending": [
+        "Corrigir render preto e inspecionar."
+      ],
+      "observed_version": "3.0.1"
+    },
+    {
+      "name": "threejs",
+      "purpose": "3D programático em browser",
+      "official_docs": "https://threejs.org/",
+      "repository": "https://github.com/mrdoob/three.js",
+      "package": "three",
+      "pinned_revision": null,
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "minimal_local_render_tested",
+      "requirements": [
+        "versão exata e lock npm",
+        "browser WebGL2",
+        "driver/software render testado"
+      ],
+      "license": "MIT",
+      "cost": "Sem tarifa local",
+      "limitations": [
+        "teste de 2s em 480x270; sem produção real"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real.",
+        "Clipe 24frames/12fps 480x270; documentacao/motion-web-test.json"
+      ],
+      "tests_pending": [
+        "Uso em produção e revisão visual em resolução de entrega."
+      ],
+      "observed_version": "0.187.0"
+    },
+    {
+      "name": "openverse",
+      "purpose": "Busca de áudio/imagens licenciados",
+      "official_docs": "https://api.openverse.org/v1/",
+      "repository": "https://github.com/WordPress/openverse",
+      "installed": false,
+      "research_confirmed": true,
+      "integration_status": "validated_anonymous_metadata_search_only",
+      "requirements": [
+        "HTTPS",
+        "respeitar rate limits/429",
+        "conferir licença na origem"
+      ],
+      "api": "GET https://api.openverse.org/v1/audio/?q=door&license=cc0&page_size=3",
+      "license": "MIT serviço; assets têm licenças individuais",
+      "cost": "Consulta pública gratuita com limites",
+      "limitations": [
+        "links externos podem quebrar",
+        "metadata não substitui licença na origem",
+        "Teste ao vivo limitado a uma consulta anônima de áudio; não baixou mídia."
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real.",
+        "Contratos e guardas exercitados em testes/test_adapters.py; mocks não validam serviço/modelo real.",
+        "GET público real: busca door page_size1 retornou metadata e licença; documentacao/openverse-live-test.json. Nenhum download."
+      ],
+      "tests_pending": [
+        "Revisão de licença na origem e mídia importada; busca de imagens/paginação/rate limiting ainda sem teste ao vivo."
+      ],
+      "adapter_implemented": true
+    },
+    {
+      "name": "real-sfx",
+      "purpose": "Foley/SFX de gravações reais alinhados a eventos",
+      "official_docs": "https://github.com/Clipwing/skills/blob/main/skills/real-sfx/README.md",
+      "repository": "https://github.com/Clipwing/skills",
+      "skill_path": "skills/real-sfx",
+      "pinned_revision": "edbefcbc3474869e6cc1e8a7ca583b0efd0dab7e",
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "validated_mixing_experiment_synthetic_fixture",
+      "requirements": [
+        "Python3.10 tested",
+        "FFprobe4.4.2 tested",
+        "FFmpeg7.0.2 private build (alimiter latency compensation; system4.4.2 incompatible)",
+        "Explicit local cue files with license; config isolated by REAL_SFX_CONFIG/INDEX/TASTE"
+      ],
+      "commands": [
+        "python scripts/setup.py check",
+        "python tests/selftest.py"
+      ],
+      "license": "README declara scripts MIT; uisfx sons CC0; conferir arquivos no commit escolhido",
+      "cost": "Código sem tarifa; bibliotecas podem ter custo",
+      "limitations": [
+        "Synthetic fixture validates mix/timing only; not real Foley selection or naturalness",
+        "Native upstream SKILL.md YAML issue; not copied into agent discovery directories",
+        "Optional uisfx/listen/YAMNet/embeddings libraries not installed",
+        "Universal timeline cue conversion and library-based automatic picking remain pending; explicit upstream cues usable",
+        "Scripts MIT as stated by upstreamREADME; external audio retains own rights; embeddedFFmpegGPLv3"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Static scope review of mix/common/picker/search/beats/levels/tonal/verify/build_index; source files verified by gitblobSHA1 and SHA256",
+        "Observed failure FFmpeg4.4.2: alimiter option latency not found; source preserved",
+        "FFmpeg7.0.2 from imageio-ffmpeg0.6.0 wheel SHA256 verified, privatePATH only",
+        "Actual2s48frameMP4 with2own synthetic clicks atframes12/36; verify.py measured0ms offsets, bad0, mono loss0dB; complete decode passed",
+        "documentacao/real-sfx-live.json; testes/test_real_sfx.py"
+      ],
+      "tests_pending": [
+        "Licensed real-Foley library indexing/picking and perceptual review",
+        "Agent-native skill parsing compatibility and universal timeline adapter",
+        "Full upstream189-check selftest not run"
+      ],
+      "installed_scope": "45 Python/readme source files only; native skill not installed",
+      "source_lock": "ferramentas/real-sfx-source.lock.json"
+    },
+    {
+      "name": "earshot",
+      "purpose": "SFX proceduralCPU e análise opcional de áudio",
+      "official_docs": "https://github.com/Leonxlnx/earshot",
+      "repository": "https://github.com/Leonxlnx/earshot",
+      "observed_version": "1.0.0",
+      "pinned_revision": null,
+      "installed": false,
+      "research_confirmed": true,
+      "integration_status": "identified_install_and_audio_test_pending",
+      "requirements": [
+        "Python>=3.10",
+        "numpy/scipy/numba/soundfile/soxr",
+        "~350MB base segundo upstream"
+      ],
+      "commands": [
+        "earshot doctor",
+        "earshot make \"a soft success sound\" -o success.wav"
+      ],
+      "license": "MIT base; modelos opcionais e gravações têm licenças próprias",
+      "cost": "CPU local; extra LLM opcional separado",
+      "limitations": [
+        "listen extra baixa~1.1GB/modelos ocupam~2.2GB",
+        "nenhum áudio testado",
+        "análise não equivale à audição do agente"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Consulta documental oficial; não constitui execução real."
+      ],
+      "tests_pending": [
+        "Artefato real mínimo, inspeção da saída e evidência registrada."
+      ]
+    },
+    {
+      "name": "instagram-skills",
+      "purpose": "Legendas, carrosséis, ganchos, hashtags e planejamento para Instagram",
+      "repository": "https://github.com/sergebulaev/instagram-skills",
+      "observed_version": "1.0.36",
+      "pinned_revision": "449b17944f3731b6702a66315dda1f723272a06f",
+      "installed": true,
+      "research_confirmed": true,
+      "integration_status": "skills_discovered_manual_mode_tested",
+      "path": "shared-skills/vendor/instagram-skills",
+      "license": "MIT",
+      "requirements": [
+        "nenhum para rascunho",
+        "requests isolado para lib",
+        "chaves opcionais Publora/Apify/Pixfaro"
+      ],
+      "cost": "Sem custo em modo manual; serviços opcionais têm tarifas próprias a confirmar",
+      "limitations": [
+        "serviços externos sem teste real",
+        "instruções em inglês"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "tests_performed": [
+        "Descoberta nos dois clientes; parser de URL e publish manual sem credenciais"
+      ],
+      "tests_pending": [
+        "Publicação, leitura Apify, geração Pixfaro e qualidade em português"
+      ]
+    }
+  ]
+}

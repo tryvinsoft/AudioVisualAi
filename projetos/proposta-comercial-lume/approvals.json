@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "approvals": [
+    {
+      "subject": "storyboard",
+      "decision": "approved",
+      "by": "human",
+      "reference": "Mensagem do usuário de 2026-12-07 em resposta à revisão dos quatro demonstrativos: “Aprovo os quatro para exportação local”.",
+      "at": "2026-12-07T05:06:50+00:00",
+      "artifact_sha256": "3d3e3cc6019ac701b167a2b44bfb92b2e68f8cea42de452c324fe76632f35757"
+    }
+  ]
+}

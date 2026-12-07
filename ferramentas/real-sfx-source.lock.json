@@ -1,0 +1,277 @@
+{
+  "repository": "https://github.com/Clipwing/skills",
+  "commit": "edbefcbc3474869e6cc1e8a7ca583b0efd0dab7e",
+  "subset": "Python scripts and readme only; optional libraries/models/media not installed",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6358,
+      "git_blob_sha1": "ffdd58b89d63f83fd3e6819cdc9e47a9f4f7ea41",
+      "sha256": "db92da415cc61654a0c863956d9842001675e4e161bcb5af74bf8badf809ccfd"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 49821,
+      "git_blob_sha1": "ce9f01fb88031b4f25565cbb6d1e748fd0342c66",
+      "sha256": "4a7a6a585addd25fdc161cc0a06fc536f37d07174e93d5031346f39974a29f75"
+    },
+    {
+      "path": "config.example.json",
+      "bytes": 196,
+      "git_blob_sha1": "aa7d753704615ca15c724312a218c59d1992373f",
+      "sha256": "92c9e6516e39aec88fd11f9723766346007c69360a1766ff689b79463687d476"
+    },
+    {
+      "path": "scripts/adjust_test.py",
+      "bytes": 25370,
+      "git_blob_sha1": "bcf0ba43e2bf997288788c042b67eb18d8ca4b72",
+      "sha256": "ddb34ae31c3fb58f0204ec4888f7697f2fd4cad28735adc8aaa69b94c4b544a3"
+    },
+    {
+      "path": "scripts/beats.py",
+      "bytes": 22716,
+      "git_blob_sha1": "9f66c6f051286a69126be66d084f5558c990fd51",
+      "sha256": "61047903fcd39bdb72beb3bee3a9cf3faf7a6c3372a3d0abc22ddc5712895fce"
+    },
+    {
+      "path": "scripts/bed.py",
+      "bytes": 18428,
+      "git_blob_sha1": "78daef4e3d32158ab2fd0b6096a687ea77323ca9",
+      "sha256": "8e530bdf227f5ed45f0481309519d304d41b94648f415b38dd272b800de5af9d"
+    },
+    {
+      "path": "scripts/build_index.py",
+      "bytes": 12754,
+      "git_blob_sha1": "a032ed03df94d5b65de1dae2cc9a8f356b3fa5d9",
+      "sha256": "4efe6347fa254e140fa3465384c8d0b90cd1a5b520b4d97cbd7c120b04d40d74"
+    },
+    {
+      "path": "scripts/common.py",
+      "bytes": 54962,
+      "git_blob_sha1": "896d5cced048cc7dbfd50ea914bb57130e02b040",
+      "sha256": "b2c0c6cc3e49754f331fc2102da3d01f375ef3457459b6a8de5ff5f6b07cce0b"
+    },
+    {
+      "path": "scripts/contact_sheet.py",
+      "bytes": 6911,
+      "git_blob_sha1": "18e9eac1c7ea92986477ac44cc85e55b0426dcf2",
+      "sha256": "879f1d71bedf929a434fb9c11c0aee73a3f1dcdd9d9ae834bbaabd374afc3574"
+    },
+    {
+      "path": "scripts/critique.py",
+      "bytes": 64023,
+      "git_blob_sha1": "de8b70b687342387e54b5d20f64e4f252d6c7cf4",
+      "sha256": "f75b3c5f6c4e4bf18ca6e178ed8dfb2697dbcd3e7b88ef5d23d66ae1216e101b"
+    },
+    {
+      "path": "scripts/find_moments.py",
+      "bytes": 17449,
+      "git_blob_sha1": "3e01c8932bfd9461cb11603b0dc613ed0f325df7",
+      "sha256": "3c5e35a1e7a2483d26d2b4fd58806a97b25103d7c6efca9f1ff8433af97ed34a"
+    },
+    {
+      "path": "scripts/from_cues.py",
+      "bytes": 118630,
+      "git_blob_sha1": "ba8874b24133e9d61abe99e8194e23beadd0418e",
+      "sha256": "d5254899d3f6305934cfae7ede305902ec46a6bf98e9fd1489acb0df75f16b6f"
+    },
+    {
+      "path": "scripts/from_hyperframes.py",
+      "bytes": 16406,
+      "git_blob_sha1": "bfb99cf79835a3fa4cb2b74f777b260eee72e780",
+      "sha256": "aa40bb53a0b9200285fadcbdf2a311ff40f03b3f2cfe10368e7b23f6c107e6be"
+    },
+    {
+      "path": "scripts/from_synth.py",
+      "bytes": 26343,
+      "git_blob_sha1": "bd868b2883ecc79a3cd33a7316d118e90805ee08",
+      "sha256": "ccdbae451c8dcedfc2034019e850baf630fbd588d0a8d5c492a5b16f462d72ee"
+    },
+    {
+      "path": "scripts/hear.py",
+      "bytes": 23044,
+      "git_blob_sha1": "5490df0ebb833f7cece8ff5ecc1f93b1449eb084",
+      "sha256": "78b64a12074ce9ce944e0b85286be72f672784380b5903c783e23c74830e46d6"
+    },
+    {
+      "path": "scripts/learn_style.py",
+      "bytes": 17981,
+      "git_blob_sha1": "062a586ef6cdb07d670adc8b99d500c5589ccc5f",
+      "sha256": "22398cd90e5345b0257483d0383415b146c737f676822c41ed6fe9d8cfd3a317"
+    },
+    {
+      "path": "scripts/levels.py",
+      "bytes": 7358,
+      "git_blob_sha1": "1f927ebff07da75db2c8870e9a9d34b7bc7abf47",
+      "sha256": "be1eed5f99cf9323e7bf7c7ef2c3b00a3f573b53e24eb4121baf2b527bb7f130"
+    },
+    {
+      "path": "scripts/listen.py",
+      "bytes": 14993,
+      "git_blob_sha1": "d4e341a14e06e798e23d3117b93a286ef389fb75",
+      "sha256": "1631fd6631fd7aa44d12a9be1efb09e2175337c7ba323c6298f50e46c3fbd7b2"
+    },
+    {
+      "path": "scripts/listen_page.py",
+      "bytes": 58669,
+      "git_blob_sha1": "d78fbeb2aec3d9b12f463266255c70de46be40ce",
+      "sha256": "97ea26e31605625004c97c89957ec0faee67b7f139d48036c9b2a4024d2ffc10"
+    },
+    {
+      "path": "scripts/look.py",
+      "bytes": 18106,
+      "git_blob_sha1": "9c11fe3283485e398057b37416520eb3057cb86f",
+      "sha256": "1f1bc5344d789261d3aad9c1f94e8116cc45412f34c9a52b962c3c8467d8af01"
+    },
+    {
+      "path": "scripts/masking.py",
+      "bytes": 13934,
+      "git_blob_sha1": "0e510006f13f883afa47c44515896634e1e8a240",
+      "sha256": "439aaf8b7206a9e108f41adb84f69deec691da62a08f0787f3782ea426e174df"
+    },
+    {
+      "path": "scripts/maskmodel.py",
+      "bytes": 16766,
+      "git_blob_sha1": "f0e18d14dbec5c58c139866851876b56a41f17d7",
+      "sha256": "7a805a8ba8bb5b4079e6e3a1183a8e06744fbe39fcd5b6ed6bca49963fca3ff7"
+    },
+    {
+      "path": "scripts/mix.py",
+      "bytes": 86109,
+      "git_blob_sha1": "1a32f37eba8a472131e59de5ea6e49831d66ac1a",
+      "sha256": "57bba3ae4eaadd8c54f0b1c24f0d134bf91468846310a7bcf17b4b828cb7b645"
+    },
+    {
+      "path": "scripts/moment_test.py",
+      "bytes": 15888,
+      "git_blob_sha1": "e7dd9c302f126e81981ca57008909ac769ece49e",
+      "sha256": "84b0b75b6b96c9bd90b6b30d93d1f5f6037e9d4a7ea1675a7afc1ad7e5101f9c"
+    },
+    {
+      "path": "scripts/package.py",
+      "bytes": 3415,
+      "git_blob_sha1": "9ee8413f496ca8609d5b3cb0055263871d572d88",
+      "sha256": "dcdcc46afc2537fc3997aa8be3f27739438c4f22035ab5d2563138680b580bd4"
+    },
+    {
+      "path": "scripts/picker.py",
+      "bytes": 17989,
+      "git_blob_sha1": "c19e87787cb0f174fa572e7490fec5733867ccee",
+      "sha256": "7fd6821b0379ac3d290251bdabed3a702889f46c1a8b643f53639da7968cfb76"
+    },
+    {
+      "path": "scripts/refstyle.py",
+      "bytes": 17871,
+      "git_blob_sha1": "fdfde30e27dc26d89b2174ccb473de7c4a9636de",
+      "sha256": "3a6b3c0ed891d9449c723f986ec0f3e2660ba77c67ce67cd02b586f5c973f1a7"
+    },
+    {
+      "path": "scripts/review.py",
+      "bytes": 5881,
+      "git_blob_sha1": "19e6f4585425a7856a67c0e39300715c549c24e2",
+      "sha256": "c32074c46ab58988d6c923b3d73250c43c824100bca46e765e26e137bd86f9b2"
+    },
+    {
+      "path": "scripts/search.py",
+      "bytes": 9716,
+      "git_blob_sha1": "d1b1091da78e47deaffa48fa8b2d5fbb8daea56e",
+      "sha256": "0b77c509a5b9579e7b57b1625c66ee9d9edbfdba4fa6ead4a69518b1102eb6bf"
+    },
+    {
+      "path": "scripts/setup.py",
+      "bytes": 7835,
+      "git_blob_sha1": "b830bcec2a869c29012a53072f141b060e3a73ec",
+      "sha256": "39cf5419d59c0151f49dfc455bcb068d90c2e7f7edd2e622f16cebda12a02b14"
+    },
+    {
+      "path": "scripts/sheet.py",
+      "bytes": 25845,
+      "git_blob_sha1": "a9942f6b4c317cce1350d4fdefc0c14745f5138f",
+      "sha256": "6cd34334cd939d0d1921cf41330882aa3a4884a0218b53dc01ca38aa55b1592f"
+    },
+    {
+      "path": "scripts/speech_map.py",
+      "bytes": 6261,
+      "git_blob_sha1": "acfa968cabf327b20aeed02b0d5de46d88b25501",
+      "sha256": "dafe2a9244d8b124fb407a6e9818801474b95a442edec71872ec87a1a1de1046"
+    },
+    {
+      "path": "scripts/suggest_cues.py",
+      "bytes": 9295,
+      "git_blob_sha1": "991e214ffe512a41ecc3287edbfb92261637a873",
+      "sha256": "d9cecd258262461b17861fbf4100c80645badd1125ed6670c50f6ac9e7e2ab4c"
+    },
+    {
+      "path": "scripts/taste.py",
+      "bytes": 2547,
+      "git_blob_sha1": "667ec9ddf3f81a57ccba9610f5d050536b853c1b",
+      "sha256": "57d875be9aa4db8f61843f49a6d27438bdb919629eab1d9f0cc22c08311e2158"
+    },
+    {
+      "path": "scripts/taste_test.py",
+      "bytes": 47134,
+      "git_blob_sha1": "e62db6585880d9a0722a2b82823572a1c45f96bd",
+      "sha256": "62a66e823b0aedc0c41102f7baaebeee58610be6414f5c09da423ca7ad088823"
+    },
+    {
+      "path": "scripts/texture.py",
+      "bytes": 15709,
+      "git_blob_sha1": "5e4d77dd72e09f6941fd9563ce8189f8e6ba33a3",
+      "sha256": "ed83fb69a2d1c1b7c5fb82565a15ae243bcbc49b4e3dd04999aa37cf9ad74a08"
+    },
+    {
+      "path": "scripts/tonal.py",
+      "bytes": 7347,
+      "git_blob_sha1": "68b6184a0a0ec9dfb4bfb3c4437c2c31130e3607",
+      "sha256": "931da5d512e98684b21ae5cb07b976d551d86db0103ea27940084ff62e3ebfa1"
+    },
+    {
+      "path": "scripts/ui_events.py",
+      "bytes": 50326,
+      "git_blob_sha1": "208b08a6d05bf0f6fc78e66969f7599df4722b03",
+      "sha256": "120d3a143dfdfc7156843e3a992e3858f04b5b6b7e6e0279ca22885455d76c86"
+    },
+    {
+      "path": "scripts/unbake.py",
+      "bytes": 29444,
+      "git_blob_sha1": "9b8d13c6f229757aa924ddd929b0a7df475bbbe7",
+      "sha256": "6fd1d9df5e2f513ec35a087e99a56075c624f310d80b24e186872ace80f0e9a5"
+    },
+    {
+      "path": "scripts/verify.py",
+      "bytes": 16448,
+      "git_blob_sha1": "224b4ea193309df1e0d4614a9e967cfb5eb3d096",
+      "sha256": "e860027c7ccfbd7d66384743c32700c7a9ad1d01ad6a34f84dc1003ba0477bdc"
+    },
+    {
+      "path": "scripts/zoom.py",
+      "bytes": 5132,
+      "git_blob_sha1": "2c4824d64818443c66eaaf2bd3db03a9cdfc50a3",
+      "sha256": "f380082ff3cd17ed9c5cf6e0f1d7925988e173b98aeee1e2fc5e6ae74d57cdbe"
+    },
+    {
+      "path": "tests/resound.py",
+      "bytes": 37892,
+      "git_blob_sha1": "9698df95067ec0b3860e00887a11848b7dfea290",
+      "sha256": "8218e32824012c67dc9739b129362bdc12a84d66e7575a887434cdf786c0303f"
+    },
+    {
+      "path": "tests/selftest.py",
+      "bytes": 165489,
+      "git_blob_sha1": "c4ea9b8c87f3553c75490c64b79263f25fc6a129",
+      "sha256": "e8c40e885bc378495280b91d1decc082764eafe4f7de102c19b7f66e82c49ae6"
+    },
+    {
+      "path": "vendor/node_modules/uisfx/LICENSE",
+      "bytes": 1069,
+      "git_blob_sha1": "9e8691f004215e99423d9d89d0d4213c5688ba76",
+      "sha256": "a00c54416ff315e8684c696432a3cbcb9e26550b1bf319e3bb7dfc6f2685e6fa"
+    },
+    {
+      "path": "vendor/node_modules/uisfx/README.md",
+      "bytes": 8451,
+      "git_blob_sha1": "aa0a3eb96e16cce4198f534ee23181a69f331d0c",
+      "sha256": "20040155eeeae95af1d17b8276ef530ba7352fd993ac81f384326d164661c8f4"
+    }
+  ]
+}

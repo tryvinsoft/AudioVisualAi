@@ -1,0 +1,81 @@
+{
+  "tested_at": "2026-12-07T04:59:34.993448+00:00",
+  "runtime": {
+    "yt-dlp": {
+      "installed": true,
+      "executable": "/home/thxssio/AudioVisualAi/ferramentas/vendor/yt-dlp-2026.12.06/yt-dlp_linux",
+      "version": "2026.12.06"
+    },
+    "whisper": {
+      "installed": false,
+      "executable": null,
+      "version": null
+    },
+    "whisper-cli": {
+      "installed": true,
+      "executable": "/home/thxssio/AudioVisualAi/ferramentas/vendor/whisper.cpp-v1.9.6/build/bin/whisper-cli",
+      "version": "whisper.cpp version: 1.9.6"
+    }
+  },
+  "whisper": {
+    "passed": true,
+    "backend": "whisper.cpp1.9.6/tiny-multilingual/CPU2threads",
+    "expected_text": "Bom dia",
+    "actual_text": "Bom dia!",
+    "normalized_wer": 0.0,
+    "reference_word_count": 2,
+    "seconds": 0.855,
+    "duration": 2.496,
+    "segments": [
+      {
+        "id": 0,
+        "start": 0.0,
+        "end": 2.0,
+        "text": "Bom dia!"
+      }
+    ],
+    "formats": [
+      "transcript.json",
+      "transcription.json",
+      "transcription.txt",
+      "transcription.srt",
+      "transcription.vtt"
+    ],
+    "fixture": {
+      "path": "ferramentas/vendor/test-fixtures/bom-dia-cc0.mp3",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Pt-br_%28Koehne%29-bom_dia.mp3",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pt-br_(Koehne)-bom_dia.mp3",
+      "author": "André Koehne",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 40367,
+      "sha1_from_source": "198f5603624bfcc1b723f0e70b3159e46c98e81b",
+      "expected_text": "Bom dia",
+      "language": "pt",
+      "purpose": "Teste mínimo de duas palavras, sem clonagem ou avaliação geral de locução",
+      "sha256": "7bc03ce808fba69268d3e4154bf0f3e2576e030a075121b11774623860e57b3f"
+    },
+    "limitations": [
+      "Duas palavras não validam acurácia geral, diarização ou alinhamento por palavra.",
+      "Tiny falhou num experimento separado com eSpeak PT de 11,6s; não indicado como transcrição automática sem revisão.",
+      "Áudio não foi escutado pelo agente; comparação textual/temporal objetiva."
+    ],
+    "cli_smoke": {
+      "command": "python3 -m studio transcribe ferramentas/vendor/test-fixtures/bom-dia-cc0.mp3 NEW_DIR --language pt",
+      "exit_code": 0,
+      "normalized_text": "Bom dia!"
+    }
+  },
+  "yt_dlp": {
+    "passed": true,
+    "extractor": "generic",
+    "id": "studio-original",
+    "source": "Fixture audiovisual sintética autoral via 127.0.0.1; nenhuma plataforma externa",
+    "bytes": 27059,
+    "sha256_original": "57ce7adbde0924fda3da791b6e0ccc4a60e39bc5977affb9177ba5c5f9742a00",
+    "sha256_downloaded": "57ce7adbde0924fda3da791b6e0ccc4a60e39bc5977affb9177ba5c5f9742a00",
+    "limitations": [
+      "Não valida YouTube/TikTok/Instagram nem autenticação/cookies/DRM/extractors remotos."
+    ]
+  }
+}

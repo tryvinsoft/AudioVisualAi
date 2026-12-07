@@ -1,0 +1,1195 @@
+{
+  "schema_version": "1.0.0",
+  "source": "shared-skills",
+  "portable_format": "Agent Skills: SKILL.md with name and description",
+  "installation": "relative symlinks via scripts/sync_skills.py",
+  "agent_runtime_validation": {
+    "codex": "42/42 por app-server skills/list, caminhos resolvidos no shared-skills",
+    "claude": "42/42 em commands por stream-json initialize",
+    "evidence": "documentacao/client-skills-test.json"
+  },
+  "behavioral_validation": {
+    "date": "2026-12-07",
+    "skills_exercised": [
+      "video-director",
+      "rendering",
+      "quality-control"
+    ],
+    "result": "passed: init/status/validate/plan; checkpoints codex->claude->codex with revision 3 and creative documents preserved; unapproved scene preview 48 frames, 24fps, 640x360 H.264; probe and qc passed; approvals remained empty",
+    "scope": "Local CLI exercise in a temporary project; agent labels simulated the handoff record. No client inference, paid API, approval or final export was run. This does not validate client skill discovery."
+  },
+  "skills": [
+    {
+      "name": "video-director",
+      "version": "0.2.0",
+      "purpose": "Briefing, direção criativa e continuidade de planejamento",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "tests": [
+        "frontmatter validated with quick_validate.py",
+        "relative-link installation, idempotence and preservation tests in testes/test_skills.py"
+      ],
+      "known_limitations": [
+        "Pesquisa externa depende de ferramentas disponíveis na sessão",
+        "Qualidade artística exige avaliação humana"
+      ]
+    },
+    {
+      "name": "storyboard",
+      "version": "0.1.0",
+      "purpose": "Planejamento de cenas, continuidade e apresentação para aprovação",
+      "dependencies": [
+        "STUDIO.md",
+        "schemas/",
+        "studio CLI"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "tests": [
+        "frontmatter validated with quick_validate.py",
+        "relative-link installation, idempotence and preservation tests in testes/test_skills.py"
+      ],
+      "known_limitations": [
+        "O renderer inicial pode cobrir somente um subconjunto da timeline",
+        "Storyboard visual e aprovação não são gerados automaticamente pelo manifesto"
+      ]
+    },
+    {
+      "name": "video-editor",
+      "version": "0.1.0",
+      "purpose": "Montagem e correções pontuais com preservação de originais",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "FFmpeg",
+        "FFprobe"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "tests": [
+        "frontmatter validated with quick_validate.py",
+        "relative-link installation, idempotence and preservation tests in testes/test_skills.py"
+      ],
+      "known_limitations": [
+        "Recursos de edição dependem das capacidades reais do adaptador"
+      ]
+    },
+    {
+      "name": "quality-control",
+      "version": "0.1.0",
+      "purpose": "Controle de qualidade com evidências e limites de percepção explícitos",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "FFprobe"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "tests": [
+        "frontmatter validated with quick_validate.py",
+        "relative-link installation, idempotence and preservation tests in testes/test_skills.py"
+      ],
+      "known_limitations": [
+        "Métricas técnicas não substituem avaliação perceptiva"
+      ]
+    },
+    {
+      "name": "rendering",
+      "version": "0.1.0",
+      "purpose": "Renderização de previews, cenas isoladas e exportação com aprovação",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "FFmpeg",
+        "FFprobe"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "tests": [
+        "frontmatter validated with quick_validate.py",
+        "relative-link installation, idempotence and preservation tests in testes/test_skills.py"
+      ],
+      "known_limitations": [
+        "Sem geração generativa ou 3D implementada pela skill",
+        "Aprovação é vinculada ao estado real do projeto"
+      ]
+    },
+    {
+      "name": "editorial-motion-graphics",
+      "version": "0.1.0",
+      "purpose": "Direção de explicativos documentais com narrativa factual, colagem, mapas e tipografia",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed"
+      ],
+      "known_limitations": [
+        "Procedimento do template editorial-documentary; fatos e cartografia requerem verificação externa"
+      ]
+    },
+    {
+      "name": "animated-maps",
+      "version": "0.1.0",
+      "purpose": "Mapas animados com distinção entre regiões e rotas, fontes e legibilidade",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed"
+      ],
+      "known_limitations": [
+        "Importação geográfica e precisão cartográfica dependem de adaptadores e dados verificados"
+      ]
+    },
+    {
+      "name": "kinetic-typography",
+      "version": "0.1.0",
+      "purpose": "Texto e números animados com hierarquia, curvas e sincronização",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed"
+      ],
+      "known_limitations": [
+        "Efeitos específicos dependem do renderer; sincronização de fala requer áudio real"
+      ]
+    },
+    {
+      "name": "ecommerce-commercial",
+      "version": "0.1.0",
+      "purpose": "Comercial de e-commerce com produto contínuo, identidade e condições comprovadas",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed"
+      ],
+      "known_limitations": [
+        "Não gera ou comprova preços, prazos ou benefícios comerciais"
+      ]
+    },
+    {
+      "name": "software-commercial",
+      "version": "0.1.0",
+      "purpose": "Comercial de software com interface editável e funcionalidades verificadas",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed",
+        "local CLI exercise: auto motion-init, validate, motion-prepare and qc passed on a 48-frame software preview"
+      ],
+      "known_limitations": [
+        "Interações ilustrativas não comprovam automação da aplicação ou funcionalidades novas"
+      ]
+    },
+    {
+      "name": "ui-animation",
+      "version": "0.1.0",
+      "purpose": "Componentes de interface, cursores, digitação e mudanças de estado",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed"
+      ],
+      "known_limitations": [
+        "Componentes ainda não suportados precisam de implementação; não se tornam funcionais pela instrução"
+      ]
+    },
+    {
+      "name": "reference-video-analysis",
+      "version": "0.1.0",
+      "purpose": "Evidências e análise cena a cena de vídeo de referência autorizado",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed",
+        "local CLI exercise: generated preview yielded four extracted frames, contact sheet, analysis metadata, candidate timeline and storyboard draft"
+      ],
+      "known_limitations": [
+        "Extração técnica não infere composição, paleta, intenção ou curvas automaticamente"
+      ]
+    },
+    {
+      "name": "product-3d-animation",
+      "version": "0.1.0",
+      "purpose": "Planejamento de produto com geometria, materiais, câmera e montagem",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed"
+      ],
+      "known_limitations": [
+        "Proxy 2,5D não certifica backend 3D, PBR, materiais ou fidelidade de modelagem"
+      ]
+    },
+    {
+      "name": "product-lighting",
+      "version": "0.1.0",
+      "purpose": "Rig de iluminação e revisão de reflexos, sombras e leitura de produto",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed"
+      ],
+      "known_limitations": [
+        "Depende de cena e backend 3D verificáveis; iluminação física não é comprovada por preview 2D"
+      ]
+    },
+    {
+      "name": "brand-analysis",
+      "version": "0.1.0",
+      "purpose": "Identidade, tokens, assets e funcionalidades comprovadas de site ou marca",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed"
+      ],
+      "known_limitations": [
+        "Depende de fontes acessíveis e direitos; não infere licenças abertas ou promessas comerciais"
+      ]
+    },
+    {
+      "name": "cinematic-transitions",
+      "version": "0.1.0",
+      "purpose": "Passagens motivadas por gesto, forma, objeto, câmera e continuidade",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed"
+      ],
+      "known_limitations": [
+        "Efeitos de máscara, blur e perspectiva dependem do suporte do adaptador"
+      ]
+    },
+    {
+      "name": "motion-design-review",
+      "version": "0.1.0",
+      "purpose": "Revisão de intenção, curvas, continuidade, marca, leitura e sincronização",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "studio CLI",
+        "timeline.json and project state",
+        "shared-skills/video-director"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Reusable operating instructions over shared CLI and assets; renderer capabilities have independent validation status",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agent targets in an isolated temporary checkout",
+        "shared installer regression suite: 11 tests passed"
+      ],
+      "known_limitations": [
+        "QC técnico não certifica qualidade artística; revisão perceptiva e aprovação humana continuam necessárias"
+      ]
+    },
+    {
+      "name": "knowledge-curator",
+      "version": "0.1.0",
+      "purpose": "Consultar, verificar e curar o vault compartilhado com evidências; reavaliar maturidade sem implementar RAG prematuramente",
+      "dependencies": [
+        "STUDIO.md",
+        "conhecimento/HOME.md",
+        "conhecimento/METADADOS.md",
+        "conhecimento/templates/",
+        "documentacao/RAG_STRATEGY.md",
+        "studio CLI knowledge commands"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Operating procedure over Markdown/YAML, text retrieval, checks and maturity reports; RAG remains planned",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "relative-link installation and --check passed for both agents in an isolated checkout",
+        "local CLI exercise passed search/excerpts/filters, opt-in usage recording and explicit maturity report output; no RAG installed",
+        "real vault knowledge-check passed: 32 notes, 1 Canvas, 149 links; maturity indicators recorded without synthetic usage in the real vault"
+      ],
+      "known_limitations": [
+        "Qualidade e validade das notas dependem de evidências, não somente de YAML correto",
+        "Busca textual não recupera relações semânticas automaticamente",
+        "Tokens, custo de recuperação e dificuldade humana permanecem desconhecidos sem medição"
+      ]
+    },
+    {
+      "name": "viral-research",
+      "version": "0.1.0",
+      "purpose": "Pesquisa de referências e princípios de retenção com evidências",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Web/referências acessíveis",
+        "FFmpeg/FFprobe opcionais",
+        "studio reference-analyze"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Métricas de audiência e acesso variam por plataforma",
+        "Não mede retenção privada nem promete viralização"
+      ]
+    },
+    {
+      "name": "storytelling",
+      "version": "0.1.0",
+      "purpose": "História, roteiro e progressão audiovisual",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Briefing e referências",
+        "Story Bible quando houver continuidade"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Avaliação narrativa é criativa e precisa de revisão",
+        "Duração final depende da leitura/voz medida"
+      ]
+    },
+    {
+      "name": "story-bible",
+      "version": "0.1.0",
+      "purpose": "Continuidade narrativa, visual e sonora em fonte única",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Roteiro/briefing",
+        "Catálogo de assets"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Documento de continuidade não garante consistência de modelos generativos",
+        "Regras precisam de revisão por produção"
+      ]
+    },
+    {
+      "name": "character-creator",
+      "version": "0.1.0",
+      "purpose": "Identidade e recursos reutilizáveis de personagens",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Story Bible",
+        "Ferramenta 2D/3D disponível e validada"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Backend inicial não cria rig de personagem completo",
+        "Identidade visual precisa de revisão em diferentes poses"
+      ]
+    },
+    {
+      "name": "character-animation",
+      "version": "0.1.0",
+      "purpose": "Movimentos e expressões com peso, contato e continuidade",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Personagem e rig/clips disponíveis",
+        "Motor de animação validado"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Animação esquelética e IK não implementadas pelo renderer CPU inicial",
+        "Naturalidade precisa de inspeção visual"
+      ]
+    },
+    {
+      "name": "scene-builder",
+      "version": "0.1.0",
+      "purpose": "Cenários reutilizáveis e coerentes com as ações",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Story Bible e storyboard",
+        "Motor de cena disponível"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Construção de ambientes completos ainda depende de backend 3D",
+        "Blockout não certifica acabamento/material físico"
+      ]
+    },
+    {
+      "name": "camera-director",
+      "version": "0.1.0",
+      "purpose": "Direção de câmera com intenção narrativa e continuidade espacial",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Storyboard",
+        "Cena/representação espacial",
+        "Adaptador de câmera adequado"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Movimentos livres e DOF exigem backend específico",
+        "Mesh CPU não implementa toda gramática cinematográfica"
+      ]
+    },
+    {
+      "name": "lip-sync",
+      "version": "0.1.0",
+      "purpose": "Alinhamento de voz, visemas e expressão facial",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Áudio autorizado medido",
+        "Rig facial e ferramenta de alinhamento validados"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Nenhum motor de fonemas/visemas completo validado inicialmente",
+        "Timestamps de transcrição não bastam para lip sync"
+      ]
+    },
+    {
+      "name": "voice-generator",
+      "version": "0.1.0",
+      "purpose": "Voz, direção de locução e integração de áudio real",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Fish Audio ou ElevenLabs configurado",
+        "Credencial de ambiente e voz autorizada",
+        "Orçamento autorizado se pago"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "TTS real e clonagem ainda dependem de serviço/modelo e consentimento",
+        "Testes mock não validam qualidade da voz"
+      ]
+    },
+    {
+      "name": "sound-designer",
+      "version": "0.1.0",
+      "purpose": "Eventos sonoros, licenças, stems e mixagem em frames",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Assets de áudio com licença",
+        "FFmpeg/FFprobe",
+        "Timeline comum"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Análise perceptiva não é certificada por QC técnico",
+        "DSP avançado requer pré-processamento/adaptador"
+      ]
+    },
+    {
+      "name": "motion-graphics",
+      "version": "0.1.0",
+      "purpose": "Roteamento de motion para componentes e workflows compartilhados",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Workflows motion existentes",
+        "Pillow/FFmpeg",
+        "Skills especializadas de motion"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Roteador não acrescenta backend novo",
+        "Qualidade de campanha exige assets e revisão reais"
+      ]
+    },
+    {
+      "name": "what-if-video",
+      "version": "0.1.0",
+      "purpose": "Progressão hipotética, contadores e transformação narrativa",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Storytelling/Story Bible",
+        "Fórmula e marcos",
+        "Backend de contador/personagem adequado"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Workflow criativo não implementa rigs ou transformação 3D automaticamente",
+        "Hipótese não é previsão ou garantia financeira"
+      ]
+    },
+    {
+      "name": "pov-video",
+      "version": "0.1.0",
+      "purpose": "História e experiência audiovisual em primeira pessoa",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Cena 3D navegável ou técnica espacial validada",
+        "Story Bible",
+        "Câmera e som sincronizados"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Ambiente navegável/IK de mãos não implementados no backend inicial",
+        "Imersão exige revisão visual e auditiva"
+      ]
+    },
+    {
+      "name": "subtitles",
+      "version": "0.1.0",
+      "purpose": "Transcrição, sincronização e exportação de legendas",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Fala real ou transcrição fornecida",
+        "FFmpeg/FFprobe",
+        "Whisper opcional com checkpoint existente"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Transcrição/modelo real ainda depende da instalação",
+        "Renderer base limita estilo a texto suportado"
+      ]
+    },
+    {
+      "name": "color-grading",
+      "version": "0.1.0",
+      "purpose": "Correção de cor, consistência entre planos e look documentado",
+      "dependencies": [
+        "STUDIO.md",
+        "studio CLI",
+        "conhecimento/HOME.md",
+        "Mídia original e metadados",
+        "Filtros FFmpeg ou ferramenta de cor validada"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Portable operating instructions; backend/model/service execution is validated separately and may remain planned.",
+      "tests": [
+        "frontmatter passed quick_validate.py",
+        "33-skill real sync and --check passed:66 relative links for Codex and Claude",
+        "11 installer regression tests passed; no model/service/runtime backend is certified by these instruction checks"
+      ],
+      "known_limitations": [
+        "Sem pipeline de gerenciamento HDR/SDR completo validado inicialmente",
+        "Look exige revisão perceptiva e monitor adequado"
+      ]
+    },
+    {
+      "name": "ig-audience-insights",
+      "source": "vendor/instagram-skills/skills/ig-audience-insights",
+      "version": "1.0.36",
+      "purpose": "Leitura de nicho e perfis do Instagram via Apify",
+      "upstream": "https://github.com/sergebulaev/instagram-skills",
+      "license": "MIT",
+      "dependencies": [
+        "STUDIO.md",
+        "shared-skills/vendor/instagram-skills (references, lib, scripts)",
+        "APIFY_TOKEN para leitura automática; sem ele, dados colados pelo usuário"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Instruções de terceiros sem modificação; modo rascunho/manual. Publora, Apify e Pixfaro não configurados.",
+      "tests": [
+        "Descoberta por Codex e Claude",
+        "Links relativos internos e hashes conferidos"
+      ],
+      "known_limitations": [
+        "Instruções e exemplos em inglês",
+        "Heurísticas de algoritmo são do autor, não verificadas pelo estúdio",
+        "Publicação, leitura Apify e geração Pixfaro sem teste real"
+      ]
+    },
+    {
+      "name": "ig-caption-writer",
+      "source": "vendor/instagram-skills/skills/ig-caption-writer",
+      "version": "1.0.36",
+      "purpose": "Legenda de post ou Reel com gancho nos primeiros 125 caracteres",
+      "upstream": "https://github.com/sergebulaev/instagram-skills",
+      "license": "MIT",
+      "dependencies": [
+        "STUDIO.md",
+        "shared-skills/vendor/instagram-skills (references, lib, scripts)"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Instruções de terceiros sem modificação; modo rascunho/manual. Publora, Apify e Pixfaro não configurados.",
+      "tests": [
+        "Descoberta por Codex e Claude",
+        "Links relativos internos e hashes conferidos"
+      ],
+      "known_limitations": [
+        "Instruções e exemplos em inglês",
+        "Heurísticas de algoritmo são do autor, não verificadas pelo estúdio",
+        "Publicação, leitura Apify e geração Pixfaro sem teste real"
+      ]
+    },
+    {
+      "name": "ig-carousel-planner",
+      "source": "vendor/instagram-skills/skills/ig-carousel-planner",
+      "version": "1.0.36",
+      "purpose": "Planejamento de carrossel slide a slide",
+      "upstream": "https://github.com/sergebulaev/instagram-skills",
+      "license": "MIT",
+      "dependencies": [
+        "STUDIO.md",
+        "shared-skills/vendor/instagram-skills (references, lib, scripts)"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Instruções de terceiros sem modificação; modo rascunho/manual. Publora, Apify e Pixfaro não configurados.",
+      "tests": [
+        "Descoberta por Codex e Claude",
+        "Links relativos internos e hashes conferidos"
+      ],
+      "known_limitations": [
+        "Instruções e exemplos em inglês",
+        "Heurísticas de algoritmo são do autor, não verificadas pelo estúdio",
+        "Publicação, leitura Apify e geração Pixfaro sem teste real"
+      ]
+    },
+    {
+      "name": "ig-content-planner",
+      "source": "vendor/instagram-skills/skills/ig-content-planner",
+      "version": "1.0.36",
+      "purpose": "Plano semanal de conteúdo",
+      "upstream": "https://github.com/sergebulaev/instagram-skills",
+      "license": "MIT",
+      "dependencies": [
+        "STUDIO.md",
+        "shared-skills/vendor/instagram-skills (references, lib, scripts)"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Instruções de terceiros sem modificação; modo rascunho/manual. Publora, Apify e Pixfaro não configurados.",
+      "tests": [
+        "Descoberta por Codex e Claude",
+        "Links relativos internos e hashes conferidos"
+      ],
+      "known_limitations": [
+        "Instruções e exemplos em inglês",
+        "Heurísticas de algoritmo são do autor, não verificadas pelo estúdio",
+        "Publicação, leitura Apify e geração Pixfaro sem teste real"
+      ]
+    },
+    {
+      "name": "ig-hashtag-strategist",
+      "source": "vendor/instagram-skills/skills/ig-hashtag-strategist",
+      "version": "1.0.36",
+      "purpose": "Conjunto de 3–5 hashtags dimensionadas",
+      "upstream": "https://github.com/sergebulaev/instagram-skills",
+      "license": "MIT",
+      "dependencies": [
+        "STUDIO.md",
+        "shared-skills/vendor/instagram-skills (references, lib, scripts)"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Instruções de terceiros sem modificação; modo rascunho/manual. Publora, Apify e Pixfaro não configurados.",
+      "tests": [
+        "Descoberta por Codex e Claude",
+        "Links relativos internos e hashes conferidos"
+      ],
+      "known_limitations": [
+        "Instruções e exemplos em inglês",
+        "Heurísticas de algoritmo são do autor, não verificadas pelo estúdio",
+        "Publicação, leitura Apify e geração Pixfaro sem teste real"
+      ]
+    },
+    {
+      "name": "ig-hook-extractor",
+      "source": "vendor/instagram-skills/skills/ig-hook-extractor",
+      "version": "1.0.36",
+      "purpose": "Identificação da fórmula de gancho de Reel ou carrossel",
+      "upstream": "https://github.com/sergebulaev/instagram-skills",
+      "license": "MIT",
+      "dependencies": [
+        "STUDIO.md",
+        "shared-skills/vendor/instagram-skills (references, lib, scripts)"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Instruções de terceiros sem modificação; modo rascunho/manual. Publora, Apify e Pixfaro não configurados.",
+      "tests": [
+        "Descoberta por Codex e Claude",
+        "Links relativos internos e hashes conferidos"
+      ],
+      "known_limitations": [
+        "Instruções e exemplos em inglês",
+        "Heurísticas de algoritmo são do autor, não verificadas pelo estúdio",
+        "Publicação, leitura Apify e geração Pixfaro sem teste real"
+      ]
+    },
+    {
+      "name": "ig-humanizer",
+      "source": "vendor/instagram-skills/skills/ig-humanizer",
+      "version": "1.0.36",
+      "purpose": "Remoção de marcas de texto de IA e auditoria pré-publicação",
+      "upstream": "https://github.com/sergebulaev/instagram-skills",
+      "license": "MIT",
+      "dependencies": [
+        "STUDIO.md",
+        "shared-skills/vendor/instagram-skills (references, lib, scripts)"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Instruções de terceiros sem modificação; modo rascunho/manual. Publora, Apify e Pixfaro não configurados.",
+      "tests": [
+        "Descoberta por Codex e Claude",
+        "Links relativos internos e hashes conferidos"
+      ],
+      "known_limitations": [
+        "Instruções e exemplos em inglês",
+        "Heurísticas de algoritmo são do autor, não verificadas pelo estúdio",
+        "Publicação, leitura Apify e geração Pixfaro sem teste real"
+      ]
+    },
+    {
+      "name": "ig-profile-optimizer",
+      "source": "vendor/instagram-skills/skills/ig-profile-optimizer",
+      "version": "1.0.36",
+      "purpose": "Auditoria e reescrita de perfil",
+      "upstream": "https://github.com/sergebulaev/instagram-skills",
+      "license": "MIT",
+      "dependencies": [
+        "STUDIO.md",
+        "shared-skills/vendor/instagram-skills (references, lib, scripts)"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Instruções de terceiros sem modificação; modo rascunho/manual. Publora, Apify e Pixfaro não configurados.",
+      "tests": [
+        "Descoberta por Codex e Claude",
+        "Links relativos internos e hashes conferidos"
+      ],
+      "known_limitations": [
+        "Instruções e exemplos em inglês",
+        "Heurísticas de algoritmo são do autor, não verificadas pelo estúdio",
+        "Publicação, leitura Apify e geração Pixfaro sem teste real"
+      ]
+    },
+    {
+      "name": "ig-repurposer",
+      "source": "vendor/instagram-skills/skills/ig-repurposer",
+      "version": "1.0.36",
+      "purpose": "Adaptação de conteúdo de outras plataformas",
+      "upstream": "https://github.com/sergebulaev/instagram-skills",
+      "license": "MIT",
+      "dependencies": [
+        "STUDIO.md",
+        "shared-skills/vendor/instagram-skills (references, lib, scripts)"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Instruções de terceiros sem modificação; modo rascunho/manual. Publora, Apify e Pixfaro não configurados.",
+      "tests": [
+        "Descoberta por Codex e Claude",
+        "Links relativos internos e hashes conferidos"
+      ],
+      "known_limitations": [
+        "Instruções e exemplos em inglês",
+        "Heurísticas de algoritmo são do autor, não verificadas pelo estúdio",
+        "Publicação, leitura Apify e geração Pixfaro sem teste real"
+      ]
+    }
+  ],
+  "motion_skills_validation": {
+    "date": "2026-12-07",
+    "instruction_status": "implemented",
+    "frontmatter": "passed: all 17 SKILL.md entrypoints validated with quick_validate.py",
+    "sync": "complete: all 18 shared skills installed for both agents, with 36 relative links and default sync --check passed",
+    "rendering": "passed local software-advertisement CLI exercise: auto motion-init, validate, motion-prepare and qc; 48frames/12fps/320x180 H.264. Four representative workflow selections passed. No paid calls, approval or final export.",
+    "isolated_installation": "passed: all 34 relative links installed and checked across Codex and Claude targets in a temporary checkout; all 11 installer regression tests passed",
+    "reference_analysis": "passed reference-analyze on the generated technical preview: four extracted frames, contact sheet, candidate timeline and storyboard draft. Sampled frames were visually inspected; no audio assessment or semantic auto-analysis is claimed."
+  },
+  "knowledge_skills_validation": {
+    "date": "2026-12-07",
+    "instruction_status": "implemented",
+    "cli_exercise": "passed isolated vault exercise: bounded search results and excerpts, status/category filters, no logging by default, --record opt-in hashed usage, and explicit --output maturity report",
+    "rag": "planned only; no embeddings, vector index or external scheduled task installed",
+    "frontmatter": "passed: all 18 skill entrypoints validated with quick_validate.py",
+    "isolated_installation": "passed: all 36 relative links installed and checked for Codex and Claude in a temporary checkout",
+    "real_vault": "passed knowledge-check: 32 notes, 1 Canvas, 149 internal links, no errors. Maturity snapshot: 29 relevant notes, 69420 bytes, 5697 words, 31 experimental and 1 tested, zero validated experiments, 5 projects scanned and zero completed with current technical evidence, zero opt-in usage records; continue_textual, RAG false. Tokens and semantic benefit unknown.",
+    "sync": "complete: knowledge-curator installed for Codex and Claude as part of the 18 shared skills; interactive discovery pending"
+  },
+  "installation_validation": {
+    "date": "2026-12-07",
+    "status": "complete",
+    "skills": 33,
+    "relative_links": 66,
+    "agents": [
+      "codex",
+      "claude"
+    ],
+    "evidence": "/tmp/studio-skills33-check.json",
+    "client_interactive_discovery": "pending for the15 newly added skills"
+  },
+  "foundation_skills_validation": {
+    "date": "2026-12-07",
+    "new_skills": [
+      "viral-research",
+      "storytelling",
+      "story-bible",
+      "character-creator",
+      "character-animation",
+      "scene-builder",
+      "camera-director",
+      "lip-sync",
+      "voice-generator",
+      "sound-designer",
+      "motion-graphics",
+      "what-if-video",
+      "pov-video",
+      "subtitles",
+      "color-grading"
+    ],
+    "instruction_status": "implemented",
+    "frontmatter": "passed:33 SKILL.md files",
+    "installation": "passed:66 relative links across33 skills for both agents; sync --check complete",
+    "backend_validation": "Instructions do not certify rigs, TTS, lip sync, POV, HDR or model integrations that remain pending.",
+    "installer_tests": "passed:11 regression tests"
+  }
+}

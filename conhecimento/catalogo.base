@@ -1,0 +1,23 @@
+filters:
+  and:
+    - file.ext == "md"
+    - not:
+        - file.inFolder("templates")
+views:
+  - type: table
+    name: Conhecimento
+    order:
+      - file.name
+      - tipo
+      - categoria
+      - status
+      - ultima_revisao
+  - type: table
+    name: Validados
+    filters:
+      and:
+        - note.status == "validado"
+    order:
+      - file.name
+      - categoria
+      - testes

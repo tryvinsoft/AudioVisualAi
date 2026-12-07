@@ -1,0 +1,17 @@
+{
+  "original_bytes": 29081,
+  "original_sha256": "16e27be31daaee39ccaa5f5eaa51f4fe312471df76b74c991c27f5e95a6d892d",
+  "expansion_sha256": "3d503bf80f6fcbca6282a59fb139385602a4927347b4d3623b6da014fe2f5c5c",
+  "motion_graphics_prompts_sha256": "b8bb855c7ac50ee40fd85d7a391d65cffba681aedd14151eac29d3089a109edb",
+  "preservation": "Original integral mantido como prefixo byte a byte; extensao anexada sem alterar texto anterior.",
+  "additional_specs": [
+    {
+      "name": "Obsidian — base compartilhada",
+      "sha256": "9fb6c0208a001f640529f410002edb66c02e3a68b87ea0c1a46d6cf1d28d088c"
+    },
+    {
+      "name": "Evolução da base — Obsidian e RAG",
+      "sha256": "260d8266f9d86362771fd634909e2b0c988e559bc335edca3a2f08e9b684d4bd"
+    }
+  ]
+}

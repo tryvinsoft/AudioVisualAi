@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "id": "proposta-e-se-gravidade",
+  "title": "E se a gravidade fizesse uma pausa?",
+  "created_at": "2026-12-07T04:57:45+00:00",
+  "updated_at": "2026-12-07T05:07:28+00:00",
+  "revision": 3,
+  "stage": "export",
+  "history": [
+    {
+      "at": "2026-12-07T04:57:50+00:00",
+      "agent": "codex",
+      "stage": "preview",
+      "summary": "Proposta original com3 cenas, roteiro, Story Bible, keyframes e animatic narrado de9.17s; QC técnico passou. Sem revisão auditiva nem aprovação.",
+      "next_action": "Apresentar storyboard e animatic ao usuário, coletar ajustes; completar referências e só então registrar aprovação humana se recebida."
+    },
+    {
+      "at": "2026-12-07T05:01:19+00:00",
+      "agent": "codex",
+      "stage": "preview",
+      "summary": "Proposta original com3 cenas, roteiro, Story Bible, keyframes e animatic narrado de9.17s; QC técnico passou. Sem revisão auditiva nem aprovação.",
+      "next_action": "Apresentar storyboard e animatic ao usuário, coletar ajustes; completar referências e só então registrar aprovação humana se recebida."
+    },
+    {
+      "at": "2026-12-07T05:07:28+00:00",
+      "agent": "codex",
+      "stage": "export",
+      "summary": "Versão aprovada e exportada em exportacoes/final-all-8ed580651e.mp4. QC técnico aprovado, 220 frames, H.264/AAC e legendas SRT/VTT.",
+      "next_action": "Usar o MP4 local e registrar qualquer ajuste futuro como nova revisão."
+    }
+  ],
+  "next_action": "Usar o MP4 local e registrar qualquer ajuste futuro como nova revisão."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "proposta-pov-estufa",
+  "title": "POV: a estufa da aurora",
+  "created_at": "2026-12-07T04:58:06+00:00",
+  "updated_at": "2026-12-07T05:07:28+00:00",
+  "revision": 4,
+  "stage": "export",
+  "history": [
+    {
+      "at": "2026-12-07T04:58:10+00:00",
+      "agent": "codex",
+      "stage": "preview",
+      "summary": "Proposta original com3 cenas, roteiro, Story Bible, keyframes e animatic narrado de9.12s; QC técnico passou. Sem revisão auditiva nem aprovação.",
+      "next_action": "Apresentar storyboard e animatic ao usuário, coletar ajustes; completar referências e só então registrar aprovação humana se recebida."
+    },
+    {
+      "at": "2026-12-07T05:01:21+00:00",
+      "agent": "codex",
+      "stage": "preview",
+      "summary": "Proposta original com3 cenas, roteiro, Story Bible, keyframes e animatic narrado de9.12s; QC técnico passou. Sem revisão auditiva nem aprovação.",
+      "next_action": "Apresentar storyboard e animatic ao usuário, coletar ajustes; completar referências e só então registrar aprovação humana se recebida."
+    },
+    {
+      "at": "2026-12-07T05:02:37+00:00",
+      "agent": "codex",
+      "stage": "preview",
+      "summary": "Proposta original com3 cenas, roteiro, Story Bible, keyframes e animatic narrado de9.12s; QC técnico passou. Sem revisão auditiva nem aprovação.",
+      "next_action": "Apresentar storyboard e animatic ao usuário, coletar ajustes; completar referências e só então registrar aprovação humana se recebida."
+    },
+    {
+      "at": "2026-12-07T05:07:28+00:00",
+      "agent": "codex",
+      "stage": "export",
+      "summary": "Versão aprovada e exportada em exportacoes/final-all-c37ff294d9.mp4. QC técnico aprovado, 219 frames, H.264/AAC e legendas SRT/VTT.",
+      "next_action": "Usar o MP4 local e registrar qualquer ajuste futuro como nova revisão."
+    }
+  ],
+  "next_action": "Usar o MP4 local e registrar qualquer ajuste futuro como nova revisão."
+}

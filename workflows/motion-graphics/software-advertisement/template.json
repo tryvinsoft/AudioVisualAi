@@ -1,0 +1,311 @@
+{
+  "schema_version": "1.0",
+  "status": {
+    "parameterized_plan": "implemented",
+    "template_validation": "pending",
+    "preview": "renderer_subset_pending_test",
+    "campaign": "not_produced"
+  },
+  "time_model": "Integer frames. end_frame is exclusive; total duration is duration_frames/fps. Rescale boundaries together when duration changes.",
+  "input_contract": {
+    "source_evidence": "assets.json records origin, author, licence and consent. External claims reference a source URL/file and review status.",
+    "missing_input": "Use labelled synthetic demonstrations; never invent brand assets, product functions, historical data, prices or delivery conditions."
+  },
+  "production_flow": [
+    "briefing",
+    "reference-analysis",
+    "creative-direction",
+    "story-bible",
+    "script",
+    "storyboard",
+    "animatic",
+    "storyboard-approval",
+    "narration-if-needed",
+    "editable-assets",
+    "animation",
+    "camera",
+    "sound-design",
+    "subtitles",
+    "timeline",
+    "preview",
+    "quality-control",
+    "export"
+  ],
+  "audio": {
+    "narration": "Optional. When speech exists, record/generate it after approved storyboard, then retime dependent motion using measured duration.",
+    "music": "Original/licensed instrumental; store licence, stems and selected cut points.",
+    "sync": "Cue frames live in timeline.events; convert once via fps. No private voice samples in Git.",
+    "demo": "No claim of TTS/music integration from a silent render or technical tone.",
+    "mix_quality": [
+      "Speech remains intelligible",
+      "No clipping or abrupt tails",
+      "Cue transient matches visual event",
+      "Measure loudness and document listening limitations"
+    ]
+  },
+  "editable_sources": [
+    "PROJECT.md",
+    "STATUS.md",
+    "TASKS.md",
+    "DECISIONS.md",
+    "HANDOFF.md",
+    "manifest.json",
+    "timeline.json",
+    "assets.json",
+    "approvals.json",
+    "storyboard.md",
+    "source components and parameter files",
+    "audio stems and SRT/VTT when applicable"
+  ],
+  "export": {
+    "container": "mp4",
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac when audio exists",
+    "final_requires": "Storyboard approval tied to current storyboard/timeline hash; QC reviewed; licensed assets; actual brand/content inputs.",
+    "partial_render": "Keep global frame positions; select scene ID. Check transitions to neighbouring scenes before replacing final cut."
+  },
+  "agent_compatibility": {
+    "contract": "Shared CLI and repository state; no provider-specific implementation.",
+    "codex": "Use AGENTS.md + STUDIO.md + project handoff.",
+    "claude_code": "Use CLAUDE.md + STUDIO.md + same project handoff.",
+    "validated_scope": "Static shared contract and template checks; end-to-end agent sessions must be evidenced separately."
+  },
+  "id": "software-advertisement",
+  "aliases": [
+    "software-reference-ad"
+  ],
+  "tags": [
+    "software",
+    "plataforma",
+    "saas",
+    "interface",
+    "aplicativo",
+    "app",
+    "sistema",
+    "notion",
+    "ui"
+  ],
+  "title": "Tudo em fluxo",
+  "defaults": {
+    "fps": 30,
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "duration_frames": 855
+  },
+  "motion_spec": {
+    "template": "software-advertisement",
+    "title": "Tudo em fluxo",
+    "palette": [
+      "#F4F4F2",
+      "#11131A",
+      "#4D72D8",
+      "#C9D3EA"
+    ],
+    "motion_blur": 2,
+    "product": {
+      "label": "Sistema demonstrativo",
+      "kind": "laptop"
+    },
+    "claims": []
+  },
+  "inputs": [
+    {
+      "name": "reference_video",
+      "required_for_reverse_analysis": true,
+      "description": "Vídeo autorizado. Sem arquivo real, declarar que não houve análise cena a cena."
+    },
+    {
+      "name": "software_evidence",
+      "required_for_final": true,
+      "description": "URL/capturas autorizadas e funcionalidades comprovadas."
+    },
+    {
+      "name": "editable_ui",
+      "required_for_final": true,
+      "description": "Componentes individuais reconstruídos de telas reais."
+    },
+    {
+      "name": "locale",
+      "default": "pt-BR"
+    },
+    {
+      "name": "cta",
+      "default": "Conheça o projeto",
+      "description": "Não usar Comece grátis sem comprovação."
+    }
+  ],
+  "art_direction": {
+    "selection_rationale": "Demonstrar funcionalidades reais e mudanças de estado de uma interface com narrativa de problema/solução.",
+    "palette_rule": "Baseline genérico claro/escuro/azul; substituir por marca comprovada.",
+    "typography": "Sem serifa, hierarquia por tamanho/peso, espaço para português.",
+    "composition": "Texto curto → UI editável → dispositivo → mensagem final.",
+    "originality": "Usar ritmo da referência como estudo; símbolos/UI de marca só com autorização."
+  },
+  "sequence": [
+    {
+      "id": "problem",
+      "start_seconds": 0,
+      "end_seconds": 4,
+      "purpose": "Estabelecer problema",
+      "elements": [
+        "separate cards",
+        "headline"
+      ],
+      "motion": [
+        "type entrances",
+        "alternating contrast",
+        "cards spread"
+      ],
+      "text": "Ideias em movimento",
+      "camera": "Pullback to show dispersed cards",
+      "sfx": [
+        "soft card accents"
+      ],
+      "keyframe": "Cards e textos com áreas de leitura preservadas.",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "id": "convergence",
+      "start_seconds": 4,
+      "end_seconds": 7,
+      "purpose": "Conectar problema e proposta",
+      "elements": [
+        "large type",
+        "converging cards"
+      ],
+      "motion": [
+        "type wipe",
+        "circular convergence",
+        "settle"
+      ],
+      "text": "Conecte os próximos passos",
+      "camera": "Graphic scale change",
+      "sfx": [
+        "sweep"
+      ],
+      "keyframe": "Convergência motivada sem alegar marca específica.",
+      "start_frame": 120,
+      "end_frame": 210
+    },
+    {
+      "id": "demonstration",
+      "start_seconds": 7,
+      "end_seconds": 16,
+      "purpose": "Mostrar UI em estados consistentes",
+      "elements": [
+        "typed page title",
+        "block menu",
+        "task board",
+        "named cursor"
+      ],
+      "motion": [
+        "typing",
+        "cursor path",
+        "menu open",
+        "card state change",
+        "counter update"
+      ],
+      "text": "Projeto demonstrativo",
+      "camera": "Frame components then reveal interface",
+      "sfx": [
+        "typing ticks",
+        "click",
+        "confirmation"
+      ],
+      "keyframe": "Tarefa muda uma única vez; contadores acompanham estado.",
+      "start_frame": 210,
+      "end_frame": 480
+    },
+    {
+      "id": "device",
+      "start_seconds": 16,
+      "end_seconds": 22,
+      "purpose": "Contextualizar UI e benefício",
+      "elements": [
+        "laptop mesh",
+        "interface",
+        "floating project cards"
+      ],
+      "motion": [
+        "device perspective rotation",
+        "cards depth offset",
+        "screen approach"
+      ],
+      "text": "Crie. Planeje. Avance.",
+      "camera": "Orbit small arc; then screen push",
+      "sfx": [
+        "subtle transitions"
+      ],
+      "keyframe": "Baseline pode usar proxy; produção requer geometria/espessura reais.",
+      "start_frame": 480,
+      "end_frame": 660
+    },
+    {
+      "id": "message",
+      "start_seconds": 22,
+      "end_seconds": 28.5,
+      "purpose": "Mensagem e CTA",
+      "elements": [
+        "headline",
+        "product identity",
+        "button",
+        "cursor"
+      ],
+      "motion": [
+        "kinetic type",
+        "cursor approach",
+        "hold last2s from frame795"
+      ],
+      "text": "Conheça o projeto",
+      "camera": "Static final reading composition",
+      "sfx": [
+        "final soft accent"
+      ],
+      "keyframe": "CTA não promete plano grátis sem fonte.",
+      "start_frame": 660,
+      "end_frame": 855
+    }
+  ],
+  "transitions": [
+    "Problem cards converge into interface shell",
+    "Typed title and cursor events share same frame clock",
+    "Screen shape matches device screen",
+    "End card holds long enough for CTA"
+  ],
+  "camera": {
+    "preview": "Deterministic 2D component animation; laptop geometry/proxy as supported by current renderer.",
+    "production": "True notebook with keyboard, screen thickness, perspective and lighting in Blender/Three.js."
+  },
+  "quality_control": [
+    "All texts in requested locale incl. secondary menus",
+    "No invented platform feature or free plan",
+    "Task counts consistent with shown state",
+    "Cursor starts/ends on actual targets",
+    "Typing punctuation/accent rendering checked",
+    "Real app remains distinguishable from demonstrative UI",
+    "Voice paced before retiming final motion"
+  ],
+  "render_capabilities": {
+    "preview_supported_subset": [
+      "editable procedural UI",
+      "typing and cursor",
+      "menu and task state",
+      "counter update",
+      "kinetic typography"
+    ],
+    "planned_or_external": [
+      "complete real product interface reconstruction",
+      "verified campaign reference timings",
+      "notebook PBR render",
+      "natural advertising narration",
+      "collaborative app functionality"
+    ],
+    "limits": "Procedural CPU baseline is a technical animatic. It does not validate the finish, identity or factual accuracy of the original campaign.",
+    "renderer": "core/studio/motion.py; check capabilities and tests before production"
+  },
+  "reference_prompt": "referencias/prompts/motion-graphics/03-software-advertisement.md"
+}

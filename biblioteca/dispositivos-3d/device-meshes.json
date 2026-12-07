@@ -1,0 +1,22 @@
+{
+  "card": {
+    "width": 2.5,
+    "height": 1.55,
+    "depth": 0.08
+  },
+  "phone": {
+    "width": 1.35,
+    "height": 2.5,
+    "depth": 0.14
+  },
+  "laptop": {
+    "width": 2.6,
+    "height": 1.65,
+    "depth": 0.1
+  },
+  "units": "arbitrary study units; not dimensions of any branded product.",
+  "origin": "Original neutral cuboid device proxies.",
+  "license": "Original studio fixture.",
+  "status": "Simple geometry baseline; rounded edges, hinges, keyboard and exact branded geometry need separate modelling.",
+  "consumer": "core/studio/motion.py product-3d"
+}

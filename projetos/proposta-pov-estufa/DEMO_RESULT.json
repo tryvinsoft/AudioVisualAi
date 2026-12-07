@@ -1,0 +1,16 @@
+{
+  "project": "/home/thxssio/AudioVisualAi/projetos/proposta-pov-estufa",
+  "preview": "/home/thxssio/AudioVisualAi/projetos/proposta-pov-estufa/previews/animatic.mp4",
+  "storyboard": "/home/thxssio/AudioVisualAi/projetos/proposta-pov-estufa/storyboard/STORYBOARD.md",
+  "duration_frames": 219,
+  "fps": 24,
+  "resolution": [
+    640,
+    360
+  ],
+  "qc_passed": true,
+  "approval": "approved_for_local_export",
+  "source_sha256": "9328e58b9eb80e7057326a53963b693d5c771c9f8c069f11c5601b8df71f3368",
+  "export": "exportacoes/final-all-c37ff294d9.mp4",
+  "approval_sha256": "a2e552b1698ae77308cb97da965a6d71a34f52dff8c2c733e6ded8f90943f7d0"
+}

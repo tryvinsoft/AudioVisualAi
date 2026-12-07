@@ -1,0 +1,16 @@
+{
+  "project": "/home/thxssio/AudioVisualAi/projetos/proposta-e-se-gravidade",
+  "preview": "/home/thxssio/AudioVisualAi/projetos/proposta-e-se-gravidade/previews/animatic.mp4",
+  "storyboard": "/home/thxssio/AudioVisualAi/projetos/proposta-e-se-gravidade/storyboard/STORYBOARD.md",
+  "duration_frames": 220,
+  "fps": 24,
+  "resolution": [
+    640,
+    360
+  ],
+  "qc_passed": true,
+  "approval": "approved_for_local_export",
+  "source_sha256": "bd8836fab9e0d0498642aa8176da51333b12643f78e70ae3827b8bde1e090025",
+  "export": "exportacoes/final-all-8ed580651e.mp4",
+  "approval_sha256": "4392145f8fa2a03a4d077f9b367c60a7f9bd0fecedf2cd2157259d0f0dddacf2"
+}

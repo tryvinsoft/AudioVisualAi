@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "project_id": "proposta-edicao-bancada",
+  "assets": [
+    {
+      "id": "voice-1",
+      "kind": "audio",
+      "path": "media/voice-1.wav",
+      "sha256": "a67f5a3449304f941ef22b89d9f183bea316773374d748ca1ccc14748b8d339c",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "voice-2",
+      "kind": "audio",
+      "path": "media/voice-2.wav",
+      "sha256": "bcb7aeef560522e208578814c6399eea8c23daea7597f651f6bd49c826e5f788",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "voice-3",
+      "kind": "audio",
+      "path": "media/voice-3.wav",
+      "sha256": "2284f190cae61ca929e4d2b8d3b63fb9ca5a4f5df9c316ae6eaa7043a81809dd",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "music-guide",
+      "kind": "audio",
+      "path": "media/music-guide.wav",
+      "sha256": "0678600138162fb8368366954b2b2ac817451bda67c711ef2b41bce614739e1f",
+      "source": "procedural original sine chord; scripts/build_demonstratives.py",
+      "license": "Original studio demonstration signal"
+    },
+    {
+      "id": "sfx-guide",
+      "kind": "audio",
+      "path": "media/sfx-guide.wav",
+      "sha256": "aaa6494caec24ec7b4d84c3635c2196e97c9ff88f4fe475cb9daaf863aa08d14",
+      "source": "procedural original decaying pulse; scripts/build_demonstratives.py",
+      "license": "Original studio demonstration signal"
+    },
+    {
+      "id": "raw-bancada",
+      "kind": "video",
+      "path": "media/raw-bancada.mp4",
+      "sha256": "d0d2736799d29777abd516ee81b90972a4ec3840a5b4431b26fd980bb21741ee",
+      "source": "procedural original unedited 20s take, generated locally by scripts/build_demonstratives.py",
+      "license": "Original studio synthetic source; no third-party footage"
+    }
+  ]
+}

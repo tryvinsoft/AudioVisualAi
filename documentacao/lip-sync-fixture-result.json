@@ -1,0 +1,163 @@
+{
+  "text": "Bia, meu mapa move a boca.",
+  "voice": "espeak-ng pt-br local synthetic guide",
+  "audio_sample_rate": 22050,
+  "audio_duration_seconds": 2.1550113378684808,
+  "frames": 59,
+  "resolution": [
+    640,
+    360
+  ],
+  "quantization": {
+    "fps": 24,
+    "frame_interval_ms": 41.666666666666664,
+    "max_start_quantization_ms": 41.33333333333326,
+    "phoneme_landmarks": 23,
+    "landmarks_shown": 21,
+    "landmarks_shorter_than_display_sampling": 2,
+    "method": "A frame uses the last TTS phoneme whose audio_position is <= frame timestamp; future landmarks are never anticipated."
+  },
+  "bilabial_closures": 6,
+  "visemes": [
+    "closed",
+    "labiodental",
+    "narrow",
+    "open",
+    "rest",
+    "rounded",
+    "wide"
+  ],
+  "landmarks": [
+    {
+      "time_ms": 13,
+      "phoneme": "b",
+      "viseme": "closed"
+    },
+    {
+      "time_ms": 51,
+      "phoneme": "i",
+      "viseme": "wide"
+    },
+    {
+      "time_ms": 170,
+      "phoneme": ";",
+      "viseme": "narrow"
+    },
+    {
+      "time_ms": 208,
+      "phoneme": "&",
+      "viseme": "narrow"
+    },
+    {
+      "time_ms": 265,
+      "phoneme": "_:",
+      "viseme": "rest"
+    },
+    {
+      "time_ms": 440,
+      "phoneme": "_",
+      "viseme": "rest"
+    },
+    {
+      "time_ms": 440,
+      "phoneme": "m",
+      "viseme": "closed"
+    },
+    {
+      "time_ms": 524,
+      "phoneme": "eU",
+      "viseme": "narrow"
+    },
+    {
+      "time_ms": 631,
+      "phoneme": "m",
+      "viseme": "closed"
+    },
+    {
+      "time_ms": 707,
+      "phoneme": "a",
+      "viseme": "open"
+    },
+    {
+      "time_ms": 830,
+      "phoneme": "p",
+      "viseme": "closed"
+    },
+    {
+      "time_ms": 863,
+      "phoneme": "&",
+      "viseme": "narrow"
+    },
+    {
+      "time_ms": 937,
+      "phoneme": "m",
+      "viseme": "closed"
+    },
+    {
+      "time_ms": 1027,
+      "phoneme": "O",
+      "viseme": "rounded"
+    },
+    {
+      "time_ms": 1131,
+      "phoneme": "v",
+      "viseme": "labiodental"
+    },
+    {
+      "time_ms": 1221,
+      "phoneme": "j",
+      "viseme": "wide"
+    },
+    {
+      "time_ms": 1308,
+      "phoneme": "a",
+      "viseme": "open"
+    },
+    {
+      "time_ms": 1384,
+      "phoneme": "b",
+      "viseme": "closed"
+    },
+    {
+      "time_ms": 1468,
+      "phoneme": "o",
+      "viseme": "rounded"
+    },
+    {
+      "time_ms": 1667,
+      "phoneme": "k",
+      "viseme": "narrow"
+    },
+    {
+      "time_ms": 1717,
+      "phoneme": "&",
+      "viseme": "narrow"
+    },
+    {
+      "time_ms": 1805,
+      "phoneme": "_:",
+      "viseme": "rest"
+    },
+    {
+      "time_ms": 2155,
+      "phoneme": "_",
+      "viseme": "rest"
+    }
+  ],
+  "qc_passed": true,
+  "output": "logs/lip-sync-fixture-20261207/fixture.mp4",
+  "limitations": [
+    "Landmarks originate from the same synthesizer as the PCM; this is not independent forced-alignment accuracy against a recording.",
+    "Phoneme-to-viseme mapping is a documented approximation; no detailed jaw, tongue or coarticulation model.",
+    "Quantization measures scheduling error only, not human perceptual lip-sync quality. Short events may be skipped at24fps.",
+    "RMS is measured from PCM and modulates vowel aperture lightly; mouth shape selection uses phoneme events rather than random opening.",
+    "No direct auditory quality assessment or human character-animation approval was performed. Existing production storyboards were not changed."
+  ],
+  "reproduction": {
+    "second_output_dir": "/tmp/lip-sync-fixture-clean-20261207",
+    "same_landmarks": true,
+    "same_quantization": true,
+    "same_pcm_sha256": true,
+    "source_sha256": "05337ab4930a77954fb43da90797736e103b282e95950d1964163e898c97bf63"
+  }
+}

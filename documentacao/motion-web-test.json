@@ -1,0 +1,36 @@
+{
+  "aneis": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 480,
+        "height": 270,
+        "r_frame_rate": "12/1",
+        "nb_frames": "24"
+      }
+    ],
+    "frame_sha256": {
+      "0": "32241ebdd6782ddda56ddeb6560641217b7244561f4074a2ad60113180bf607e",
+      "0.4": "6371506b0d5cde00f697a95baf803005a8317782b67935a0f9641357ffdb15af",
+      "1.4": "99e1f223086a688921e8056309f90b5cd5c4175307f658fa6876b9bef77ddc39"
+    }
+  },
+  "placa": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 480,
+        "height": 270,
+        "r_frame_rate": "24/1",
+        "nb_frames": "48"
+      }
+    ],
+    "frame_sha256": {
+      "0": "788d99604c49bf2705a47c1c2df8d824da6bbd00e974a98d79ea5ce1f2a3dc53",
+      "0.4": "ce0c9fb9bd4602400bb32dcbddd076f4d6d6403b6010550527d339bd1860f2bd",
+      "1.4": "13b073f2756a3e1ad5173e4ffe78387babe6ee0b93650f7df3060f18ec3237c0"
+    }
+  }
+}

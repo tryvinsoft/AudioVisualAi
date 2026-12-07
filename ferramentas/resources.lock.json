@@ -1,0 +1,586 @@
+{
+  "lemo": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "directory": "lemo-439b98af08",
+    "files": [
+      {
+        "path": "DIRECTOR.md",
+        "size": 13679,
+        "blob": "65484553a69e9052ec50c31741b742be3cc9f9fd"
+      },
+      {
+        "path": "LICENSE",
+        "size": 8317,
+        "blob": "ccf4f6a1d81111fc2d609874e0e08f6955209a3d"
+      },
+      {
+        "path": "LICENSES/CC-BY-NC-4.0.txt",
+        "size": 19347,
+        "blob": "fe463e0f7888bbf8b82e42d55f5743508ddafb7e"
+      },
+      {
+        "path": "TECHNIQUE.md",
+        "size": 14422,
+        "blob": "0e61c4ec98c3f667ee00c614ddde3bbf1c800124"
+      },
+      {
+        "path": "styleboard/catalog.json",
+        "size": 58176,
+        "blob": "0bdd6b3763f0e2ceb6272cd3d4bcbe67868c98fc"
+      },
+      {
+        "path": "styles/README.md",
+        "size": 13728,
+        "blob": "3af20244c8e9b6930911075fa84aae263708da1c"
+      },
+      {
+        "path": "styles/archive-lighttable/STYLE.md",
+        "size": 13338,
+        "blob": "d3f5afde708f94af9347ff05d10f4f9860557492"
+      },
+      {
+        "path": "styles/art-deco/STYLE.md",
+        "size": 12196,
+        "blob": "3cd68b219282eab2d3fdb60e18f465787a54c388"
+      },
+      {
+        "path": "styles/ascii-crt/STYLE.md",
+        "size": 12200,
+        "blob": "a804f063b921a38e95c50301deaa088b35f37715"
+      },
+      {
+        "path": "styles/assembly-line-diagram/STYLE.md",
+        "size": 16267,
+        "blob": "a61cb0ccc2bc7475276c1801bc6af7f48946f5d0"
+      },
+      {
+        "path": "styles/backrooms/STYLE.md",
+        "size": 12620,
+        "blob": "a2aab364447994ab9159e773cfb2d09bebfc786f"
+      },
+      {
+        "path": "styles/bauhaus-shapes/STYLE.md",
+        "size": 10062,
+        "blob": "06662bc4db9a72de98775d7b162f2c791afe0c3b"
+      },
+      {
+        "path": "styles/blueprint/STYLE.md",
+        "size": 12323,
+        "blob": "08c33019ee14b8ecff9254c29b32a0a4c15ec1fe"
+      },
+      {
+        "path": "styles/brick-toy/STYLE.md",
+        "size": 12556,
+        "blob": "a93656c9c254fe36ff8ed94dfde04d79ccf9e7dd"
+      },
+      {
+        "path": "styles/briefing-board/STYLE.md",
+        "size": 13328,
+        "blob": "912cae2d8cd1db96f9434e2ceb2e73f07b61dfad"
+      },
+      {
+        "path": "styles/caption-news/STYLE.md",
+        "size": 17252,
+        "blob": "de2928a0561c71e7196566595d2652ef7e76a161"
+      },
+      {
+        "path": "styles/cel-anime-80s/STYLE.md",
+        "size": 12647,
+        "blob": "bde19c4d29f1d15dcb6ee1f4b5abcfbfbfa0d35f"
+      },
+      {
+        "path": "styles/chalkboard/STYLE.md",
+        "size": 18516,
+        "blob": "8a51235be905fe905a91ee751ee7c97dfb09e90d"
+      },
+      {
+        "path": "styles/circuit-board/STYLE.md",
+        "size": 22762,
+        "blob": "eb932d35d50f650845801aaa61f98a6818d9d55b"
+      },
+      {
+        "path": "styles/city-symphony/STYLE.md",
+        "size": 18480,
+        "blob": "0907cfb2164056f5bacc5748191350bfd92ace75"
+      },
+      {
+        "path": "styles/colored-pencil/STYLE.md",
+        "size": 10770,
+        "blob": "ed3b621a5658ef287280bbf4408f4ce4c8834294"
+      },
+      {
+        "path": "styles/comic-history/STYLE.md",
+        "size": 14198,
+        "blob": "9e905321313bb42d9e04222e2148d59f37bd0d88"
+      },
+      {
+        "path": "styles/countdown/STYLE.md",
+        "size": 17032,
+        "blob": "3c9d4386120211931895ebdd61eabc1d0fbc805b"
+      },
+      {
+        "path": "styles/crayon-book/STYLE.md",
+        "size": 11339,
+        "blob": "d17e37cdedc5b62a03537066631987cc558e931b"
+      },
+      {
+        "path": "styles/crayon-world/STYLE.md",
+        "size": 12504,
+        "blob": "f83457b215ab4fc8dc894790bff2a5682125f136"
+      },
+      {
+        "path": "styles/dark-documentary/STYLE.md",
+        "size": 11989,
+        "blob": "bf532b91b0d62dfac5705f98caccffb3dbeb96e0"
+      },
+      {
+        "path": "styles/dark-keynote/STYLE.md",
+        "size": 12164,
+        "blob": "a2c94fd284715fe1b1da718b7f2404a12171a434"
+      },
+      {
+        "path": "styles/data-physical/STYLE.md",
+        "size": 13473,
+        "blob": "673d7b486b92114364f4378db883a0acf960f25f"
+      },
+      {
+        "path": "styles/dataviz/STYLE.md",
+        "size": 11415,
+        "blob": "1d3c361cd488f053388be6d98120a9dcfa8033a1"
+      },
+      {
+        "path": "styles/desktop-flythrough/STYLE.md",
+        "size": 22483,
+        "blob": "5d2fe363fd62f9e07150bd33f36b4594ae7ac16e"
+      },
+      {
+        "path": "styles/double-exposure/STYLE.md",
+        "size": 16706,
+        "blob": "3c8c120a94e48f4c6700212b82ce8e7488dd5151"
+      },
+      {
+        "path": "styles/engraving/STYLE.md",
+        "size": 12338,
+        "blob": "b9529171436dfb98516756181b83aaf1afe29f1b"
+      },
+      {
+        "path": "styles/firefly-pointillism/STYLE.md",
+        "size": 12898,
+        "blob": "a0339844f0e86ecb8e685162ae8053bfbb9df28f"
+      },
+      {
+        "path": "styles/flat-space-explainer/STYLE.md",
+        "size": 12570,
+        "blob": "81e2ad5e3cdaaa5798f57710c1d75dbdbb802a36"
+      },
+      {
+        "path": "styles/flow-field/STYLE.md",
+        "size": 16790,
+        "blob": "329c85d4b78d2458595558371521282c3aae4247"
+      },
+      {
+        "path": "styles/game-show/STYLE.md",
+        "size": 12487,
+        "blob": "de252e45a86c92ae641298bf531cf4cd70e162f6"
+      },
+      {
+        "path": "styles/gilded-illumination/STYLE.md",
+        "size": 18009,
+        "blob": "3dda7a90f70c3dad338acdaa609d4ffd28b363fa"
+      },
+      {
+        "path": "styles/glass-product/STYLE.md",
+        "size": 12199,
+        "blob": "01628dbe058a8e63ffb66122d487e1964825fc42"
+      },
+      {
+        "path": "styles/halftone-dossier/STYLE.md",
+        "size": 12417,
+        "blob": "84d1062d2b9cf74ff323aa9da6a330db7cb549ef"
+      },
+      {
+        "path": "styles/hardcore-info/STYLE.md",
+        "size": 14706,
+        "blob": "7e962334c4d3c36c07deb59dbea6722b6673d4ab"
+      },
+      {
+        "path": "styles/hd-2d/STYLE.md",
+        "size": 12396,
+        "blob": "b610ba086e2da032320560872dfa57f337b42402"
+      },
+      {
+        "path": "styles/hologram-hud/STYLE.md",
+        "size": 11833,
+        "blob": "d4d505d0eb74474603b326fadc68416f90b31cde"
+      },
+      {
+        "path": "styles/impasto/STYLE.md",
+        "size": 12013,
+        "blob": "87eb6d8ed9936c26ccd9740f88145be8a0c98d45"
+      },
+      {
+        "path": "styles/ink-wash/STYLE.md",
+        "size": 11277,
+        "blob": "b17e52b77c94ba4a8e99aa7193d7481e800460fd"
+      },
+      {
+        "path": "styles/instruction-manual/STYLE.md",
+        "size": 15982,
+        "blob": "6092798d1f1a60ef9d77e472390349dfa866e1c6"
+      },
+      {
+        "path": "styles/ipad-sketch/STYLE.md",
+        "size": 13302,
+        "blob": "9b06e28e208b547a996eac8a095ec1e7eb2056c1"
+      },
+      {
+        "path": "styles/iso-infographic/STYLE.md",
+        "size": 11989,
+        "blob": "3abfcfb60d912ef32b7de9fe4d047acc60eb8ce6"
+      },
+      {
+        "path": "styles/isometric-picture-book/STYLE.md",
+        "size": 20859,
+        "blob": "676fcd96e74973d9c167794fc5316fe98a7d67c5"
+      },
+      {
+        "path": "styles/kino-montage/STYLE.md",
+        "size": 20124,
+        "blob": "4baf1f5e32b78feba4da5c22100d56c478d22510"
+      },
+      {
+        "path": "styles/lidar-survey/STYLE.md",
+        "size": 13152,
+        "blob": "ecbcc7130552fde9cfb36dc4febf21e58263c4dd"
+      },
+      {
+        "path": "styles/living-screencast/STYLE.md",
+        "size": 11503,
+        "blob": "b36a292f4a7974b33c1ac6144489d030b1279d51"
+      },
+      {
+        "path": "styles/lowpoly-island/STYLE.md",
+        "size": 12310,
+        "blob": "fff411fe84ff3d59f8ddb967fc01d669a1c2f0e6"
+      },
+      {
+        "path": "styles/manga-panels/STYLE.md",
+        "size": 19579,
+        "blob": "dfd0c520a6832c4596f3baacd380d720e6da1ec2"
+      },
+      {
+        "path": "styles/map-explainer/STYLE.md",
+        "size": 15771,
+        "blob": "a6412db4ff7bc5dbc447e1f07202b94a907fb809"
+      },
+      {
+        "path": "styles/marker-paper/STYLE.md",
+        "size": 13388,
+        "blob": "60cfd6df01b6c1f92c1d361d1675848403446424"
+      },
+      {
+        "path": "styles/memphis-diorama/STYLE.md",
+        "size": 19589,
+        "blob": "6f4fa529e8341b0eae48c2e7ec6d09743fbb06db"
+      },
+      {
+        "path": "styles/microgame/STYLE.md",
+        "size": 12565,
+        "blob": "1d2c9a4a124c9dfebcb79ee715211e1bb0f06390"
+      },
+      {
+        "path": "styles/microscope/STYLE.md",
+        "size": 13157,
+        "blob": "004e74a1699f2052398da4c7654c129b6d4eb465"
+      },
+      {
+        "path": "styles/midcentury-toon/STYLE.md",
+        "size": 12620,
+        "blob": "22ca95355affd767f0e9c49b0dae5aa0110136c7"
+      },
+      {
+        "path": "styles/neon-tubes/STYLE.md",
+        "size": 14168,
+        "blob": "75f07ebe1368de3197adc976d7dce1e34bf77bca"
+      },
+      {
+        "path": "styles/news-package/STYLE.md",
+        "size": 20678,
+        "blob": "8e6d145d109284ce9582c34a4d621669a153ab29"
+      },
+      {
+        "path": "styles/newsreel/STYLE.md",
+        "size": 17809,
+        "blob": "018f310f3b916d601b2f87004184f407bbbfa629"
+      },
+      {
+        "path": "styles/one-bit-dither/STYLE.md",
+        "size": 15093,
+        "blob": "76cdb149b4eff983f04f0be25a1cdc971890c804"
+      },
+      {
+        "path": "styles/one-line/STYLE.md",
+        "size": 11372,
+        "blob": "e5731a7f84b07772860db04c3359aefde9642d67"
+      },
+      {
+        "path": "styles/oscilloscope-math/STYLE.md",
+        "size": 11715,
+        "blob": "d113bb7736158d8ff961e83ae195f7a7fe2e23b1"
+      },
+      {
+        "path": "styles/paper-lantern/STYLE.md",
+        "size": 14162,
+        "blob": "b7c5d727c362041c962a43300a6c1ef0d6ac7abd"
+      },
+      {
+        "path": "styles/paper-popup/STYLE.md",
+        "size": 12095,
+        "blob": "cf00194c3d7e57f646ef0abc4d4a12e7094eeddd"
+      },
+      {
+        "path": "styles/papercut-red/STYLE.md",
+        "size": 12450,
+        "blob": "7f870e33d104bf435331feff95d1a23bed890675"
+      },
+      {
+        "path": "styles/pen-plotter/STYLE.md",
+        "size": 12862,
+        "blob": "42c1ae97952dd6592f41152a2f05880f0bb40fe8"
+      },
+      {
+        "path": "styles/pictogram-motion/STYLE.md",
+        "size": 13325,
+        "blob": "def2fcff4c5c085c6c0b3b6f99326cbf2058aca2"
+      },
+      {
+        "path": "styles/pip-simulation/STYLE.md",
+        "size": 13540,
+        "blob": "a2bb7b13c260c7e22010d089d25c95f6d3b94651"
+      },
+      {
+        "path": "styles/pixel-rpg/STYLE.md",
+        "size": 11293,
+        "blob": "f99a8294717d2b296a9209f3944cbe26a6d5d299"
+      },
+      {
+        "path": "styles/pop-art/STYLE.md",
+        "size": 14520,
+        "blob": "eb53c124e91a58b47b07d36fcde4086dbd84315d"
+      },
+      {
+        "path": "styles/precise-mechanism/STYLE.md",
+        "size": 13742,
+        "blob": "d6e357544c1d33cfb2a87cd178fd8e8127a600dd"
+      },
+      {
+        "path": "styles/printed-long-take/STYLE.md",
+        "size": 21028,
+        "blob": "f46805a220ad8e044a1d8453dd0f3fa8abda5b98"
+      },
+      {
+        "path": "styles/risograph/STYLE.md",
+        "size": 12030,
+        "blob": "4b2f4e2c53ff87ae5cddd4e16f6ab4b8a765c4b3"
+      },
+      {
+        "path": "styles/rubber-hose/STYLE.md",
+        "size": 12791,
+        "blob": "7e4212fdbdbef1ac35dd27e6589b4ff9b4076a4d"
+      },
+      {
+        "path": "styles/satellite-briefing/STYLE.md",
+        "size": 13232,
+        "blob": "394c50db2e95aa1c88be6a8856e09faeb517e85b"
+      },
+      {
+        "path": "styles/scifi-toon/STYLE.md",
+        "size": 12755,
+        "blob": "39b2a410d0c6fc2587ae6c62603e128daf6042c1"
+      },
+      {
+        "path": "styles/scratch-film/STYLE.md",
+        "size": 11096,
+        "blob": "d70cfafd5df5fb700659a8dd243167005b67a321"
+      },
+      {
+        "path": "styles/security-xray/STYLE.md",
+        "size": 16759,
+        "blob": "b19ffb6c925d5d42165cc8832c2b4bee78063281"
+      },
+      {
+        "path": "styles/shadow-puppet/STYLE.md",
+        "size": 12787,
+        "blob": "75b626f05d270175d077b64c7cf3592368c03888"
+      },
+      {
+        "path": "styles/silent-film/STYLE.md",
+        "size": 11585,
+        "blob": "144cf0ed868aad8e9e5435ba9c6a6b3da5a5821a"
+      },
+      {
+        "path": "styles/silhouette-rhythm/STYLE.md",
+        "size": 13174,
+        "blob": "e4d637f39199721ee1ae0ad54ed2bb37880b2c02"
+      },
+      {
+        "path": "styles/silkscreen-poster/STYLE.md",
+        "size": 13426,
+        "blob": "5de0c331c4368fdb4e755a6ddf3bb2ed7b33f3b4"
+      },
+      {
+        "path": "styles/sketchnote/STYLE.md",
+        "size": 14047,
+        "blob": "df0a910f95575e36eec67a3fa6a1da162c757ea2"
+      },
+      {
+        "path": "styles/spreadsheet/STYLE.md",
+        "size": 13748,
+        "blob": "7ab076391576575cbce3c03078b83af3fea09123"
+      },
+      {
+        "path": "styles/spy-titles/STYLE.md",
+        "size": 11411,
+        "blob": "3cef2fc775f5474da05598eeb6ffcf9194ec1fe6"
+      },
+      {
+        "path": "styles/stained-glass/STYLE.md",
+        "size": 11945,
+        "blob": "b0527b0b117e62bee1c9201665c6bb42569ee12e"
+      },
+      {
+        "path": "styles/stick-explainer/STYLE.md",
+        "size": 13514,
+        "blob": "d6a7155122c6c197b538f03926431491bb0e5057"
+      },
+      {
+        "path": "styles/swiss-motion/STYLE.md",
+        "size": 10696,
+        "blob": "93020f3881000381785f1cda8b551c7838b25a56"
+      },
+      {
+        "path": "styles/teardown/STYLE.md",
+        "size": 13572,
+        "blob": "3d145b6bc44c388df2d62437bc14ffc5d16e0036"
+      },
+      {
+        "path": "styles/telestrator/STYLE.md",
+        "size": 16954,
+        "blob": "e68778a66484135cd991eb6522deb07bad3c8994"
+      },
+      {
+        "path": "styles/text-flash-cuts/STYLE.md",
+        "size": 15112,
+        "blob": "6ba1fb0a16a20841c055516246470718c69b75c1"
+      },
+      {
+        "path": "styles/thermal-camera/STYLE.md",
+        "size": 13188,
+        "blob": "17cba91f376134ca179a44bb54094ea006d26ac4"
+      },
+      {
+        "path": "styles/tilt-shift/STYLE.md",
+        "size": 12077,
+        "blob": "b65726e68f73b051385a4fd4f9071f2c090076bd"
+      },
+      {
+        "path": "styles/transit-map/STYLE.md",
+        "size": 30614,
+        "blob": "efd6d07099090253d1f1e6a0406abb4a50ce53a8"
+      },
+      {
+        "path": "styles/ukiyoe/STYLE.md",
+        "size": 12441,
+        "blob": "d4af11e9ad82873774ecf867b7aa4463544d5852"
+      },
+      {
+        "path": "styles/urban-sketch/STYLE.md",
+        "size": 11766,
+        "blob": "033bc2e22493e5a93dcd3434c062452010f6fb42"
+      },
+      {
+        "path": "styles/vintage-collage/STYLE.md",
+        "size": 11931,
+        "blob": "6ad1ebc6d7e3f0cc29e88c83d0695341cc1277c5"
+      },
+      {
+        "path": "styles/visual-investigation/STYLE.md",
+        "size": 18977,
+        "blob": "29dc5fca9f966faa0549c6d9d278c87032daa1df"
+      },
+      {
+        "path": "styles/watercolor/STYLE.md",
+        "size": 11099,
+        "blob": "26068ee10232bde36f40f2b49c1b9ea96ee010fb"
+      },
+      {
+        "path": "styles/white-model/STYLE.md",
+        "size": 13579,
+        "blob": "28f4b3bca2fe5ac2fcb949391048f8f5dd42c43d"
+      },
+      {
+        "path": "styles/whiteboard/STYLE.md",
+        "size": 11676,
+        "blob": "faf164bab6fb2e9f967a9f2a8b6e56d8dd928d79"
+      },
+      {
+        "path": "styles/woodcut/STYLE.md",
+        "size": 12194,
+        "blob": "ea4f2acb7b5bdf54ae79c39336f241bbb94c4052"
+      }
+    ]
+  },
+  "higgsfield": {
+    "repository": "mojomast/open-higgsfield-skills",
+    "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+    "directory": "higgsfield-5a1a2d4925",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 1202,
+        "blob": "a26992cc100eda51bf7ee4bc275d382054402753"
+      },
+      {
+        "path": "THIRD_PARTY_LICENSES.md",
+        "size": 28565,
+        "blob": "d482941ed6f1d227cdd7bbc711fbe0e4290e7cc3"
+      },
+      {
+        "path": "skills/shot-planning/SKILL.md",
+        "size": 2158,
+        "blob": "da282e23131064bf787f421a5bf4aeeb73a171a5"
+      },
+      {
+        "path": "skills/shot-planning/references/zerofield-crew-preproduction.md",
+        "size": 9351,
+        "blob": "54af9375e7dda599adfdb3492053b8583ac628d9"
+      },
+      {
+        "path": "skills/shot-planning/references/zerofield-previs-blocking.md",
+        "size": 7472,
+        "blob": "4b8078c03c2cffb0789ed8290abbbbe48ffafe20"
+      },
+      {
+        "path": "skills/shot-planning/references/zerofield-shot-beats.md",
+        "size": 6867,
+        "blob": "641577173167fbd71f6359320717faf94671fce6"
+      },
+      {
+        "path": "skills/story-bible/SKILL.md",
+        "size": 1991,
+        "blob": "4f1bf2be16e412020d01fb311e107573c63b98d9"
+      },
+      {
+        "path": "skills/story-bible/references/fuobe-character-sheet.md",
+        "size": 2465,
+        "blob": "b0334d0c4eede08962b5fc7f8c9a2a23de878026"
+      },
+      {
+        "path": "skills/story-bible/references/seriesmith-episode-script.md",
+        "size": 149242,
+        "blob": "ec9f55cb5e66387760fbdf343a375fc3a18622f3"
+      }
+    ]
+  }
+}
