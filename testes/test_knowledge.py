@@ -100,7 +100,7 @@ class KnowledgeTests(unittest.TestCase):
             self.assertEqual(result["usage"]["recorded_queries"],2)
             self.assertEqual(result["usage"]["repeated_query_events"],1)
             self.assertIsNone(result["unmeasured"]["context_tokens"])
-            self.assertFalse(result["rag_implemented"])
+            self.assertTrue(result["rag_implemented"])
 
     def test_document_count_alone_never_recommends_rag(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -114,7 +114,7 @@ class KnowledgeTests(unittest.TestCase):
                 search_knowledge(root,"zzzzzz missing query",record=True)
             result=assess_maturity(root,root/"projects")
             self.assertEqual(result["recommendation"],"compare_retrieval_experiment")
-            self.assertFalse(result["rag_implemented"])
+            self.assertTrue(result["rag_implemented"])
 
     def test_qualitative_signals_can_trigger_review_below_100_documents(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -125,7 +125,7 @@ class KnowledgeTests(unittest.TestCase):
             result=assess_maturity(root,root/"projects")
             self.assertEqual(result["relevant_documents"],1)
             self.assertEqual(result["recommendation"],"compare_retrieval_experiment")
-            self.assertFalse(result["rag_implemented"])
+            self.assertTrue(result["rag_implemented"])
 
     def test_canvas_nodes_edges_and_file_references(self):
         with tempfile.TemporaryDirectory() as temp:

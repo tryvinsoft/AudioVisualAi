@@ -1,12 +1,59 @@
 # Evolução da recuperação de conhecimento
 
-Estado em 7 de dezembro de 2026: RAG, embeddings, banco vetorial, reranking, Graph RAG e recuperação multimodal estão **planejados**. A etapa atual usa arquivos Markdown, YAML, índices, links e busca textual local. Este documento orienta uma decisão futura; não autoriza instalações, downloads de modelos ou serviços pagos.
+Estado em 7 de dezembro de 2026: etapas 1 e 2 **em piloto**. Ingestão, índice local, BM25, busca vetorial, busca híbrida e avaliação estão implementados. A busca padrão é híbrida, com `embeddinggemma:300m` no Ollama local, e volta ao BM25 se o modelo faltar. Reranking, Graph RAG e multimodal continuam **planejados**. Este documento não autoriza downloads de modelos ou serviços pagos.
+
+## Piloto textual
+
+O usuário decidiu começar antes dos sinais de necessidade previstos abaixo, para não acumular uma base difícil de migrar.
+
+```bash
+python3 -m studio rag-search "pergunta em linguagem comum" --limit 5
+python3 -m studio rag-search "voz" --source projeto
+ollama pull embeddinggemma:300m   # uma vez por máquina, 622 MB, com autorização
+python3 -m studio rag-index
+python3 -m studio rag-status
+python3 -m studio rag-eval --model embeddinggemma:300m
+```
+
+- **Fontes:** notas do Vault, `shared-skills/*/SKILL.md`, registros de `biblioteca/`, Markdown de `documentacao/` e `workflows/`, e PROJECT, DECISIONS e STORYBOARD das produções. Ficam de fora `biblioteca/vozes/`, pacotes de terceiros, templates e projetos `demo-*`. Uma nota nova que siga [METADADOS](../conhecimento/METADADOS.md) entra sozinha, inclusive com propriedades extras. Nota com YAML inválido não entra e gera aviso. Na biblioteca, cada registro JSON com `id` e `nome` vira um documento, como `catalogo.json#transicao-iris`; números e cores ficam só no arquivo original.
+- **Índice:** SQLite com FTS5 em `conhecimento/.knowledge/rag.sqlite`, fora do Git. Cada busca confere os arquivos e reprocessa só o que mudou. `rag-index --rebuild` reconstrói tudo.
+- **Trechos:** seções por título, com até cerca de 1.400 caracteres, sem quebrar parágrafo, código ou tabela. O YAML vira um trecho próprio. Cada resultado traz arquivo, linhas, estado, fontes, limitações e notas ligadas.
+- **Embeddings:** Ollama somente em loopback. Vetores são identificados por conteúdo, digest do modelo e formato de entrada. Sem Ollama ou modelo, a busca padrão volta ao BM25 e avisa.
+- **Filtros:** estado, categoria e fonte valem antes do ranking. Notas desatualizadas só aparecem com `--outdated` ou `--status desatualizado`.
+
+Foram escolhidos SQLite e Python próprio porque não acrescentam dependências nem serviço. Qdrant, Chroma, LanceDB e FAISS não foram testados. Reavaliar se a latência incomodar.
+
+### Medição e escolha do modelo
+
+São 56 consultas em `testes/rag_eval.json`, 54 com resposta esperada, escritas pelo agente antes de medir. **Não são consultas reais do usuário.** Medição de 2026-12-07 em todas as fontes, com 184 documentos e 509 trechos:
+
+| Busca | Certo em 1º | Certo entre os 5 |
+|---|---|---|
+| BM25 | 17/54 | 29/54 |
+| Vetorial `qwen3-embedding:0.6b` | 26/54 | 39/54 |
+| Híbrida `qwen3-embedding:0.6b`, peso 10 | 25/54 | 40/54 |
+| Vetorial `bge-m3` | 22/54 | 41/54 |
+| Híbrida `bge-m3`, peso 10 | 24/54 | 39/54 |
+| Vetorial `embeddinggemma:300m` | 25/54 | 43/54 |
+| **Híbrida `embeddinggemma:300m`, peso 10** | 25/54 | **45/54** |
+
+O critério, definido antes do download, pedia pelo menos quatro acertos a mais que BM25 entre os cinco primeiros, sem piorar o grupo `reserva`, em até 1 s. Modelo e peso foram escolhidos no grupo `ajuste`, onde `embeddinggemma:300m` fez 23/27. No `reserva`, fez 22/27 contra 13/27 do BM25. Uma repetição após atualizar a documentação deu 45/54, contra 30/54 do BM25. A consulta leva cerca de 0,12 s com o modelo carregado na RTX 3050, sem contar a conferência de arquivos, e alguns segundos quando ele precisa carregar. Não houve medição só em CPU.
+
+**A primeira conclusão mudou com o crescimento da base.** Com 96 documentos, a fusão com pesos iguais favorecia `bge-m3`, com 37/42. Depois que a biblioteca de estilos e efeitos entrou, essa configuração caiu para 35/54, abaixo do vetor isolado. Por isso a comparação deve ser repetida a cada crescimento relevante.
+
+Só no Vault, com 33 consultas, `knowledge-search` acertou 19 entre os cinco, BM25 20 e o vetor `embeddinggemma:300m` 26.
+
+`embeddinggemma` segue os Gemma Terms of Use, que têm restrições de uso próprias; não é MIT nem Apache. `bge-m3`, MIT, é a alternativa. O modelo lê até 2.048 tokens por trecho; blocos maiores são truncados no vetor, mas continuam inteiros no BM25.
+
+Em notas sintéticas, com vetores aleatórios de 1.024 dimensões, 10 mil trechos ocuparam 64 MB. A busca BM25 com conferência de arquivos levou 38 ms; a híbrida sem ela, 274 ms, sem contar o embedding da consulta. Isso mede escala, não qualidade.
+
+**Limites:** a busca vetorial sempre devolve os trechos mais próximos, mesmo quando a base não tem a resposta; o agente precisa conferir se o trecho responde. Consultas reais que falharem devem entrar em `rag_eval.json`. Trocar modelo, trechos ou ranking exige nova comparação.
 
 ## Fonte de verdade e etapa atual
 
 `conhecimento/` é o Obsidian Vault compartilhado pelos dois agentes e pelo usuário. O Git versiona as notas. HOME.md e os índices oferecem navegação humana; `knowledge-search` recupera trechos e referências para o agente. Skills organizam procedimentos reutilizáveis, e os arquivos de continuidade e timeline.json continuam sendo a representação operacional das produções. Canvas complementa o planejamento visual.
 
-Use na raiz:
+A busca anterior continua disponível. Use na raiz:
 
 ```bash
 python3 -m studio knowledge-search "iluminação produto" --limit 5
@@ -78,7 +125,7 @@ O ciclo permanece receber tarefa → buscar → verificar → reutilizar/testar 
 
 1. **Ingestão:** ler somente notas e recursos autorizados; validar YAML, IDs, estado e vínculos; produzir manifesto com hashes. Processar somente mudanças e exclusões. Obsidian e Git permanecem a interface e a fonte.
 2. **Chunking:** segmentar por títulos e unidades úteis; manter comandos com contexto, tabelas e parâmetros juntos. Experimentar tamanhos e pequena sobreposição, sem fixá-los como receita. Herde os metadados e preserve relações com nota e seção originais. Um trecho não deve separar um resultado da limitação que o qualifica.
-3. **Representações:** comparar BM25 para termos, comandos e IDs com embeddings para paráfrases e relações em português. Registrar modelo, revisão, dimensão, normalização e requisitos de prefixo do modelo escolhido. Nenhum modelo está escolhido ou baixado.
+3. **Representações:** comparar BM25 para termos, comandos e IDs com embeddings para paráfrases e relações em português. Registrar modelo, revisão, dimensão, normalização e requisitos de prefixo do modelo escolhido. No piloto, `embeddinggemma:300m` superou os outros dois candidatos na comparação acima.
 4. **Recuperação híbrida:** aplicar filtros por estado, categoria, ferramenta e permissões ao conjunto candidato. Comparar rankings lexical, vetorial e combinados. Fusão por ranking é um experimento possível para sinais em escalas diferentes, descrito na [documentação de busca híbrida do Qdrant](https://qdrant.tech/documentation/hybrid-queries/); usar esse exemplo não seleciona Qdrant como backend.
 5. **Reranking e expansão:** comparar reordenação de poucos candidatos com seu custo. Expandir somente seções vizinhas ou notas relacionadas necessárias, evitando carregar o vault inteiro. Retornar trechos, fonte, estado e limites dentro de um orçamento explícito de contexto.
 6. **Índice e cache:** armazenamento local derivado, reconstrução testada, invalidação por conteúdo e política de filtros. Cache deve incluir revisão do corpus, modelo e filtros na chave; uma resposta antiga não deve ressuscitar conhecimento removido ou desatualizado.
@@ -117,8 +164,8 @@ Após a validação do RAG textual, proponha uma avaliação multimodal separada
 ## Decisões, experimentos e próximos passos
 
 - Decisão inicial: manter Markdown, Obsidian, Git, YAML e busca textual como infraestrutura atual; preparar metadados e avaliação sem implementar RAG.
-- Experimentos de RAG realizados: nenhum. Embeddings, BM25, índices vetoriais, reranking, Graph RAG e multimodal não foram instalados nem testados por esta estratégia.
+- Experimentos de RAG realizados: busca textual, BM25, vetorial e híbrida com três modelos, e teste de escala com dados sintéticos. Reranking, Graph RAG e multimodal não foram testados.
 - Teste da etapa textual: busca e filtros retornaram trechos e links; numa cópia temporária, ausência de gravação por padrão, registro optado com hash e salvamento explícito do relatório foram verificados. O vault real passou no teste de integridade. Esses resultados validam o procedimento local, sem demonstrar vantagem de RAG.
-- Decisão do snapshot inicial: continuar com recuperação textual e curadoria; coletar casos reais de dificuldade antes de propor um piloto semântico.
-- Próximo passo: registrar lacunas de recuperação em tarefas reais e reavaliar ao concluir a próxima fase ou observar crescimento significativo. A atividade permanece no roadmap.
+- Decisão do snapshot inicial: continuar com recuperação textual. Substituída no mesmo dia pela decisão do usuário de iniciar o piloto.
+- Próximo passo: acrescentar consultas reais à avaliação e, com elas, testar expansão pelos links do Vault, primeiro experimento da etapa de grafo.
 - Após cada reavaliação, registrar data, escopo, versão do corpus, métricas observadas, desconhecidos, decisão e próximo marco. Persistir somente o relatório solicitado; nenhum agendamento externo é criado.

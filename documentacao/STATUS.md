@@ -14,6 +14,7 @@ Fundação funcional, 47 skills compartilhadas e quatro demonstrativos aprovados
 - yt-dlp com fixture local; Real SFX com sons sintéticos; consulta de metadados no Openverse.
 - Three.js e HyperFrames geraram clipes curtos. ComfyUI executou um job sem modelo, em CPU. [Teste conjunto](multi-engine-test.json).
 - Lip sync experimental em personagem 2D, guiado por fonemas da própria voz sintética. [Escopo](LIP_SYNC_FIXTURE.md).
+- Piloto de RAG textual: `rag-search` híbrido com `embeddinggemma:300m` local. [Medições e limites](RAG_STRATEGY.md).
 
 ## Produções
 

@@ -451,7 +451,7 @@
     {
       "name": "knowledge-curator",
       "version": "0.1.0",
-      "purpose": "Consultar, verificar e curar o vault compartilhado com evidências; reavaliar maturidade sem implementar RAG prematuramente",
+      "purpose": "Consultar, verificar e curar o vault compartilhado com evidências; buscar no RAG textual em piloto",
       "dependencies": [
         "STUDIO.md",
         "conhecimento/HOME.md",
@@ -465,7 +465,7 @@
         "claude"
       ],
       "implementation_status": "implemented",
-      "implementation_scope": "Operating procedure over Markdown/YAML, text retrieval, checks and maturity reports; RAG remains planned",
+      "implementation_scope": "Operating procedure over Markdown/YAML, text retrieval, checks and maturity reports; textual RAG pilot, Graph RAG and multimodal planned",
       "tests": [
         "frontmatter passed quick_validate.py",
         "relative-link installation and --check passed for both agents in an isolated checkout",

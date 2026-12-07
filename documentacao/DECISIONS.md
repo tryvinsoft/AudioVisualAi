@@ -18,3 +18,4 @@
 16. **Áudio decide onde cortar, texto decide o quê:** tempos de palavra do Whisper tiny erraram até 1 s e são realinhados à fala medida.
 17. **Regras para menções explícitas, agente para sentido:** o plano registra motivo e descarte de cada inserção. Alternativa rejeitada: chamar um modelo dentro do núcleo.
 18. **`software-commercial` aponta para o workflow existente**, em vez de criar outra versão.
+19. **RAG textual antecipado:** por decisão do usuário, o piloto começou antes dos sinais de necessidade da decisão 10. Índice SQLite/FTS5 derivado e embeddings por Ollama local, sem dependência nova. Alternativa adiada: banco vetorial dedicado, sem necessidade demonstrada no volume atual. Busca híbrida com `embeddinggemma:300m` adotada após comparar três modelos: 45 de 54 acertos entre os cinco primeiros, contra 29 do BM25.

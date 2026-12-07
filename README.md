@@ -89,7 +89,7 @@ python3 -m studio knowledge-check
 python3 -m studio knowledge-maturity --output documentacao/knowledge-maturity.json
 ```
 
-Consulte antes de implementar, reutilize técnicas/erros e registre resultados depois dos testes. Notas têm YAML, status de evidência e links. Templates ficam no Vault; Canvas complementa a timeline. Busca é textual e local. `--record` registra apenas métricas locais de consulta de forma explícita; tokens/dificuldade não são inventados. RAG, Graph RAG e multimodal estão na [estratégia futura](documentacao/RAG_STRATEGY.md), com reavaliação a cada fase/crescimento relevante.
+Consulte antes de implementar, reutilize técnicas/erros e registre resultados depois dos testes. Notas têm YAML, status de evidência e links. Templates ficam no Vault; Canvas complementa a timeline. Busca é textual e local. `--record` registra apenas métricas locais de consulta de forma explícita; tokens/dificuldade não são inventados. O piloto de RAG textual (`rag-search`, `rag-index`, `rag-status` e `rag-eval`) está descrito na [estratégia](documentacao/RAG_STRATEGY.md); Graph RAG e multimodal continuam planejados.
 
 ## Adicionar ferramentas e skills
 
