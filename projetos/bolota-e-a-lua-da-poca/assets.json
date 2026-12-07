@@ -766,7 +766,7 @@
       "id": "musica-r2",
       "kind": "audio",
       "path": "media/musica-r2.wav",
-      "sha256": "8de4d9f8072a5605a363b7919ec4147ebbfdaf58c3c0ecf86ec039fd1ac149a8",
+      "sha256": "a9d7b73b735174de396f5cba0d27fc24533ea836bf629894026a348f66634a36",
       "source": "Síntese original, fonte/audio.py",
       "license": "Original do estúdio"
     },

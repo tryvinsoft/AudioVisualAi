@@ -85,5 +85,6 @@ for (p, q), (r, s), ac in zip(M["puxa"], M["solta"], ((48, 55, 64, 71), (53, 60,
     d = (s - p) / FPS + .6; x = t(d); e = np.where(x < (q - p) / FPS, np.sin(np.pi / 2 * np.minimum(1, x * FPS / (q - p))) ** 2, np.cos(np.pi / 2 * np.clip((x - (q - p) / FPS) / (d - (q - p) / FPS), 0, 1)) ** 2)
     put(sum(np.sin(2 * np.pi * hz(n) * v * x) for n in ac for v in (.998, 1.002)) * e, p / FPS, .055)
 [put(almofada(n, I[12] - I[11]), I[11], .05) for n in (48, 55, 64)]
-ninar(b("12a") + .25, I[13], 92, 1.15, oit=12); ninar(I[13] + .05, b("13c") + 1.6, 80, .8, freia=.35); [put(kalimba(n, 3.4, 1.2), b("13c") + 1.75 + i * .16, .24) for i, n in enumerate((60, 67, 72, 76, 84))]
-save("musica", mus[:N], .75)
+ninar(b("12a") + .25, I[13], 92, 1.15, oit=12); ninar(I[13] + .05, b("13c") + .5, 80, .8, freia=.35); [put(kalimba(n, 3.4, .8), b("13c") + .7 + i * .14, .24) for i, n in enumerate((60, 67, 72, 76, 84))]
+mus = mus[:N]; k = int(1.3 * SR); mus[-k:] *= np.cos(np.linspace(0, np.pi / 2, k)) ** 2  # o último acorde morre antes do corte
+save("musica", mus, .75)
