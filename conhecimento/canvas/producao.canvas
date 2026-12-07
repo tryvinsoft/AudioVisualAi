@@ -5,9 +5,9 @@
 		{"id":"motion","type":"file","file":"motion-design/TECNICAS.md","x":1400,"y":50,"width":420,"height":250},
 		{"id":"direction","type":"file","file":"direcao-de-arte/SISTEMAS-VISUAIS.md","x":280,"y":-375,"width":400,"height":250},
 		{"id":"reference","type":"file","file":"prompts/04-product-3d.md","x":680,"y":170,"width":400,"height":260},
-		{"id":"home","type":"file","file":"HOME.md","x":-280,"y":-350,"width":360,"height":200},
 		{"id":"source","type":"link","url":"https://jsoncanvas.org/spec/1.0/","x":-440,"y":50,"width":780,"height":1190},
-		{"id":"timeline","type":"text","text":"# Timeline operacional fora do Vault\n\nA produção usa projetos/<slug>/timeline.json e schemas/timeline.schema.json no repositório.\n\nEste Canvas complementa storyboard, relações de personagens, referências, câmera e direção; não substitui JSON nem aprovações. Troque os cards por notas do projeto somente depois de criar contexto real.","x":2760,"y":-370,"width":440,"height":300}
+		{"id":"timeline","type":"text","text":"# Timeline operacional fora do Vault\n\nA produção usa projetos/<slug>/timeline.json e schemas/timeline.schema.json no repositório.\n\nEste Canvas complementa storyboard, relações de personagens, referências, câmera e direção; não substitui JSON nem aprovações. Troque os cards por notas do projeto somente depois de criar contexto real.","x":2760,"y":-370,"width":440,"height":300},
+		{"id":"home","type":"file","file":"HOME.md","x":-410,"y":-410,"width":360,"height":310}
 	],
 	"edges":[
 		{"id":"e-0","fromNode":"home","fromSide":"right","toNode":"direction","toSide":"left","label":"objetivo e arte"},
