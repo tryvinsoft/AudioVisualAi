@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "id": "podcast-cortes",
+  "nome": "Podcast e cortes",
+  "uso": "Extrair um trecho que se sustenta sozinho.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao_s": [
+      30,
+      90
+    ]
+  },
+  "identidade_visual": "Pessoas e reação; moldura mínima com tema e nome.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    },
+    {
+      "nome": "lado esquerdo",
+      "escala": 1.6,
+      "x": 0.1,
+      "y": 0.3,
+      "quando": "pessoa à esquerda"
+    },
+    {
+      "nome": "lado direito",
+      "escala": 1.6,
+      "x": 0.9,
+      "y": 0.3,
+      "quando": "pessoa à direita"
+    }
+  ],
+  "composicao": "Quem fala no centro; em dupla, divisão horizontal com olhares coerentes.",
+  "ritmo": {
+    "descricao": "O ritmo é o da conversa; reação vale tanto quanto a fala.",
+    "novidade_maxima_s": 6
+  },
+  "corte": {
+    "pausa_maxima_s": 0.8,
+    "folga_antes_s": 0.15,
+    "folga_depois_s": 0.3,
+    "pausa_dramatica_s": 0.9,
+    "tomada_repetida": "manter",
+    "similaridade": 0.85,
+    "remover_muletas": false,
+    "alternar_enquadramento": true,
+    "plano_minimo_s": 2,
+    "plano_maximo_s": 9
+  },
+  "camera": "Alterna quem fala e reação, sem cortar a cada frase.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 4,
+    "y": 0.74,
+    "tamanho": 0.06,
+    "realce": true,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Nome de quem fala e termo difícil.",
+    "componentes": [
+      "cartao-informativo",
+      "audio-mensagem",
+      "marca-texto"
+    ],
+    "conceitos": [],
+    "intervalo_minimo_s": 6,
+    "maximo_por_minuto": 3
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-clarao",
+    "regra": "Só corte seco dentro da conversa."
+  },
+  "efeitos_visuais": [
+    "barra-de-progresso"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "nenhum",
+    "entrada_de_item": "nenhum",
+    "digitacao": "nenhum",
+    "impacto": "nenhum",
+    "ganho_db": -30
+  },
+  "trilha": {
+    "usar": false,
+    "descricao": "Sem música: a sala é parte do som.",
+    "ganho_db": -36,
+    "duck_db": -12
+  },
+  "mixagem": {
+    "lufs_alvo": -16,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "frase forte",
+      "fracao": 0.1,
+      "funcao": "trecho que abre a questão"
+    },
+    {
+      "etapa": "contexto",
+      "fracao": 0.2,
+      "funcao": "pergunta completa"
+    },
+    {
+      "etapa": "desenvolvimento",
+      "fracao": 0.5,
+      "funcao": "argumento e reação"
+    },
+    {
+      "etapa": "conclusão",
+      "fracao": 0.2,
+      "funcao": "fim do raciocínio"
+    }
+  ],
+  "gancho": "Frase forte do próprio trecho, sem mudar o sentido.",
+  "encerramento": "Terminar quando a ideia termina.",
+  "cta": "Indicar o episódio completo.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "O corte não inverte nem descontextualiza a fala",
+    "Risos e hesitações com sentido preservados",
+    "Participantes identificados corretamente"
+  ],
+  "workflow": "workflows/podcast",
+  "fontes": [
+    "Direção própria do estúdio"
+  ],
+  "evidencias": []
+}

@@ -187,6 +187,32 @@
                 "maximum": 3
               }
             }
+          },
+          "framing": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scale",
+              "x",
+              "y"
+            ],
+            "properties": {
+              "scale": {
+                "type": "number",
+                "minimum": 1,
+                "maximum": 4
+              },
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            }
           }
         },
         "required": [

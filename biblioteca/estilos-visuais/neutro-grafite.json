@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "id": "neutro-grafite",
+  "nome": "Neutro grafite",
+  "descricao": "Ponto de partida sóbrio, sem marca.",
+  "origem": "Criação própria do estúdio; não deriva de marca existente",
+  "cores": {
+    "fundo": "#14181f",
+    "texto": "#f6f4ee",
+    "destaque": "#f2b544",
+    "apoio": "#5d6b7a"
+  },
+  "fontes": {
+    "familia": "Lato, com DejaVu Sans como alternativa",
+    "licenca": "SIL OFL 1.1 (Lato); licença livre DejaVu"
+  },
+  "voz_da_marca": "Direta e semiformal",
+  "evitar": [
+    "destaque em mais de um elemento por quadro"
+  ]
+}

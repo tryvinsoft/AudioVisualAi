@@ -47,15 +47,18 @@ Grafos utilizáveis: [Global Graph offline](../documentacao/grafos/global.html) 
 | Narração | [[ferramentas/fish-audio]] · [[ferramentas/elevenlabs]] | Serviços pesquisados; vozes/custos pendentes |
 | Lip sync | [[ferramentas/open-higgsfield-skills]] | Planejado; nenhum alinhamento labial validado |
 | Legendagem | [[ferramentas/whisper]] · [[ferramentas/ffmpeg]] | Fontes/contratos; conferir backend e timestamps |
-| Edição | [[ferramentas/ffmpeg]] · [[workflows/PRODUCAO]] | Timeline comum e preservação de originais |
+| Edição | [[tecnicas-de-edicao/CORTES-DE-FALA]] · [[tecnicas-de-edicao/EDICAO-SEMANTICA]] · [[ferramentas/ffmpeg]] · [[workflows/PRODUCAO]] | Cortes e motion por fala testados com voz sintética |
+| Folhas de estilo | [[folhas-de-estilo/FOLHAS]] · [[analise-de-referencias/APRENDER-ESTILO]] | 18 folhas experimentais; nenhum demonstrativo aprovado |
+| Efeitos visuais | [[efeitos-visuais/BIBLIOTECA]] | 48 efeitos testados em cena sintética |
+| Retenção | [[retencao/PRINCIPIOS]] | Hipóteses, sem dados de audiência |
 | Renderização | [[ferramentas/ffmpeg]] · [[ferramentas/hyperframes]] | CPU subset; integrações externas pendentes |
 | Inteligência artificial | [[ferramentas/flux]] · [[ferramentas/ltx]] · [[ferramentas/comfyui]] | Pesquisa de modelos, recursos e licenças |
 | Ferramentas | [[FERRAMENTAS]] | 16 fichas-ponte; manual canônico fora do Vault |
 | Prompts | [[PROMPTS]] | 4 estudos originais de @o.bonatti conectados sem duplicar texto |
-| Referências | [[PROMPTS]] · [[direcao-de-arte/SISTEMAS-VISUAIS]] | Autoria preservada; análise de vídeo depende de arquivo real |
+| Referências | [[analise-de-referencias/FERNANDO-DS]] · [[PROMPTS]] · [[direcao-de-arte/SISTEMAS-VISUAIS]] | Autoria preservada; análise de vídeo depende de arquivo real |
 | Vídeos virais | — | Planejado; nenhum dado de audiência verificado |
 | Workflows | [[workflows/PRODUCAO]] · [[workflows/CONHECIMENTO]] | Execução audiovisual e ciclo de conhecimento |
-| Experimentos | [[experimentos/ffmpeg-timeline]] · [[workflows/CONHECIMENTO]] | Execução local registrada; templates não contam como resultados |
+| Experimentos | [[experimentos/edicao-por-fala]] · [[experimentos/ffmpeg-timeline]] · [[workflows/CONHECIMENTO]] | Execução local registrada; templates não contam como resultados |
 | Erros e soluções | [[METADADOS]] | Roteiro disponível; incidentes reais serão documentados quando observados |
 | Boas práticas | [[METADADOS]] · [[publicidade/CLAIMS-E-CONTINUIDADE]] | Somente escopo comprovado pode ser promovido |
 

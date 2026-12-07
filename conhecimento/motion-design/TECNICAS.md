@@ -47,4 +47,4 @@ Experimento reutilizável: comparar um movimento rápido com 1 e 3 amostras, med
 QC de motion combina evidência técnica e julgamento: continuidade entre planos, leitura em tela pequena, movimento motivado, ausência de quadros vazios e estabilidade do encerramento. Não quantificar retenção ou eficácia de campanha sem dados de público.
 
 
-Conexões no Vault: [[product-animation/GEOMETRIA-E-LUZ]] · [[animacao-de-interface/ESTADOS]] · [[prompts/01-editorial-documentary]] · [[HOME]].
+Conexões no Vault: [[efeitos-visuais/BIBLIOTECA]] · [[tecnicas-de-edicao/EDICAO-SEMANTICA]] · [[product-animation/GEOMETRIA-E-LUZ]] · [[animacao-de-interface/ESTADOS]] · [[prompts/01-editorial-documentary]] · [[HOME]].

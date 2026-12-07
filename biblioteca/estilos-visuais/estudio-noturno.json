@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "id": "estudio-noturno",
+  "nome": "Estúdio noturno",
+  "descricao": "Escuro e nítido para tecnologia.",
+  "origem": "Criação própria do estúdio; não deriva de marca existente",
+  "cores": {
+    "fundo": "#0b1020",
+    "texto": "#eaf0ff",
+    "destaque": "#4fd1c5",
+    "apoio": "#42507a"
+  },
+  "fontes": {
+    "familia": "Lato, com DejaVu Sans como alternativa",
+    "licenca": "SIL OFL 1.1 (Lato); licença livre DejaVu"
+  },
+  "voz_da_marca": "Curiosa e técnica sem jargão",
+  "evitar": [
+    "neon em texto longo"
+  ]
+}

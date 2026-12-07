@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "id": "institucional",
+  "nome": "Apresentação institucional",
+  "uso": "Apresentar uma organização com fatos e pessoas.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30,
+    "duracao_s": [
+      60,
+      180
+    ]
+  },
+  "identidade_visual": "Identidade da organização, luz natural e pessoas reais.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    },
+    {
+      "nome": "médio",
+      "escala": 1.15,
+      "x": 0.5,
+      "y": 0.3,
+      "quando": "explicação"
+    }
+  ],
+  "composicao": "Pessoas em contexto de trabalho; texto em área calma.",
+  "ritmo": {
+    "descricao": "Constante e seguro, sem pressa artificial.",
+    "novidade_maxima_s": 6
+  },
+  "corte": {
+    "pausa_maxima_s": 0.8,
+    "folga_antes_s": 0.15,
+    "folga_depois_s": 0.35,
+    "pausa_dramatica_s": 0.8,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.8,
+    "remover_muletas": true,
+    "alternar_enquadramento": true,
+    "plano_minimo_s": 3,
+    "plano_maximo_s": 12
+  },
+  "camera": "Estável, com deslocamentos suaves.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 6,
+    "y": 0.88,
+    "tamanho": 0.03,
+    "realce": false,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Nome, função, data e número comprovado.",
+    "componentes": [
+      "cartao-informativo",
+      "contador",
+      "grafico-linha",
+      "titulo-fixo"
+    ],
+    "conceitos": [
+      "valor",
+      "processo"
+    ],
+    "intervalo_minimo_s": 4,
+    "maximo_por_minuto": 5
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-painel",
+    "regra": "Faixas da marca somente entre capítulos."
+  },
+  "efeitos_visuais": [
+    "vinheta-e-grao"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "nenhum",
+    "entrada_de_item": "nenhum",
+    "digitacao": "nenhum",
+    "impacto": "nenhum",
+    "ganho_db": -30
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Calorosa e estável, sob a voz.",
+    "ganho_db": -24,
+    "duck_db": -12
+  },
+  "mixagem": {
+    "lufs_alvo": -16,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "propósito",
+      "fracao": 0.15,
+      "funcao": "problema que a organização enfrenta"
+    },
+    {
+      "etapa": "pessoas",
+      "fracao": 0.3,
+      "funcao": "quem faz"
+    },
+    {
+      "etapa": "prática",
+      "fracao": 0.35,
+      "funcao": "como trabalha"
+    },
+    {
+      "etapa": "resultado",
+      "fracao": 0.2,
+      "funcao": "efeito comprovado"
+    }
+  ],
+  "gancho": "Uma pessoa atendida ou um trabalho em andamento.",
+  "encerramento": "Resultado concreto e marca.",
+  "cta": "Contato institucional.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Autorização de imagem registrada",
+    "Cargos, datas e números confirmados"
+  ],
+  "workflow": "workflows/universal.json",
+  "fontes": [
+    "Direção própria do estúdio"
+  ],
+  "evidencias": []
+}

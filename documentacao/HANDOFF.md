@@ -3,12 +3,13 @@
 Leia STUDIO.md, STATUS.md e ROADMAP.md. Nenhuma decisão necessária à continuidade depende da conversa.
 
 1. Ative `.venv` ou use `.venv/bin/python`. Instalação: `uv sync --frozen --python /usr/bin/python3`; uv.lock fixa dependências. Binários externos estão nos relatórios de ambiente.
-2. Confira `python3 scripts/sync_skills.py --check`: 42 skills por agente, 84 links. `scripts/check_client_skills.py` confere a descoberta nos dois clientes. Skills de terceiros ficam em `shared-skills/vendor/`, sem modificação, com lock de hashes. Preserve conflitos e configurações locais.
+2. Confira `python3 scripts/sync_skills.py --check`: 47 skills por agente, 94 links. `scripts/check_client_skills.py` confere a descoberta nos dois clientes. Skills de terceiros ficam em `shared-skills/vendor/`, sem modificação, com lock de hashes. Preserve conflitos e configurações locais.
 3. Consulte `knowledge-search`, HOME e notas relevantes antes de adicionar técnicas ou ferramentas. `knowledge-check` e `knowledge-maturity` verificam a base; `rag-search` é o piloto de RAG textual, híbrido com `bge-m3` no Ollama; sem o modelo, usa BM25 e avisa. Resultados e próximos passos em RAG_STRATEGY.
 4. Para projetos existentes, execute status/validate/plan e leia os dez arquivos. Os cinco `demo-*` são fixtures sem aprovação. As quatro `proposta-*` foram aprovadas e exportadas localmente; mudanças em storyboard, timeline ou assets exigem nova aprovação. Essa aprovação não autoriza publicação.
 5. `.venv/bin/python -m unittest discover -s testes -v` é a verificação do núcleo. VALIDACAO.md descreve o último resultado e os limites; não trocar testes mock por alegação de validação remota.
 6. `projetos/e-se-um-real-por-segundo` teve a r3 aprovada e exportada, com a voz Eduardo e 34,8s. O áudio veio do modelo de testes: antes de uso comercial, confirmar a licença, gerar no modelo pago e pedir nova aprovação. O player do VS Code não reproduz AAC: para revisar nele, gerar uma cópia com áudio MP3. Não baixar modelos grandes ou ativar despesas sem autorização.
 7. Voz remota: o usuário preenche `FISH_API_KEY` e/ou `ELEVENLABS_API_KEY` no `.env` local. Depois, `voice-status`, `voice-list` e `voice-estimate`; `voice-generate` só após autorização de custo, voz e texto. `fonte/montar.py` do Reel lê `voz.json` e recusa falas maiores que a cena.
+8. Edição por fala: siga `workflows/talking-head/`. Próximo passo é uma gravação real do usuário e um demonstrativo de `tutorial-em-passos` para aprovação. `catalogo.json` e previews de efeitos são gerados por `effect-previews`; mude o código, não o catálogo.
 
 ## Decisões e cuidados
 

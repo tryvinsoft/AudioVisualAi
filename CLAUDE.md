@@ -8,6 +8,8 @@ Use as skills compartilhadas expostas em `.claude/skills/` (invocação `/nome-d
 
 Para motion design, selecione via `motion-select --idea "..."`, consulte `workflows/motion-graphics/` e use as skills especializadas. As fontes editáveis são registradas na timeline. Adapte referências com autoria e direitos preservados, conferindo os backends realmente executáveis.
 
+Para edição falada, folhas de estilo e efeitos, siga a seção correspondente do STUDIO e use `/smart-cutting`, `/semantic-video-editing`, `/motion-effects`, `/style-learning` e `/brand-style-guide`.
+
 Após uma etapa, atualize os documentos criativos, tarefas e decisões e execute `checkpoint --agent claude`. Preserve a aprovação humana como evidência explícita vinculada aos artefatos. O comando não autoriza inventar aprovações.
 
 Use o ambiente e os testes do README. Não instale modelos grandes nem faça chamadas pagas sem autorização. Não considere descoberta de skill ou produção de voz validada sem teste real. Os mesmos critérios de qualidade e limites de recursos do STUDIO aplicam-se a ambos os agentes.

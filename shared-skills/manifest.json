@@ -4,8 +4,8 @@
   "portable_format": "Agent Skills: SKILL.md with name and description",
   "installation": "relative symlinks via scripts/sync_skills.py",
   "agent_runtime_validation": {
-    "codex": "42/42 por app-server skills/list, caminhos resolvidos no shared-skills",
-    "claude": "42/42 em commands por stream-json initialize",
+    "codex": "47/47 por app-server skills/list, caminhos resolvidos no shared-skills",
+    "claude": "47/47 em commands por stream-json initialize",
     "evidence": "documentacao/client-skills-test.json"
   },
   "behavioral_validation": {
@@ -1133,6 +1133,130 @@
         "Instruções e exemplos em inglês",
         "Heurísticas de algoritmo são do autor, não verificadas pelo estúdio",
         "Publicação, leitura Apify e geração Pixfaro sem teste real"
+      ]
+    },
+    {
+      "name": "style-learning",
+      "version": "0.1.0",
+      "purpose": "Estilo original a partir de três a cinco referências",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "Pillow",
+        "FFmpeg",
+        "studio CLI: style-learn, style-save"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Medição local; interpretação e audição são do agente e do usuário",
+      "tests": [
+        "testes/test_editing.py"
+      ],
+      "known_limitations": [
+        "Interpretação completa com referências reais de terceiros ainda não exercitada",
+        "Cortes são candidatos por diferença visual"
+      ]
+    },
+    {
+      "name": "semantic-video-editing",
+      "version": "0.1.0",
+      "purpose": "Motion, B-roll e som escolhidos pelo sentido da fala",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "Pillow",
+        "FFmpeg",
+        "studio CLI: semantic-plan, edit-init"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Regras em português para menções explícitas, marcas do agente e montagem na timeline comum",
+      "tests": [
+        "testes/test_editing.py"
+      ],
+      "known_limitations": [
+        "Testado com voz sintética; gravação humana pendente",
+        "Não detecta rostos nem ironia"
+      ]
+    },
+    {
+      "name": "smart-cutting",
+      "version": "0.1.0",
+      "purpose": "Cortes de fala por áudio e transcrição",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "Pillow",
+        "FFmpeg",
+        "studio CLI: cut-plan"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Pausas, retomadas, palavras incompletas, enquadramento e problemas de imagem",
+      "tests": [
+        "testes/test_editing.py"
+      ],
+      "known_limitations": [
+        "Repetição avaliada por texto, sem emoção",
+        "Não identifica quem fala"
+      ]
+    },
+    {
+      "name": "motion-effects",
+      "version": "0.1.0",
+      "purpose": "Biblioteca de efeitos programáticos",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "Pillow",
+        "FFmpeg",
+        "studio CLI: effect-list, effect-render, effect-previews, track-object"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "48 efeitos em 15 categorias, usados pela CLI e pela timeline",
+      "tests": [
+        "testes/test_effects.py"
+      ],
+      "known_limitations": [
+        "Testes em cena sintética",
+        "Profundidade exige máscara fornecida"
+      ]
+    },
+    {
+      "name": "brand-style-guide",
+      "version": "0.1.0",
+      "purpose": "Identidade reutilizável combinada com folhas de estilo",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "Pillow",
+        "FFmpeg",
+        "studio CLI: style-show"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Identidade validada por schema e contraste; pesquisa continua em brand-analysis",
+      "tests": [
+        "testes/test_editing.py"
+      ],
+      "known_limitations": [
+        "Sem marca real aplicada até agora"
       ]
     }
   ],

@@ -61,6 +61,29 @@ Os quatro previews usam fontes editáveis e recursos sintéticos identificados. 
 
 `reference-analyze` inspeciona no máximo 120s, extrai até 12 frames, contact sheet, cortes candidatos por limiar, metadata e proposta external de storyboard/timeline. Não faz download, transcrição ou interpretação automática de câmera/voz/cores. Um falso corte por movimento deve ser corrigido pelo agente. URLs de marca são analisadas com ferramentas disponíveis da sessão e registradas em BRAND.md, sem crawler ou login implícito.
 
+## Estilos, efeitos e edição por fala
+
+```text
+gravação + transcrição → cutting → semantic → editing → timeline comum → render
+                            folha de estilo + identidade ↑   efeitos ↑ (frames)
+```
+
+- `styles.py`: folhas, identidades, ajustes e medição de referências. `cutting.py`: plano de cortes. `semantic.py`: inserções pela fala. `editing.py`: produção e storyboard. `sfx.py`: sons sintetizados. `effects/`: registro e composição.
+- Eventos `motion-graphic`, `vfx`, `transition`, `counter` e `camera` renderizam quando `params.effect` aponta um efeito registrado; sem isso, continuam recusados. `matte_asset` e `plate_asset` trazem máscara e fundo.
+- `scene.framing` recorta a imagem (`scale`, `x`, `y`). Narração aceita `fade_ms` nas emendas.
+- Limites: composição até 1080p; gravação até 30 min; edição até 120 s; arquivo importado até 100 MiB.
+
+### Ligação com o restante do pipeline
+
+| Ferramenta | Como participa | Situação nesta expansão |
+|---|---|---|
+| FFmpeg, Whisper | Medição, cortes, transcrição, montagem | Executados |
+| Fish Audio, ElevenLabs | Narração gerada entra como gravação ou áudio da timeline | Contrato existente; nada foi gerado |
+| HyperFrames, Three.js, Blender | Clipes entram como vídeo, B-roll ou fundo dos efeitos | Importação comum; combinação não testada |
+| ComfyUI, FLUX, LTX | Imagens e clipes entram como B-roll com origem e licença | Sem pesos instalados |
+| Real SFX, Earshot, Openverse | Alternativas aos sons próprios, como assets licenciados | Não usados aqui |
+| Lemo-Opuscar, Open Higgsfield Skills | Referência de direção | Só pesquisa |
+
 ## Extensão
 
 Um backend novo deve declarar capacidades/requisitos, converter a timeline, recusar recursos não suportados, preservar fontes e gerar evidência de execução. Versione dependências e registre custos/licenças/testes em ferramentas/manifest.json. Uma skill nova deve orientar tarefa concreta, viver em shared-skills e ser instalada por links. Conhecimento deve obedecer aos metadados e evidências do Vault; índices futuros serão derivados, não substitutos das fontes.

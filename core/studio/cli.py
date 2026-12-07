@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 import shutil
 import sys
-from . import graphs, rag
+from . import editing_cli, graphs, rag
 from .adapters import commands as adapter_commands, transcription_cli, voice, AdapterError
 from .doctor import doctor
 from .media import probe, inspect_media
@@ -97,6 +97,7 @@ def parser():
     d.add_argument("query", nargs="?", default="")
     graphs.register(sub)
     rag.register(sub)
+    editing_cli.register(sub)
     transcription_cli.register(sub)
     adapter_commands.register(sub)
     voice.register(sub)
@@ -187,6 +188,7 @@ def main(argv=None):
             result = analyze_reference(args.file, args.output_dir, args.max_seconds, args.interval)
         elif cmd in ("graph-global", "graph-local"): result = graphs.execute(args)
         elif cmd in rag.NAMES: result = rag.execute(args)
+        elif cmd in editing_cli.NAMES: result = editing_cli.execute(args)
         elif cmd == "transcribe": result = transcription_cli.execute(args)
         elif cmd in voice.NAMES: result = voice.execute(args)
         elif cmd in adapter_commands.NAMES: result = adapter_commands.execute(args)

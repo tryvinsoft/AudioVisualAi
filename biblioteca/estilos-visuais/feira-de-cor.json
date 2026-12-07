@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "id": "feira-de-cor",
+  "nome": "Feira de cor",
+  "descricao": "Claro e vibrante para varejo e curiosidades.",
+  "origem": "Criação própria do estúdio; não deriva de marca existente",
+  "cores": {
+    "fundo": "#fff6e0",
+    "texto": "#2a1a3d",
+    "destaque": "#c8321f",
+    "apoio": "#2b8a6e"
+  },
+  "fontes": {
+    "familia": "Lato, com DejaVu Sans como alternativa",
+    "licenca": "SIL OFL 1.1 (Lato); licença livre DejaVu"
+  },
+  "voz_da_marca": "Animada e concreta",
+  "evitar": [
+    "mais de três cores por quadro"
+  ]
+}

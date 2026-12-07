@@ -68,6 +68,17 @@ python3 -m studio add-asset projetos/minha-producao clip.mp4 --id tomada --kind 
 
 A análise gera frames, contact sheet, cortes candidatos e propostas de storyboard/timeline; interpretação artística e áudio continuam pendentes. O importador preserva o original e copia até 100 MiB. Para marcas, preencha [BRAND.md](modelos-de-projetos/BRAND.md) com evidências e recursos autorizados.
 
+## Editar uma gravação falada
+
+```bash
+.venv/bin/python studio.py style-list
+.venv/bin/python studio.py transcribe gravacao.mp4 transcricao
+.venv/bin/python studio.py edit-init minha-edicao --title "Minha edição" --video gravacao.mp4 --transcript transcricao/transcript.json --source "Gravação própria" --license "Própria" --sheet tutorial-em-passos
+.venv/bin/python studio.py render projetos/minha-edicao
+```
+
+O resultado é uma proposta com storyboard, motivos e pendências. O [workflow de fala](workflows/talking-head/README.md) explica cada etapa. Efeitos: `effect-list` e [previews](biblioteca/efeitos-visuais/).
+
 ## Conhecimento e Obsidian
 
 Abra a pasta `conhecimento/` como Vault no Obsidian e comece por [HOME](conhecimento/HOME.md). Os arquivos também funcionam sem Obsidian. [Configuração e avaliação de plugins](documentacao/OBSIDIAN.md); nenhum plugin comunitário é obrigatório.

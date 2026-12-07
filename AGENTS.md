@@ -8,6 +8,8 @@ As skills próprias têm uma única implementação em `shared-skills/`; `script
 
 Para motion design, use `motion-select --idea "..."`, inspecione o motivo da escolha e o template em `workflows/motion-graphics/`. As fontes editáveis ficam na timeline; use as skills especializadas para direção editorial, interfaces, tipografia, produtos 3D, marcas e revisão. Verifique os backends implementados antes de prometer capacidades. Os exemplos originais são referências de autoria externa, sem aprovação para criar campanhas reais.
 
+Para edição falada, folhas de estilo e efeitos, siga a seção correspondente do STUDIO e as skills `smart-cutting`, `semantic-video-editing`, `motion-effects`, `style-learning` e `brand-style-guide`.
+
 Após uma etapa relevante, atualize TASKS/DECISIONS/fontes criativas e execute `checkpoint --agent codex` com resumo factual e próxima ação. Registre provas, versões e limitações. Não marque uma integração como validada só porque foi pesquisada ou instalada.
 
 Validação do núcleo: `.venv/bin/python -m unittest discover -s testes -v`. Para mudanças de mídia, execute também um preview real e examine o QC/frames. Não gere produção definitiva sem aprovação atual do storyboard. Não contrate APIs pagas nem baixe pesos grandes sem autorização explícita. Preserve trabalhos e originais existentes.

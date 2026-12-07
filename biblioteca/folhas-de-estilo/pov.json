@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "pov",
+  "nome": "Vídeo POV",
+  "uso": "Fazer o público viver uma ação pelos próprios olhos.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao_s": [
+      15,
+      60
+    ]
+  },
+  "identidade_visual": "Mãos e objetos próximos, luz do ambiente e quase nenhum gráfico.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    }
+  ],
+  "composicao": "Horizonte na altura dos olhos, mãos entrando por baixo.",
+  "ritmo": {
+    "descricao": "Tempo quase contínuo; cortes em piscada, porta ou giro.",
+    "novidade_maxima_s": 5
+  },
+  "corte": {
+    "pausa_maxima_s": 1.2,
+    "folga_antes_s": 0.2,
+    "folga_depois_s": 0.4,
+    "pausa_dramatica_s": 1.2,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.8,
+    "remover_muletas": false,
+    "alternar_enquadramento": false,
+    "plano_minimo_s": 2.5,
+    "plano_maximo_s": 20
+  },
+  "camera": "Corpo conduz: respiração, passo e olhar antes do gesto.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 4,
+    "y": 0.74,
+    "tamanho": 0.05,
+    "realce": false,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Texto só como pensamento ou tela que o personagem olha.",
+    "componentes": [
+      "audio-mensagem",
+      "titulo-fixo"
+    ],
+    "conceitos": [],
+    "intervalo_minimo_s": 8,
+    "maximo_por_minuto": 2
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-chicote",
+    "regra": "Chicote apenas quando a cabeça vira de fato."
+  },
+  "efeitos_visuais": [
+    "tremor",
+    "vertigem"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "nenhum",
+    "entrada_de_item": "nenhum",
+    "digitacao": "nenhum",
+    "impacto": "impacto",
+    "ganho_db": -20
+  },
+  "trilha": {
+    "usar": false,
+    "descricao": "Ambiência e Foley no lugar de música.",
+    "ganho_db": -30,
+    "duck_db": -12
+  },
+  "mixagem": {
+    "lufs_alvo": -18,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "situação",
+      "fracao": 0.15,
+      "funcao": "onde estou e o que quero"
+    },
+    {
+      "etapa": "ação",
+      "fracao": 0.45,
+      "funcao": "obstáculo físico"
+    },
+    {
+      "etapa": "virada",
+      "fracao": 0.25,
+      "funcao": "algo muda no espaço"
+    },
+    {
+      "etapa": "consequência",
+      "fracao": 0.15,
+      "funcao": "reação"
+    }
+  ],
+  "gancho": "Começar no meio da ação.",
+  "encerramento": "A mão conclui ou solta o objeto.",
+  "cta": "Sem chamada falada; texto curto no fim, se necessário.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Altura e velocidade da câmera parecem humanas",
+    "Cada contato tem som no frame certo"
+  ],
+  "workflow": "workflows/universal.json",
+  "fontes": [
+    "Direção própria do estúdio"
+  ],
+  "evidencias": []
+}

@@ -1,0 +1,1292 @@
+{
+  "gerado_por": "python3 -m studio effect-previews",
+  "efeitos": [
+    {
+      "id": "clones",
+      "nome": "Clones em fileira",
+      "categoria": "profundidade",
+      "descricao": "Cópias do sujeito abrem do centro para fora, menores e mais escuras.",
+      "codigo": "core/studio/effects/imaging.py::clones",
+      "preview": "biblioteca/efeitos-visuais/clones.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "copias": {
+          "tipo": "integer",
+          "padrao": 3,
+          "descricao": "Cópias de cada lado",
+          "minimo": 1,
+          "maximo": 6
+        },
+        "passo": {
+          "tipo": "number",
+          "padrao": 0.19,
+          "descricao": "Deslocamento por cópia",
+          "minimo": 0.02,
+          "maximo": 0.5
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg",
+        "Máscara do sujeito"
+      ],
+      "exemplos": [
+        "Repetição",
+        "Equipe de um só"
+      ],
+      "limitacoes": [
+        "Exige máscara."
+      ],
+      "inspirado_em": "Clones, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética com máscara sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "orbita-de-letras",
+      "nome": "Órbita de letras",
+      "categoria": "profundidade",
+      "descricao": "Letras giram num anel que passa na frente e atrás do sujeito.",
+      "codigo": "core/studio/effects/text.py::orbit",
+      "preview": "biblioteca/efeitos-visuais/orbita-de-letras.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "EM VOLTA DA IDEIA · ",
+          "descricao": "Texto do anel"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "raio": {
+          "tipo": "number",
+          "padrao": 0.36,
+          "descricao": "Raio horizontal em fração da largura",
+          "minimo": 0.1,
+          "maximo": 0.6
+        },
+        "voltas": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Voltas durante o efeito",
+          "minimo": -4,
+          "maximo": 4
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg",
+        "Máscara do sujeito"
+      ],
+      "exemplos": [
+        "Apresentar conceito",
+        "Assinatura visual"
+      ],
+      "limitacoes": [
+        "Exige máscara do sujeito.",
+        "Leitura parcial: repita a mensagem na fala."
+      ],
+      "inspirado_em": "Órbita, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética com máscara sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "texto-atras",
+      "nome": "Texto atrás da pessoa",
+      "categoria": "profundidade",
+      "descricao": "Palavra ou número gigante entre o fundo e o sujeito, subindo letra por letra.",
+      "codigo": "core/studio/effects/text.py::text_behind",
+      "preview": "biblioteca/efeitos-visuais/texto-atras.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "10K",
+          "descricao": "De 2 a 6 caracteres"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.22,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "subida": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Segundos da entrada",
+          "minimo": 0.05,
+          "maximo": 3
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg",
+        "Máscara do sujeito"
+      ],
+      "exemplos": [
+        "Número de resultado real",
+        "Palavra-tema"
+      ],
+      "limitacoes": [
+        "Exige máscara do sujeito alinhada ao vídeo.",
+        "Confira se cada letra fica pelo menos 70% visível."
+      ],
+      "inspirado_em": "Texto atrás e Número atrás, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética com máscara sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "troca-de-foco",
+      "nome": "Troca de foco",
+      "categoria": "profundidade",
+      "descricao": "O foco sai do sujeito e vai para o fundo, ou o contrário.",
+      "codigo": "core/studio/effects/imaging.py::rack_focus",
+      "preview": "biblioteca/efeitos-visuais/troca-de-foco.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "para": {
+          "tipo": "choice",
+          "padrao": "fundo",
+          "descricao": "Plano que termina nítido",
+          "opcoes": [
+            "fundo",
+            "sujeito"
+          ]
+        },
+        "desfoque": {
+          "tipo": "number",
+          "padrao": 0.02,
+          "descricao": "Raio em fração da largura",
+          "minimo": 0,
+          "maximo": 0.1
+        },
+        "duracao_troca": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Segundos",
+          "minimo": 0.05,
+          "maximo": 10
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg",
+        "Máscara do sujeito"
+      ],
+      "exemplos": [
+        "Revelar contexto",
+        "Isolar quem fala"
+      ],
+      "limitacoes": [
+        "Exige máscara.",
+        "Sem imagem do fundo limpo, pode haver halo na borda do sujeito."
+      ],
+      "inspirado_em": "Foco, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética com máscara sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "adesivo-congelado",
+      "nome": "Adesivo congelado",
+      "categoria": "mascaras",
+      "descricao": "O vídeo congela num gesto, o fundo fica cinza e o sujeito vira um adesivo com nome.",
+      "codigo": "core/studio/effects/imaging.py::sticker",
+      "preview": "biblioteca/efeitos-visuais/adesivo-congelado.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "nome": {
+          "tipo": "text",
+          "padrao": "Seu nome",
+          "descricao": "Nome na etiqueta"
+        },
+        "apoio": {
+          "tipo": "text",
+          "padrao": "o que você faz",
+          "descricao": "Linha de apoio"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.72,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg",
+        "Máscara do sujeito"
+      ],
+      "exemplos": [
+        "Apresentação",
+        "Pausa cômica"
+      ],
+      "limitacoes": [
+        "Exige máscara.",
+        "O áudio continua: congele em trecho sem fala sincronizada."
+      ],
+      "inspirado_em": "Adesivo congelado, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética com máscara sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "antes-depois",
+      "nome": "Régua de antes e depois",
+      "categoria": "mascaras",
+      "descricao": "Uma linha atravessa o quadro e revela a versão tratada.",
+      "codigo": "core/studio/effects/imaging.py::before_after",
+      "preview": "biblioteca/efeitos-visuais/antes-depois.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "saturacao": {
+          "tipo": "number",
+          "padrao": 1.45,
+          "descricao": "Saturação do depois",
+          "minimo": 0,
+          "maximo": 3
+        },
+        "contraste": {
+          "tipo": "number",
+          "padrao": 1.15,
+          "descricao": "Contraste do depois",
+          "minimo": 0,
+          "maximo": 3
+        },
+        "base_cinza": {
+          "tipo": "bool",
+          "padrao": false,
+          "descricao": "Mostrar o antes em preto e branco"
+        },
+        "travessia": {
+          "tipo": "number",
+          "padrao": 1.1,
+          "descricao": "Segundos da linha",
+          "minimo": 0.1,
+          "maximo": 10
+        },
+        "rotulos": {
+          "tipo": "bool",
+          "padrao": true,
+          "descricao": "Mostrar antes e depois"
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Correção de cor",
+        "Comparar versões"
+      ],
+      "limitacoes": [
+        "Com base cinza, identifique que o antes foi alterado: não é a gravação original."
+      ],
+      "inspirado_em": "Antes e depois da cor, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "janela-de-letras",
+      "nome": "Vídeo dentro das letras",
+      "categoria": "mascaras",
+      "descricao": "Papel cobre a tela e o vídeo aparece só dentro da palavra; no fim a câmera atravessa a letra.",
+      "codigo": "core/studio/effects/text.py::letter_window",
+      "preview": "biblioteca/efeitos-visuais/janela-de-letras.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "FOCO",
+          "descricao": "Palavra curta"
+        },
+        "mergulho": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Segundos do mergulho final",
+          "minimo": 0.1,
+          "maximo": 3
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Abertura de capítulo",
+        "Palavra-tema"
+      ],
+      "limitacoes": [
+        "De 3 a 8 letras; fontes finas escondem o vídeo."
+      ],
+      "inspirado_em": "Letras, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "transformacao",
+      "nome": "Transformação",
+      "categoria": "mascaras",
+      "descricao": "O estado inicial é varrido e vira o estado final, no mesmo lugar.",
+      "codigo": "core/studio/effects/components.py::transformation",
+      "preview": "biblioteca/efeitos-visuais/transformacao.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "de": {
+          "tipo": "text",
+          "padrao": "bagunça",
+          "descricao": "Estado inicial"
+        },
+        "para": {
+          "tipo": "text",
+          "padrao": "sistema",
+          "descricao": "Estado final"
+        },
+        "momento": {
+          "tipo": "number",
+          "padrao": 0.8,
+          "descricao": "Segundo da mudança",
+          "minimo": 0.05,
+          "maximo": 600
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.74,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "De X para Y",
+        "Antes e depois conceitual"
+      ],
+      "limitacoes": [
+        "Representa a ideia falada, não uma medição."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "aproximacao",
+      "nome": "Aproximação de câmera",
+      "categoria": "camera",
+      "descricao": "Zoom lento ou rápido para um ponto do quadro.",
+      "codigo": "core/studio/effects/imaging.py::push",
+      "preview": "biblioteca/efeitos-visuais/aproximacao.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "de": {
+          "tipo": "number",
+          "padrao": 1.0,
+          "descricao": "Escala inicial",
+          "minimo": 1,
+          "maximo": 4
+        },
+        "para": {
+          "tipo": "number",
+          "padrao": 1.18,
+          "descricao": "Escala final",
+          "minimo": 1,
+          "maximo": 4
+        },
+        "x": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Centro horizontal",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.4,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "duracao_movimento": {
+          "tipo": "number",
+          "padrao": 0,
+          "descricao": "Segundos do movimento; 0 usa o evento inteiro",
+          "minimo": 0,
+          "maximo": 60
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Ênfase na fala",
+        "Variar plano fixo"
+      ],
+      "limitacoes": [
+        "Recorte digital: perde nitidez acima da resolução da fonte."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "tremor",
+      "nome": "Tremor de impacto",
+      "categoria": "camera",
+      "descricao": "Deslocamento curto que decai, para marcar um impacto.",
+      "codigo": "core/studio/effects/imaging.py::shake",
+      "preview": "biblioteca/efeitos-visuais/tremor.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "forca": {
+          "tipo": "number",
+          "padrao": 0.02,
+          "descricao": "Amplitude em fração da largura",
+          "minimo": 0,
+          "maximo": 0.1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Impacto com som",
+        "Virada brusca"
+      ],
+      "limitacoes": [
+        "Use em menos de meio segundo; pode incomodar pessoas sensíveis a movimento."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "vertigem",
+      "nome": "Vertigem",
+      "categoria": "camera",
+      "descricao": "O fundo se aproxima enquanto o sujeito mantém o tamanho.",
+      "codigo": "core/studio/effects/imaging.py::vertigo",
+      "preview": "biblioteca/efeitos-visuais/vertigem.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "escala": {
+          "tipo": "number",
+          "padrao": 1.4,
+          "descricao": "Escala final do fundo",
+          "minimo": 1,
+          "maximo": 3
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg",
+        "Máscara do sujeito",
+        "Fundo sem o sujeito"
+      ],
+      "exemplos": [
+        "Percepção súbita",
+        "Tensão"
+      ],
+      "limitacoes": [
+        "Exige máscara e imagem do fundo sem o sujeito, com a mesma câmera."
+      ],
+      "inspirado_em": "Vertigem, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética com máscara sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "barra-de-progresso",
+      "nome": "Barra de progresso",
+      "categoria": "sobreposicoes",
+      "descricao": "Linha fina mostra quanto falta do trecho, com marcas por capítulo.",
+      "codigo": "core/studio/effects/components.py::progress_bar",
+      "preview": "biblioteca/efeitos-visuais/barra-de-progresso.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "marcas": {
+          "tipo": "numbers",
+          "padrao": [
+            0.33,
+            0.66
+          ],
+          "descricao": "Posições dos capítulos, de 0 a 1",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.02,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Tutorial em passos",
+        "Lista numerada"
+      ],
+      "limitacoes": [
+        "Aplique ao vídeo inteiro para não mentir sobre a duração."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "vinheta-e-grao",
+      "nome": "Vinheta e grão",
+      "categoria": "sobreposicoes",
+      "descricao": "Escurece as bordas e adiciona grão determinístico.",
+      "codigo": "core/studio/effects/components.py::vignette",
+      "preview": "biblioteca/efeitos-visuais/vinheta-e-grao.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "vinheta": {
+          "tipo": "number",
+          "padrao": 0.45,
+          "descricao": "Força da vinheta",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "grao": {
+          "tipo": "number",
+          "padrao": 0.06,
+          "descricao": "Força do grão",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Cinematográfico",
+        "Documentário"
+      ],
+      "limitacoes": [
+        "Grão forte aumenta o tamanho do arquivo e cria blocos na compressão."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "rotulo-rastreado",
+      "nome": "Rótulo rastreado",
+      "categoria": "rastreamento",
+      "descricao": "Anel e etiqueta acompanham um objeto em movimento.",
+      "codigo": "core/studio/effects/tracking.py::tracked_label",
+      "preview": "biblioteca/efeitos-visuais/rotulo-rastreado.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "este aqui",
+          "descricao": "Etiqueta"
+        },
+        "pontos": {
+          "tipo": "points",
+          "padrao": [
+            [
+              0.3,
+              0.4
+            ],
+            [
+              0.7,
+              0.5
+            ]
+          ],
+          "descricao": "Um ponto por frame, gerado por track-object; menos pontos são interpolados"
+        },
+        "raio": {
+          "tipo": "number",
+          "padrao": 0.09,
+          "descricao": "Raio do anel",
+          "minimo": 0.01,
+          "maximo": 0.5
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Apontar produto na mão",
+        "Identificar peça"
+      ],
+      "limitacoes": [
+        "Rastreia translação, não rotação nem mudança grande de escala.",
+        "Frames perdidos são informados e precisam de revisão."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "desintegrar",
+      "nome": "Desintegração",
+      "categoria": "tratamento",
+      "descricao": "O sujeito vira partículas com as próprias cores e some, deixando o fundo.",
+      "codigo": "core/studio/effects/imaging.py::dust",
+      "preview": "biblioteca/efeitos-visuais/desintegrar.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "grao": {
+          "tipo": "number",
+          "padrao": 0.008,
+          "descricao": "Tamanho da partícula em fração da largura",
+          "minimo": 0.003,
+          "maximo": 0.03
+        },
+        "vento": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Distância percorrida",
+          "minimo": 0,
+          "maximo": 2
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg",
+        "Máscara do sujeito",
+        "Fundo sem o sujeito"
+      ],
+      "exemplos": [
+        "Remover um elemento",
+        "Fim de ideia"
+      ],
+      "limitacoes": [
+        "Exige máscara e imagem do fundo sem o sujeito.",
+        "Depois do evento, a próxima cena precisa manter o sujeito ausente."
+      ],
+      "inspirado_em": "Thanos, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética com máscara sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "gibi",
+      "nome": "Quadro de gibi",
+      "categoria": "tratamento",
+      "descricao": "Sombras chapadas, contorno e raios atrás da cabeça, com uma onomatopeia.",
+      "codigo": "core/studio/effects/imaging.py::comic",
+      "preview": "biblioteca/efeitos-visuais/gibi.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "POW!",
+          "descricao": "Onomatopeia; vazio para omitir"
+        },
+        "papel": {
+          "tipo": "color",
+          "padrao": "#f3ecd8",
+          "descricao": "Cor do papel"
+        },
+        "limiar": {
+          "tipo": "integer",
+          "padrao": 96,
+          "descricao": "Corte entre luz e sombra",
+          "minimo": 20,
+          "maximo": 235
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.74,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Exagero cômico",
+        "Pausa de impacto"
+      ],
+      "limitacoes": [
+        "Sem máscara, trata o quadro inteiro e não desenha os raios."
+      ],
+      "inspirado_em": "Gibi, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "gravura",
+      "nome": "Gravura em linhas",
+      "categoria": "tratamento",
+      "descricao": "A imagem vira linhas horizontais que engrossam nas sombras, como em papel impresso.",
+      "codigo": "core/studio/effects/imaging.py::engraving",
+      "preview": "biblioteca/efeitos-visuais/gravura.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "passo": {
+          "tipo": "number",
+          "padrao": 0.0075,
+          "descricao": "Distância entre linhas em fração da largura; mínimo de 6 px",
+          "minimo": 0.003,
+          "maximo": 0.05
+        },
+        "papel": {
+          "tipo": "color",
+          "padrao": "#efe9da",
+          "descricao": "Cor do papel"
+        },
+        "tinta": {
+          "tipo": "color",
+          "padrao": "#1c1a17",
+          "descricao": "Cor da tinta"
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Documentário",
+        "Retrato de jornal"
+      ],
+      "limitacoes": [
+        "Linhas finas demais somem na compressão; confira em tela pequena."
+      ],
+      "inspirado_em": "Cédula e Manchete, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "lamina",
+      "nome": "Corte de lâmina",
+      "categoria": "tratamento",
+      "descricao": "Um risco diagonal divide o quadro e a parte de cima escorrega.",
+      "codigo": "core/studio/effects/imaging.py::blade",
+      "preview": "biblioteca/efeitos-visuais/lamina.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.45,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "inclinacao": {
+          "tipo": "number",
+          "padrao": -0.18,
+          "descricao": "Inclinação do risco",
+          "minimo": -1,
+          "maximo": 1
+        },
+        "deslize": {
+          "tipo": "number",
+          "padrao": 0.06,
+          "descricao": "Deslocamento em fração da largura",
+          "minimo": 0,
+          "maximo": 0.4
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Interrupção",
+        "Palavra corte"
+      ],
+      "limitacoes": [
+        "Curto, com som de corte no mesmo frame."
+      ],
+      "inspirado_em": "Lâminas, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "retrato-de-codigo",
+      "nome": "Retrato em código",
+      "categoria": "tratamento",
+      "descricao": "A imagem é redesenhada com caracteres, mais claros onde há luz.",
+      "codigo": "core/studio/effects/imaging.py::code_portrait",
+      "preview": "biblioteca/efeitos-visuais/retrato-de-codigo.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "texto": {
+          "tipo": "text",
+          "padrao": "def editar(video): cortar(); sonorizar(); revisar() ",
+          "descricao": "Texto usado como textura"
+        },
+        "colunas": {
+          "tipo": "integer",
+          "padrao": 70,
+          "descricao": "Caracteres por linha",
+          "minimo": 20,
+          "maximo": 160
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Assunto de programação",
+        "Automação"
+      ],
+      "limitacoes": [
+        "Rosto só é reconhecível com contraste e pelo menos 60 colunas."
+      ],
+      "inspirado_em": "Matrix, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    }
+  ]
+}
