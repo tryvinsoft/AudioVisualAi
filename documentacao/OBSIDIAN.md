@@ -64,7 +64,7 @@ Não ativar auto-commit, auto-push, comandos de sistema de templates ou plugins 
 
 O Vault permanece utilizável por arquivos e CLI sem executar Obsidian. A sessão nativa isolada validou abertura de Graph/Local/Canvas/Bases; não certifica toda preferência pessoal, uso mobile ou plugins comunitários. Custos/licenças/versões das ferramentas audiovisuais continuam em `INTEGRACOES.md` e no manifesto correspondente.
 
-RAG, embeddings, busca híbrida, índices vetoriais, multimodal e Graph RAG estão apenas na [estratégia de evolução](RAG_STRATEGY.md). Avaliar melhoria real sobre a pesquisa textual com métricas antes de implementar; um índice futuro será reconstruível a partir do Git. A quantidade de documentos isolada não autoriza nem justifica a implementação.
+O piloto de RAG textual lê as notas do Vault e grava um índice derivado em `.knowledge/`, fora do Git, que pode ser apagado sem perda. Graph RAG e multimodal continuam planejados na [estratégia de evolução](RAG_STRATEGY.md).
 
 ## Validação observada
 

@@ -17,3 +17,4 @@
 - Criado, aprovado e exportado em 1080×1920 o Reel `e-se-um-real-por-segundo`; adicionados voz local Piper e `burn_in` nas legendas.
 - Adicionados `voice-status`, `voice-list`, `voice-estimate` e `voice-generate` para Fish Audio e ElevenLabs. Fish testada com síntese real; ElevenLabs só com consultas.
 - Adicionada a regra de fala natural nos roteiros, com propostas de novas falas para os demonstrativos. Reel remontado na revisão r3 com a voz Eduardo, aprovado e exportado.
+- Adicionado o piloto de RAG textual: `rag-index`, `rag-search`, `rag-status` e `rag-eval`. Embeddings implementados, ainda sem modelo baixado ou medido.

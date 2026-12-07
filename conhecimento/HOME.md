@@ -65,4 +65,4 @@ As categorias planejadas são entradas deste índice; diretórios/notas surgem q
 
 No terminal da raiz do repositório: `.venv/bin/python studio.py knowledge-search "materiais" --limit 5`, `knowledge-check` e `knowledge-maturity`. Consultas específicas podem usar `--status validado --category motion-graphics`; zero resultados é uma lacuna real, não autorização para chamar experimento de boa prática. Registro de métricas de consulta é opcional com `--record`.
 
-[Como abrir o Vault e recursos avaliados](../documentacao/OBSIDIAN.md). [Evolução de RAG planejada](../documentacao/RAG_STRATEGY.md). Nenhum embedding, banco vetorial, RAG ou Graph RAG foi ativado.
+[Como abrir o Vault e recursos avaliados](../documentacao/OBSIDIAN.md). [RAG textual em piloto](../documentacao/RAG_STRATEGY.md). Graph RAG e multimodal não foram ativados.

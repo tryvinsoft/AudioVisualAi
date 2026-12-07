@@ -1,12 +1,50 @@
 # Evolução da recuperação de conhecimento
 
-Estado em 7 de dezembro de 2026: RAG, embeddings, banco vetorial, reranking, Graph RAG e recuperação multimodal estão **planejados**. A etapa atual usa arquivos Markdown, YAML, índices, links e busca textual local. Este documento orienta uma decisão futura; não autoriza instalações, downloads de modelos ou serviços pagos.
+Estado em 7 de dezembro de 2026: etapas 1 e 2 **em piloto**. Ingestão, índice local, BM25, busca vetorial, busca híbrida e avaliação estão implementados. Nenhum modelo de embeddings foi baixado ou medido; por isso a busca padrão usa BM25. Reranking, Graph RAG e multimodal continuam **planejados**. Este documento não autoriza downloads de modelos ou serviços pagos.
+
+## Piloto textual
+
+O usuário decidiu começar antes dos sinais de necessidade previstos abaixo, para não acumular uma base difícil de migrar.
+
+```bash
+python3 -m studio rag-search "fundo desfocado com o produto nítido" --limit 5
+python3 -m studio rag-search "voz" --source projeto
+python3 -m studio rag-index --model MODELO   # exige modelo já instalado no Ollama
+python3 -m studio rag-status
+python3 -m studio rag-eval --model MODELO
+```
+
+- **Fontes:** notas do Vault, `shared-skills/*/SKILL.md`, Markdown de `biblioteca/`, `documentacao/` e `workflows/`, e PROJECT, DECISIONS e STORYBOARD das produções. Ficam de fora `biblioteca/vozes/`, pacotes de terceiros, templates e projetos `demo-*`. Uma nota nova que siga [METADADOS](../conhecimento/METADADOS.md) entra sozinha, inclusive com propriedades extras. Nota com YAML inválido não entra e gera aviso.
+- **Índice:** SQLite com FTS5 em `conhecimento/.knowledge/rag.sqlite`, fora do Git. Cada busca confere os arquivos e reprocessa só o que mudou. `rag-index --rebuild` reconstrói tudo.
+- **Trechos:** seções por título, com até cerca de 1.400 caracteres, sem quebrar parágrafo, código ou tabela. O YAML vira um trecho próprio. Cada resultado traz arquivo, linhas, estado, fontes, limitações e notas ligadas.
+- **Embeddings:** Ollama somente em loopback. Vetores são identificados por conteúdo, digest do modelo e formato de entrada. Sem Ollama ou modelo, a busca padrão volta ao BM25 e avisa.
+- **Filtros:** estado, categoria e fonte valem antes do ranking. Notas desatualizadas só aparecem com `--outdated` ou `--status desatualizado`.
+
+Foram escolhidos SQLite e Python próprio porque não acrescentam dependências nem serviço. Qdrant, Chroma, LanceDB e FAISS não foram testados. Reavaliar se a latência incomodar.
+
+### Primeira medição
+
+São 44 consultas em `testes/rag_eval.json`, 42 com resposta esperada, escritas pelo agente antes de ver resultados. **Não são consultas reais do usuário.** Corpus do commit inicial do piloto:
+
+| Escopo | Busca | Consultas | Certo em 1º | Certo entre os 5 | MRR@10 | p50 |
+|---|---|---|---|---|---|---|
+| Vault | `knowledge-search` | 33 | 45,5% | 72,7% | 0,545 | 74 ms |
+| Vault | BM25 | 33 | 45,5% | 69,7% | 0,564 | 0,8 ms |
+| Todas as fontes | BM25 | 42 | 38,1% | 66,7% | 0,481 | 1,0 ms |
+
+No Vault, BM25 empata com a busca atual em qualidade: a diferença é de uma consulta. O que ele acrescenta é velocidade e cobertura das outras fontes. A maioria das falhas usa palavras diferentes das notas, como “gerar narração de graça sem internet” para Piper. Os embeddings precisam melhorar esses casos para serem adotados. Os tempos excluem a conferência de arquivos.
+
+Em notas sintéticas, com vetores aleatórios de 1.024 dimensões, 10 mil trechos ocuparam 64 MB. A busca BM25 com conferência de arquivos levou 38 ms; a híbrida sem ela, 274 ms, sem contar o embedding da consulta. Isso mede escala, não qualidade.
+
+### Critério para adotar um modelo
+
+Adotar se a busca híbrida acertar, entre os cinco primeiros, pelo menos quatro consultas a mais que o BM25 em todas as fontes, sem piorar o grupo `reserva`, com resposta em até 1 s com o modelo carregado. Se nenhum passar, manter BM25. Consultas reais que falharem devem entrar em `rag_eval.json`.
 
 ## Fonte de verdade e etapa atual
 
 `conhecimento/` é o Obsidian Vault compartilhado pelos dois agentes e pelo usuário. O Git versiona as notas. HOME.md e os índices oferecem navegação humana; `knowledge-search` recupera trechos e referências para o agente. Skills organizam procedimentos reutilizáveis, e os arquivos de continuidade e timeline.json continuam sendo a representação operacional das produções. Canvas complementa o planejamento visual.
 
-Use na raiz:
+A busca anterior continua disponível. Use na raiz:
 
 ```bash
 python3 -m studio knowledge-search "iluminação produto" --limit 5
@@ -78,7 +116,7 @@ O ciclo permanece receber tarefa → buscar → verificar → reutilizar/testar 
 
 1. **Ingestão:** ler somente notas e recursos autorizados; validar YAML, IDs, estado e vínculos; produzir manifesto com hashes. Processar somente mudanças e exclusões. Obsidian e Git permanecem a interface e a fonte.
 2. **Chunking:** segmentar por títulos e unidades úteis; manter comandos com contexto, tabelas e parâmetros juntos. Experimentar tamanhos e pequena sobreposição, sem fixá-los como receita. Herde os metadados e preserve relações com nota e seção originais. Um trecho não deve separar um resultado da limitação que o qualifica.
-3. **Representações:** comparar BM25 para termos, comandos e IDs com embeddings para paráfrases e relações em português. Registrar modelo, revisão, dimensão, normalização e requisitos de prefixo do modelo escolhido. Nenhum modelo está escolhido ou baixado.
+3. **Representações:** comparar BM25 para termos, comandos e IDs com embeddings para paráfrases e relações em português. Registrar modelo, revisão, dimensão, normalização e requisitos de prefixo do modelo escolhido. Os candidatos preparados são `qwen3-embedding:0.6b`, `embeddinggemma:300m` e `bge-m3`; nenhum está escolhido ou baixado.
 4. **Recuperação híbrida:** aplicar filtros por estado, categoria, ferramenta e permissões ao conjunto candidato. Comparar rankings lexical, vetorial e combinados. Fusão por ranking é um experimento possível para sinais em escalas diferentes, descrito na [documentação de busca híbrida do Qdrant](https://qdrant.tech/documentation/hybrid-queries/); usar esse exemplo não seleciona Qdrant como backend.
 5. **Reranking e expansão:** comparar reordenação de poucos candidatos com seu custo. Expandir somente seções vizinhas ou notas relacionadas necessárias, evitando carregar o vault inteiro. Retornar trechos, fonte, estado e limites dentro de um orçamento explícito de contexto.
 6. **Índice e cache:** armazenamento local derivado, reconstrução testada, invalidação por conteúdo e política de filtros. Cache deve incluir revisão do corpus, modelo e filtros na chave; uma resposta antiga não deve ressuscitar conhecimento removido ou desatualizado.
@@ -117,8 +155,8 @@ Após a validação do RAG textual, proponha uma avaliação multimodal separada
 ## Decisões, experimentos e próximos passos
 
 - Decisão inicial: manter Markdown, Obsidian, Git, YAML e busca textual como infraestrutura atual; preparar metadados e avaliação sem implementar RAG.
-- Experimentos de RAG realizados: nenhum. Embeddings, BM25, índices vetoriais, reranking, Graph RAG e multimodal não foram instalados nem testados por esta estratégia.
+- Experimentos de RAG realizados: BM25 comparado à busca textual e teste de escala com dados sintéticos. Embeddings reais, reranking, Graph RAG e multimodal não foram testados.
 - Teste da etapa textual: busca e filtros retornaram trechos e links; numa cópia temporária, ausência de gravação por padrão, registro optado com hash e salvamento explícito do relatório foram verificados. O vault real passou no teste de integridade. Esses resultados validam o procedimento local, sem demonstrar vantagem de RAG.
-- Decisão do snapshot inicial: continuar com recuperação textual e curadoria; coletar casos reais de dificuldade antes de propor um piloto semântico.
-- Próximo passo: registrar lacunas de recuperação em tarefas reais e reavaliar ao concluir a próxima fase ou observar crescimento significativo. A atividade permanece no roadmap.
+- Decisão do snapshot inicial: continuar com recuperação textual. Substituída no mesmo dia pela decisão do usuário de iniciar o piloto.
+- Próximo passo: com autorização do usuário, baixar e comparar os modelos candidatos; depois, acrescentar consultas reais à avaliação.
 - Após cada reavaliação, registrar data, escopo, versão do corpus, métricas observadas, desconhecidos, decisão e próximo marco. Persistir somente o relatório solicitado; nenhum agendamento externo é criado.

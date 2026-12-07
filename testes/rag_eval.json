@@ -1,0 +1,428 @@
+{
+ "descricao": "Consultas escritas pelo agente em 2026-12-07, antes de ver qualquer resultado do RAG; não são consultas reais do usuário. 'relevant' lista caminhos aceitos, com '#trecho do título' quando o documento é longo. 'reserva' não deve orientar ajustes.",
+ "cases": [
+  {
+   "id": "q01",
+   "split": "ajuste",
+   "kind": "comando",
+   "query": "comando para transcrever um áudio em português",
+   "relevant": [
+    "documentacao/INTEGRACOES.md#Whisper",
+    "conhecimento/ferramentas/whisper.md"
+   ]
+  },
+  {
+   "id": "q02",
+   "split": "reserva",
+   "kind": "comando",
+   "query": "knowledge-maturity",
+   "relevant": [
+    "conhecimento/workflows/CONHECIMENTO.md",
+    "documentacao/RAG_STRATEGY.md",
+    "documentacao/OBSIDIAN.md",
+    "shared-skills/knowledge-curator/SKILL.md"
+   ]
+  },
+  {
+   "id": "q03",
+   "split": "ajuste",
+   "kind": "comando",
+   "query": "voice-estimate voice-generate",
+   "relevant": [
+    "conhecimento/ferramentas/fish-audio.md",
+    "conhecimento/ferramentas/elevenlabs.md",
+    "documentacao/INTEGRACOES.md#Fish Audio"
+   ]
+  },
+  {
+   "id": "q04",
+   "split": "reserva",
+   "kind": "comando",
+   "query": "use-angle=vulkan chrome headless",
+   "relevant": [
+    "conhecimento/experimentos/personagem-threejs.md"
+   ]
+  },
+  {
+   "id": "q05",
+   "split": "ajuste",
+   "kind": "comando",
+   "query": "render --scene só uma cena",
+   "relevant": [
+    "conhecimento/experimentos/ffmpeg-timeline.md",
+    "shared-skills/rendering/SKILL.md"
+   ]
+  },
+  {
+   "id": "q06",
+   "split": "reserva",
+   "kind": "erro",
+   "query": "a imagem do programa 3D sai toda escura",
+   "relevant": [
+    "documentacao/INTEGRACOES.md#Blender",
+    "conhecimento/ferramentas/blender.md"
+   ]
+  },
+  {
+   "id": "q07",
+   "split": "ajuste",
+   "kind": "erro",
+   "query": "fui cobrado mesmo usando o modelo de voz grátis",
+   "relevant": [
+    "documentacao/INTEGRACOES.md#Fish Audio",
+    "conhecimento/ferramentas/fish-audio.md"
+   ]
+  },
+  {
+   "id": "q08",
+   "split": "reserva",
+   "kind": "erro",
+   "query": "o contador mostra 59 em vez de 60",
+   "relevant": [
+    "conhecimento/experimentos/personagem-threejs.md"
+   ]
+  },
+  {
+   "id": "q09",
+   "split": "ajuste",
+   "kind": "erro",
+   "query": "a transcrição automática errou quase tudo numa voz de robô",
+   "relevant": [
+    "documentacao/INTEGRACOES.md#Whisper",
+    "conhecimento/ferramentas/whisper.md"
+   ]
+  },
+  {
+   "id": "q10",
+   "split": "reserva",
+   "kind": "erro",
+   "query": "o que fazer se a gravação do estado do projeto cair no meio",
+   "relevant": [
+    "conhecimento/experimentos/ffmpeg-timeline.md"
+   ]
+  },
+  {
+   "id": "q11",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "como deixar o texto menos robótico e mais parecido com gente conversando",
+   "relevant": [
+    "conhecimento/storytelling/FALA-NATURAL.md"
+   ]
+  },
+  {
+   "id": "q12",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "pode usar mano e véi no roteiro?",
+   "relevant": [
+    "conhecimento/storytelling/FALA-NATURAL.md"
+   ]
+  },
+  {
+   "id": "q13",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "fazer o boneco parecer pesado quando pula",
+   "relevant": [
+    "conhecimento/experimentos/personagem-threejs.md",
+    "shared-skills/character-animation/SKILL.md"
+   ]
+  },
+  {
+   "id": "q14",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "deixar o movimento começar devagar e parar suave",
+   "relevant": [
+    "conhecimento/motion-design/TECNICAS.md"
+   ]
+  },
+  {
+   "id": "q15",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "dar sensação de profundidade com fotos recortadas",
+   "relevant": [
+    "conhecimento/motion-design/TECNICAS.md"
+   ]
+  },
+  {
+   "id": "q16",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "emendar duas cenas usando um objeto com a mesma forma",
+   "relevant": [
+    "conhecimento/motion-design/TECNICAS.md",
+    "shared-skills/cinematic-transitions/SKILL.md"
+   ]
+  },
+  {
+   "id": "q17",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "borrão em objetos que passam rápido",
+   "relevant": [
+    "conhecimento/motion-design/TECNICAS.md"
+   ]
+  },
+  {
+   "id": "q18",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "fundo desfocado com o produto nítido",
+   "relevant": [
+    "conhecimento/product-animation/GEOMETRIA-E-LUZ.md"
+   ]
+  },
+  {
+   "id": "q19",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "superfície de metal com brilho realista",
+   "relevant": [
+    "conhecimento/product-animation/GEOMETRIA-E-LUZ.md",
+    "shared-skills/product-lighting/SKILL.md"
+   ]
+  },
+  {
+   "id": "q20",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "mostrar alguém escrevendo e clicando num aplicativo",
+   "relevant": [
+    "conhecimento/animacao-de-interface/ESTADOS.md",
+    "shared-skills/ui-animation/SKILL.md",
+    "shared-skills/software-commercial/SKILL.md"
+   ]
+  },
+  {
+   "id": "q21",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "posso prometer entrega grátis no anúncio?",
+   "relevant": [
+    "conhecimento/publicidade/CLAIMS-E-CONTINUIDADE.md",
+    "shared-skills/ecommerce-commercial/SKILL.md"
+   ]
+  },
+  {
+   "id": "q22",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "descobrir as cores e letras oficiais de uma empresa",
+   "relevant": [
+    "conhecimento/direcao-de-arte/SISTEMAS-VISUAIS.md",
+    "shared-skills/brand-analysis/SKILL.md"
+   ]
+  },
+  {
+   "id": "q23",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "o item não pode mudar de cor entre uma cena e outra",
+   "relevant": [
+    "conhecimento/publicidade/CLAIMS-E-CONTINUIDADE.md"
+   ]
+  },
+  {
+   "id": "q24",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "fazer a boca acompanhar o que o personagem fala",
+   "relevant": [
+    "shared-skills/lip-sync/SKILL.md",
+    "documentacao/LIP_SYNC_FIXTURE.md"
+   ]
+  },
+  {
+   "id": "q25",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "vídeo como se fosse pelos olhos da pessoa",
+   "relevant": [
+    "shared-skills/pov-video/SKILL.md"
+   ]
+  },
+  {
+   "id": "q26",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "barulho de passos e de porta na hora certa",
+   "relevant": [
+    "shared-skills/sound-designer/SKILL.md",
+    "conhecimento/ferramentas/real-sfx.md",
+    "documentacao/INTEGRACOES.md#Real SFX"
+   ]
+  },
+  {
+   "id": "q27",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "deixar as cenas com o mesmo tom de cor",
+   "relevant": [
+    "shared-skills/color-grading/SKILL.md"
+   ]
+  },
+  {
+   "id": "q28",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "onde achar sons e fotos de uso livre",
+   "relevant": [
+    "conhecimento/ferramentas/openverse.md",
+    "documentacao/INTEGRACOES.md#Openverse"
+   ]
+  },
+  {
+   "id": "q29",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "baixar um vídeo da internet para estudar",
+   "relevant": [
+    "conhecimento/ferramentas/yt-dlp.md",
+    "documentacao/INTEGRACOES.md#yt-dlp",
+    "shared-skills/reference-video-analysis/SKILL.md"
+   ]
+  },
+  {
+   "id": "q30",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "gerar narração de graça sem internet",
+   "relevant": [
+    "documentacao/INTEGRACOES.md#Piper"
+   ]
+  },
+  {
+   "id": "q31",
+   "split": "ajuste",
+   "kind": "parafrase",
+   "query": "escrever na tela o que está sendo falado",
+   "relevant": [
+    "shared-skills/subtitles/SKILL.md"
+   ]
+  },
+  {
+   "id": "q32",
+   "split": "reserva",
+   "kind": "parafrase",
+   "query": "explicar uma guerra com fronteiras mudando no tempo",
+   "relevant": [
+    "shared-skills/animated-maps/SKILL.md",
+    "shared-skills/editorial-motion-graphics/SKILL.md",
+    "conhecimento/prompts/01-editorial-documentary.md"
+   ]
+  },
+  {
+   "id": "q33",
+   "split": "ajuste",
+   "kind": "limite",
+   "query": "minha placa de vídeo aguenta gerar vídeo com IA?",
+   "relevant": [
+    "documentacao/INTEGRACOES.md#LTX",
+    "conhecimento/ferramentas/ltx.md"
+   ]
+  },
+  {
+   "id": "q34",
+   "split": "reserva",
+   "kind": "limite",
+   "query": "quanta memória de vídeo o FLUX precisa",
+   "relevant": [
+    "documentacao/INTEGRACOES.md#FLUX",
+    "conhecimento/ferramentas/flux.md"
+   ]
+  },
+  {
+   "id": "q35",
+   "split": "ajuste",
+   "kind": "limite",
+   "query": "plano gratuito da ElevenLabs permite uso comercial",
+   "relevant": [
+    "documentacao/INTEGRACOES.md#ElevenLabs"
+   ]
+  },
+  {
+   "id": "q36",
+   "split": "reserva",
+   "kind": "limite",
+   "query": "publicar direto no Instagram",
+   "relevant": [
+    "documentacao/INTEGRACOES.md#Instagram Skills",
+    "conhecimento/ferramentas/instagram-skills.md"
+   ]
+  },
+  {
+   "id": "q37",
+   "split": "ajuste",
+   "kind": "credito",
+   "query": "quem escreveu o prompt de produto 3D",
+   "relevant": [
+    "conhecimento/prompts/04-product-3d.md"
+   ]
+  },
+  {
+   "id": "q38",
+   "split": "reserva",
+   "kind": "credito",
+   "query": "autor do prompt de comercial de loja virtual",
+   "relevant": [
+    "conhecimento/prompts/02-ecommerce-commercial.md"
+   ]
+  },
+  {
+   "id": "q39",
+   "split": "ajuste",
+   "kind": "projeto",
+   "query": "qual voz foi escolhida para o vídeo de um real por segundo",
+   "relevant": [
+    "projetos/e-se-um-real-por-segundo/DECISIONS.md"
+   ]
+  },
+  {
+   "id": "q40",
+   "split": "reserva",
+   "kind": "projeto",
+   "query": "por que o Reel não foi feito no Blender",
+   "relevant": [
+    "projetos/e-se-um-real-por-segundo/DECISIONS.md"
+   ]
+  },
+  {
+   "id": "q41",
+   "split": "ajuste",
+   "kind": "decisao",
+   "query": "quando uma nota pode ser marcada como validada",
+   "relevant": [
+    "conhecimento/METADADOS.md",
+    "shared-skills/knowledge-curator/SKILL.md",
+    "documentacao/OBSIDIAN.md"
+   ]
+  },
+  {
+   "id": "q42",
+   "split": "reserva",
+   "kind": "decisao",
+   "query": "por que as skills são atalhos para uma pasta só",
+   "relevant": [
+    "documentacao/DECISIONS.md",
+    "documentacao/SKILLS.md"
+   ]
+  },
+  {
+   "id": "q43",
+   "split": "ajuste",
+   "kind": "sem-resposta",
+   "query": "receita de bolo de cenoura",
+   "relevant": []
+  },
+  {
+   "id": "q44",
+   "split": "reserva",
+   "kind": "sem-resposta",
+   "query": "configurar servidor de e-mail",
+   "relevant": []
+  }
+ ]
+}

@@ -434,7 +434,7 @@ def assess_maturity(vault,projects_dir):
         "unmeasured":{"retrieval_difficulty":None,"context_tokens":None,"repeated_research":None,
             "duplicate_solutions":None,"semantic_recall":None,"artistic_project_completion":None},
         "signals":signals,"recommendation":"compare_retrieval_experiment" if compare else "continue_textual",
-        "rag_implemented":False,"scan_errors":errors,
+        "rag_implemented":True,"scan_errors":errors,
         "limitations":["Uso reflete somente consultas com --record; ausência de log não significa ausência de consultas.",
             "Repetição e zero resultados são sinais exploratórios, não prova de necessidade de RAG.",
             "Projetos concluídos exigem etapa export, aprovação atual, QC final da timeline completa, identidade/duração conferidas e MP4; isso não comprova revisão artística.",
