@@ -49,6 +49,14 @@ Para marcas, registre fatos e evidência no modelo `modelos-de-projetos/BRAND.md
 
 Priorize programação para tipografia, máscaras, números, UI, cursores, digitação e transições precisas. Use cenas 3D reais para produtos/POV quando disponíveis; visuais generativos complementam cenas com benefícios demonstráveis. Protótipos de projeção 3D em CPU não certificam materiais PBR, reflexos físicos ou qualidade publicitária. Cada técnica deve registrar execução, teste e limitações.
 
+## Estilos, efeitos e edição por fala
+
+Antes de editar, escolha uma folha em `biblioteca/folhas-de-estilo/` (`style-list`) e uma identidade em `biblioteca/estilos-visuais/` ou na produção. A folha diz como editar, a identidade diz de quem é o vídeo. Ajuste com `--set`; não aplique os mesmos parâmetros a todos os vídeos. Marcas reais passam por `brand-analysis` e `brand-style-guide`.
+
+Para gravação falada, siga `workflows/talking-head/` e as skills `smart-cutting` e `semantic-video-editing`: `transcribe`, `cut-plan`, `semantic-plan`, `edit-init`, preview. Corrija a transcrição antes, pois ela vai à tela. Cada inserção tem motivo ligado à fala; sem motivo, não insira. Confira tomadas descartadas, rostos e emendas.
+
+Efeitos programáticos ficam em `core/studio/effects/`, com ficha (`effect-show`), preview e teste; procure um existente antes de criar outro. Estilos novos vêm de três a cinco referências pela skill `style-learning`, sem copiar a identidade de outros criadores, e o demonstrativo só é produzido após aprovação. Documentar uma técnica não a torna implementada: o status segue a evidência.
+
 ## Distribuição no Instagram
 
 As skills `ig-*` (legenda, carrossel, gancho, hashtags, plano semanal, perfil, revisão) vêm de sergebulaev/instagram-skills, MIT, preservadas sem alteração em `shared-skills/vendor/instagram-skills/`. Use-as depois da exportação ou no planejamento de conteúdo; escreva no idioma do público, mesmo que as instruções estejam em inglês. As regras do estúdio prevalecem: não inventar métricas ou claims, e tratar as heurísticas de algoritmo do pacote como opinião do autor.

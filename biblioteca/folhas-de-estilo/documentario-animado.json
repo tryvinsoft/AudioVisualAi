@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "id": "documentario-animado",
+  "nome": "Documentário animado",
+  "uso": "Contar um fato com arquivo, mapas e colagem.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 24,
+    "duracao_s": [
+      60,
+      600
+    ]
+  },
+  "identidade_visual": "Papel, recorte e tinta; textura contida e data sempre visível.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    }
+  ],
+  "composicao": "Colagem em camadas com um foco por quadro e espaço para a legenda.",
+  "ritmo": {
+    "descricao": "Planos longos que revelam por camadas, com aceleração antes da virada.",
+    "novidade_maxima_s": 6
+  },
+  "corte": {
+    "pausa_maxima_s": 0.9,
+    "folga_antes_s": 0.2,
+    "folga_depois_s": 0.35,
+    "pausa_dramatica_s": 1.1,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.78,
+    "remover_muletas": true,
+    "alternar_enquadramento": false,
+    "plano_minimo_s": 3,
+    "plano_maximo_s": 14
+  },
+  "camera": "Deslocamento lateral e aproximação lenta, com paralaxe.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 6,
+    "y": 0.88,
+    "tamanho": 0.03,
+    "realce": false,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Mapas, datas e números com fonte em tela.",
+    "componentes": [
+      "cartao-informativo",
+      "grafico-linha",
+      "grafico-barras",
+      "contador",
+      "marca-texto"
+    ],
+    "conceitos": [
+      "valor",
+      "comparacao",
+      "transformacao"
+    ],
+    "intervalo_minimo_s": 3,
+    "maximo_por_minuto": 6
+  },
+  "transicoes": {
+    "padrao": "transicao-atravessar",
+    "capitulo": "transicao-papel-rasgado",
+    "regra": "A transição sai de um objeto da cena; rasgo só para ruptura histórica."
+  },
+  "efeitos_visuais": [
+    "gravura",
+    "vinheta-e-grao"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "whoosh",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "impacto",
+    "ganho_db": -26
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Textura contínua que some nas revelações.",
+    "ganho_db": -24,
+    "duck_db": -10
+  },
+  "mixagem": {
+    "lufs_alvo": -16,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "pergunta",
+      "fracao": 0.1,
+      "funcao": "fato estranho e verdadeiro"
+    },
+    {
+      "etapa": "contexto",
+      "fracao": 0.25,
+      "funcao": "lugar, época e forças"
+    },
+    {
+      "etapa": "escalada",
+      "fracao": 0.35,
+      "funcao": "causas em ordem"
+    },
+    {
+      "etapa": "virada",
+      "fracao": 0.18,
+      "funcao": "o que mudou"
+    },
+    {
+      "etapa": "sentido",
+      "fracao": 0.12,
+      "funcao": "por que importa hoje"
+    }
+  ],
+  "gancho": "Uma imagem de arquivo com um detalhe que contradiz o esperado.",
+  "encerramento": "Retomar o detalhe do começo com outro sentido.",
+  "cta": "Convite a consultar as fontes.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Cada afirmação tem fonte registrada",
+    "Reconstituição identificada como reconstituição"
+  ],
+  "workflow": "workflows/motion-graphics/editorial-documentary",
+  "fontes": [
+    "Direção própria do estúdio",
+    "referencias/prompts/motion-graphics/01-editorial-documentary.md"
+  ],
+  "evidencias": []
+}

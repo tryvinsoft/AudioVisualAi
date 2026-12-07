@@ -1,12 +1,14 @@
 # Validação — 7 de dezembro de 2026
 
-**104 testes passaram** no ambiente isolado Python3.10.12, executando `.venv/bin/python -m unittest discover -s testes -v`. Resultado bruto em [test-results.txt](test-results.txt); resumo estruturado em [validation.json](validation.json). Não são testes de qualidade publicitária nem sessões reais de troca de clientes.
+**135 testes passaram** no ambiente isolado Python3.10.12, executando `.venv/bin/python -m unittest discover -s testes -v`. Resultado bruto em [test-results.txt](test-results.txt); resumo estruturado em [validation.json](validation.json). Não são testes de qualidade publicitária nem sessões reais de troca de clientes.
 
 ## Atualização após a expansão
 
 Esta seção prevalece sobre os registros da primeira fase, mantidos abaixo como histórico.
 
-- 42 skills e 84 links; descoberta confirmada nos dois clientes.
+- 47 skills e 94 links; descoberta confirmada nos dois clientes.
+- 48 efeitos executados em cena sintética, com mudança de imagem, ficha e preview conferidos; rastreamento comparado a um movimento conhecido.
+- Cortes, edição semântica, B-roll, sons e legendas montados e renderizados a partir de gravações sintéticas. [Experimento](../conhecimento/experimentos/edicao-por-fala.md). Sem gravação humana, máscara real ou audição.
 - Quatro demonstrativos aprovados pelo usuário, exportados e com QC técnico aprovado.
 - Whisper.cpp, yt-dlp, Real SFX, Three.js, HyperFrames e ComfyUI com testes mínimos; Obsidian aberto em cópia isolada.
 - Render preto do Blender corrigido e coberto por teste. Falha conhecida: transcrição tiny incorreta na amostra sintética.

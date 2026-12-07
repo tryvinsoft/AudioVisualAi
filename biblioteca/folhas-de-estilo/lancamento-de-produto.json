@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "id": "lancamento-de-produto",
+  "nome": "Lançamento de produto",
+  "uso": "Revelar algo novo e deixar claro o que muda.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30,
+    "duracao_s": [
+      20,
+      90
+    ]
+  },
+  "identidade_visual": "Ocultação controlada, contraste e uma revelação memorável.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    }
+  ],
+  "composicao": "Detalhes fragmentados antes do quadro inteiro.",
+  "ritmo": {
+    "descricao": "Tensão crescente, silêncio e revelação.",
+    "novidade_maxima_s": 2
+  },
+  "corte": {
+    "pausa_maxima_s": 0.4,
+    "folga_antes_s": 0.1,
+    "folga_depois_s": 0.2,
+    "pausa_dramatica_s": 1,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.78,
+    "remover_muletas": true,
+    "alternar_enquadramento": false,
+    "plano_minimo_s": 0.8,
+    "plano_maximo_s": 5
+  },
+  "camera": "Aproxima nos detalhes e abre na revelação.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 3,
+    "y": 0.86,
+    "tamanho": 0.04,
+    "realce": false,
+    "maiusculas": true
+  },
+  "motion": {
+    "descricao": "Palavras curtas, data e uma mudança por plano.",
+    "componentes": [
+      "palavras-cineticas",
+      "titulo-fixo",
+      "contador",
+      "transformacao"
+    ],
+    "conceitos": [
+      "valor",
+      "transformacao",
+      "comparacao"
+    ],
+    "intervalo_minimo_s": 1,
+    "maximo_por_minuto": 12
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-painel",
+    "regra": "Cortes no tempo forte; faixa antes da revelação."
+  },
+  "efeitos_visuais": [
+    "janela-de-letras",
+    "tremor",
+    "vinheta-e-grao"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "whoosh",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "impacto",
+    "ganho_db": -16
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Cresce até o silêncio; volta com a revelação.",
+    "ganho_db": -14,
+    "duck_db": -8
+  },
+  "mixagem": {
+    "lufs_alvo": -14,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "sinal",
+      "fracao": 0.2,
+      "funcao": "algo está vindo"
+    },
+    {
+      "etapa": "detalhes",
+      "fracao": 0.35,
+      "funcao": "pistas verdadeiras"
+    },
+    {
+      "etapa": "revelação",
+      "fracao": 0.2,
+      "funcao": "produto inteiro"
+    },
+    {
+      "etapa": "mudança",
+      "fracao": 0.15,
+      "funcao": "o que passa a ser possível"
+    },
+    {
+      "etapa": "data",
+      "fracao": 0.1,
+      "funcao": "quando e onde"
+    }
+  ],
+  "gancho": "Detalhe irreconhecível com som marcante.",
+  "encerramento": "Produto, nome e data no mesmo quadro.",
+  "cta": "Lista de espera ou compra, conforme disponibilidade real.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Data e disponibilidade confirmadas",
+    "A revelação é legível no primeiro segundo"
+  ],
+  "workflow": "workflows/universal.json",
+  "fontes": [
+    "Direção própria do estúdio"
+  ],
+  "evidencias": []
+}

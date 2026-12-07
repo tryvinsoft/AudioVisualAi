@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "id": "tutorial-de-software",
+  "nome": "Tutorial de software",
+  "uso": "Mostrar uma tarefa real numa interface.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30,
+    "duracao_s": [
+      60,
+      600
+    ]
+  },
+  "identidade_visual": "A interface real é a imagem; contorno e zoom orientam o olhar.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    }
+  ],
+  "composicao": "Captura em tela cheia, área de ação centralizada e pessoa opcional num canto livre.",
+  "ritmo": {
+    "descricao": "Segue a ação do cursor, com pausa depois de cada resultado.",
+    "novidade_maxima_s": 6
+  },
+  "corte": {
+    "pausa_maxima_s": 0.7,
+    "folga_antes_s": 0.15,
+    "folga_depois_s": 0.25,
+    "pausa_dramatica_s": 0.6,
+    "tomada_repetida": "ultima",
+    "similaridade": 0.75,
+    "remover_muletas": true,
+    "alternar_enquadramento": false,
+    "plano_minimo_s": 3,
+    "plano_maximo_s": 25
+  },
+  "camera": "Aproxima antes do clique e afasta depois do resultado.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 5,
+    "y": 0.9,
+    "tamanho": 0.032,
+    "realce": false,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Seleção, etiqueta e tecla usada. Dados fictícios identificados.",
+    "componentes": [
+      "passo-numerado",
+      "janela-de-app",
+      "cursor-selecao",
+      "teclado",
+      "maquina-de-escrever"
+    ],
+    "conceitos": [
+      "passo",
+      "aplicativo",
+      "digitacao",
+      "processo"
+    ],
+    "intervalo_minimo_s": 1.5,
+    "maximo_por_minuto": 10
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-empurrar",
+    "regra": "Cortes só em espera ou carregamento, com aviso quando o tempo real importa."
+  },
+  "efeitos_visuais": [
+    "cursor-selecao",
+    "aproximacao"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "nenhum",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "nenhum",
+    "ganho_db": -26
+  },
+  "trilha": {
+    "usar": false,
+    "descricao": "Sem música durante instruções.",
+    "ganho_db": -34,
+    "duck_db": -12
+  },
+  "mixagem": {
+    "lufs_alvo": -16,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "resultado",
+      "fracao": 0.08,
+      "funcao": "o que ficará pronto"
+    },
+    {
+      "etapa": "preparo",
+      "fracao": 0.12,
+      "funcao": "versão e requisitos"
+    },
+    {
+      "etapa": "tarefa",
+      "fracao": 0.65,
+      "funcao": "ações na ordem real"
+    },
+    {
+      "etapa": "conferência",
+      "fracao": 0.15,
+      "funcao": "como saber que funcionou"
+    }
+  ],
+  "gancho": "Mostrar o resultado final funcionando.",
+  "encerramento": "Conferir o resultado e listar o erro mais comum.",
+  "cta": "Link ou arquivo do exemplo, se existir.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Texto da interface legível no celular",
+    "Nenhum dado pessoal ou chave na captura",
+    "Versão do software informada"
+  ],
+  "workflow": "workflows/tutorial",
+  "fontes": [
+    "Direção própria do estúdio",
+    "referencias/prompts/motion-graphics/03-software-advertisement.md"
+  ],
+  "evidencias": []
+}

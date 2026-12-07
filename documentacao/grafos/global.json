@@ -60,6 +60,11 @@
           "file": "ferramentas/instagram-skills.md"
         },
         {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
           "id": "prompt-ecommerce-commercial",
           "title": "E-commerce — estudo @o.bonatti",
           "file": "prompts/02-ecommerce-commercial.md"
@@ -70,7 +75,7 @@
           "file": "prompts/03-software-advertisement.md"
         }
       ],
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "art-direction-systems",
@@ -116,6 +121,11 @@
           "file": "PROMPTS.md"
         },
         {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
           "id": "prompt-editorial-documentary",
           "title": "Editorial documental — estudo @o.bonatti",
           "file": "prompts/01-editorial-documentary.md"
@@ -129,6 +139,147 @@
           "id": "workflow-universal",
           "title": "Conhecimento durante a produção",
           "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "degree": 7
+    },
+    {
+      "id": "effects-library",
+      "title": "Biblioteca de efeitos",
+      "file": "efeitos-visuais/BIBLIOTECA.md",
+      "category": "efeitos-visuais",
+      "status": "testado",
+      "tags": [
+        "efeitos-visuais",
+        "transicoes",
+        "componentes"
+      ],
+      "description": "Efeitos programáticos por categoria, com inspiração, preview e limites.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
+          "id": "ui-component-states",
+          "title": "Interfaces como componentes e estados",
+          "file": "animacao-de-interface/ESTADOS.md"
+        },
+        {
+          "id": "tool-hyperframes",
+          "title": "HyperFrames",
+          "file": "ferramentas/hyperframes.md"
+        },
+        {
+          "id": "tool-threejs",
+          "title": "Three.js",
+          "file": "ferramentas/threejs.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
+          "id": "experimento-edicao-por-fala-v1",
+          "title": "Edição completa a partir da fala",
+          "file": "experimentos/edicao-por-fala.md"
+        },
+        {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        }
+      ],
+      "degree": 9
+    },
+    {
+      "id": "experimento-edicao-por-fala-v1",
+      "title": "Edição completa a partir da fala",
+      "file": "experimentos/edicao-por-fala.md",
+      "category": "experimentos",
+      "status": "testado",
+      "tags": [
+        "edicao",
+        "transcricao",
+        "sincronizacao"
+      ],
+      "description": "Gravação sintética cortada, animada, legendada e renderizada pela folha de tutorial.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "experimento-ffmpeg-timeline-v1",
+          "title": "Timeline e montagem verificável com FFmpeg",
+          "file": "experimentos/ffmpeg-timeline.md"
+        },
+        {
+          "id": "tool-whisper",
+          "title": "Whisper",
+          "file": "ferramentas/whisper.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
         }
       ],
       "degree": 6
@@ -158,9 +309,45 @@
           "id": "vault-home",
           "title": "Conhecimento compartilhado do estúdio",
           "file": "HOME.md"
+        },
+        {
+          "id": "experimento-edicao-por-fala-v1",
+          "title": "Edição completa a partir da fala",
+          "file": "experimentos/edicao-por-fala.md"
         }
       ],
-      "degree": 1
+      "degree": 2
+    },
+    {
+      "id": "experimento-personagem-threejs",
+      "title": "Personagem 3D articulado em Three.js",
+      "file": "experimentos/personagem-threejs.md",
+      "category": "experimentos",
+      "status": "testado",
+      "tags": [
+        "animacao-3d",
+        "personagem"
+      ],
+      "description": "Receita de personagem, poses, contador e câmera por frame usada num Reel de 28s.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-threejs",
+          "title": "Three.js",
+          "file": "ferramentas/threejs.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        }
+      ],
+      "backlinks": [],
+      "degree": 3
     },
     {
       "id": "product-geometry-light",
@@ -446,6 +633,482 @@
       "degree": 6
     },
     {
+      "id": "ref-fernando-ds",
+      "title": "Central de Materiais de Fernando DS",
+      "file": "analise-de-referencias/FERNANDO-DS.md",
+      "category": "referencias",
+      "status": "experimental",
+      "tags": [
+        "referencias",
+        "fernando-ds",
+        "edicao"
+      ],
+      "description": "Princípios de edição, efeitos, pesquisa e narrativa estudados com crédito ao autor.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tech-aprender-estilo",
+          "title": "Aprender um estilo por referências",
+          "file": "analise-de-referencias/APRENDER-ESTILO.md"
+        },
+        {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        }
+      ],
+      "degree": 7
+    },
+    {
+      "id": "retencao-principios",
+      "title": "Retenção: princípios a testar",
+      "file": "retencao/PRINCIPIOS.md",
+      "category": "retencao",
+      "status": "planejado",
+      "tags": [
+        "retencao",
+        "gancho",
+        "narrativa"
+      ],
+      "description": "Hipóteses sobre atenção em vídeos curtos e como comprová-las.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
+          "id": "tool-instagram-skills",
+          "title": "Instagram Skills",
+          "file": "ferramentas/instagram-skills.md"
+        },
+        {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
+          "id": "story-fala-natural",
+          "title": "Fala natural em português brasileiro",
+          "file": "storytelling/FALA-NATURAL.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tech-aprender-estilo",
+          "title": "Aprender um estilo por referências",
+          "file": "analise-de-referencias/APRENDER-ESTILO.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        }
+      ],
+      "degree": 7
+    },
+    {
+      "id": "story-fala-natural",
+      "title": "Fala natural em português brasileiro",
+      "file": "storytelling/FALA-NATURAL.md",
+      "category": "storytelling",
+      "status": "experimental",
+      "tags": [
+        "storytelling",
+        "roteiro",
+        "narracao",
+        "oralidade"
+      ],
+      "description": "Escrever narração e diálogo em tom semiformal, com oralidade na medida e sem cara de texto lido.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-elevenlabs",
+          "title": "ElevenLabs",
+          "file": "ferramentas/elevenlabs.md"
+        },
+        {
+          "id": "tool-fish-audio",
+          "title": "Fish Audio",
+          "file": "ferramentas/fish-audio.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
+        }
+      ],
+      "degree": 5
+    },
+    {
+      "id": "style-sheets",
+      "title": "Folhas de estilo",
+      "file": "folhas-de-estilo/FOLHAS.md",
+      "category": "folhas-de-estilo",
+      "status": "experimental",
+      "tags": [
+        "folhas-de-estilo",
+        "identidade-visual",
+        "ritmo"
+      ],
+      "description": "Dezoito folhas para escolher ritmo, corte, legenda, motion, som e narrativa.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tech-aprender-estilo",
+          "title": "Aprender um estilo por referências",
+          "file": "analise-de-referencias/APRENDER-ESTILO.md"
+        },
+        {
+          "id": "art-direction-systems",
+          "title": "Sistemas visuais derivados das referências",
+          "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tech-aprender-estilo",
+          "title": "Aprender um estilo por referências",
+          "file": "analise-de-referencias/APRENDER-ESTILO.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        }
+      ],
+      "degree": 9
+    },
+    {
+      "id": "tech-aprender-estilo",
+      "title": "Aprender um estilo por referências",
+      "file": "analise-de-referencias/APRENDER-ESTILO.md",
+      "category": "referencias",
+      "status": "experimental",
+      "tags": [
+        "referencias",
+        "folhas-de-estilo"
+      ],
+      "description": "Medir de três a cinco vídeos e transformar padrões em uma folha original.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
+          "id": "tool-whisper",
+          "title": "Whisper",
+          "file": "ferramentas/whisper.md"
+        },
+        {
+          "id": "tool-yt-dlp",
+          "title": "yt-dlp",
+          "file": "ferramentas/yt-dlp.md"
+        },
+        {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        }
+      ],
+      "degree": 6
+    },
+    {
+      "id": "tech-cortes-de-fala",
+      "title": "Cortes de fala por áudio e texto",
+      "file": "tecnicas-de-edicao/CORTES-DE-FALA.md",
+      "category": "edicao",
+      "status": "testado",
+      "tags": [
+        "edicao",
+        "cortes",
+        "fala"
+      ],
+      "description": "Retirar pausas e tomadas repetidas sem cortar palavras, com limites definidos pelo estilo.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "experimento-edicao-por-fala-v1",
+          "title": "Edição completa a partir da fala",
+          "file": "experimentos/edicao-por-fala.md"
+        },
+        {
+          "id": "tool-ffmpeg",
+          "title": "FFmpeg e FFprobe",
+          "file": "ferramentas/ffmpeg.md"
+        },
+        {
+          "id": "tool-whisper",
+          "title": "Whisper",
+          "file": "ferramentas/whisper.md"
+        },
+        {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
+          "id": "experimento-edicao-por-fala-v1",
+          "title": "Edição completa a partir da fala",
+          "file": "experimentos/edicao-por-fala.md"
+        },
+        {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        }
+      ],
+      "degree": 8
+    },
+    {
+      "id": "tech-edicao-semantica",
+      "title": "Edição semântica",
+      "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md",
+      "category": "edicao",
+      "status": "testado",
+      "tags": [
+        "edicao",
+        "semantica",
+        "sincronizacao"
+      ],
+      "description": "Escolher o visual pelo que está sendo dito e sincronizá-lo com a transcrição.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "experimento-edicao-por-fala-v1",
+          "title": "Edição completa a partir da fala",
+          "file": "experimentos/edicao-por-fala.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        }
+      ],
+      "degree": 7
+    },
+    {
       "id": "tech-motion-design",
       "title": "Movimento determinístico e composição",
       "file": "motion-design/TECNICAS.md",
@@ -467,6 +1130,11 @@
           "file": "animacao-de-interface/ESTADOS.md"
         },
         {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
           "id": "product-geometry-light",
           "title": "Geometria, câmera e iluminação de produto",
           "file": "product-animation/GEOMETRIA-E-LUZ.md"
@@ -475,6 +1143,11 @@
           "id": "prompt-editorial-documentary",
           "title": "Editorial documental — estudo @o.bonatti",
           "file": "prompts/01-editorial-documentary.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
         }
       ],
       "backlinks": [
@@ -492,6 +1165,16 @@
           "id": "art-direction-systems",
           "title": "Sistemas visuais derivados das referências",
           "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "experimento-personagem-threejs",
+          "title": "Personagem 3D articulado em Three.js",
+          "file": "experimentos/personagem-threejs.md"
         },
         {
           "id": "tool-ffmpeg",
@@ -519,12 +1202,17 @@
           "file": "prompts/02-ecommerce-commercial.md"
         },
         {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        },
+        {
           "id": "workflow-universal",
           "title": "Conhecimento durante a produção",
           "file": "workflows/PRODUCAO.md"
         }
       ],
-      "degree": 9
+      "degree": 12
     },
     {
       "id": "tool-blender",
@@ -726,9 +1414,14 @@
           "id": "tool-fish-audio",
           "title": "Fish Audio",
           "file": "ferramentas/fish-audio.md"
+        },
+        {
+          "id": "story-fala-natural",
+          "title": "Fala natural em português brasileiro",
+          "file": "storytelling/FALA-NATURAL.md"
         }
       ],
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "tool-ffmpeg",
@@ -787,9 +1480,14 @@
           "id": "tool-yt-dlp",
           "title": "yt-dlp",
           "file": "ferramentas/yt-dlp.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
         }
       ],
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "tool-fish-audio",
@@ -838,9 +1536,14 @@
           "id": "tool-whisper",
           "title": "Whisper",
           "file": "ferramentas/whisper.md"
+        },
+        {
+          "id": "story-fala-natural",
+          "title": "Fala natural em português brasileiro",
+          "file": "storytelling/FALA-NATURAL.md"
         }
       ],
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "tool-flux",
@@ -937,12 +1640,17 @@
           "file": "animacao-de-interface/ESTADOS.md"
         },
         {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
           "id": "tool-lemo-opuscar",
           "title": "Lemo-Opuscar",
           "file": "ferramentas/lemo-opuscar.md"
         }
       ],
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "tool-instagram-skills",
@@ -982,9 +1690,14 @@
           "id": "vault-tools",
           "title": "Ferramentas no Vault",
           "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
         }
       ],
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "tool-lemo-opuscar",
@@ -1255,12 +1968,22 @@
           "file": "FERRAMENTAS.md"
         },
         {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "experimento-personagem-threejs",
+          "title": "Personagem 3D articulado em Three.js",
+          "file": "experimentos/personagem-threejs.md"
+        },
+        {
           "id": "product-geometry-light",
           "title": "Geometria, câmera e iluminação de produto",
           "file": "product-animation/GEOMETRIA-E-LUZ.md"
         }
       ],
-      "degree": 4
+      "degree": 6
     },
     {
       "id": "tool-whisper",
@@ -1301,12 +2024,27 @@
           "file": "HOME.md"
         },
         {
+          "id": "tech-aprender-estilo",
+          "title": "Aprender um estilo por referências",
+          "file": "analise-de-referencias/APRENDER-ESTILO.md"
+        },
+        {
+          "id": "experimento-edicao-por-fala-v1",
+          "title": "Edição completa a partir da fala",
+          "file": "experimentos/edicao-por-fala.md"
+        },
+        {
           "id": "tool-yt-dlp",
           "title": "yt-dlp",
           "file": "ferramentas/yt-dlp.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
         }
       ],
-      "degree": 5
+      "degree": 8
     },
     {
       "id": "tool-yt-dlp",
@@ -1340,9 +2078,14 @@
           "id": "vault-tools",
           "title": "Ferramentas no Vault",
           "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "tech-aprender-estilo",
+          "title": "Aprender um estilo por referências",
+          "file": "analise-de-referencias/APRENDER-ESTILO.md"
         }
       ],
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "ui-component-states",
@@ -1383,6 +2126,11 @@
           "file": "HOME.md"
         },
         {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
           "id": "tool-hyperframes",
           "title": "HyperFrames",
           "file": "ferramentas/hyperframes.md"
@@ -1398,7 +2146,7 @@
           "file": "prompts/03-software-advertisement.md"
         }
       ],
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "vault-home",
@@ -1427,6 +2175,16 @@
           "file": "PROMPTS.md"
         },
         {
+          "id": "tech-aprender-estilo",
+          "title": "Aprender um estilo por referências",
+          "file": "analise-de-referencias/APRENDER-ESTILO.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
           "id": "ui-component-states",
           "title": "Interfaces como componentes e estados",
           "file": "animacao-de-interface/ESTADOS.md"
@@ -1435,6 +2193,16 @@
           "id": "art-direction-systems",
           "title": "Sistemas visuais derivados das referências",
           "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "experimento-edicao-por-fala-v1",
+          "title": "Edição completa a partir da fala",
+          "file": "experimentos/edicao-por-fala.md"
         },
         {
           "id": "experimento-ffmpeg-timeline-v1",
@@ -1497,6 +2265,11 @@
           "file": "ferramentas/whisper.md"
         },
         {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
           "id": "tech-motion-design",
           "title": "Movimento determinístico e composição",
           "file": "motion-design/TECNICAS.md"
@@ -1510,6 +2283,26 @@
           "id": "ads-claims-continuity",
           "title": "Evidência comercial e continuidade",
           "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        },
+        {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
+        },
+        {
+          "id": "story-fala-natural",
+          "title": "Fala natural em português brasileiro",
+          "file": "storytelling/FALA-NATURAL.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
         },
         {
           "id": "workflow-knowledge",
@@ -1539,6 +2332,16 @@
           "file": "PROMPTS.md"
         },
         {
+          "id": "tech-aprender-estilo",
+          "title": "Aprender um estilo por referências",
+          "file": "analise-de-referencias/APRENDER-ESTILO.md"
+        },
+        {
+          "id": "ref-fernando-ds",
+          "title": "Central de Materiais de Fernando DS",
+          "file": "analise-de-referencias/FERNANDO-DS.md"
+        },
+        {
           "id": "ui-component-states",
           "title": "Interfaces como componentes e estados",
           "file": "animacao-de-interface/ESTADOS.md"
@@ -1549,9 +2352,24 @@
           "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
         },
         {
+          "id": "effects-library",
+          "title": "Biblioteca de efeitos",
+          "file": "efeitos-visuais/BIBLIOTECA.md"
+        },
+        {
+          "id": "experimento-edicao-por-fala-v1",
+          "title": "Edição completa a partir da fala",
+          "file": "experimentos/edicao-por-fala.md"
+        },
+        {
           "id": "experimento-ffmpeg-timeline-v1",
           "title": "Timeline e montagem verificável com FFmpeg",
           "file": "experimentos/ffmpeg-timeline.md"
+        },
+        {
+          "id": "experimento-personagem-threejs",
+          "title": "Personagem 3D articulado em Three.js",
+          "file": "experimentos/personagem-threejs.md"
         },
         {
           "id": "tool-blender",
@@ -1639,6 +2457,11 @@
           "file": "ferramentas/yt-dlp.md"
         },
         {
+          "id": "style-sheets",
+          "title": "Folhas de estilo",
+          "file": "folhas-de-estilo/FOLHAS.md"
+        },
+        {
           "id": "tech-motion-design",
           "title": "Movimento determinístico e composição",
           "file": "motion-design/TECNICAS.md"
@@ -1674,6 +2497,26 @@
           "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
         },
         {
+          "id": "retencao-principios",
+          "title": "Retenção: princípios a testar",
+          "file": "retencao/PRINCIPIOS.md"
+        },
+        {
+          "id": "story-fala-natural",
+          "title": "Fala natural em português brasileiro",
+          "file": "storytelling/FALA-NATURAL.md"
+        },
+        {
+          "id": "tech-cortes-de-fala",
+          "title": "Cortes de fala por áudio e texto",
+          "file": "tecnicas-de-edicao/CORTES-DE-FALA.md"
+        },
+        {
+          "id": "tech-edicao-semantica",
+          "title": "Edição semântica",
+          "file": "tecnicas-de-edicao/EDICAO-SEMANTICA.md"
+        },
+        {
           "id": "workflow-knowledge",
           "title": "Ciclo de consulta e reutilização",
           "file": "workflows/CONHECIMENTO.md"
@@ -1684,7 +2527,7 @@
           "file": "workflows/PRODUCAO.md"
         }
       ],
-      "degree": 32
+      "degree": 42
     },
     {
       "id": "vault-metadata",
@@ -2079,12 +2922,17 @@
           "file": "prompts/04-product-3d.md"
         },
         {
+          "id": "story-fala-natural",
+          "title": "Fala natural em português brasileiro",
+          "file": "storytelling/FALA-NATURAL.md"
+        },
+        {
           "id": "workflow-knowledge",
           "title": "Ciclo de consulta e reutilização",
           "file": "workflows/CONHECIMENTO.md"
         }
       ],
-      "degree": 14
+      "degree": 15
     }
   ],
   "edges": [
@@ -2121,8 +2969,72 @@
       "target": "workflow-universal"
     },
     {
+      "source": "effects-library",
+      "target": "vault-home"
+    },
+    {
+      "source": "effects-library",
+      "target": "ref-fernando-ds"
+    },
+    {
+      "source": "effects-library",
+      "target": "ui-component-states"
+    },
+    {
+      "source": "effects-library",
+      "target": "tool-hyperframes"
+    },
+    {
+      "source": "effects-library",
+      "target": "tool-threejs"
+    },
+    {
+      "source": "effects-library",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "effects-library",
+      "target": "tech-edicao-semantica"
+    },
+    {
+      "source": "experimento-edicao-por-fala-v1",
+      "target": "vault-home"
+    },
+    {
+      "source": "experimento-edicao-por-fala-v1",
+      "target": "effects-library"
+    },
+    {
+      "source": "experimento-edicao-por-fala-v1",
+      "target": "experimento-ffmpeg-timeline-v1"
+    },
+    {
+      "source": "experimento-edicao-por-fala-v1",
+      "target": "tool-whisper"
+    },
+    {
+      "source": "experimento-edicao-por-fala-v1",
+      "target": "tech-cortes-de-fala"
+    },
+    {
+      "source": "experimento-edicao-por-fala-v1",
+      "target": "tech-edicao-semantica"
+    },
+    {
       "source": "experimento-ffmpeg-timeline-v1",
       "target": "vault-home"
+    },
+    {
+      "source": "experimento-personagem-threejs",
+      "target": "vault-home"
+    },
+    {
+      "source": "experimento-personagem-threejs",
+      "target": "tool-threejs"
+    },
+    {
+      "source": "experimento-personagem-threejs",
+      "target": "tech-motion-design"
     },
     {
       "source": "product-geometry-light",
@@ -2209,6 +3121,166 @@
       "target": "workflow-universal"
     },
     {
+      "source": "ref-fernando-ds",
+      "target": "vault-home"
+    },
+    {
+      "source": "ref-fernando-ds",
+      "target": "effects-library"
+    },
+    {
+      "source": "ref-fernando-ds",
+      "target": "style-sheets"
+    },
+    {
+      "source": "ref-fernando-ds",
+      "target": "retencao-principios"
+    },
+    {
+      "source": "ref-fernando-ds",
+      "target": "tech-cortes-de-fala"
+    },
+    {
+      "source": "ref-fernando-ds",
+      "target": "tech-edicao-semantica"
+    },
+    {
+      "source": "retencao-principios",
+      "target": "vault-home"
+    },
+    {
+      "source": "retencao-principios",
+      "target": "ref-fernando-ds"
+    },
+    {
+      "source": "retencao-principios",
+      "target": "tool-instagram-skills"
+    },
+    {
+      "source": "retencao-principios",
+      "target": "style-sheets"
+    },
+    {
+      "source": "retencao-principios",
+      "target": "story-fala-natural"
+    },
+    {
+      "source": "story-fala-natural",
+      "target": "vault-home"
+    },
+    {
+      "source": "story-fala-natural",
+      "target": "tool-elevenlabs"
+    },
+    {
+      "source": "story-fala-natural",
+      "target": "tool-fish-audio"
+    },
+    {
+      "source": "story-fala-natural",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "style-sheets",
+      "target": "vault-home"
+    },
+    {
+      "source": "style-sheets",
+      "target": "tech-aprender-estilo"
+    },
+    {
+      "source": "style-sheets",
+      "target": "art-direction-systems"
+    },
+    {
+      "source": "style-sheets",
+      "target": "effects-library"
+    },
+    {
+      "source": "style-sheets",
+      "target": "ads-claims-continuity"
+    },
+    {
+      "source": "style-sheets",
+      "target": "tech-cortes-de-fala"
+    },
+    {
+      "source": "tech-aprender-estilo",
+      "target": "vault-home"
+    },
+    {
+      "source": "tech-aprender-estilo",
+      "target": "ref-fernando-ds"
+    },
+    {
+      "source": "tech-aprender-estilo",
+      "target": "tool-whisper"
+    },
+    {
+      "source": "tech-aprender-estilo",
+      "target": "tool-yt-dlp"
+    },
+    {
+      "source": "tech-aprender-estilo",
+      "target": "style-sheets"
+    },
+    {
+      "source": "tech-aprender-estilo",
+      "target": "retencao-principios"
+    },
+    {
+      "source": "tech-cortes-de-fala",
+      "target": "vault-home"
+    },
+    {
+      "source": "tech-cortes-de-fala",
+      "target": "experimento-edicao-por-fala-v1"
+    },
+    {
+      "source": "tech-cortes-de-fala",
+      "target": "tool-ffmpeg"
+    },
+    {
+      "source": "tech-cortes-de-fala",
+      "target": "tool-whisper"
+    },
+    {
+      "source": "tech-cortes-de-fala",
+      "target": "style-sheets"
+    },
+    {
+      "source": "tech-cortes-de-fala",
+      "target": "retencao-principios"
+    },
+    {
+      "source": "tech-cortes-de-fala",
+      "target": "tech-edicao-semantica"
+    },
+    {
+      "source": "tech-edicao-semantica",
+      "target": "vault-home"
+    },
+    {
+      "source": "tech-edicao-semantica",
+      "target": "ref-fernando-ds"
+    },
+    {
+      "source": "tech-edicao-semantica",
+      "target": "effects-library"
+    },
+    {
+      "source": "tech-edicao-semantica",
+      "target": "style-sheets"
+    },
+    {
+      "source": "tech-edicao-semantica",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "tech-edicao-semantica",
+      "target": "tech-cortes-de-fala"
+    },
+    {
       "source": "tech-motion-design",
       "target": "vault-home"
     },
@@ -2218,11 +3290,19 @@
     },
     {
       "source": "tech-motion-design",
+      "target": "effects-library"
+    },
+    {
+      "source": "tech-motion-design",
       "target": "product-geometry-light"
     },
     {
       "source": "tech-motion-design",
       "target": "prompt-editorial-documentary"
+    },
+    {
+      "source": "tech-motion-design",
+      "target": "tech-edicao-semantica"
     },
     {
       "source": "tool-blender",
@@ -2470,11 +3550,27 @@
     },
     {
       "source": "vault-home",
+      "target": "tech-aprender-estilo"
+    },
+    {
+      "source": "vault-home",
+      "target": "ref-fernando-ds"
+    },
+    {
+      "source": "vault-home",
       "target": "ui-component-states"
     },
     {
       "source": "vault-home",
       "target": "art-direction-systems"
+    },
+    {
+      "source": "vault-home",
+      "target": "effects-library"
+    },
+    {
+      "source": "vault-home",
+      "target": "experimento-edicao-por-fala-v1"
     },
     {
       "source": "vault-home",
@@ -2526,6 +3622,10 @@
     },
     {
       "source": "vault-home",
+      "target": "style-sheets"
+    },
+    {
+      "source": "vault-home",
       "target": "tech-motion-design"
     },
     {
@@ -2535,6 +3635,22 @@
     {
       "source": "vault-home",
       "target": "ads-claims-continuity"
+    },
+    {
+      "source": "vault-home",
+      "target": "retencao-principios"
+    },
+    {
+      "source": "vault-home",
+      "target": "story-fala-natural"
+    },
+    {
+      "source": "vault-home",
+      "target": "tech-cortes-de-fala"
+    },
+    {
+      "source": "vault-home",
+      "target": "tech-edicao-semantica"
     },
     {
       "source": "vault-home",

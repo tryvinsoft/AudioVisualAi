@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "id": "e-se",
+  "nome": "Formato “E se?”",
+  "uso": "Levar uma hipótese às consequências.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao_s": [
+      25,
+      60
+    ]
+  },
+  "identidade_visual": "Cenário estável que se transforma a cada marco numérico.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    }
+  ],
+  "composicao": "Personagem como escala; número no alto e transformação ao redor.",
+  "ritmo": {
+    "descricao": "Cada marco é maior e chega mais depressa; pausa antes da virada.",
+    "novidade_maxima_s": 2.5
+  },
+  "corte": {
+    "pausa_maxima_s": 0.35,
+    "folga_antes_s": 0.1,
+    "folga_depois_s": 0.15,
+    "pausa_dramatica_s": 0.6,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.75,
+    "remover_muletas": false,
+    "alternar_enquadramento": false,
+    "plano_minimo_s": 1.5,
+    "plano_maximo_s": 6
+  },
+  "camera": "Recua conforme a escala cresce e volta ao rosto na virada.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 3,
+    "y": 0.72,
+    "tamanho": 0.065,
+    "realce": true,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Contador, tempo e objetos mudam na palavra que anuncia o marco.",
+    "componentes": [
+      "contador",
+      "transformacao",
+      "grafico-linha",
+      "cartoes-comparacao"
+    ],
+    "conceitos": [
+      "valor",
+      "transformacao",
+      "comparacao"
+    ],
+    "intervalo_minimo_s": 0.8,
+    "maximo_por_minuto": 16
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-atravessar",
+    "regra": "O cenário se transforma; corte só em salto de tempo."
+  },
+  "efeitos_visuais": [
+    "tremor",
+    "vertigem"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "whoosh",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "impacto",
+    "ganho_db": -18
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Camada nova por marco e corte seco na virada.",
+    "ganho_db": -20,
+    "duck_db": -10
+  },
+  "mixagem": {
+    "lufs_alvo": -14,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "hipótese",
+      "fracao": 0.12,
+      "funcao": "regra em uma frase"
+    },
+    {
+      "etapa": "primeiros marcos",
+      "fracao": 0.33,
+      "funcao": "consequência divertida"
+    },
+    {
+      "etapa": "escalada",
+      "fracao": 0.3,
+      "funcao": "números surpreendentes"
+    },
+    {
+      "etapa": "virada",
+      "fracao": 0.17,
+      "funcao": "limite da intuição"
+    },
+    {
+      "etapa": "eco",
+      "fracao": 0.08,
+      "funcao": "imagem final"
+    }
+  ],
+  "gancho": "A hipótese acontece na tela enquanto é dita.",
+  "encerramento": "Contrariar a expectativa criada pelos marcos.",
+  "cta": "Pedir a próxima hipótese.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Conta refeita e premissas registradas",
+    "Hipótese não é apresentada como fato"
+  ],
+  "workflow": "workflows/universal.json",
+  "fontes": [
+    "Direção própria do estúdio",
+    "projetos/e-se-um-real-por-segundo"
+  ],
+  "evidencias": []
+}

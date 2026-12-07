@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "id": "comercial-ecommerce",
+  "nome": "Comercial de e-commerce",
+  "uso": "Vender um produto com oferta comprovada.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao_s": [
+      15,
+      30
+    ]
+  },
+  "identidade_visual": "Produto grande, fundo em blocos e preço com hierarquia clara.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    },
+    {
+      "nome": "médio",
+      "escala": 1.15,
+      "x": 0.5,
+      "y": 0.3,
+      "quando": "explicação"
+    }
+  ],
+  "composicao": "Produto no centro; oferta no terço inferior, acima da área da plataforma.",
+  "ritmo": {
+    "descricao": "Rápido, com parada obrigatória na oferta.",
+    "novidade_maxima_s": 1.2
+  },
+  "corte": {
+    "pausa_maxima_s": 0.25,
+    "folga_antes_s": 0.08,
+    "folga_depois_s": 0.12,
+    "pausa_dramatica_s": 0.2,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.75,
+    "remover_muletas": true,
+    "alternar_enquadramento": true,
+    "plano_minimo_s": 0.6,
+    "plano_maximo_s": 2.5
+  },
+  "camera": "Giros e aproximações curtas que terminam no produto parado.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 2,
+    "y": 0.7,
+    "tamanho": 0.07,
+    "realce": true,
+    "maiusculas": true
+  },
+  "motion": {
+    "descricao": "O mesmo produto atravessa vitrine, caixa e uso.",
+    "componentes": [
+      "contador",
+      "cartao-informativo",
+      "etiquetas-empilhadas",
+      "cartoes-comparacao"
+    ],
+    "conceitos": [
+      "valor",
+      "comparacao",
+      "comentario"
+    ],
+    "intervalo_minimo_s": 0.6,
+    "maximo_por_minuto": 20
+  },
+  "transicoes": {
+    "padrao": "transicao-empurrar",
+    "capitulo": "transicao-painel",
+    "regra": "O produto liga os planos; faixas abrem a oferta."
+  },
+  "efeitos_visuais": [
+    "aproximacao",
+    "tremor"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "whoosh",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "impacto",
+    "ganho_db": -18
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Batida definida, cortes no tempo forte.",
+    "ganho_db": -16,
+    "duck_db": -9
+  },
+  "mixagem": {
+    "lufs_alvo": -14,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "desejo",
+      "fracao": 0.2,
+      "funcao": "produto em uso"
+    },
+    {
+      "etapa": "prova",
+      "fracao": 0.4,
+      "funcao": "detalhe, material e tamanho"
+    },
+    {
+      "etapa": "oferta",
+      "fracao": 0.25,
+      "funcao": "condição completa"
+    },
+    {
+      "etapa": "compra",
+      "fracao": 0.15,
+      "funcao": "ação"
+    }
+  ],
+  "gancho": "O produto já em uso no primeiro frame.",
+  "encerramento": "Produto parado com oferta legível.",
+  "cta": "Comprar, com loja e validade da oferta.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Preço, frete e prazo têm evidência e validade",
+    "Cor e proporção iguais às do produto real"
+  ],
+  "workflow": "workflows/motion-graphics/ecommerce-commercial",
+  "fontes": [
+    "Direção própria do estúdio",
+    "referencias/prompts/motion-graphics/02-ecommerce-commercial.md"
+  ],
+  "evidencias": []
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "papel-e-tinta",
+  "nome": "Papel e tinta",
+  "descricao": "Editorial claro para documentário e história.",
+  "origem": "Criação própria do estúdio; não deriva de marca existente",
+  "cores": {
+    "fundo": "#f1eadb",
+    "texto": "#1f1c18",
+    "destaque": "#b5402a",
+    "apoio": "#7d7466"
+  },
+  "fontes": {
+    "familia": "Lato, com DejaVu Sans como alternativa",
+    "licenca": "SIL OFL 1.1 (Lato); licença livre DejaVu"
+  },
+  "voz_da_marca": "Calma e precisa",
+  "evitar": [
+    "branco puro",
+    "sombras digitais fortes"
+  ]
+}

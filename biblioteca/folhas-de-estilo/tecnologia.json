@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "id": "tecnologia",
+  "nome": "Vídeo de tecnologia",
+  "uso": "Explicar ou avaliar uma tecnologia.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao_s": [
+      30,
+      120
+    ]
+  },
+  "identidade_visual": "Superfícies escuras, interface nítida e um destaque frio ou quente.",
+  "paleta": {
+    "fundo": "superfície sóbria",
+    "texto": "alto contraste",
+    "destaque": "uma cor só, reservada ao ponto que pede ação",
+    "objetos_de_terceiros": "mantêm a cor real, com sombra"
+  },
+  "tipografia": {
+    "titulo": "destaque, peso alto, até 3 linhas",
+    "corpo": "leitura rápida, peso médio",
+    "numeros": "algarismos grandes, separador brasileiro"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "contexto e gesto"
+    },
+    {
+      "nome": "médio",
+      "escala": 1.15,
+      "x": 0.5,
+      "y": 0.3,
+      "quando": "explicação"
+    },
+    {
+      "nome": "fechado",
+      "escala": 1.32,
+      "x": 0.5,
+      "y": 0.25,
+      "quando": "ênfase e opinião"
+    }
+  ],
+  "composicao": "Aparelho ou tela no centro; especificação ao lado.",
+  "ritmo": {
+    "descricao": "Rápido na novidade e lento no teste.",
+    "novidade_maxima_s": 2.5
+  },
+  "corte": {
+    "pausa_maxima_s": 0.35,
+    "folga_antes_s": 0.1,
+    "folga_depois_s": 0.15,
+    "pausa_dramatica_s": 0.35,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.74,
+    "remover_muletas": true,
+    "alternar_enquadramento": true,
+    "plano_minimo_s": 1.2,
+    "plano_maximo_s": 5
+  },
+  "camera": "Do aparelho inteiro ao detalhe testado.",
+  "legendas": {
+    "ativas": true,
+    "palavras_por_grupo": 3,
+    "y": 0.68,
+    "tamanho": 0.065,
+    "realce": true,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Medição, comparação e captura reais.",
+    "componentes": [
+      "janela-de-app",
+      "grafico-barras",
+      "ranking",
+      "contador",
+      "cartoes-comparacao",
+      "maquina-de-escrever"
+    ],
+    "conceitos": [
+      "comentario",
+      "comparacao",
+      "transformacao",
+      "processo",
+      "passo",
+      "valor",
+      "pasta",
+      "aplicativo",
+      "digitacao"
+    ],
+    "intervalo_minimo_s": 0.8,
+    "maximo_por_minuto": 14
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-atravessar",
+    "regra": "Entrar na tela quando o assunto passa para o software."
+  },
+  "efeitos_visuais": [
+    "retrato-de-codigo",
+    "cursor-selecao",
+    "rotulo-rastreado"
+  ],
+  "efeitos_sonoros": {
+    "troca_de_plano": "whoosh",
+    "entrada_de_item": "clique",
+    "digitacao": "tecla",
+    "impacto": "impacto",
+    "ganho_db": -22
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Eletrônica discreta, ausente nas medições.",
+    "ganho_db": -26,
+    "duck_db": -12
+  },
+  "mixagem": {
+    "lufs_alvo": -14,
+    "pico_maximo_db": -1,
+    "prioridade": "fala inteligível em celular, acima de música e efeitos"
+  },
+  "narrativa": [
+    {
+      "etapa": "mudança",
+      "fracao": 0.12,
+      "funcao": "o que ficou diferente"
+    },
+    {
+      "etapa": "como funciona",
+      "fracao": 0.28,
+      "funcao": "mecanismo"
+    },
+    {
+      "etapa": "teste",
+      "fracao": 0.4,
+      "funcao": "condição e resultado"
+    },
+    {
+      "etapa": "para quem",
+      "fracao": 0.2,
+      "funcao": "quem deve ou não usar"
+    }
+  ],
+  "gancho": "Resultado do teste ou limite inesperado.",
+  "encerramento": "Para quem serve e para quem não serve.",
+  "cta": "Perguntar o caso de uso.",
+  "qualidade": [
+    "Nenhuma palavra cortada no começo ou no fim",
+    "Nenhum componente cobre o rosto ou a legenda",
+    "Números na tela conferem com a fonte",
+    "Condições do teste informadas",
+    "Opinião separada de medição",
+    "Data e versão visíveis"
+  ],
+  "workflow": "workflows/reels",
+  "fontes": [
+    "Direção própria do estúdio"
+  ],
+  "evidencias": []
+}

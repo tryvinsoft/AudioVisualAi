@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-video-studio.local/schemas/visual-identity.schema.json",
+  "title": "visual-identity",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "nome",
+    "descricao",
+    "origem",
+    "cores",
+    "fontes",
+    "voz_da_marca",
+    "evitar"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "nome": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descricao": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origem": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fundo",
+        "texto",
+        "destaque",
+        "apoio"
+      ],
+      "properties": {
+        "fundo": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "texto": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "destaque": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "apoio": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        }
+      }
+    },
+    "fontes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "familia",
+        "licenca"
+      ],
+      "properties": {
+        "familia": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licenca": {
+          "type": "string",
+          "minLength": 1
+        },
+        "arquivo": {
+          "type": "string"
+        }
+      }
+    },
+    "voz_da_marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evitar": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

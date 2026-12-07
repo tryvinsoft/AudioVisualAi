@@ -18,6 +18,37 @@ test_whisper_zero_exit_without_output_is_failure (test_adapters.AdapterTests) ..
 test_black_frame_is_rejected (test_blender_scene.BlenderSceneTests) ... ok
 test_product_frame_is_not_black (test_blender_scene.BlenderSceneTests) ... ok
 test_frame_por_formato (test_delivery_formats.FormatosDeEntrega) ... ok
+test_best_take_can_be_an_earlier_one (test_editing.CuttingTests) ... ok
+test_early_whisper_times_are_realigned_to_measured_speech (test_editing.CuttingTests) ... ok
+test_framing_alternates_without_removing_time (test_editing.CuttingTests) ... ok
+test_incomplete_word_without_retake_goes_to_review (test_editing.CuttingTests) ... ok
+test_last_take_wins_and_warning_between_takes_leaves (test_editing.CuttingTests) ... ok
+test_long_pause_leaves_and_speech_is_never_cut (test_editing.CuttingTests) ... ok
+test_noisy_audio_is_not_cut (test_editing.CuttingTests) ... ok
+test_pause_threshold_comes_from_the_style (test_editing.CuttingTests) ... ok
+test_unknown_rule_is_refused (test_editing.CuttingTests) ... ok
+test_masks_and_missing_rights_are_refused_before_creating_files (test_editing.EditTests) ... ok
+test_recording_becomes_a_reviewable_rendered_project (test_editing.EditTests) ... ok
+test_style_learning_measures_and_leaves_interpretation_open (test_editing.EditTests) ... ok
+test_agent_cue_is_anchored_and_needs_a_reason (test_editing.SemanticTests) ... ok
+test_insertions_never_overlap_and_style_limits_them (test_editing.SemanticTests) ... ok
+test_meaning_selects_the_visual_at_the_spoken_moment (test_editing.SemanticTests) ... ok
+test_numbers_in_portuguese (test_editing.SemanticTests) ... ok
+test_silence_when_nothing_concrete_is_said (test_editing.SemanticTests) ... ok
+test_steps_enter_when_each_one_is_said (test_editing.SemanticTests) ... ok
+test_sounds_are_audible_unclipped_and_reproducible (test_editing.SoundAndWordsTests) ... ok
+test_whisper_tokens_become_words (test_editing.SoundAndWordsTests) ... ok
+test_library_is_valid_and_paths_exist (test_editing.StyleTests) ... ok
+test_parameters_change_by_style_and_by_production (test_editing.StyleTests) ... ok
+test_unreviewed_or_unproven_sheet_is_not_published (test_editing.StyleTests) ... ok
+test_catalog_is_complete_and_published_files_match_the_code (test_effects.EffectTests) ... ok
+test_effect_only_touches_its_interval (test_effects.EffectTests) ... ok
+test_every_effect_renders_and_changes_the_picture (test_effects.EffectTests) ... ok
+test_footprint_finds_the_painted_band (test_effects.EffectTests) ... ok
+test_options_are_validated (test_effects.EffectTests) ... ok
+test_output_is_deterministic_and_never_overwritten (test_effects.EffectTests) ... ok
+test_subject_stays_in_front_of_text (test_effects.EffectTests) ... ok
+test_tracking_follows_known_motion (test_effects.EffectTests) ... ok
 test_http_loopback_is_explicit_and_remote_http_stays_blocked (test_essential_tools.EssentialContractsTests) ... ok
 test_transcribe_cli_passes_explicit_backend_options (test_essential_tools.EssentialContractsTests) ... ok
 test_word_error_rate_is_measured_without_punctuation_bias (test_essential_tools.EssentialContractsTests) ... ok
@@ -104,6 +135,6 @@ test_status_is_read_only_and_omits_account_ids (test_voice.VoiceTests) ... ok
 test_voice_lists_are_normalized (test_voice.VoiceTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 104 tests in 31.568s
+Ran 135 tests in 61.054s
 
 OK

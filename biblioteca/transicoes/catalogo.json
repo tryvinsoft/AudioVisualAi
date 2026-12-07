@@ -1,0 +1,404 @@
+{
+  "gerado_por": "python3 -m studio effect-previews",
+  "efeitos": [
+    {
+      "id": "transicao-atravessar",
+      "nome": "Atravessar",
+      "categoria": "transicoes",
+      "descricao": "A câmera avança pelo plano antigo e chega ao novo.",
+      "codigo": "core/studio/effects/imaging.py::through",
+      "preview": "biblioteca/transicoes/transicao-atravessar.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "escala": {
+          "tipo": "number",
+          "padrao": 2.2,
+          "descricao": "Ampliação do plano antigo",
+          "minimo": 1.05,
+          "maximo": 6
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Aprofundar um assunto",
+        "Entrar numa tela"
+      ],
+      "limitacoes": [
+        "Ampliação grande mostra pixels; mantenha abaixo de meio segundo."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "transicao-chicote",
+      "nome": "Chicote",
+      "categoria": "transicoes",
+      "descricao": "Arrasto horizontal borrado que liga dois planos.",
+      "codigo": "core/studio/effects/imaging.py::whip",
+      "preview": "biblioteca/transicoes/transicao-chicote.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "forca": {
+          "tipo": "number",
+          "padrao": 0.25,
+          "descricao": "Comprimento do borrão",
+          "minimo": 0.02,
+          "maximo": 0.6
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Troca rápida de assunto"
+      ],
+      "limitacoes": [
+        "Precisa de whoosh no mesmo instante para parecer intencional."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "transicao-clarao",
+      "nome": "Clarão",
+      "categoria": "transicoes",
+      "descricao": "Clarão curto que esconde o corte e decai.",
+      "codigo": "core/studio/effects/imaging.py::flash",
+      "preview": "biblioteca/transicoes/transicao-clarao.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "cor": {
+          "tipo": "color",
+          "padrao": "#ffffff",
+          "descricao": "Cor do clarão"
+        },
+        "forca": {
+          "tipo": "number",
+          "padrao": 0.9,
+          "descricao": "Opacidade inicial",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Foto",
+        "Mudança de energia"
+      ],
+      "limitacoes": [
+        "Evite repetir em sequência: flashes podem afetar pessoas fotossensíveis."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "transicao-empurrar",
+      "nome": "Empurrar",
+      "categoria": "transicoes",
+      "descricao": "O plano novo empurra o anterior para fora.",
+      "codigo": "core/studio/effects/imaging.py::slide",
+      "preview": "biblioteca/transicoes/transicao-empurrar.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "direcao": {
+          "tipo": "choice",
+          "padrao": "esquerda",
+          "descricao": "Para onde o plano antigo sai",
+          "opcoes": [
+            "esquerda",
+            "direita",
+            "cima",
+            "baixo"
+          ]
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Próximo passo",
+        "Comparação lado a lado"
+      ],
+      "limitacoes": [
+        "Plano anterior fica congelado durante o movimento."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "transicao-iris",
+      "nome": "Íris",
+      "categoria": "transicoes",
+      "descricao": "Um círculo abre a partir do objeto de interesse e revela o plano novo.",
+      "codigo": "core/studio/effects/imaging.py::iris",
+      "preview": "biblioteca/transicoes/transicao-iris.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "x": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Centro horizontal",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "y": {
+          "tipo": "number",
+          "padrao": 0.45,
+          "descricao": "Centro vertical, de 0 (topo) a 1 (base)",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Revelar a partir de um objeto"
+      ],
+      "limitacoes": [
+        "O centro é manual; alinhe com o objeto."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "transicao-painel",
+      "nome": "Painel de cor",
+      "categoria": "transicoes",
+      "descricao": "Faixas na cor da identidade cobrem o corte e saem.",
+      "codigo": "core/studio/effects/imaging.py::bands",
+      "preview": "biblioteca/transicoes/transicao-painel.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "faixas": {
+          "tipo": "integer",
+          "padrao": 3,
+          "descricao": "Quantidade de faixas",
+          "minimo": 1,
+          "maximo": 8
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Abertura de capítulo",
+        "Apresentação institucional"
+      ],
+      "limitacoes": [
+        "Começa coberto no frame do corte."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "transicao-papel-rasgado",
+      "nome": "Papel rasgado",
+      "categoria": "transicoes",
+      "descricao": "O plano anterior rasga ao meio numa linha irregular e cai para os lados.",
+      "codigo": "core/studio/effects/imaging.py::torn",
+      "preview": "biblioteca/transicoes/transicao-papel-rasgado.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "semente": {
+          "tipo": "integer",
+          "padrao": 3,
+          "descricao": "Formato do rasgo",
+          "minimo": 0,
+          "maximo": 9999
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Quebrar uma crença",
+        "Sair de jornal ou documento"
+      ],
+      "limitacoes": [
+        "Plano anterior fica congelado."
+      ],
+      "inspirado_em": "Papel rasgado, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    }
+  ]
+}
