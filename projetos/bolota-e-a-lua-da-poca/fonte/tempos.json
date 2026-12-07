@@ -1,0 +1,389 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "total": 3539,
+ "marcos": {
+  "plim": 1067,
+  "ploft": 1285,
+  "tchibum": 1535,
+  "susto": 688,
+  "bola": 798,
+  "passos": [
+   414,
+   423,
+   432,
+   441,
+   450,
+   459,
+   468,
+   477,
+   486,
+   495,
+   504,
+   513,
+   522
+  ],
+  "pecas": [
+   2636,
+   2648,
+   2659,
+   2671,
+   2682,
+   2694,
+   2706,
+   2717,
+   2729,
+   2740,
+   2752,
+   2764,
+   2775,
+   2787,
+   2798,
+   2810
+  ],
+  "puxa": [
+   [
+    2224,
+    2308
+   ],
+   [
+    2444,
+    2506
+   ]
+  ],
+  "solta": [
+   [
+    2308,
+    2393
+   ],
+   [
+    2506,
+    2592
+   ]
+  ],
+  "enrola": 3270
+ },
+ "cenas": [
+  {
+   "n": 1,
+   "id": "s01",
+   "inicio": 0,
+   "dur": 134
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "inicio": 134,
+   "dur": 271
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "inicio": 405,
+   "dur": 222
+  },
+  {
+   "n": 4,
+   "id": "s04",
+   "inicio": 627,
+   "dur": 260
+  },
+  {
+   "n": 5,
+   "id": "s05",
+   "inicio": 887,
+   "dur": 288
+  },
+  {
+   "n": 6,
+   "id": "s06",
+   "inicio": 1175,
+   "dur": 199
+  },
+  {
+   "n": 7,
+   "id": "s07",
+   "inicio": 1374,
+   "dur": 225
+  },
+  {
+   "n": 8,
+   "id": "s08",
+   "inicio": 1599,
+   "dur": 268
+  },
+  {
+   "n": 9,
+   "id": "s09",
+   "inicio": 1867,
+   "dur": 347
+  },
+  {
+   "n": 10,
+   "id": "s10",
+   "inicio": 2214,
+   "dur": 388
+  },
+  {
+   "n": 11,
+   "id": "s11",
+   "inicio": 2602,
+   "dur": 242
+  },
+  {
+   "n": 12,
+   "id": "s12",
+   "inicio": 2844,
+   "dur": 335
+  },
+  {
+   "n": 13,
+   "id": "s13",
+   "inicio": 3179,
+   "dur": 360
+  }
+ ],
+ "falas": {
+  "1a": {
+   "wav": 1,
+   "a": 36,
+   "b": 100,
+   "corte": 0.0,
+   "cena": 1,
+   "texto": "Bolota e a lua da poça."
+  },
+  "2a": {
+   "wav": 2,
+   "a": 144,
+   "b": 228,
+   "corte": 0.0,
+   "cena": 2,
+   "texto": "Era uma noite bem quietinha, lá no sertão."
+  },
+  "2b": {
+   "wav": 3,
+   "a": 244,
+   "b": 393,
+   "corte": 0.0,
+   "cena": 2,
+   "texto": "E o Bolota, um tatu-bola deste tamaninho, estava sem sono nenhum."
+  },
+  "3a": {
+   "wav": 4,
+   "a": 413,
+   "b": 512,
+   "corte": 0.0,
+   "cena": 3,
+   "texto": "Então ele saiu para passear. Tap, tap, tap..."
+  },
+  "3b": {
+   "wav": 5,
+   "a": 528,
+   "b": 601,
+   "corte": 0.0,
+   "cena": 3,
+   "texto": "Até que viu uma coisa brilhando na poça."
+  },
+  "4a": {
+   "wav": 6,
+   "a": 641,
+   "b": 668,
+   "corte": 0.0,
+   "cena": 4,
+   "texto": "Era a lua!"
+  },
+  "4b": {
+   "wav": 7,
+   "a": 688,
+   "b": 762,
+   "corte": 0.0,
+   "cena": 4,
+   "texto": "Ah, não! A lua caiu do céu!"
+  },
+  "4c": {
+   "wav": 8,
+   "a": 778,
+   "b": 857,
+   "corte": 0.0,
+   "cena": 4,
+   "texto": "O susto foi tão grande que ele virou bolinha."
+  },
+  "5a": {
+   "wav": 9,
+   "a": 895,
+   "b": 964,
+   "corte": 0.0,
+   "cena": 5,
+   "texto": "Calma, dona Lua! Eu vou salvar você!"
+  },
+  "5b": {
+   "wav": 10,
+   "a": 982,
+   "b": 1051,
+   "corte": 0.0,
+   "cena": 5,
+   "texto": "Primeiro, ele tentou com a patinha."
+  },
+  "5c": {
+   "wav": 11,
+   "a": 1067,
+   "b": 1157,
+   "corte": 0.0,
+   "cena": 5,
+   "texto": "Plim! A lua virou um monte de pedacinhos."
+  },
+  "6a": {
+   "wav": 12,
+   "a": 1183,
+   "b": 1269,
+   "corte": 0.0,
+   "cena": 6,
+   "texto": "Depois, tentou com uma folha bem grande."
+  },
+  "6b": {
+   "wav": 13,
+   "a": 1285,
+   "b": 1356,
+   "corte": 0.0,
+   "cena": 6,
+   "texto": "Ploft! Mais pedacinhos ainda."
+  },
+  "7a": {
+   "wav": 14,
+   "a": 1382,
+   "b": 1491,
+   "corte": 0.0,
+   "cena": 7,
+   "texto": "Aí o Bolota tomou distância, virou bola, e..."
+  },
+  "7b": {
+   "wav": 15,
+   "a": 1535,
+   "b": 1555,
+   "corte": 0.0,
+   "cena": 7,
+   "texto": "Tchibum!"
+  },
+  "8a": {
+   "wav": 16,
+   "a": 1617,
+   "b": 1715,
+   "corte": 0.0,
+   "cena": 8,
+   "texto": "Não sobrou lua nenhuma. Só água balançando."
+  },
+  "8b": {
+   "wav": 17,
+   "a": 1741,
+   "b": 1837,
+   "corte": 0.0,
+   "cena": 8,
+   "texto": "Eu quebrei a lua, ele disse, bem baixinho."
+  },
+  "9a": {
+   "wav": 18,
+   "a": 1877,
+   "b": 2031,
+   "corte": 0.0,
+   "cena": 9,
+   "texto": "Foi aí que chegou a dona Zulmira, a jabota. Devagar... devagarinho."
+  },
+  "9b": {
+   "wav": 19,
+   "a": 2053,
+   "b": 2188,
+   "corte": 0.0,
+   "cena": 9,
+   "texto": "A água está agitada, Bolota. E você também. Vamos respirar juntos?"
+  },
+  "10a": {
+   "wav": 20,
+   "a": 2224,
+   "b": 2268,
+   "corte": 0.0,
+   "cena": 10,
+   "texto": "Puxa o ar..."
+  },
+  "10b": {
+   "wav": 21,
+   "a": 2308,
+   "b": 2337,
+   "corte": 0.0,
+   "cena": 10,
+   "texto": "E solta..."
+  },
+  "10c": {
+   "wav": 22,
+   "a": 2403,
+   "b": 2466,
+   "corte": 0.0,
+   "cena": 10,
+   "texto": "Mais uma vez. Puxa o ar..."
+  },
+  "10d": {
+   "wav": 23,
+   "a": 2506,
+   "b": 2536,
+   "corte": 0.0,
+   "cena": 10,
+   "texto": "E solta..."
+  },
+  "11a": {
+   "wav": 24,
+   "a": 2612,
+   "b": 2690,
+   "corte": 0.0,
+   "cena": 11,
+   "texto": "A água foi parando... parando..."
+  },
+  "11b": {
+   "wav": 25,
+   "a": 2710,
+   "b": 2814,
+   "corte": 0.0,
+   "cena": 11,
+   "texto": "E, pedacinho por pedacinho, a lua voltou!"
+  },
+  "12a": {
+   "wav": 26,
+   "a": 2852,
+   "b": 2943,
+   "corte": 0.0,
+   "cena": 12,
+   "texto": "Agora, olha para cima, disse a dona Zulmira."
+  },
+  "12b": {
+   "wav": 27,
+   "a": 2971,
+   "b": 3151,
+   "corte": 0.0,
+   "cena": 12,
+   "texto": "E lá estava ela! A lua nunca tinha caído. Na poça, era só o reflexo dela."
+  },
+  "13a": {
+   "wav": 28,
+   "a": 3189,
+   "b": 3319,
+   "corte": 0.0,
+   "cena": 13,
+   "texto": "O Bolota deu um bocejo bem grande, virou bolinha, e dormiu."
+  },
+  "13b": {
+   "wav": 29,
+   "a": 3343,
+   "b": 3382,
+   "corte": 0.0,
+   "cena": 13,
+   "texto": "Boa noite, Bolota."
+  },
+  "13c": {
+   "wav": 30,
+   "a": 3408,
+   "b": 3444,
+   "corte": 0.0,
+   "cena": 13,
+   "texto": "Boa noite, lua."
+  }
+ }
+}

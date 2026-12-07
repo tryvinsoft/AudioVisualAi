@@ -8,8 +8,8 @@ Fundação funcional, 48 skills compartilhadas e quatro demonstrativos aprovados
 - FFmpeg/FFprobe: render, cortes, mixagem, legendas, cenas parciais e QC técnico.
 - Quatro workflows de motion em CPU e extração de evidências de referência local.
 - 48 skills (39 próprias e nove `ig-*` de terceiros), 96 links, reconhecidas por Codex e Claude Code sem enviar prompt aos modelos. [Evidência](client-skills-test.json).
-- Vault com 46 notas, busca textual e grafos. Graph, Local Graph, Canvas e Bases abriram no Obsidian 1.15.1 em cópia isolada. [Evidência](obsidian-native-test.json).
-- 53 efeitos programáticos e 18 folhas de estilo; cortes, motion, legenda e som a partir da fala, testados numa [gravação sintética](../conhecimento/experimentos/edicao-por-fala.md). Gravação humana, máscaras reais e demonstrativos aprovados estão pendentes.
+- Vault com 48 notas, busca textual e grafos. Graph, Local Graph, Canvas e Bases abriram no Obsidian 1.15.1 em cópia isolada. [Evidência](obsidian-native-test.json).
+- 53 efeitos programáticos e 19 folhas de estilo; cortes, motion, legenda e som a partir da fala, testados numa [gravação sintética](../conhecimento/experimentos/edicao-por-fala.md). Gravação humana, máscaras reais e demonstrativos aprovados estão pendentes.
 - Vários ângulos a partir de uma câmera parada, testados com [personagem desenhado](../conhecimento/tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS.md). Refilmagem por IA só preparada, sem chamada a modelo. O caminho na GPU própria (`refilm-plan --engine local`) ainda não foi testado em hardware real. [Caminhos, custos e roteiro](VARIOS_ANGULOS.md).
 - Whisper.cpp tiny: transcreveu duas palavras humanas em português, mas falhou numa amostra sintética de 11,6s. Não usar sem revisão.
 - yt-dlp com fixture local; Real SFX com sons sintéticos; consulta de metadados no Openverse.
@@ -19,7 +19,7 @@ Fundação funcional, 48 skills compartilhadas e quatro demonstrativos aprovados
 
 ## Produções
 
-`proposta-e-se-gravidade`, `proposta-pov-estufa`, `proposta-comercial-lume` e `proposta-edicao-bancada` foram aprovadas pelo usuário para exportação local e passaram no QC técnico. São vídeos de cerca de 9s em 640×360, com voz-guia sintética e visuais procedurais. [Detalhes](DEMONSTRATIVOS.md) e [arquivos](exportacoes-locais.json). `e-se-um-real-por-segundo` é um Reel 3D de 28s com personagem articulado, voz Piper e trilha original, aprovado pelo usuário e exportado em 1080×1920. `tryvin-da-gaveta-ao-ar` é um Reel de marca de 31,7s, com a voz Eduardo da Fish, em animatic (r2) e aguardando aprovação. Os cinco `demo-*` são fixtures técnicos sem aprovação.
+`proposta-e-se-gravidade`, `proposta-pov-estufa`, `proposta-comercial-lume` e `proposta-edicao-bancada` foram aprovadas pelo usuário para exportação local e passaram no QC técnico. São vídeos de cerca de 9s em 640×360, com voz-guia sintética e visuais procedurais. [Detalhes](DEMONSTRATIVOS.md) e [arquivos](exportacoes-locais.json). `e-se-um-real-por-segundo` é um Reel 3D de 28s com personagem articulado, voz Piper e trilha original, aprovado pelo usuário e exportado em 1080×1920. `tryvin-da-gaveta-ao-ar` é um Reel de marca de 31,7s, com a voz Eduardo da Fish, em animatic (r2) e aguardando aprovação. `bolota-e-a-lua-da-poca` é uma história infantil de 1min58 em [teatro de papel recortado](../conhecimento/experimentos/teatro-de-papel.md), com voz da Fish, em r2 e aguardando aprovação para exportar. Os cinco `demo-*` são fixtures técnicos sem aprovação.
 
 ## Problemas e limites
 

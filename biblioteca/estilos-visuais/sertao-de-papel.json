@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "id": "sertao-de-papel",
+  "nome": "Sertão de papel",
+  "descricao": "Noite clara de papel recortado, para histórias infantis.",
+  "origem": "Criação própria do estúdio para Bolota e a lua da poça",
+  "cores": {
+    "fundo": "#1b4468",
+    "texto": "#fff6e0",
+    "destaque": "#fff0c0",
+    "apoio": "#c4744f"
+  },
+  "fontes": {
+    "familia": "Lato Black com contorno arredondado",
+    "licenca": "SIL OFL 1.1"
+  },
+  "voz_da_marca": "Acolhedora, como quem conta história antes de dormir",
+  "evitar": [
+    "preto puro",
+    "clarão",
+    "contorno preto nos personagens",
+    "textura digital lisa"
+  ]
+}

@@ -1,0 +1,1489 @@
+{
+  "schema_version": "1.0",
+  "project_id": "bolota-e-a-lua-da-poca",
+  "fps": 30,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "duration_frames": 3539,
+  "scenes": [
+    {
+      "id": "s01",
+      "start_frame": 0,
+      "end_frame": 134,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 0
+    },
+    {
+      "id": "s02",
+      "start_frame": 134,
+      "end_frame": 405,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 134
+    },
+    {
+      "id": "s03",
+      "start_frame": 405,
+      "end_frame": 627,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 405
+    },
+    {
+      "id": "s04",
+      "start_frame": 627,
+      "end_frame": 887,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 627
+    },
+    {
+      "id": "s05",
+      "start_frame": 887,
+      "end_frame": 1175,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 887
+    },
+    {
+      "id": "s06",
+      "start_frame": 1175,
+      "end_frame": 1374,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 1175
+    },
+    {
+      "id": "s07",
+      "start_frame": 1374,
+      "end_frame": 1599,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 1374
+    },
+    {
+      "id": "s08",
+      "start_frame": 1599,
+      "end_frame": 1867,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 1599
+    },
+    {
+      "id": "s09",
+      "start_frame": 1867,
+      "end_frame": 2214,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 1867
+    },
+    {
+      "id": "s10",
+      "start_frame": 2214,
+      "end_frame": 2602,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 2214
+    },
+    {
+      "id": "s11",
+      "start_frame": 2602,
+      "end_frame": 2844,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 2602
+    },
+    {
+      "id": "s12",
+      "start_frame": 2844,
+      "end_frame": 3179,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 2844
+    },
+    {
+      "id": "s13",
+      "start_frame": 3179,
+      "end_frame": 3539,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 3179
+    }
+  ],
+  "events": [
+    {
+      "id": "voz-1a",
+      "kind": "narration",
+      "start_frame": 36,
+      "end_frame": 100,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-1a-r2"
+    },
+    {
+      "id": "texto-1a-0",
+      "kind": "subtitle",
+      "start_frame": 36,
+      "end_frame": 104,
+      "params": {
+        "text": "Bolota e a lua da poça.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-2a",
+      "kind": "narration",
+      "start_frame": 144,
+      "end_frame": 228,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-2a-r2"
+    },
+    {
+      "id": "texto-2a-0",
+      "kind": "subtitle",
+      "start_frame": 144,
+      "end_frame": 232,
+      "params": {
+        "text": "Era uma noite bem quietinha, lá no sertão.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-2b",
+      "kind": "narration",
+      "start_frame": 244,
+      "end_frame": 393,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-2b-r2"
+    },
+    {
+      "id": "texto-2b-0",
+      "kind": "subtitle",
+      "start_frame": 244,
+      "end_frame": 313,
+      "params": {
+        "text": "E o Bolota, um tatu-bola deste",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-2b-1",
+      "kind": "subtitle",
+      "start_frame": 313,
+      "end_frame": 397,
+      "params": {
+        "text": "tamaninho, estava sem sono nenhum.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-3a",
+      "kind": "narration",
+      "start_frame": 413,
+      "end_frame": 512,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-3a-r2"
+    },
+    {
+      "id": "texto-3a-0",
+      "kind": "subtitle",
+      "start_frame": 413,
+      "end_frame": 516,
+      "params": {
+        "text": "Então ele saiu para passear. Tap, tap, tap...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-3b",
+      "kind": "narration",
+      "start_frame": 528,
+      "end_frame": 601,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-3b-r2"
+    },
+    {
+      "id": "texto-3b-0",
+      "kind": "subtitle",
+      "start_frame": 528,
+      "end_frame": 605,
+      "params": {
+        "text": "Até que viu uma coisa brilhando na poça.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-4a",
+      "kind": "narration",
+      "start_frame": 641,
+      "end_frame": 668,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-4a-r2"
+    },
+    {
+      "id": "texto-4a-0",
+      "kind": "subtitle",
+      "start_frame": 641,
+      "end_frame": 672,
+      "params": {
+        "text": "Era a lua!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-4b",
+      "kind": "narration",
+      "start_frame": 688,
+      "end_frame": 762,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-4b-r2"
+    },
+    {
+      "id": "texto-4b-0",
+      "kind": "subtitle",
+      "start_frame": 688,
+      "end_frame": 766,
+      "params": {
+        "text": "Ah, não! A lua caiu do céu!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-4c",
+      "kind": "narration",
+      "start_frame": 778,
+      "end_frame": 857,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-4c-r2"
+    },
+    {
+      "id": "texto-4c-0",
+      "kind": "subtitle",
+      "start_frame": 778,
+      "end_frame": 861,
+      "params": {
+        "text": "O susto foi tão grande que ele virou bolinha.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-5a",
+      "kind": "narration",
+      "start_frame": 895,
+      "end_frame": 964,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-5a-r2"
+    },
+    {
+      "id": "texto-5a-0",
+      "kind": "subtitle",
+      "start_frame": 895,
+      "end_frame": 968,
+      "params": {
+        "text": "Calma, dona Lua! Eu vou salvar você!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-5b",
+      "kind": "narration",
+      "start_frame": 982,
+      "end_frame": 1051,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-5b-r2"
+    },
+    {
+      "id": "texto-5b-0",
+      "kind": "subtitle",
+      "start_frame": 982,
+      "end_frame": 1055,
+      "params": {
+        "text": "Primeiro, ele tentou com a patinha.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-5c",
+      "kind": "narration",
+      "start_frame": 1067,
+      "end_frame": 1157,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-5c-r2"
+    },
+    {
+      "id": "texto-5c-0",
+      "kind": "subtitle",
+      "start_frame": 1067,
+      "end_frame": 1161,
+      "params": {
+        "text": "Plim! A lua virou um monte de pedacinhos.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-6a",
+      "kind": "narration",
+      "start_frame": 1183,
+      "end_frame": 1269,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-6a-r2"
+    },
+    {
+      "id": "texto-6a-0",
+      "kind": "subtitle",
+      "start_frame": 1183,
+      "end_frame": 1273,
+      "params": {
+        "text": "Depois, tentou com uma folha bem grande.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-6b",
+      "kind": "narration",
+      "start_frame": 1285,
+      "end_frame": 1356,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-6b-r2"
+    },
+    {
+      "id": "texto-6b-0",
+      "kind": "subtitle",
+      "start_frame": 1285,
+      "end_frame": 1360,
+      "params": {
+        "text": "Ploft! Mais pedacinhos ainda.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-7a",
+      "kind": "narration",
+      "start_frame": 1382,
+      "end_frame": 1491,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-7a-r2"
+    },
+    {
+      "id": "texto-7a-0",
+      "kind": "subtitle",
+      "start_frame": 1382,
+      "end_frame": 1495,
+      "params": {
+        "text": "Aí o Bolota tomou distância, virou bola, e...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-7b",
+      "kind": "narration",
+      "start_frame": 1535,
+      "end_frame": 1555,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-7b-r2"
+    },
+    {
+      "id": "texto-7b-0",
+      "kind": "subtitle",
+      "start_frame": 1535,
+      "end_frame": 1559,
+      "params": {
+        "text": "Tchibum!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-8a",
+      "kind": "narration",
+      "start_frame": 1617,
+      "end_frame": 1715,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-8a-r2"
+    },
+    {
+      "id": "texto-8a-0",
+      "kind": "subtitle",
+      "start_frame": 1617,
+      "end_frame": 1719,
+      "params": {
+        "text": "Não sobrou lua nenhuma. Só água balançando.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-8b",
+      "kind": "narration",
+      "start_frame": 1741,
+      "end_frame": 1837,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-8b-r2"
+    },
+    {
+      "id": "texto-8b-0",
+      "kind": "subtitle",
+      "start_frame": 1741,
+      "end_frame": 1841,
+      "params": {
+        "text": "Eu quebrei a lua, ele disse, bem baixinho.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-9a",
+      "kind": "narration",
+      "start_frame": 1877,
+      "end_frame": 2031,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-9a-r2"
+    },
+    {
+      "id": "texto-9a-0",
+      "kind": "subtitle",
+      "start_frame": 1877,
+      "end_frame": 1932,
+      "params": {
+        "text": "Foi aí que chegou a dona",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-9a-1",
+      "kind": "subtitle",
+      "start_frame": 1932,
+      "end_frame": 2035,
+      "params": {
+        "text": "Zulmira, a jabota. Devagar... devagarinho.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-9b",
+      "kind": "narration",
+      "start_frame": 2053,
+      "end_frame": 2188,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-9b-r2"
+    },
+    {
+      "id": "texto-9b-0",
+      "kind": "subtitle",
+      "start_frame": 2053,
+      "end_frame": 2114,
+      "params": {
+        "text": "A água está agitada, Bolota. E",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-9b-1",
+      "kind": "subtitle",
+      "start_frame": 2114,
+      "end_frame": 2192,
+      "params": {
+        "text": "você também. Vamos respirar juntos?",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-10a",
+      "kind": "narration",
+      "start_frame": 2224,
+      "end_frame": 2268,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-10a-r2"
+    },
+    {
+      "id": "texto-10a-0",
+      "kind": "subtitle",
+      "start_frame": 2224,
+      "end_frame": 2272,
+      "params": {
+        "text": "Puxa o ar...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-10b",
+      "kind": "narration",
+      "start_frame": 2308,
+      "end_frame": 2337,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-10b-r2"
+    },
+    {
+      "id": "texto-10b-0",
+      "kind": "subtitle",
+      "start_frame": 2308,
+      "end_frame": 2341,
+      "params": {
+        "text": "E solta...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-10c",
+      "kind": "narration",
+      "start_frame": 2403,
+      "end_frame": 2466,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-10c-r2"
+    },
+    {
+      "id": "texto-10c-0",
+      "kind": "subtitle",
+      "start_frame": 2403,
+      "end_frame": 2470,
+      "params": {
+        "text": "Mais uma vez. Puxa o ar...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-10d",
+      "kind": "narration",
+      "start_frame": 2506,
+      "end_frame": 2536,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-10d-r2"
+    },
+    {
+      "id": "texto-10d-0",
+      "kind": "subtitle",
+      "start_frame": 2506,
+      "end_frame": 2540,
+      "params": {
+        "text": "E solta...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-11a",
+      "kind": "narration",
+      "start_frame": 2612,
+      "end_frame": 2690,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-11a-r2"
+    },
+    {
+      "id": "texto-11a-0",
+      "kind": "subtitle",
+      "start_frame": 2612,
+      "end_frame": 2694,
+      "params": {
+        "text": "A água foi parando... parando...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-11b",
+      "kind": "narration",
+      "start_frame": 2710,
+      "end_frame": 2814,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-11b-r2"
+    },
+    {
+      "id": "texto-11b-0",
+      "kind": "subtitle",
+      "start_frame": 2710,
+      "end_frame": 2818,
+      "params": {
+        "text": "E, pedacinho por pedacinho, a lua voltou!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-12a",
+      "kind": "narration",
+      "start_frame": 2852,
+      "end_frame": 2943,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-12a-r2"
+    },
+    {
+      "id": "texto-12a-0",
+      "kind": "subtitle",
+      "start_frame": 2852,
+      "end_frame": 2947,
+      "params": {
+        "text": "Agora, olha para cima, disse a dona Zulmira.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-12b",
+      "kind": "narration",
+      "start_frame": 2971,
+      "end_frame": 3151,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-12b-r2"
+    },
+    {
+      "id": "texto-12b-0",
+      "kind": "subtitle",
+      "start_frame": 2971,
+      "end_frame": 3055,
+      "params": {
+        "text": "E lá estava ela! A lua nunca tinha",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-12b-1",
+      "kind": "subtitle",
+      "start_frame": 3055,
+      "end_frame": 3155,
+      "params": {
+        "text": "caído. Na poça, era só o reflexo dela.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-13a",
+      "kind": "narration",
+      "start_frame": 3189,
+      "end_frame": 3319,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-13a-r2"
+    },
+    {
+      "id": "texto-13a-0",
+      "kind": "subtitle",
+      "start_frame": 3189,
+      "end_frame": 3246,
+      "params": {
+        "text": "O Bolota deu um bocejo bem",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-13a-1",
+      "kind": "subtitle",
+      "start_frame": 3246,
+      "end_frame": 3323,
+      "params": {
+        "text": "grande, virou bolinha, e dormiu.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-13b",
+      "kind": "narration",
+      "start_frame": 3343,
+      "end_frame": 3382,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-13b-r2"
+    },
+    {
+      "id": "texto-13b-0",
+      "kind": "subtitle",
+      "start_frame": 3343,
+      "end_frame": 3386,
+      "params": {
+        "text": "Boa noite, Bolota.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-13c",
+      "kind": "narration",
+      "start_frame": 3408,
+      "end_frame": 3444,
+      "params": {
+        "gain_db": 0.0
+      },
+      "asset_id": "voz-13c-r2"
+    },
+    {
+      "id": "texto-13c-0",
+      "kind": "subtitle",
+      "start_frame": 3408,
+      "end_frame": 3448,
+      "params": {
+        "text": "Boa noite, lua.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "sfx-01-pop",
+      "kind": "sfx",
+      "start_frame": 12,
+      "end_frame": 15,
+      "params": {
+        "gain_db": -22
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "sfx-02-pop",
+      "kind": "sfx",
+      "start_frame": 15,
+      "end_frame": 18,
+      "params": {
+        "gain_db": -22
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "sfx-03-pop",
+      "kind": "sfx",
+      "start_frame": 18,
+      "end_frame": 21,
+      "params": {
+        "gain_db": -22
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "sfx-04-pop",
+      "kind": "sfx",
+      "start_frame": 21,
+      "end_frame": 24,
+      "params": {
+        "gain_db": -22
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "sfx-05-pop",
+      "kind": "sfx",
+      "start_frame": 24,
+      "end_frame": 27,
+      "params": {
+        "gain_db": -22
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "sfx-06-pop",
+      "kind": "sfx",
+      "start_frame": 27,
+      "end_frame": 30,
+      "params": {
+        "gain_db": -22
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "sfx-07-tap",
+      "kind": "sfx",
+      "start_frame": 414,
+      "end_frame": 418,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-08-tap",
+      "kind": "sfx",
+      "start_frame": 423,
+      "end_frame": 427,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-09-tap",
+      "kind": "sfx",
+      "start_frame": 432,
+      "end_frame": 436,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-10-tap",
+      "kind": "sfx",
+      "start_frame": 441,
+      "end_frame": 445,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-11-tap",
+      "kind": "sfx",
+      "start_frame": 450,
+      "end_frame": 454,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-12-tap",
+      "kind": "sfx",
+      "start_frame": 459,
+      "end_frame": 463,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-13-tap",
+      "kind": "sfx",
+      "start_frame": 468,
+      "end_frame": 472,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-14-tap",
+      "kind": "sfx",
+      "start_frame": 477,
+      "end_frame": 481,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-15-tap",
+      "kind": "sfx",
+      "start_frame": 486,
+      "end_frame": 490,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-16-tap",
+      "kind": "sfx",
+      "start_frame": 495,
+      "end_frame": 499,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-17-tap",
+      "kind": "sfx",
+      "start_frame": 504,
+      "end_frame": 508,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-18-tap",
+      "kind": "sfx",
+      "start_frame": 513,
+      "end_frame": 517,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-19-tap",
+      "kind": "sfx",
+      "start_frame": 522,
+      "end_frame": 526,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-20-susto",
+      "kind": "sfx",
+      "start_frame": 688,
+      "end_frame": 703,
+      "params": {
+        "gain_db": -15
+      },
+      "asset_id": "susto-r2"
+    },
+    {
+      "id": "sfx-21-enrola",
+      "kind": "sfx",
+      "start_frame": 792,
+      "end_frame": 802,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "enrola-r2"
+    },
+    {
+      "id": "sfx-22-pop",
+      "kind": "sfx",
+      "start_frame": 849,
+      "end_frame": 852,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "sfx-23-pop",
+      "kind": "sfx",
+      "start_frame": 890,
+      "end_frame": 893,
+      "params": {
+        "gain_db": -18
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "sfx-24-plim",
+      "kind": "sfx",
+      "start_frame": 1067,
+      "end_frame": 1121,
+      "params": {
+        "gain_db": -9
+      },
+      "asset_id": "plim-r2"
+    },
+    {
+      "id": "sfx-25-vuuu",
+      "kind": "sfx",
+      "start_frame": 1274,
+      "end_frame": 1287,
+      "params": {
+        "gain_db": -15
+      },
+      "asset_id": "vuuu-r2"
+    },
+    {
+      "id": "sfx-26-ploft",
+      "kind": "sfx",
+      "start_frame": 1285,
+      "end_frame": 1321,
+      "params": {
+        "gain_db": -8
+      },
+      "asset_id": "ploft-r2"
+    },
+    {
+      "id": "sfx-27-tap",
+      "kind": "sfx",
+      "start_frame": 1383,
+      "end_frame": 1387,
+      "params": {
+        "gain_db": -15
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-28-tap",
+      "kind": "sfx",
+      "start_frame": 1392,
+      "end_frame": 1396,
+      "params": {
+        "gain_db": -15
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-29-tap",
+      "kind": "sfx",
+      "start_frame": 1401,
+      "end_frame": 1405,
+      "params": {
+        "gain_db": -15
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-30-tap",
+      "kind": "sfx",
+      "start_frame": 1410,
+      "end_frame": 1414,
+      "params": {
+        "gain_db": -15
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-31-tap",
+      "kind": "sfx",
+      "start_frame": 1419,
+      "end_frame": 1423,
+      "params": {
+        "gain_db": -15
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-32-tap",
+      "kind": "sfx",
+      "start_frame": 1428,
+      "end_frame": 1432,
+      "params": {
+        "gain_db": -15
+      },
+      "asset_id": "tap-r2"
+    },
+    {
+      "id": "sfx-33-enrola",
+      "kind": "sfx",
+      "start_frame": 1439,
+      "end_frame": 1449,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "enrola-r2"
+    },
+    {
+      "id": "sfx-34-rola",
+      "kind": "sfx",
+      "start_frame": 1495,
+      "end_frame": 1525,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "rola-r2"
+    },
+    {
+      "id": "sfx-35-vuuu",
+      "kind": "sfx",
+      "start_frame": 1521,
+      "end_frame": 1534,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "vuuu-r2"
+    },
+    {
+      "id": "sfx-36-tchibum",
+      "kind": "sfx",
+      "start_frame": 1535,
+      "end_frame": 1607,
+      "params": {
+        "gain_db": -6
+      },
+      "asset_id": "tchibum-r2"
+    },
+    {
+      "id": "sfx-37-gotinha",
+      "kind": "sfx",
+      "start_frame": 1613,
+      "end_frame": 1628,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "gotinha-r2"
+    },
+    {
+      "id": "sfx-38-gotinha",
+      "kind": "sfx",
+      "start_frame": 1691,
+      "end_frame": 1706,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "gotinha-r2"
+    },
+    {
+      "id": "sfx-39-gotinha",
+      "kind": "sfx",
+      "start_frame": 1779,
+      "end_frame": 1794,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "gotinha-r2"
+    },
+    {
+      "id": "sfx-40-pe-de-jabota",
+      "kind": "sfx",
+      "start_frame": 1891,
+      "end_frame": 1897,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "pe-de-jabota-r2"
+    },
+    {
+      "id": "sfx-41-pe-de-jabota",
+      "kind": "sfx",
+      "start_frame": 1913,
+      "end_frame": 1919,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "pe-de-jabota-r2"
+    },
+    {
+      "id": "sfx-42-pe-de-jabota",
+      "kind": "sfx",
+      "start_frame": 1935,
+      "end_frame": 1941,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "pe-de-jabota-r2"
+    },
+    {
+      "id": "sfx-43-pe-de-jabota",
+      "kind": "sfx",
+      "start_frame": 1957,
+      "end_frame": 1963,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "pe-de-jabota-r2"
+    },
+    {
+      "id": "sfx-44-pe-de-jabota",
+      "kind": "sfx",
+      "start_frame": 1979,
+      "end_frame": 1985,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "pe-de-jabota-r2"
+    },
+    {
+      "id": "sfx-45-pe-de-jabota",
+      "kind": "sfx",
+      "start_frame": 2001,
+      "end_frame": 2007,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "pe-de-jabota-r2"
+    },
+    {
+      "id": "sfx-46-pe-de-jabota",
+      "kind": "sfx",
+      "start_frame": 2023,
+      "end_frame": 2029,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "pe-de-jabota-r2"
+    },
+    {
+      "id": "sfx-47-puxa",
+      "kind": "sfx",
+      "start_frame": 2224,
+      "end_frame": 2308,
+      "params": {
+        "gain_db": -19
+      },
+      "asset_id": "puxa-r2"
+    },
+    {
+      "id": "sfx-48-solta",
+      "kind": "sfx",
+      "start_frame": 2308,
+      "end_frame": 2393,
+      "params": {
+        "gain_db": -19
+      },
+      "asset_id": "solta-r2"
+    },
+    {
+      "id": "sfx-49-puxa",
+      "kind": "sfx",
+      "start_frame": 2444,
+      "end_frame": 2528,
+      "params": {
+        "gain_db": -19
+      },
+      "asset_id": "puxa-r2"
+    },
+    {
+      "id": "sfx-50-solta",
+      "kind": "sfx",
+      "start_frame": 2506,
+      "end_frame": 2591,
+      "params": {
+        "gain_db": -19
+      },
+      "asset_id": "solta-r2"
+    },
+    {
+      "id": "sfx-51-peca-01",
+      "kind": "sfx",
+      "start_frame": 2636,
+      "end_frame": 2681,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-01-r2"
+    },
+    {
+      "id": "sfx-52-peca-02",
+      "kind": "sfx",
+      "start_frame": 2648,
+      "end_frame": 2693,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-02-r2"
+    },
+    {
+      "id": "sfx-53-peca-03",
+      "kind": "sfx",
+      "start_frame": 2659,
+      "end_frame": 2704,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-03-r2"
+    },
+    {
+      "id": "sfx-54-peca-04",
+      "kind": "sfx",
+      "start_frame": 2671,
+      "end_frame": 2716,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-04-r2"
+    },
+    {
+      "id": "sfx-55-peca-05",
+      "kind": "sfx",
+      "start_frame": 2682,
+      "end_frame": 2727,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-05-r2"
+    },
+    {
+      "id": "sfx-56-peca-06",
+      "kind": "sfx",
+      "start_frame": 2694,
+      "end_frame": 2739,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-06-r2"
+    },
+    {
+      "id": "sfx-57-peca-07",
+      "kind": "sfx",
+      "start_frame": 2706,
+      "end_frame": 2751,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-07-r2"
+    },
+    {
+      "id": "sfx-58-peca-08",
+      "kind": "sfx",
+      "start_frame": 2717,
+      "end_frame": 2762,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-08-r2"
+    },
+    {
+      "id": "sfx-59-peca-09",
+      "kind": "sfx",
+      "start_frame": 2729,
+      "end_frame": 2774,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-09-r2"
+    },
+    {
+      "id": "sfx-60-peca-10",
+      "kind": "sfx",
+      "start_frame": 2740,
+      "end_frame": 2785,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-10-r2"
+    },
+    {
+      "id": "sfx-61-peca-11",
+      "kind": "sfx",
+      "start_frame": 2752,
+      "end_frame": 2797,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-11-r2"
+    },
+    {
+      "id": "sfx-62-peca-12",
+      "kind": "sfx",
+      "start_frame": 2764,
+      "end_frame": 2809,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-12-r2"
+    },
+    {
+      "id": "sfx-63-peca-13",
+      "kind": "sfx",
+      "start_frame": 2775,
+      "end_frame": 2820,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-13-r2"
+    },
+    {
+      "id": "sfx-64-peca-14",
+      "kind": "sfx",
+      "start_frame": 2787,
+      "end_frame": 2832,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-14-r2"
+    },
+    {
+      "id": "sfx-65-peca-15",
+      "kind": "sfx",
+      "start_frame": 2798,
+      "end_frame": 2843,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-15-r2"
+    },
+    {
+      "id": "sfx-66-peca-16",
+      "kind": "sfx",
+      "start_frame": 2810,
+      "end_frame": 2855,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "peca-16-r2"
+    },
+    {
+      "id": "sfx-67-enrola",
+      "kind": "sfx",
+      "start_frame": 3264,
+      "end_frame": 3274,
+      "params": {
+        "gain_db": -16
+      },
+      "asset_id": "enrola-r2"
+    },
+    {
+      "id": "sfx-68-pop",
+      "kind": "sfx",
+      "start_frame": 3466,
+      "end_frame": 3469,
+      "params": {
+        "gain_db": -20
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "sfx-69-pop",
+      "kind": "sfx",
+      "start_frame": 3470,
+      "end_frame": 3473,
+      "params": {
+        "gain_db": -20
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "sfx-70-pop",
+      "kind": "sfx",
+      "start_frame": 3474,
+      "end_frame": 3477,
+      "params": {
+        "gain_db": -20
+      },
+      "asset_id": "pop-r2"
+    },
+    {
+      "id": "noite",
+      "kind": "sfx",
+      "start_frame": 0,
+      "end_frame": 3539,
+      "params": {
+        "gain_db": -20
+      },
+      "asset_id": "noite-r2"
+    },
+    {
+      "id": "musica",
+      "kind": "music",
+      "start_frame": 0,
+      "end_frame": 3539,
+      "params": {
+        "gain_db": -5,
+        "duck_db": -6
+      },
+      "asset_id": "musica-r2"
+    }
+  ]
+}

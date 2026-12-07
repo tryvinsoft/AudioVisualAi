@@ -3,7 +3,7 @@ id: style-sheets
 titulo: Folhas de estilo
 tipo: guia
 categoria: folhas-de-estilo
-descricao: Dezoito folhas para escolher ritmo, corte, legenda, motion, som e narrativa.
+descricao: Dezenove folhas para escolher ritmo, corte, legenda, motion, som e narrativa.
 tags:
 - folhas-de-estilo
 - identidade-visual
@@ -32,6 +32,7 @@ folhas:
 - curiosidades
 - documentario-animado
 - e-se
+- historia-infantil
 - institucional
 - lancamento-de-produto
 - podcast-cortes
@@ -49,6 +50,7 @@ identidades:
 - feira-de-cor
 - neutro-grafite
 - papel-e-tinta
+- sertao-de-papel
 - tryvinsoft
 - tryvinsoft-claro
 skills:
@@ -115,6 +117,15 @@ Levar uma hipótese às consequências. Cada marco é maior e chega mais depress
 
 - **Gancho:** A hipótese acontece na tela enquanto é dita.
 - **Componentes:** `contador`, `transformacao`, `grafico-linha`, `cartoes-comparacao`
+
+## História infantil narrada
+
+`historia-infantil` · 1920×1080 · `workflows/universal.json`
+
+Contar uma história curta e calma para crianças de 3 a 6 anos. Uma ação por ideia e pausas para a criança responder. Pausa máxima de 3 s, plano de até 16 s, até 3 inserções por minuto, sem legenda queimada. Estrutura e checklist em [[storytelling/HISTORIA-INFANTIL]].
+
+- **Gancho:** Algo que a criança percebe antes do personagem.
+- **Componentes:** `titulo-fixo`; visual em [[experimentos/teatro-de-papel]]
 
 ## Apresentação institucional
 

@@ -26,3 +26,4 @@
 - Adicionados `chatterbox` e `voicestudio` como provedores de voz locais opcionais, com servidor para o Chatterbox pt-BR. Sem modelo instalado; testes com voz simulada.
 - Criado o Reel de teste `tryvin-da-gaveta-ao-ar`, com a marca tryvinsoft, aguardando aprovação; `legenda-palavra` ganhou o parâmetro `contorno` para fundos claros.
 - Salva a marca tryvinsoft na biblioteca: identidades `tryvinsoft` e `tryvinsoft-claro`, logos, símbolo em SVG, fonte Outfit e regras de uso.
+- Adicionados a folha `historia-infantil`, a identidade `sertao-de-papel`, o módulo reutilizável `biblioteca/teatro-de-papel` e o guia com checklist para conteúdo infantil, a partir do animatic `bolota-e-a-lua-da-poca`.

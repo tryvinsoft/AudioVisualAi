@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "approvals": [
+    {
+      "subject": "storyboard",
+      "decision": "approved",
+      "by": "human",
+      "reference": "Thássio, 'ss' no chat do projeto em 2026-12-07T22:20:17Z (cmsg_013eNUyUSPouJcAB1ujf7JcqThb3qNj8e4MsqfBxFYJtkr), em resposta às perguntas sobre história e cenas, voz (recomendada: Voz Feminina Calma) e gasto de até US$ 0,05 na Fish",
+      "at": "2026-12-07T22:20:51+00:00",
+      "artifact_sha256": "8e0b07ce4fe594998db851c5eead6ae6e81130c877726c5a9c910301ec5c7d43"
+    }
+  ]
+}
