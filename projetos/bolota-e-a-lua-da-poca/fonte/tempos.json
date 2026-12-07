@@ -1,0 +1,389 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "total": 3351,
+ "marcos": {
+  "plim": 987,
+  "ploft": 1189,
+  "tchibum": 1422,
+  "susto": 613,
+  "bola": 723,
+  "passos": [
+   355,
+   364,
+   373,
+   382,
+   391,
+   400,
+   409,
+   418,
+   427,
+   436,
+   445,
+   454,
+   463
+  ],
+  "pecas": [
+   2516,
+   2523,
+   2531,
+   2538,
+   2546,
+   2553,
+   2560,
+   2568,
+   2575,
+   2583,
+   2590,
+   2597,
+   2605,
+   2612,
+   2620,
+   2627
+  ],
+  "puxa": [
+   [
+    2089,
+    2165
+   ],
+   [
+    2308,
+    2384
+   ]
+  ],
+  "solta": [
+   [
+    2165,
+    2252
+   ],
+   [
+    2384,
+    2470
+   ]
+  ],
+  "enrola": 3070
+ },
+ "cenas": [
+  {
+   "n": 1,
+   "id": "s01",
+   "inicio": 0,
+   "dur": 129
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "inicio": 129,
+   "dur": 217
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "inicio": 346,
+   "dur": 212
+  },
+  {
+   "n": 4,
+   "id": "s04",
+   "inicio": 558,
+   "dur": 241
+  },
+  {
+   "n": 5,
+   "id": "s05",
+   "inicio": 799,
+   "dur": 298
+  },
+  {
+   "n": 6,
+   "id": "s06",
+   "inicio": 1097,
+   "dur": 191
+  },
+  {
+   "n": 7,
+   "id": "s07",
+   "inicio": 1288,
+   "dur": 200
+  },
+  {
+   "n": 8,
+   "id": "s08",
+   "inicio": 1488,
+   "dur": 255
+  },
+  {
+   "n": 9,
+   "id": "s09",
+   "inicio": 1743,
+   "dur": 336
+  },
+  {
+   "n": 10,
+   "id": "s10",
+   "inicio": 2079,
+   "dur": 403
+  },
+  {
+   "n": 11,
+   "id": "s11",
+   "inicio": 2482,
+   "dur": 193
+  },
+  {
+   "n": 12,
+   "id": "s12",
+   "inicio": 2675,
+   "dur": 324
+  },
+  {
+   "n": 13,
+   "id": "s13",
+   "inicio": 2999,
+   "dur": 352
+  }
+ ],
+ "falas": {
+  "1a": {
+   "wav": 1,
+   "a": 44,
+   "b": 95,
+   "corte": 0.25,
+   "cena": 1,
+   "texto": "Bolota e a lua da poça."
+  },
+  "2a": {
+   "wav": 2,
+   "a": 139,
+   "b": 205,
+   "corte": 0.26,
+   "cena": 2,
+   "texto": "Era uma noite bem quietinha, lá no sertão."
+  },
+  "2b": {
+   "wav": 3,
+   "a": 221,
+   "b": 326,
+   "corte": 0.25,
+   "cena": 2,
+   "texto": "E o Bolota, um tatu-bola deste tamaninho, estava sem sono nenhum."
+  },
+  "3a": {
+   "wav": 4,
+   "a": 354,
+   "b": 442,
+   "corte": 0.25,
+   "cena": 3,
+   "texto": "Então ele saiu para passear. Tap, tap, tap..."
+  },
+  "3b": {
+   "wav": 5,
+   "a": 470,
+   "b": 532,
+   "corte": 0.24,
+   "cena": 3,
+   "texto": "Até que viu uma coisa brilhando na poça."
+  },
+  "4a": {
+   "wav": 6,
+   "a": 572,
+   "b": 593,
+   "corte": 0.26,
+   "cena": 4,
+   "texto": "Era a lua!"
+  },
+  "4b": {
+   "wav": 7,
+   "a": 613,
+   "b": 687,
+   "corte": 0.24,
+   "cena": 4,
+   "texto": "Ah, não! A lua caiu do céu!"
+  },
+  "4c": {
+   "wav": 8,
+   "a": 703,
+   "b": 769,
+   "corte": 0.24,
+   "cena": 4,
+   "texto": "O susto foi tão grande que ele virou bolinha."
+  },
+  "5a": {
+   "wav": 9,
+   "a": 807,
+   "b": 893,
+   "corte": 0.23,
+   "cena": 5,
+   "texto": "Calma, dona Lua! Eu vou salvar você!"
+  },
+  "5b": {
+   "wav": 10,
+   "a": 911,
+   "b": 971,
+   "corte": 0.25,
+   "cena": 5,
+   "texto": "Primeiro, ele tentou com a patinha."
+  },
+  "5c": {
+   "wav": 11,
+   "a": 987,
+   "b": 1071,
+   "corte": 0.25,
+   "cena": 5,
+   "texto": "Plim! A lua virou um monte de pedacinhos."
+  },
+  "6a": {
+   "wav": 12,
+   "a": 1105,
+   "b": 1173,
+   "corte": 0.28,
+   "cena": 6,
+   "texto": "Depois, tentou com uma folha bem grande."
+  },
+  "6b": {
+   "wav": 13,
+   "a": 1189,
+   "b": 1260,
+   "corte": 0.23,
+   "cena": 6,
+   "texto": "Ploft! Mais pedacinhos ainda."
+  },
+  "7a": {
+   "wav": 14,
+   "a": 1296,
+   "b": 1378,
+   "corte": 0.26,
+   "cena": 7,
+   "texto": "Aí o Bolota tomou distância, virou bola, e..."
+  },
+  "7b": {
+   "wav": 15,
+   "a": 1422,
+   "b": 1438,
+   "corte": 0.24,
+   "cena": 7,
+   "texto": "Tchibum!"
+  },
+  "8a": {
+   "wav": 16,
+   "a": 1506,
+   "b": 1593,
+   "corte": 0.25,
+   "cena": 8,
+   "texto": "Não sobrou lua nenhuma. Só água balançando."
+  },
+  "8b": {
+   "wav": 17,
+   "a": 1619,
+   "b": 1699,
+   "corte": 0.27,
+   "cena": 8,
+   "texto": "Eu quebrei a lua, ele disse, bem baixinho."
+  },
+  "9a": {
+   "wav": 18,
+   "a": 1753,
+   "b": 1868,
+   "corte": 0.23,
+   "cena": 9,
+   "texto": "Foi aí que chegou a dona Zulmira, a jabota. Devagar... devagarinho."
+  },
+  "9b": {
+   "wav": 19,
+   "a": 1902,
+   "b": 2053,
+   "corte": 0.22,
+   "cena": 9,
+   "texto": "A água está agitada, Bolota. E você também. Vamos respirar juntos?"
+  },
+  "10a": {
+   "wav": 20,
+   "a": 2089,
+   "b": 2111,
+   "corte": 0.25,
+   "cena": 10,
+   "texto": "Puxa o ar..."
+  },
+  "10b": {
+   "wav": 21,
+   "a": 2165,
+   "b": 2186,
+   "corte": 0.23,
+   "cena": 10,
+   "texto": "E solta..."
+  },
+  "10c": {
+   "wav": 22,
+   "a": 2264,
+   "b": 2330,
+   "corte": 0.24,
+   "cena": 10,
+   "texto": "Mais uma vez. Puxa o ar..."
+  },
+  "10d": {
+   "wav": 23,
+   "a": 2384,
+   "b": 2404,
+   "corte": 0.22,
+   "cena": 10,
+   "texto": "E solta..."
+  },
+  "11a": {
+   "wav": 24,
+   "a": 2492,
+   "b": 2537,
+   "corte": 0.25,
+   "cena": 11,
+   "texto": "A água foi parando... parando..."
+  },
+  "11b": {
+   "wav": 25,
+   "a": 2557,
+   "b": 2631,
+   "corte": 0.27,
+   "cena": 11,
+   "texto": "E, pedacinho por pedacinho, a lua voltou!"
+  },
+  "12a": {
+   "wav": 26,
+   "a": 2683,
+   "b": 2758,
+   "corte": 0.26,
+   "cena": 12,
+   "texto": "Agora, olha para cima, disse a dona Zulmira."
+  },
+  "12b": {
+   "wav": 27,
+   "a": 2796,
+   "b": 2959,
+   "corte": 0.24,
+   "cena": 12,
+   "texto": "E lá estava ela! A lua nunca tinha caído. Na poça, era só o reflexo dela."
+  },
+  "13a": {
+   "wav": 28,
+   "a": 3009,
+   "b": 3107,
+   "corte": 0.25,
+   "cena": 13,
+   "texto": "O Bolota deu um bocejo bem grande, virou bolinha, e dormiu."
+  },
+  "13b": {
+   "wav": 29,
+   "a": 3141,
+   "b": 3175,
+   "corte": 0.26,
+   "cena": 13,
+   "texto": "Boa noite, Bolota."
+  },
+  "13c": {
+   "wav": 30,
+   "a": 3201,
+   "b": 3231,
+   "corte": 0.25,
+   "cena": 13,
+   "texto": "Boa noite, lua."
+  }
+ }
+}

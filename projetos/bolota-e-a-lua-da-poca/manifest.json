@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "id": "bolota-e-a-lua-da-poca",
+  "title": "Bolota e a lua da poça",
+  "created_at": "2026-12-07T21:36:06+00:00",
+  "updated_at": "2026-12-07T21:54:16+00:00",
+  "revision": 1,
+  "stage": "approval",
+  "history": [
+    {
+      "at": "2026-12-07T21:54:16+00:00",
+      "agent": "claude",
+      "stage": "approval",
+      "summary": "Animatic r1 de 111,7s com voz Piper, trilha e efeitos originais; storyboard de 13 cenas; QC técnico do preview passou; sem audição humana.",
+      "next_action": "Obter do usuário a aprovação do storyboard, da voz e do custo; depois gerar a voz e montar a r2."
+    }
+  ],
+  "next_action": "Obter do usuário a aprovação do storyboard, da voz e do custo; depois gerar a voz e montar a r2."
+}

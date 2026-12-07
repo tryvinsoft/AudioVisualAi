@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "id": "historia-infantil",
+  "nome": "História infantil narrada",
+  "uso": "Contar uma história curta e calma para crianças de 3 a 6 anos, com um adulto por perto.",
+  "status": "experimental",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30,
+    "duracao_s": [
+      60,
+      180
+    ]
+  },
+  "identidade_visual": "Mundo desenhado e tátil, com silhuetas grandes, poucos personagens e um objeto que conduz a história.",
+  "paleta": {
+    "fundo": "noite clara ou dia suave, nunca preto",
+    "texto": "letras grandes com contorno claro",
+    "destaque": "uma cor quente para o objeto da história",
+    "objetos_de_terceiros": "não usar marcas nem personagens conhecidos"
+  },
+  "tipografia": {
+    "titulo": "letras recortadas, arredondadas, uma cor por letra",
+    "corpo": "sem texto corrido na tela",
+    "numeros": "só quando a história contar"
+  },
+  "enquadramentos": [
+    {
+      "nome": "aberto",
+      "escala": 1.0,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "lugar e ação de corpo inteiro"
+    },
+    {
+      "nome": "médio",
+      "escala": 1.4,
+      "x": 0.5,
+      "y": 0.5,
+      "quando": "tentativa e conversa"
+    },
+    {
+      "nome": "fechado",
+      "escala": 1.8,
+      "x": 0.5,
+      "y": 0.45,
+      "quando": "emoção ou descoberta"
+    }
+  ],
+  "composicao": "Um foco por plano. Personagem inteiro quando age, rosto maior quando sente. Orelhas, patas e olhar contam a emoção.",
+  "ritmo": {
+    "descricao": "Uma ideia por fala e uma ação por ideia. Pausas longas são convite para a criança responder.",
+    "novidade_maxima_s": 8
+  },
+  "corte": {
+    "pausa_maxima_s": 3,
+    "folga_antes_s": 0.3,
+    "folga_depois_s": 0.6,
+    "pausa_dramatica_s": 2.6,
+    "tomada_repetida": "melhor",
+    "similaridade": 0.8,
+    "remover_muletas": false,
+    "alternar_enquadramento": true,
+    "plano_minimo_s": 4,
+    "plano_maximo_s": 16
+  },
+  "camera": "Movimentos lentos e contínuos; corte só quando muda o lugar ou a ação. Tremor mínimo, apenas no impacto principal.",
+  "legendas": {
+    "ativas": false,
+    "palavras_por_grupo": 5,
+    "y": 0.86,
+    "tamanho": 0.055,
+    "realce": false,
+    "maiusculas": false
+  },
+  "motion": {
+    "descricao": "Onomatopeias como objetos da cena, no frame do som. Fora isso, quem se move é o personagem.",
+    "componentes": [
+      "titulo-fixo"
+    ],
+    "conceitos": [
+      "transformacao"
+    ],
+    "intervalo_minimo_s": 8,
+    "maximo_por_minuto": 3
+  },
+  "transicoes": {
+    "padrao": "corte-seco",
+    "capitulo": "transicao-iris",
+    "regra": "Sem clarão nem piscada. Íris só para abrir ou fechar a história."
+  },
+  "efeitos_visuais": [],
+  "efeitos_sonoros": {
+    "troca_de_plano": "nenhum",
+    "entrada_de_item": "ideia",
+    "digitacao": "nenhum",
+    "impacto": "impacto",
+    "ganho_db": -16
+  },
+  "trilha": {
+    "usar": true,
+    "descricao": "Tema simples que volta no fim; some na pior hora e respira junto na pausa guiada.",
+    "ganho_db": -9,
+    "duck_db": -6
+  },
+  "mixagem": {
+    "lufs_alvo": -18,
+    "pico_maximo_db": -2,
+    "prioridade": "voz clara, ataques macios e nenhum susto sonoro"
+  },
+  "narrativa": [
+    {
+      "etapa": "mundo",
+      "fracao": 0.17,
+      "funcao": "quem é, onde está, o que falta"
+    },
+    {
+      "etapa": "descoberta",
+      "fracao": 0.11,
+      "funcao": "engano que a criança percebe"
+    },
+    {
+      "etapa": "três tentativas",
+      "fracao": 0.21,
+      "funcao": "repetição que cresce"
+    },
+    {
+      "etapa": "pausa",
+      "fracao": 0.29,
+      "funcao": "tristeza acolhida e gesto para fazer junto"
+    },
+    {
+      "etapa": "solução",
+      "fracao": 0.12,
+      "funcao": "a mudança acontece à vista"
+    },
+    {
+      "etapa": "boa noite",
+      "fracao": 0.1,
+      "funcao": "calma e despedida"
+    }
+  ],
+  "gancho": "Mostrar logo o personagem, o lugar e algo que a criança percebe antes dele.",
+  "encerramento": "Voltar à calma: o personagem descansa e o narrador se despede.",
+  "cta": "Nenhum. Conteúdo infantil do estúdio não pede compra, inscrição ou curtida.",
+  "qualidade": [
+    "Uma criança de 4 anos consegue recontar a história em três frases",
+    "Sem som, as imagens ainda contam a ordem dos fatos",
+    "Nenhum gesto perigoso de imitar sem consequência ou adulto",
+    "Nenhum clarão, piscada rápida ou volume súbito",
+    "A tristeza é acolhida e resolvida, sem castigo ou humilhação",
+    "O fato ensinado está correto",
+    "Nenhuma marca, pedido de compra ou personagem de terceiros"
+  ],
+  "workflow": "workflows/universal.json",
+  "fontes": [
+    "Direção própria do estúdio",
+    "https://support.google.com/youtube/answer/10774223 — princípios de qualidade para conteúdo infantil",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11044375 — revisão sobre ritmo e fantasia, com resultados conflitantes"
+  ],
+  "evidencias": [
+    "projetos/bolota-e-a-lua-da-poca: animatic r1 produzido com esta direção; aprovação humana pendente"
+  ]
+}

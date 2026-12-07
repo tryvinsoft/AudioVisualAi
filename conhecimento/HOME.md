@@ -34,9 +34,9 @@ Grafos utilizáveis: [Global Graph offline](../documentacao/grafos/global.html) 
 | --- | --- | --- |
 | Cinematografia | [[product-animation/GEOMETRIA-E-LUZ]] | Fundamentos/câmera; acabamento cinematográfico pendente |
 | Direção de arte | [[direcao-de-arte/SISTEMAS-VISUAIS]] | Metodologia em uso experimental |
-| Storytelling | [[storytelling/FALA-NATURAL]] · [[workflows/PRODUCAO]] | Oralidade em português; outras técnicas narrativas planejadas |
+| Storytelling | [[storytelling/FALA-NATURAL]] · [[storytelling/HISTORIA-INFANTIL]] · [[workflows/PRODUCAO]] | Oralidade em português e história infantil; outras técnicas narrativas planejadas |
 | Motion graphics | [[motion-design/TECNICAS]] | Técnicas e subset CPU; qualidade final por produção |
-| Animação 2D | [[animacao-de-interface/ESTADOS]] | UI/máscaras/cursores; personagens 2D planejados |
+| Animação 2D | [[animacao-de-interface/ESTADOS]] · [[experimentos/teatro-de-papel]] | UI/máscaras/cursores; bonecos de papel articulados |
 | Animação 3D | [[product-animation/GEOMETRIA-E-LUZ]] | Mesh simples CPU; animação avançada planejada |
 | Modelagem | [[product-animation/GEOMETRIA-E-LUZ]] | Proxies geométricos; modelagem fiel depende de medidas |
 | Rigging | — | Planejado; sem rig validado ainda |
@@ -48,7 +48,7 @@ Grafos utilizáveis: [Global Graph offline](../documentacao/grafos/global.html) 
 | Lip sync | [[ferramentas/open-higgsfield-skills]] | Planejado; nenhum alinhamento labial validado |
 | Legendagem | [[ferramentas/whisper]] · [[ferramentas/ffmpeg]] | Fontes/contratos; conferir backend e timestamps |
 | Edição | [[tecnicas-de-edicao/CORTES-DE-FALA]] · [[tecnicas-de-edicao/EDICAO-SEMANTICA]] · [[tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS]] · [[ferramentas/ffmpeg]] · [[workflows/PRODUCAO]] | Cortes e motion por fala testados com voz sintética |
-| Folhas de estilo | [[folhas-de-estilo/FOLHAS]] · [[analise-de-referencias/APRENDER-ESTILO]] | 18 folhas experimentais; nenhum demonstrativo aprovado |
+| Folhas de estilo | [[folhas-de-estilo/FOLHAS]] · [[analise-de-referencias/APRENDER-ESTILO]] | 19 folhas experimentais; nenhum demonstrativo aprovado |
 | Efeitos visuais | [[efeitos-visuais/BIBLIOTECA]] | 53 efeitos testados em cena sintética |
 | Retenção | [[retencao/PRINCIPIOS]] | Hipóteses, sem dados de audiência |
 | Renderização | [[ferramentas/ffmpeg]] · [[ferramentas/hyperframes]] | CPU subset; integrações externas pendentes |
@@ -58,7 +58,7 @@ Grafos utilizáveis: [Global Graph offline](../documentacao/grafos/global.html) 
 | Referências | [[analise-de-referencias/FERNANDO-DS]] · [[PROMPTS]] · [[direcao-de-arte/SISTEMAS-VISUAIS]] | Autoria preservada; análise de vídeo depende de arquivo real |
 | Vídeos virais | — | Planejado; nenhum dado de audiência verificado |
 | Workflows | [[workflows/PRODUCAO]] · [[workflows/CONHECIMENTO]] | Execução audiovisual e ciclo de conhecimento |
-| Experimentos | [[experimentos/edicao-por-fala]] · [[experimentos/ffmpeg-timeline]] · [[workflows/CONHECIMENTO]] | Execução local registrada; templates não contam como resultados |
+| Experimentos | [[experimentos/teatro-de-papel]] · [[experimentos/edicao-por-fala]] · [[experimentos/ffmpeg-timeline]] · [[workflows/CONHECIMENTO]] | Execução local registrada; templates não contam como resultados |
 | Erros e soluções | [[METADADOS]] | Roteiro disponível; incidentes reais serão documentados quando observados |
 | Boas práticas | [[METADADOS]] · [[publicidade/CLAIMS-E-CONTINUIDADE]] | Somente escopo comprovado pode ser promovido |
 
