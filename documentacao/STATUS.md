@@ -26,6 +26,7 @@ Fundação funcional, 47 skills compartilhadas e quatro demonstrativos aprovados
 - Disco com cerca de 149 GiB livres; RAM de 7,5 GiB.
 - RTX 3050 com 4 GiB de VRAM: Three.js renderizou 840 frames 1080×1920 via Chrome/Vulkan. Modelos de IA ainda não testados na GPU.
 - Fish Audio e ElevenLabs com comandos de saldo, vozes, estimativa e geração com teto; consultas reais funcionaram nos dois. A Fish gerou falas de teste e cobrou também no modelo anunciado como grátis. O Reel r3, com a voz Eduardo, foi aprovado e exportado; o áudio é de teste, só para uso não comercial; FLUX e LTX sem pesos instalados.
+- Chatterbox pt-BR e VoiceStudio são opções de voz local em `voice-generate`, para o outro computador do usuário. Testados só com voz simulada; nada instalado. [Instalação e licenças](INTEGRACOES.md).
 - Instagram somente em rascunho/manual; Publora, Apify e Pixfaro não configurados.
 - Nenhuma avaliação por audição. QC técnico não certifica qualidade artística.
 
