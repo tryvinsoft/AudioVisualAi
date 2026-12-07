@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "selection": "Classify the primary outcome, then inspect inputs and capabilities; preserve explicit user template choice.",
+  "aliases": {
+    "software-reference-ad": "software-advertisement",
+    "premium-product-3d": "product-3d"
+  },
+  "templates": [
+    {
+      "id": "editorial-documentary",
+      "aliases": [],
+      "tags": [
+        "documentário",
+        "documentario",
+        "editorial",
+        "mapa",
+        "mapas",
+        "história",
+        "historia",
+        "explicativo",
+        "dados",
+        "colagem"
+      ],
+      "description": "Mapa de uma ideia",
+      "path": "workflows/motion-graphics/editorial-documentary/template.json",
+      "selection_rationale": "Explicar lugar, evento ou transformação verificável com hierarquia editorial e dados.",
+      "preview_supported_subset": [
+        "synthetic schematic polygon map",
+        "progressive route/area layers",
+        "paper-like collage",
+        "parallax",
+        "highlight mask",
+        "kinetic title"
+      ],
+      "production_status": "template_and_cpu_animatic_subset",
+      "reference_prompt": "referencias/prompts/motion-graphics/01-editorial-documentary.md"
+    },
+    {
+      "id": "ecommerce-commercial",
+      "aliases": [],
+      "tags": [
+        "e-commerce",
+        "ecommerce",
+        "loja",
+        "compra",
+        "produto",
+        "entrega",
+        "venda",
+        "marketplace"
+      ],
+      "description": "Da escolha à experiência",
+      "path": "workflows/motion-graphics/ecommerce-commercial/template.json",
+      "selection_rationale": "Apresentar seleção/compra/percurso de um produto preservando sua continuidade.",
+      "preview_supported_subset": [
+        "generic cards and package geometry",
+        "animated masks",
+        "shape match cut",
+        "easing",
+        "kinetic text",
+        "temporal supersampling preview"
+      ],
+      "production_status": "template_and_cpu_animatic_subset",
+      "reference_prompt": "referencias/prompts/motion-graphics/02-ecommerce-commercial.md"
+    },
+    {
+      "id": "software-advertisement",
+      "aliases": [
+        "software-reference-ad"
+      ],
+      "tags": [
+        "software",
+        "plataforma",
+        "saas",
+        "interface",
+        "aplicativo",
+        "app",
+        "sistema",
+        "notion",
+        "ui"
+      ],
+      "description": "Tudo em fluxo",
+      "path": "workflows/motion-graphics/software-advertisement/template.json",
+      "selection_rationale": "Demonstrar funcionalidades reais e mudanças de estado de uma interface com narrativa de problema/solução.",
+      "preview_supported_subset": [
+        "editable procedural UI",
+        "typing and cursor",
+        "menu and task state",
+        "counter update",
+        "kinetic typography"
+      ],
+      "production_status": "template_and_cpu_animatic_subset",
+      "reference_prompt": "referencias/prompts/motion-graphics/03-software-advertisement.md"
+    },
+    {
+      "id": "product-3d",
+      "aliases": [
+        "premium-product-3d"
+      ],
+      "tags": [
+        "3d",
+        "premium",
+        "cartão",
+        "cartao",
+        "smartphone",
+        "notebook",
+        "nomad",
+        "material",
+        "hero",
+        "produto físico"
+      ],
+      "description": "Forma em movimento",
+      "path": "workflows/motion-graphics/product-3d/template.json",
+      "selection_rationale": "Apresentar volume, materiais e acabamento de produto com geometria e câmera, quando 3D tiver função narrativa.",
+      "preview_supported_subset": [
+        "true simple mesh projected in CPU",
+        "perspective and rotation",
+        "face shading baseline",
+        "product/layout continuity"
+      ],
+      "production_status": "template_and_cpu_animatic_subset",
+      "reference_prompt": "referencias/prompts/motion-graphics/04-product-3d.md"
+    }
+  ],
+  "shared_rules": [
+    "Read project state before work",
+    "Analyse 3–5 accessible references or record access limitation",
+    "Validate claims and asset licences",
+    "Storyboard and animatic before final approval",
+    "Preview subset is not a finished brand campaign",
+    "No paid service or large model download without authorization"
+  ],
+  "validation": {
+    "date": "2026-12-07",
+    "scope": "Four2-second320x18024fps synthetic CPU previews; decoder/frames/keyframe determinism; universal timeline integration with audio and captions",
+    "tests": [
+      "testes/test_motion.py",
+      "testes/test_motion_flow.py"
+    ],
+    "evidence": "documentacao/smoke-results.json",
+    "artistic_campaign_quality": "pending"
+  }
+}

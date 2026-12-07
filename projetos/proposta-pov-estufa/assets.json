@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "project_id": "proposta-pov-estufa",
+  "assets": [
+    {
+      "id": "voice-1",
+      "kind": "audio",
+      "path": "media/voice-1.wav",
+      "sha256": "b1a3dc5d11a5c0130469a66616dc897600af8d9d801e7b65ff5ea4e4067d240d",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "voice-2",
+      "kind": "audio",
+      "path": "media/voice-2.wav",
+      "sha256": "295801be0befe9de3b404cc6d6fb5ba7d308ee2539e87e71e6537c6d68b4d1bc",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "voice-3",
+      "kind": "audio",
+      "path": "media/voice-3.wav",
+      "sha256": "78c0b84d74ed40b5ae52c08bec2cbb21b03c3724c84e5a94f197c19601d5cc24",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "music-guide",
+      "kind": "audio",
+      "path": "media/music-guide.wav",
+      "sha256": "03d96c61be55101d800cb29227ddb4eac9904ca466c08618524ddc0df6265184",
+      "source": "procedural original sine chord; scripts/build_demonstratives.py",
+      "license": "Original studio demonstration signal"
+    },
+    {
+      "id": "sfx-guide",
+      "kind": "audio",
+      "path": "media/sfx-guide.wav",
+      "sha256": "aaa6494caec24ec7b4d84c3635c2196e97c9ff88f4fe475cb9daaf863aa08d14",
+      "source": "procedural original decaying pulse; scripts/build_demonstratives.py",
+      "license": "Original studio demonstration signal"
+    },
+    {
+      "id": "visual-1",
+      "kind": "video",
+      "path": "media/visual-1.mp4",
+      "sha256": "0d0e057fd143e2e0d47bd35884919adaf5dbf59fc72f5e86a9155f0117fb1c52",
+      "source": "procedural original pov animatic scene s01; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    },
+    {
+      "id": "visual-2",
+      "kind": "video",
+      "path": "media/visual-2.mp4",
+      "sha256": "791fddf937b142fad79c02c9e53be815a084e70776aba93f7c767c764a215b5c",
+      "source": "procedural original pov animatic scene s02; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    },
+    {
+      "id": "visual-3",
+      "kind": "video",
+      "path": "media/visual-3.mp4",
+      "sha256": "2d2cd3249704173bd60a9a23e0f6fee63cf5d064a4cf86a970775ffe349e331b",
+      "source": "procedural original pov animatic scene s03; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    },
+    {
+      "id": "visual-2-r2",
+      "kind": "video",
+      "path": "media/visual-2-r2.mp4",
+      "sha256": "ae49d213abdd159d2a43d7c6b7e20b6456098ed3ed4d910d9e8844f3b393293f",
+      "source": "Original procedural scene revision2: mm:ss counter or causal door timing; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    },
+    {
+      "id": "visual-2-r3",
+      "kind": "video",
+      "path": "media/visual-2-r3.mp4",
+      "sha256": "c1b9b7f3c567f051c7995c6c014023205743dabcd5f5b6ac0759be62928cec9b",
+      "source": "Original procedural revision3: visible world-space button and finger contact before opening",
+      "license": "Original studio synthetic demonstration"
+    }
+  ]
+}

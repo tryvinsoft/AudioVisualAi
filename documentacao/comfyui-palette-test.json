@@ -1,0 +1,17 @@
+{
+  "job": "a110675d-368c-4154-99ca-7dce4a0b88af",
+  "nodes": [
+    "EmptyImage",
+    "SaveImage"
+  ],
+  "rgb": [
+    38,
+    77,
+    100
+  ],
+  "size": [
+    320,
+    180
+  ],
+  "output": ".cache/estudos/paleta.png"
+}

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+exec "$here/../vendor/comfy-venv/bin/python" "$here/../vendor/comfyui-0.3.26/main.py" \
+    --listen 127.0.0.1 --port "${1:-8188}" --disable-auto-launch --disable-all-custom-nodes --cpu

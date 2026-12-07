@@ -1,0 +1,32 @@
+{
+  "inputs": [
+    {
+      "engine": "three",
+      "kind": "video",
+      "frames": 24
+    },
+    {
+      "engine": "hyperframes",
+      "kind": "video",
+      "frames": 23
+    },
+    {
+      "engine": "blender",
+      "kind": "image",
+      "frames": 9
+    },
+    {
+      "engine": "comfyui",
+      "kind": "image",
+      "frames": 7
+    }
+  ],
+  "passed": true,
+  "frames": 63,
+  "fps": "24/1",
+  "size": [
+    640,
+    360
+  ],
+  "approval": "preview"
+}

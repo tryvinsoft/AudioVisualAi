@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0",
+  "status": {
+    "parameterized_plan": "implemented",
+    "template_validation": "pending",
+    "preview": "renderer_subset_pending_test",
+    "campaign": "not_produced"
+  },
+  "time_model": "Integer frames. end_frame is exclusive; total duration is duration_frames/fps. Rescale boundaries together when duration changes.",
+  "input_contract": {
+    "source_evidence": "assets.json records origin, author, licence and consent. External claims reference a source URL/file and review status.",
+    "missing_input": "Use labelled synthetic demonstrations; never invent brand assets, product functions, historical data, prices or delivery conditions."
+  },
+  "production_flow": [
+    "briefing",
+    "reference-analysis",
+    "creative-direction",
+    "story-bible",
+    "script",
+    "storyboard",
+    "animatic",
+    "storyboard-approval",
+    "narration-if-needed",
+    "editable-assets",
+    "animation",
+    "camera",
+    "sound-design",
+    "subtitles",
+    "timeline",
+    "preview",
+    "quality-control",
+    "export"
+  ],
+  "audio": {
+    "narration": "Optional. When speech exists, record/generate it after approved storyboard, then retime dependent motion using measured duration.",
+    "music": "Original/licensed instrumental; store licence, stems and selected cut points.",
+    "sync": "Cue frames live in timeline.events; convert once via fps. No private voice samples in Git.",
+    "demo": "No claim of TTS/music integration from a silent render or technical tone.",
+    "mix_quality": [
+      "Speech remains intelligible",
+      "No clipping or abrupt tails",
+      "Cue transient matches visual event",
+      "Measure loudness and document listening limitations"
+    ]
+  },
+  "editable_sources": [
+    "PROJECT.md",
+    "STATUS.md",
+    "TASKS.md",
+    "DECISIONS.md",
+    "HANDOFF.md",
+    "manifest.json",
+    "timeline.json",
+    "assets.json",
+    "approvals.json",
+    "storyboard.md",
+    "source components and parameter files",
+    "audio stems and SRT/VTT when applicable"
+  ],
+  "export": {
+    "container": "mp4",
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac when audio exists",
+    "final_requires": "Storyboard approval tied to current storyboard/timeline hash; QC reviewed; licensed assets; actual brand/content inputs.",
+    "partial_render": "Keep global frame positions; select scene ID. Check transitions to neighbouring scenes before replacing final cut."
+  },
+  "agent_compatibility": {
+    "contract": "Shared CLI and repository state; no provider-specific implementation.",
+    "codex": "Use AGENTS.md + STUDIO.md + project handoff.",
+    "claude_code": "Use CLAUDE.md + STUDIO.md + same project handoff.",
+    "validated_scope": "Static shared contract and template checks; end-to-end agent sessions must be evidenced separately."
+  },
+  "id": "product-3d",
+  "aliases": [
+    "premium-product-3d"
+  ],
+  "tags": [
+    "3d",
+    "premium",
+    "cartão",
+    "cartao",
+    "smartphone",
+    "notebook",
+    "nomad",
+    "material",
+    "hero",
+    "produto físico"
+  ],
+  "title": "Forma em movimento",
+  "defaults": {
+    "fps": 60,
+    "resolution": {
+      "width": 1080,
+      "height": 1920
+    },
+    "duration_frames": 900
+  },
+  "motion_spec": {
+    "template": "product-3d",
+    "title": "Forma em movimento",
+    "palette": [
+      "#181C27",
+      "#E6DFAF",
+      "#F7F3E9",
+      "#7E93A8"
+    ],
+    "motion_blur": 2,
+    "product": {
+      "label": "Produto demonstrativo",
+      "kind": "card"
+    },
+    "claims": []
+  },
+  "inputs": [
+    {
+      "name": "product_spec",
+      "required_for_final": true,
+      "description": "Dimensões, fotos, materiais e medidas autorizadas; baseline não representa Nomad."
+    },
+    {
+      "name": "model",
+      "required_for_exact_final": true,
+      "description": "Mesh real ou modelagem por dimensões com licença."
+    },
+    {
+      "name": "brand_reference",
+      "required_for_brand_final": true,
+      "description": "Logo/textura/paleta e mensagem comprovados."
+    },
+    {
+      "name": "app_interface",
+      "required_only_if_product_has_app": true,
+      "description": "Usar funções reais; se não houver app, trocar dispositivo por detalhe físico."
+    }
+  ],
+  "art_direction": {
+    "selection_rationale": "Apresentar volume, materiais e acabamento de produto com geometria e câmera, quando 3D tiver função narrativa.",
+    "palette_rule": "Neutros escuros e destaque genérico; reservar contraste para produto.",
+    "typography": "Marca/CTA discretos; não encobrir superfície principal.",
+    "composition": "Macro → relação com dispositivo/detalhe → interação → hero estável.",
+    "originality": "Modelos e marcas originais; inspiração não equivale a reprodução da Nomad."
+  },
+  "sequence": [
+    {
+      "id": "macro",
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "purpose": "Revelar volume e superfície",
+      "elements": [
+        "mesh with thickness",
+        "edge",
+        "surface detail"
+      ],
+      "motion": [
+        "object rotation",
+        "light sweep planned",
+        "lateral reveal"
+      ],
+      "text": "Forma em movimento",
+      "camera": "Macro-like close framing then pullback",
+      "sfx": [
+        "soft reveal"
+      ],
+      "keyframe": "Espessura deve existir no mesh; brilho desenhado não comprova PBR.",
+      "start_frame": 0,
+      "end_frame": 180
+    },
+    {
+      "id": "connection",
+      "start_seconds": 3,
+      "end_seconds": 7,
+      "purpose": "Mostrar conexão real ou detalhe físico",
+      "elements": [
+        "product",
+        "phone if applicable",
+        "screen layer"
+      ],
+      "motion": [
+        "perspective rotation",
+        "alignment match",
+        "state response if real function"
+      ],
+      "text": "Detalhes que se conectam",
+      "camera": "Small orbit around product",
+      "sfx": [
+        "alignment accent"
+      ],
+      "keyframe": "Se app ausente, usar detalhe físico sem inventar integração.",
+      "start_frame": 180,
+      "end_frame": 420
+    },
+    {
+      "id": "layers",
+      "start_seconds": 7,
+      "end_seconds": 11,
+      "purpose": "Detalhar ação ou construção",
+      "elements": [
+        "2–3 panels or physical details",
+        "main object"
+      ],
+      "motion": [
+        "depth separation",
+        "coordinated settle",
+        "one clear state change"
+      ],
+      "text": "Cada camada importa",
+      "camera": "Controlled close-up retaining object context",
+      "sfx": [
+        "subtle click if applicable"
+      ],
+      "keyframe": "Camadas editáveis com função narrativa, sem ocluir produto.",
+      "start_frame": 420,
+      "end_frame": 660
+    },
+    {
+      "id": "hero",
+      "start_seconds": 11,
+      "end_seconds": 15,
+      "purpose": "Recompor e apresentar",
+      "elements": [
+        "main product",
+        "supporting device/details",
+        "CTA"
+      ],
+      "motion": [
+        "panels return",
+        "final gentle rotation",
+        "hold last2s from frame780"
+      ],
+      "text": "Conheça os detalhes",
+      "camera": "Settle into hero shot",
+      "sfx": [
+        "final fit accent"
+      ],
+      "keyframe": "Produto legível com proporção preservada e quadro estável.",
+      "start_frame": 660,
+      "end_frame": 900
+    }
+  ],
+  "transitions": [
+    "Same mesh/object across shots",
+    "Product silhouette aligns with screen representation only if applicable",
+    "Panels keep their origin and return path",
+    "Final camera resolves rather than adds an arbitrary move"
+  ],
+  "camera": {
+    "preview": "Perspective projection of actual vertices/faces, depth ordering and CPU shading. This validates geometric motion only.",
+    "production": "Blender/Three.js camera + PBR/reflections/contact shadows/DOF; exact product proportions depend on supplied dimensions."
+  },
+  "quality_control": [
+    "Mesh has thickness and consistent proportions",
+    "No invented chip/brand/app feature",
+    "Check silhouette, face ordering and clipping",
+    "Brand remains readable on final surface",
+    "DOF does not hide interface/brand",
+    "Temporal blur does not cause ghosting on hero hold",
+    "PBR/reflections require actual engine evidence",
+    "Final2s stable"
+  ],
+  "render_capabilities": {
+    "preview_supported_subset": [
+      "true simple mesh projected in CPU",
+      "perspective and rotation",
+      "face shading baseline",
+      "product/layout continuity"
+    ],
+    "planned_or_external": [
+      "physically based shading",
+      "raytraced reflections",
+      "physical studio light transport",
+      "contact shadows",
+      "depth of field",
+      "exact branded textures",
+      "premium commercial finish"
+    ],
+    "limits": "Procedural CPU baseline is a technical animatic. It does not validate the finish, identity or factual accuracy of the original campaign.",
+    "renderer": "core/studio/motion.py; check capabilities and tests before production"
+  },
+  "reference_prompt": "referencias/prompts/motion-graphics/04-product-3d.md"
+}

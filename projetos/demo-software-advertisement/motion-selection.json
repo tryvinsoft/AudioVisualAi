@@ -1,0 +1,33 @@
+{
+  "template": "software-advertisement",
+  "confidence": "rule-match",
+  "reason": "Termos encontrados: software, interface",
+  "candidates": [
+    {
+      "template": "software-advertisement",
+      "score": 9,
+      "matched_terms": [
+        "software",
+        "interface"
+      ]
+    },
+    {
+      "template": "editorial-documentary",
+      "score": 0,
+      "matched_terms": []
+    },
+    {
+      "template": "ecommerce-commercial",
+      "score": 0,
+      "matched_terms": []
+    },
+    {
+      "template": "product-3d",
+      "score": 0,
+      "matched_terms": []
+    }
+  ],
+  "method": "Regras locais transparentes; não equivale a avaliação artística ou análise de marca.",
+  "selected_template": "software-advertisement",
+  "override": false
+}

@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "project_id": "proposta-e-se-gravidade",
+  "fps": 24,
+  "resolution": {
+    "width": 640,
+    "height": 360
+  },
+  "duration_frames": 220,
+  "scenes": [
+    {
+      "id": "s01",
+      "start_frame": 0,
+      "end_frame": 72,
+      "source": "video",
+      "asset_id": "visual-1",
+      "source_in_frame": 0
+    },
+    {
+      "id": "s02",
+      "start_frame": 72,
+      "end_frame": 144,
+      "source": "video",
+      "asset_id": "visual-2-r2",
+      "source_in_frame": 0
+    },
+    {
+      "id": "s03",
+      "start_frame": 144,
+      "end_frame": 220,
+      "source": "video",
+      "asset_id": "visual-3",
+      "source_in_frame": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "voice-1",
+      "kind": "narration",
+      "start_frame": 3,
+      "end_frame": 61,
+      "scene_id": "s01",
+      "asset_id": "voice-1",
+      "params": {
+        "gain_db": -3
+      }
+    },
+    {
+      "id": "caption-1",
+      "kind": "subtitle",
+      "start_frame": 0,
+      "end_frame": 72,
+      "scene_id": "s01",
+      "params": {
+        "text": "E se a gravidade tirasse uma folga?"
+      }
+    },
+    {
+      "id": "cue-1",
+      "kind": "sfx",
+      "start_frame": 36,
+      "end_frame": 41,
+      "scene_id": "s01",
+      "asset_id": "sfx-guide",
+      "params": {
+        "gain_db": -12
+      }
+    },
+    {
+      "id": "voice-2",
+      "kind": "narration",
+      "start_frame": 75,
+      "end_frame": 132,
+      "scene_id": "s02",
+      "asset_id": "voice-2",
+      "params": {
+        "gain_db": -3
+      }
+    },
+    {
+      "id": "caption-2",
+      "kind": "subtitle",
+      "start_frame": 72,
+      "end_frame": 144,
+      "scene_id": "s02",
+      "params": {
+        "text": "Por um minuto, tudo ganha leveza."
+      }
+    },
+    {
+      "id": "cue-2",
+      "kind": "sfx",
+      "start_frame": 108,
+      "end_frame": 113,
+      "scene_id": "s02",
+      "asset_id": "sfx-guide",
+      "params": {
+        "gain_db": -12
+      }
+    },
+    {
+      "id": "voice-3",
+      "kind": "narration",
+      "start_frame": 147,
+      "end_frame": 211,
+      "scene_id": "s03",
+      "asset_id": "voice-3",
+      "params": {
+        "gain_db": -3
+      }
+    },
+    {
+      "id": "caption-3",
+      "kind": "subtitle",
+      "start_frame": 144,
+      "end_frame": 220,
+      "scene_id": "s03",
+      "params": {
+        "text": "Até o café pede licença para voltar."
+      }
+    },
+    {
+      "id": "cue-3",
+      "kind": "sfx",
+      "start_frame": 198,
+      "end_frame": 203,
+      "scene_id": "s03",
+      "asset_id": "sfx-guide",
+      "params": {
+        "gain_db": -12
+      }
+    },
+    {
+      "id": "music-guide",
+      "kind": "music",
+      "start_frame": 0,
+      "end_frame": 220,
+      "asset_id": "music-guide",
+      "params": {
+        "gain_db": -10
+      }
+    }
+  ]
+}

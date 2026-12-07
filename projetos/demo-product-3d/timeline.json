@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo-product-3d",
+  "fps": 24,
+  "resolution": {
+    "width": 320,
+    "height": 180
+  },
+  "duration_frames": 48,
+  "scenes": [
+    {
+      "id": "s01",
+      "start_frame": 0,
+      "end_frame": 48,
+      "source": "motion",
+      "motion": {
+        "template": "product-3d",
+        "title": "Estudo: product-3d",
+        "palette": [
+          "#181C27",
+          "#E6DFAF",
+          "#F7F3E9",
+          "#7E93A8"
+        ],
+        "motion_blur": 2,
+        "product": {
+          "label": "Produto demonstrativo",
+          "kind": "card"
+        },
+        "claims": [],
+        "duration": 2.0
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "cue01",
+      "kind": "tone",
+      "start_frame": 24,
+      "end_frame": 26,
+      "params": {
+        "frequency": 660,
+        "gain_db": -18
+      }
+    }
+  ]
+}

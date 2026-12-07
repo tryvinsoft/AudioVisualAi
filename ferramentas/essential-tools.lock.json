@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "checked_on": "2026-12-07",
+  "whisper_cpp": {
+    "version": "1.9.6",
+    "commit": "96ec4d9823e9d0211944172da35f9f29134af990",
+    "url": "https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/96ec4d9823e9d0211944172da35f9f29134af990",
+    "path": "ferramentas/vendor/whisper.cpp-v1.9.6/source.tar.gz",
+    "sha256": "4d46e659151f31535b3947e322a58b0c604d3cbe93dfb284294e989a19d25ad7",
+    "max_bytes": 12000000,
+    "license": "MIT"
+  },
+  "tiny_model": {
+    "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.bin",
+    "path": "ferramentas/models/whisper/ggml-tiny.bin",
+    "sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+    "max_bytes": 80000000,
+    "expected_bytes": 77691713,
+    "license": "MIT; converted multilingual OpenAI Whisper tiny"
+  },
+  "yt_dlp": {
+    "version": "2026.12.06",
+    "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux",
+    "path": "ferramentas/vendor/yt-dlp-2026.12.06/yt-dlp_linux",
+    "sha256": "babeaad74de6d6457ea026b3934fff8de57e0d65a353d93895957af07c427046",
+    "max_bytes": 45000000,
+    "expected_bytes": 41146552,
+    "license": "Unlicense principal; bundled third-party components retain own licenses"
+  },
+  "ffmpeg_fixture": {
+    "version": "imageio-ffmpeg0.6.0/FFmpeg7.0.2",
+    "url": "https://files.pythonhosted.org/packages/a0/2d/43c8522a2038e9d0e7dbdf3a61195ecc31ca576fb1527a528c877e87d973/imageio_ffmpeg-0.6.0-py3-none-manylinux2014_x86_64.whl",
+    "path": "ferramentas/vendor/ffmpeg-imageio-0.6.0/package.whl",
+    "sha256": "c7e46fcec401dd990405049d2e2f475e2b397779df2519b544b8aab515195282",
+    "max_bytes": 35000000,
+    "expected_bytes": 29498237,
+    "license": "Imageio-ffmpeg BSD2; embedded FFmpeg build GPLv3 as reported by binary and wheel license"
+  }
+}

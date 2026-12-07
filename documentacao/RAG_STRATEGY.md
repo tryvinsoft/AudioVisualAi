@@ -1,0 +1,124 @@
+# Evolução da recuperação de conhecimento
+
+Estado em 7 de dezembro de 2026: RAG, embeddings, banco vetorial, reranking, Graph RAG e recuperação multimodal estão **planejados**. A etapa atual usa arquivos Markdown, YAML, índices, links e busca textual local. Este documento orienta uma decisão futura; não autoriza instalações, downloads de modelos ou serviços pagos.
+
+## Fonte de verdade e etapa atual
+
+`conhecimento/` é o Obsidian Vault compartilhado pelos dois agentes e pelo usuário. O Git versiona as notas. HOME.md e os índices oferecem navegação humana; `knowledge-search` recupera trechos e referências para o agente. Skills organizam procedimentos reutilizáveis, e os arquivos de continuidade e timeline.json continuam sendo a representação operacional das produções. Canvas complementa o planejamento visual.
+
+Use na raiz:
+
+```bash
+python3 -m studio knowledge-search "iluminação produto" --limit 5
+python3 -m studio knowledge-search "motion" --status validado --category motion-graphics --limit 3
+python3 -m studio knowledge-check
+python3 -m studio knowledge-maturity
+```
+
+O comando de maturidade imprime o relatório. `--output CAMINHO` solicita salvamento explícito. A busca não grava consultas por padrão; `--record` permite registrar métricas locais de avaliação, com hash da consulta em vez de seu texto bruto. Não há tarefa externa, cron, serviço de indexação ou automação agendada nesta fase.
+
+## Contrato das notas e do índice futuro
+
+O contrato de `conhecimento/METADADOS.md` inclui ID estável e único, título, tipo, categoria, descrição, tags, ferramentas, fontes, criação, revisão, versão, estado, dependências, projetos, testes, limitações e agente responsável. Use as chaves YAML desse contrato, inclusive `titulo`, `criado_em` e `ultima_revisao`. Templates em `conhecimento/templates/` apoiam documentação consistente; não representam descobertas ou experimentos concluídos.
+
+Separe `planejado`, `experimental`, `testado`, `validado` e `desatualizado`. Estado validado requer evidência para um escopo, versão e ambiente; uma nota desatualizada não vira recomendação porque obteve alta similaridade. Mantenha fatos, hipóteses, resultados e limitações identificáveis, com links ao procedimento e aos recursos originais. Evite duplicação; atualize a nota canônica ou registre por que duas técnicas são diferentes.
+
+Todo índice futuro será derivado e reconstruível. Cada trecho deve manter ID da nota, caminho relativo, título/seção, linhas ou posições, hash do conteúdo, versão, estado, categoria, fontes e vínculos. Alterações em validação ou licença precisam chegar aos resultados sem depender de regenerar o texto da resposta do agente. Remover uma nota deve remover seus trechos e entradas em cache; mudanças de modelo, dimensão ou normalização exigem migração ou reconstrução versionada.
+
+## Reavaliação de maturidade
+
+Ao fechar cada fase importante e sempre que houver crescimento significativo ou novos relatos de recuperação difícil, execute `knowledge-check` e `knowledge-maturity`, examine consultas reais e registre a decisão neste documento e no roadmap. A atividade permanece pendente e recorrente dentro do trabalho do estúdio; não depende de um novo pedido do usuário e não implica agendamento externo.
+
+Avalie volume e diversidade junto com problemas demonstráveis. Mais de 100 documentos relevantes é uma referência para abrir a análise, não uma exigência rígida nem motivo suficiente para instalar RAG. Considere dificuldade de encontrar técnicas específicas, informação dispersa, repetição de pesquisas, erros já documentados, reimplementação evitável e necessidade de relacionar várias técnicas numa produção. Registre exemplos com tarefa, consulta, nota esperada e consequência.
+
+O relatório local distingue indicadores observados de desconhecidos. Hashes repetidos indicam consultas repetidas, não comprovam repetição de erros ou duplicação de soluções. Contagem de palavras e de termos da consulta não mede tokens enviados ao modelo. Um projeto na etapa `export` também não comprova, por si só, aprovação e conclusão audiovisual.
+
+| Indicador | Método e limite |
+|---|---|
+| Notas, bytes, palavras, estados e categorias | Inventário local; separar templates, índices e notas de conteúdo e informar notas excluídas por metadados inválidos |
+| Experimentos validados | Metadados e evidências referenciadas; a existência de uma lista `testes` não prova execução |
+| Projetos concluídos | Conferir manifest, aprovação e artefatos/QC; etapa declarada deve aparecer separadamente |
+| Frequência, buscas sem resultado e repetição | Somente registros optados por `--record`; ausência de log é dado desconhecido |
+| Dificuldade de localizar informação | Relato e consulta com resultado esperado; não inferir automaticamente de zero resultados |
+| Tokens recuperados ou gastos | Instrumentação real do cliente/tokenizador em avaliação futura; atualmente desconhecidos |
+| Erros repetidos e soluções duplicadas | Inspeção de casos e decisões; similaridade de texto não é prova |
+| Recuperação semântica e benefício do RAG | Comparação futura; ainda não medidos |
+
+Snapshot observado em 7 de dezembro de 2026, executando `knowledge-check` e `knowledge-maturity` sobre o vault e os cinco projetos presentes no checkout:
+
+| Indicador atual | Resultado observado |
+|---|---|
+| Integridade | 32 notas, 1 Canvas, 149 links internos; nenhum erro de verificação |
+| Documentos relevantes para a heurística | 29; classificação do módulo, não avaliação humana de relevância |
+| Volume textual | 69.431 bytes e 5.697 palavras; não são contagens de tokens |
+| Diversidade | 10 categorias presentes |
+| Estado das notas | 29 experimentais, 3 testadas; nenhuma validada |
+| Experimentos validados | 0; o experimento testado não foi promovido automaticamente a validado |
+| Projetos inspecionados | 5; nenhum na etapa export e nenhum com evidência técnica atual de conclusão |
+| Uso registrado no vault real | 0 consultas registradas; frequência e latência de uso real desconhecidas |
+| Tokens, dificuldade, pesquisa repetida, soluções duplicadas e recall semântico | Desconhecidos; não instrumentados ou avaliados |
+| Recomendação local | `continue_textual`; `rag_implemented: false`; nenhum sinal de necessidade identificado pelo relatório |
+
+A ausência de consultas registradas não significa ausência de consultas executadas. Os testes de logging foram feitos numa cópia temporária para não contaminar os indicadores reais. Este snapshot não mede economia de tokens, ganho semântico, custo de RAG ou qualidade artística. Reexecute os comandos após mudanças na base; o relatório salvo explicitamente pelo estúdio fica em `documentacao/knowledge-maturity.json` quando solicitado.
+
+## Evolução planejada
+
+| Etapa | Experimento e resultado necessário para avançar |
+|---|---|
+| 0 — Markdown e texto | Corrigir notas e links, testar consultas representativas e estabelecer a busca textual como baseline reproduzível |
+| 1 — Preparar avaliação | Conjunto rotulado de tarefas, evidências de dificuldade, orçamento e critérios de aceitação antes de escolher stack |
+| 2 — RAG textual piloto | Comparar BM25, embeddings e busca híbrida, com filtros, fontes e índice reconstruível num subconjunto local |
+| 3 — Melhorar somente com ganho | Testar reranking, expansão de contexto e cache com ablações; manter apenas componentes que melhorem resultados |
+| 4 — Relações e Graph RAG | Comparar recuperação por links e múltiplos saltos com a melhor busca híbrida em consultas que exijam conexões |
+| 5 — Multimodal | Após validar texto, testar frames, imagens, transcrições e outros recursos em conjunto rotulado próprio |
+
+O ciclo permanece receber tarefa → buscar → verificar → reutilizar/testar → registrar resultado → conectar conhecimento. Até existir um índice, atualizar Markdown e links disponibiliza a descoberta aos dois agentes sem sincronização proprietária.
+
+## Arquitetura do piloto futuro
+
+1. **Ingestão:** ler somente notas e recursos autorizados; validar YAML, IDs, estado e vínculos; produzir manifesto com hashes. Processar somente mudanças e exclusões. Obsidian e Git permanecem a interface e a fonte.
+2. **Chunking:** segmentar por títulos e unidades úteis; manter comandos com contexto, tabelas e parâmetros juntos. Experimentar tamanhos e pequena sobreposição, sem fixá-los como receita. Herde os metadados e preserve relações com nota e seção originais. Um trecho não deve separar um resultado da limitação que o qualifica.
+3. **Representações:** comparar BM25 para termos, comandos e IDs com embeddings para paráfrases e relações em português. Registrar modelo, revisão, dimensão, normalização e requisitos de prefixo do modelo escolhido. Nenhum modelo está escolhido ou baixado.
+4. **Recuperação híbrida:** aplicar filtros por estado, categoria, ferramenta e permissões ao conjunto candidato. Comparar rankings lexical, vetorial e combinados. Fusão por ranking é um experimento possível para sinais em escalas diferentes, descrito na [documentação de busca híbrida do Qdrant](https://qdrant.tech/documentation/hybrid-queries/); usar esse exemplo não seleciona Qdrant como backend.
+5. **Reranking e expansão:** comparar reordenação de poucos candidatos com seu custo. Expandir somente seções vizinhas ou notas relacionadas necessárias, evitando carregar o vault inteiro. Retornar trechos, fonte, estado e limites dentro de um orçamento explícito de contexto.
+6. **Índice e cache:** armazenamento local derivado, reconstrução testada, invalidação por conteúdo e política de filtros. Cache deve incluir revisão do corpus, modelo e filtros na chave; uma resposta antiga não deve ressuscitar conhecimento removido ou desatualizado.
+7. **Acesso comum:** conservar CLI e contrato de resultados. Avaliar API local ou MCP somente se reduzirem atrito demonstrado para os dois agentes. Desabilitar o piloto deve devolver a busca textual sem quebrar produções.
+
+## Candidatos para comparação futura
+
+Fontes oficiais consultadas em 7 de dezembro de 2026 identificam os projetos. A avaliação deve ser repetida no momento da implementação para versões, licença, requisitos e manutenção. Nenhum candidato está instalado ou aprovado por esta estratégia.
+
+| Camada | Candidatos | Perguntas do experimento |
+|---|---|---|
+| Índice e busca | [Qdrant](https://qdrant.tech/documentation/), [Chroma](https://docs.trychroma.com/docs/overview/introduction), [LanceDB Embedded](https://docs.lancedb.com/enterprise/v1-16-1/basics/lancedb-embedded) | Uso local, filtros, atualização/exclusão, recuperação híbrida, reconstrução e custo operacional |
+| Similaridade ou infraestrutura existente | [FAISS](https://github.com/facebookresearch/faiss), [PostgreSQL/pgvector](https://github.com/pgvector/pgvector) | Quanto código ou serviço adicional será necessário para metadados, texto, persistência e concorrência? |
+| Embeddings | [BGE](https://huggingface.co/BAAI/bge-m3), [multilingual-e5](https://huggingface.co/intfloat/multilingual-e5-large), [Nomic Embed](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe) e modelos multilíngues disponíveis na época | Qualidade no vocabulário audiovisual em português, tamanho, latência em CPU, memória, licença e necessidade de código remoto |
+| Pipeline | [LlamaIndex](https://docs.llamaindex.ai/), [LangChain](https://docs.langchain.com/), [Haystack](https://docs.haystack.deepset.ai/docs/intro) ou Python próprio | Integração, observabilidade, reprodutibilidade e manutenção justificam as dependências extras? |
+| Interface dos agentes | CLI compartilhada, scripts, API local ou MCP | Qual alternativa mantém o mesmo estado e resultado para Codex e Claude com menor custo operacional? |
+
+Não selecione por popularidade, número de documentos ou benchmark externo isolado. O host inicial possui pouca RAM/disco e driver NVIDIA indisponível; medir novamente com `doctor` antes de propor modelos locais. Licença de framework, modelo e conteúdo são avaliações distintas. Não é possível estimar custo, latência ou economia de tokens com confiabilidade antes de fixar corpus, ambiente e carga de consultas.
+
+## Plano de avaliação e decisão
+
+Monte um conjunto pequeno de consultas reais em português, com algumas variações de terminologia e casos sem resposta. Inclua: recuperar comando exato; encontrar erro conhecido; relacionar modelagem/PBR/luz/câmera para produto; distinguir experimento de técnica validada; identificar fonte e crédito do prompt; recuperar limitações de ferramenta. Rotule notas e trechos relevantes, exigências de status e resultado esperado. Separe exemplos de ajuste e exemplos reservados para avaliação.
+
+Compare nas mesmas consultas e orçamento: baseline textual atual, BM25, vetor isolado, híbrido e híbrido com reranking. Meça Precision@k, Recall@k, MRR ou nDCG conforme os rótulos, consultas cobertas, falsos positivos e correção das fontes/filtros. Uma nota desatualizada excluída por filtro não conta como erro de relevância apenas por conter palavras semelhantes.
+
+Registre latência p50/p95, tempo de indexação e atualização, RAM, disco, tokens de trechos efetivamente fornecidos ao agente, custo monetário real quando houver e tempo para concluir a tarefa. Economia de tokens e qualidade da produção exigem medição com tarefas equivalentes; não deduza ambas de um índice menor. Verifique ainda citações, recuperação após alteração/exclusão, reconstrução, ausência de resultados e retorno à busca textual.
+
+Antes de rodar o piloto, defina com o projeto critérios de ganho relevante e limites de recurso/latência. Não adote números arbitrários como qualidade já demonstrada. Adote o mecanismo somente se superar o baseline nos problemas que motivaram o experimento, sem violar filtros e rastreabilidade, e se seu custo couber no ambiente. Documente resultados negativos; desabilitar componentes sem ganho é um resultado válido.
+
+## Graph RAG e multimodal
+
+Primeiro use as relações explícitas do vault: links internos, `dependencias`, ferramentas, projetos, experimentos e erros/soluções. Um futuro grafo deve distinguir relação documentada de inferência e conservar a evidência. Teste questões que realmente exijam múltiplas conexões; compare a recuperação por grafo com a busca híbrida e expansão simples por links antes de adicionar Graph RAG.
+
+Após a validação do RAG textual, proponha uma avaliação multimodal separada. Frames precisam de origem, timestamp e direitos; transcrições precisam de idioma e marcação temporal; áudio pode ter descrições e espectrogramas; modelos 3D podem ter metadados e previews. Embeddings visuais ou sonoros não comprovam precisão factual, licenças ou compreensão de eventos. Meça recuperação por modalidade e mista, evitando que múltiplos frames quase iguais dominem os resultados.
+
+## Decisões, experimentos e próximos passos
+
+- Decisão inicial: manter Markdown, Obsidian, Git, YAML e busca textual como infraestrutura atual; preparar metadados e avaliação sem implementar RAG.
+- Experimentos de RAG realizados: nenhum. Embeddings, BM25, índices vetoriais, reranking, Graph RAG e multimodal não foram instalados nem testados por esta estratégia.
+- Teste da etapa textual: busca e filtros retornaram trechos e links; numa cópia temporária, ausência de gravação por padrão, registro optado com hash e salvamento explícito do relatório foram verificados. O vault real passou no teste de integridade. Esses resultados validam o procedimento local, sem demonstrar vantagem de RAG.
+- Decisão do snapshot inicial: continuar com recuperação textual e curadoria; coletar casos reais de dificuldade antes de propor um piloto semântico.
+- Próximo passo: registrar lacunas de recuperação em tarefas reais e reavaliar ao concluir a próxima fase ou observar crescimento significativo. A atividade permanece no roadmap.
+- Após cada reavaliação, registrar data, escopo, versão do corpus, métricas observadas, desconhecidos, decisão e próximo marco. Persistir somente o relatório solicitado; nenhum agendamento externo é criado.

@@ -1,0 +1,16 @@
+{
+  "portuguese_human_cc0": {
+    "path": "ferramentas/vendor/test-fixtures/bom-dia-cc0.mp3",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Pt-br_%28Koehne%29-bom_dia.mp3",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Pt-br_(Koehne)-bom_dia.mp3",
+    "author": "André Koehne",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "bytes": 40367,
+    "sha1_from_source": "198f5603624bfcc1b723f0e70b3159e46c98e81b",
+    "expected_text": "Bom dia",
+    "language": "pt",
+    "purpose": "Teste mínimo de duas palavras, sem clonagem ou avaliação geral de locução",
+    "sha256": "7bc03ce808fba69268d3e4154bf0f3e2576e030a075121b11774623860e57b3f"
+  }
+}

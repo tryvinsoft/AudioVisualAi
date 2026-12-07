@@ -1,0 +1,512 @@
+{
+  "mode": "check",
+  "status": "complete",
+  "source": "/home/thxssio/AudioVisualAi/shared-skills",
+  "results": [
+    {
+      "agent": "codex",
+      "skill": "video-director",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/video-director",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "storyboard",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/storyboard",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "video-editor",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/video-editor",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "quality-control",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/quality-control",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "rendering",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/rendering",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "editorial-motion-graphics",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/editorial-motion-graphics",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "animated-maps",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/animated-maps",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "kinetic-typography",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/kinetic-typography",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ecommerce-commercial",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ecommerce-commercial",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "software-commercial",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/software-commercial",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ui-animation",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ui-animation",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "reference-video-analysis",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/reference-video-analysis",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "product-3d-animation",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/product-3d-animation",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "product-lighting",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/product-lighting",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "brand-analysis",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/brand-analysis",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "cinematic-transitions",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/cinematic-transitions",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "motion-design-review",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/motion-design-review",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "knowledge-curator",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/knowledge-curator",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "viral-research",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/viral-research",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "storytelling",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/storytelling",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "story-bible",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/story-bible",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "character-creator",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/character-creator",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "character-animation",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/character-animation",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "scene-builder",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/scene-builder",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "camera-director",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/camera-director",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "lip-sync",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/lip-sync",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "voice-generator",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/voice-generator",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "sound-designer",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/sound-designer",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "motion-graphics",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/motion-graphics",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "what-if-video",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/what-if-video",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "pov-video",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/pov-video",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "subtitles",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/subtitles",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "color-grading",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/color-grading",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ig-audience-insights",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ig-audience-insights",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ig-caption-writer",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ig-caption-writer",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ig-carousel-planner",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ig-carousel-planner",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ig-content-planner",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ig-content-planner",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ig-hashtag-strategist",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ig-hashtag-strategist",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ig-hook-extractor",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ig-hook-extractor",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ig-humanizer",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ig-humanizer",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ig-profile-optimizer",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ig-profile-optimizer",
+      "status": "ready"
+    },
+    {
+      "agent": "codex",
+      "skill": "ig-repurposer",
+      "path": "/home/thxssio/AudioVisualAi/.agents/skills/ig-repurposer",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "video-director",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/video-director",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "storyboard",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/storyboard",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "video-editor",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/video-editor",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "quality-control",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/quality-control",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "rendering",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/rendering",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "editorial-motion-graphics",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/editorial-motion-graphics",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "animated-maps",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/animated-maps",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "kinetic-typography",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/kinetic-typography",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ecommerce-commercial",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ecommerce-commercial",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "software-commercial",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/software-commercial",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ui-animation",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ui-animation",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "reference-video-analysis",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/reference-video-analysis",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "product-3d-animation",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/product-3d-animation",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "product-lighting",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/product-lighting",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "brand-analysis",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/brand-analysis",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "cinematic-transitions",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/cinematic-transitions",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "motion-design-review",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/motion-design-review",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "knowledge-curator",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/knowledge-curator",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "viral-research",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/viral-research",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "storytelling",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/storytelling",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "story-bible",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/story-bible",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "character-creator",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/character-creator",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "character-animation",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/character-animation",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "scene-builder",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/scene-builder",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "camera-director",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/camera-director",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "lip-sync",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/lip-sync",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "voice-generator",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/voice-generator",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "sound-designer",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/sound-designer",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "motion-graphics",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/motion-graphics",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "what-if-video",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/what-if-video",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "pov-video",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/pov-video",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "subtitles",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/subtitles",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "color-grading",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/color-grading",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ig-audience-insights",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ig-audience-insights",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ig-caption-writer",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ig-caption-writer",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ig-carousel-planner",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ig-carousel-planner",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ig-content-planner",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ig-content-planner",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ig-hashtag-strategist",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ig-hashtag-strategist",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ig-hook-extractor",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ig-hook-extractor",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ig-humanizer",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ig-humanizer",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ig-profile-optimizer",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ig-profile-optimizer",
+      "status": "ready"
+    },
+    {
+      "agent": "claude",
+      "skill": "ig-repurposer",
+      "path": "/home/thxssio/AudioVisualAi/.claude/skills/ig-repurposer",
+      "status": "ready"
+    }
+  ],
+  "note": "Links validados; descoberta dentro dos clientes requer verificação na sessão de cada agente"
+}

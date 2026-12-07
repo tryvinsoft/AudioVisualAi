@@ -1,0 +1,20 @@
+{
+  "purpose": "Experimento negativo: TTS sintético eSpeak PT não comprova acurácia geral",
+  "runtime": "whisper.cpp1.9.6/tiny",
+  "synthesizer": "libespeak-ng1 1.50+dfsg-10ubuntu0.1, voice pt-br, rate145",
+  "expected_text": "Olá, este é um teste em português. A produção de vídeo utiliza inteligência artificial. O estúdio organiza imagens, áudio e legendas.",
+  "actual_text": "e o que é? E se é um testinho em poda do que? A rodoção de viga no Chile da Inteligencia da TVC Rao. O Estou de Wada da Liga de Marings. A o Chile de Engas.",
+  "normalized_wer": 1.4285714285714286,
+  "duration": 11.567438,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 11.0,
+      "text": "e o que é? E se é um testinho em poda do que? A rodoção de viga no Chile da Inteligencia da TVC Rao. O Estou de Wada da Liga de Marings. A o Chile de Engas."
+    }
+  ],
+  "result": "failed_accuracy",
+  "audio_listened": false,
+  "limitation": "Apenas uma amostra sintética; hipótese de domínio acústico, não diagnóstico geral do modelo."
+}

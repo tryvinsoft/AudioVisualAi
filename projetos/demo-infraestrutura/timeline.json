@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo-infraestrutura",
+  "fps": 24,
+  "resolution": {
+    "width": 640,
+    "height": 360
+  },
+  "duration_frames": 96,
+  "scenes": [
+    {
+      "id": "s01",
+      "start_frame": 0,
+      "end_frame": 48,
+      "source": "color",
+      "color": "#101827",
+      "title": "MOVIMENTO / 01"
+    },
+    {
+      "id": "s02",
+      "start_frame": 48,
+      "end_frame": 96,
+      "source": "color",
+      "color": "#16373b",
+      "title": "CONTINUIDADE / 02"
+    }
+  ],
+  "events": [
+    {
+      "id": "sub01",
+      "kind": "subtitle",
+      "start_frame": 0,
+      "end_frame": 48,
+      "params": {
+        "text": "Preview técnico • sem narração"
+      }
+    },
+    {
+      "id": "sub02",
+      "kind": "subtitle",
+      "start_frame": 48,
+      "end_frame": 96,
+      "params": {
+        "text": "Timeline compartilhada • 24 fps"
+      }
+    },
+    {
+      "id": "sfx01",
+      "kind": "tone",
+      "start_frame": 48,
+      "end_frame": 54,
+      "params": {
+        "frequency": 660,
+        "gain_db": -12
+      }
+    }
+  ]
+}

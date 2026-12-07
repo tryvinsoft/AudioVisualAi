@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -eu
+root=$(cd "$(dirname "$0")/../vendor/blender-jammy/usr" && pwd)
+export LD_LIBRARY_PATH="$root/lib:$root/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export BLENDER_SYSTEM_SCRIPTS="$root/share/blender/scripts"
+export BLENDER_SYSTEM_DATAFILES="$root/share/blender/datafiles"
+exec "$root/bin/blender" "$@"

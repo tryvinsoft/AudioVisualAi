@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "project_id": "proposta-e-se-gravidade",
+  "assets": [
+    {
+      "id": "voice-1",
+      "kind": "audio",
+      "path": "media/voice-1.wav",
+      "sha256": "6040fe0837c75851e177bd908ee70406209d04754b0a46ff93cff97595f26e9d",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "voice-2",
+      "kind": "audio",
+      "path": "media/voice-2.wav",
+      "sha256": "13408a06c947df34d7f6c670eceb78542b75228b5784b60e6d7684cfb1114ff7",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "voice-3",
+      "kind": "audio",
+      "path": "media/voice-3.wav",
+      "sha256": "b970dc731ab846c4d2d610f65f0c08c30a8a265d49f12f26e038cc40faed4831",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "music-guide",
+      "kind": "audio",
+      "path": "media/music-guide.wav",
+      "sha256": "8910f24eeedf24ee1d3393baf2fbd176cdf7be2df6828eba00f27e1f5b27cfc2",
+      "source": "procedural original sine chord; scripts/build_demonstratives.py",
+      "license": "Original studio demonstration signal"
+    },
+    {
+      "id": "sfx-guide",
+      "kind": "audio",
+      "path": "media/sfx-guide.wav",
+      "sha256": "aaa6494caec24ec7b4d84c3635c2196e97c9ff88f4fe475cb9daaf863aa08d14",
+      "source": "procedural original decaying pulse; scripts/build_demonstratives.py",
+      "license": "Original studio demonstration signal"
+    },
+    {
+      "id": "visual-1",
+      "kind": "video",
+      "path": "media/visual-1.mp4",
+      "sha256": "8cc1e7d189c05c7d40097eaa8b9a1d21375255dbb1bafcaf98f48bb57db6901e",
+      "source": "procedural original what-if animatic scene s01; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    },
+    {
+      "id": "visual-2",
+      "kind": "video",
+      "path": "media/visual-2.mp4",
+      "sha256": "696afa6dfa5dad51fa0ecae5058285f76773635dc7dca1dfa7b223348af688cc",
+      "source": "procedural original what-if animatic scene s02; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    },
+    {
+      "id": "visual-3",
+      "kind": "video",
+      "path": "media/visual-3.mp4",
+      "sha256": "4b13df7ada4c16830a2e5aff0d5cced972e85f0bbe3e80a5c31f6782fd0d7c17",
+      "source": "procedural original what-if animatic scene s03; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    },
+    {
+      "id": "visual-2-r2",
+      "kind": "video",
+      "path": "media/visual-2-r2.mp4",
+      "sha256": "a22ccc71cf7df93fff09ca9866292c848af73b292f699462af8209f768f0424e",
+      "source": "Original procedural scene revision2: mm:ss counter or causal door timing; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    }
+  ]
+}

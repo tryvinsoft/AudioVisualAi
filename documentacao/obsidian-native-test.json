@@ -1,0 +1,63 @@
+{
+  "scope": "Obsidian AppImage, cópia temporária do Vault, perfil isolado",
+  "version": "1.15.1",
+  "views": [
+    {
+      "type": "graph",
+      "active": {
+        "type": "graph",
+        "state": {},
+        "icon": "lucide-git-fork",
+        "title": "Graph view"
+      },
+      "width": 456,
+      "notes": 43
+    },
+    {
+      "type": "localgraph",
+      "active": {
+        "type": "localgraph",
+        "state": {
+          "file": "HOME.md",
+          "options": {
+            "collapse-filter": true,
+            "search": "",
+            "localJumps": 1,
+            "localBacklinks": true,
+            "localForelinks": true,
+            "localInterlinks": false,
+            "showTags": false,
+            "showAttachments": false,
+            "hideUnresolved": false,
+            "collapse-color-groups": true,
+            "colorGroups": [],
+            "collapse-display": true,
+            "showArrow": false,
+            "textFadeMultiplier": 0,
+            "nodeSizeMultiplier": 1,
+            "lineSizeMultiplier": 1,
+            "collapse-forces": true,
+            "centerStrength": 0.518713248970312,
+            "repelStrength": 10,
+            "linkStrength": 1,
+            "linkDistance": 250,
+            "scale": 1,
+            "close": false
+          }
+        },
+        "icon": "lucide-git-fork",
+        "title": "Graph of HOME"
+      },
+      "width": 228,
+      "notes": 43
+    },
+    {
+      "path": "canvas/producao.canvas",
+      "type": "canvas"
+    },
+    {
+      "path": "catalogo.base",
+      "type": "bases"
+    }
+  ]
+}

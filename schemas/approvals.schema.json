@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-video-studio.local/schemas/approvals.schema.json",
+  "title": "approvals",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "approvals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "const": "storyboard"
+          },
+          "decision": {
+            "enum": [
+              "approved",
+              "revoked"
+            ]
+          },
+          "by": {
+            "const": "human"
+          },
+          "reference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "artifact_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "required": [
+          "subject",
+          "decision",
+          "by",
+          "reference",
+          "at",
+          "artifact_sha256"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "approvals"
+  ]
+}

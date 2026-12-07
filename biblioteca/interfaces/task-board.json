@@ -1,0 +1,18 @@
+{
+  "label": "Interface demonstrativa",
+  "columns": [
+    "A fazer",
+    "Em execução",
+    "Concluído"
+  ],
+  "cards": [
+    "Rascunho",
+    "Revisão",
+    "Estudo"
+  ],
+  "origin": "Original neutral UI fixture; no brand or real platform feature claim.",
+  "license": "Original studio fixture.",
+  "status": "Synthetic preview asset.",
+  "interaction": "Move one card from middle column to final column and derive counts from current state.",
+  "consumer": "core/studio/motion.py software-advertisement"
+}

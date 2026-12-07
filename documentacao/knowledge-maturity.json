@@ -1,0 +1,57 @@
+{
+  "captured_at": "2026-12-07T05:15:34+00:00",
+  "vault": "/home/thxssio/AudioVisualAi/conhecimento",
+  "documents": 33,
+  "relevant_documents": 30,
+  "bytes": 70628,
+  "words": 5740,
+  "statuses": {
+    "experimental": 30,
+    "testado": 3
+  },
+  "categories": {
+    "animacao-2d": 1,
+    "animacao-3d": 1,
+    "boas-praticas": 2,
+    "direcao-de-arte": 1,
+    "experimentos": 1,
+    "ferramentas": 18,
+    "motion-graphics": 1,
+    "prompts": 5,
+    "publicidade": 1,
+    "workflows": 2
+  },
+  "validated_experiments": 0,
+  "projects": {
+    "scanned": 9,
+    "declared_export_stage": 4,
+    "completed_with_current_technical_evidence": 4,
+    "unknown": 0
+  },
+  "usage": {
+    "recorded_queries": 0,
+    "zero_hit_queries": 0,
+    "repeated_query_events": 0,
+    "mean_latency_ms": null,
+    "logging": "opt_in"
+  },
+  "canvases": 1,
+  "unmeasured": {
+    "retrieval_difficulty": null,
+    "context_tokens": null,
+    "repeated_research": null,
+    "duplicate_solutions": null,
+    "semantic_recall": null,
+    "artistic_project_completion": null
+  },
+  "signals": [],
+  "recommendation": "continue_textual",
+  "rag_implemented": false,
+  "scan_errors": [],
+  "limitations": [
+    "Uso reflete somente consultas com --record; ausência de log não significa ausência de consultas.",
+    "Repetição e zero resultados são sinais exploratórios, não prova de necessidade de RAG.",
+    "Projetos concluídos exigem etapa export, aprovação atual, QC final da timeline completa, identidade/duração conferidas e MP4; isso não comprova revisão artística.",
+    "Evidências YAML são registros; seus testes não são reexecutados nesta avaliação."
+  ]
+}

@@ -1,0 +1,15 @@
+# Histórico do estúdio
+
+## 0.1.0 — 2026-12-07
+
+- Preservadas especificação original e extensões de motion graphics, Obsidian e planejamento de RAG, com proveniência por hashes.
+- Criadas regras centrais e instruções específicas para Codex/Claude Code, instalação por links e manifesto de skills.
+- Implementados CLI, projetos persistentes, checkpoints, recuperação de transações, schemas e gate de aprovação por artefato.
+- Implementados cortes de mídia, render parcial, títulos, composição/mixagem inicial, SRT/VTT e QC técnico com FFmpeg/FFprobe.
+- Adicionados adaptadores de Fish/ElevenLabs/Openverse, Whisper e yt-dlp com testes simulados/guardas; validação remota e transcrição real pendentes.
+- Criados quatro estudos de motion com créditos, templates, seleção explicável, componentes CPU, mesh projetado e extração de referências locais.
+- Configurado Vault Markdown/Obsidian com templates, Canvas, pesquisa textual, metadados e avaliação de maturidade. RAG mantido no planejamento.
+- Documentados ambiente, conflitos de versões, custos/licenças e limites, sem downloads grandes, APIs pagas ou alterações em código de terceiros.
+- Adicionadas nove skills `ig-*` de sergebulaev/instagram-skills 1.0.36 (MIT), com lock de hashes e suporte a pacotes de terceiros no instalador. Total: 42 skills, 84 links. Publicação automática não configurada.
+- Exportados localmente quatro demonstrativos aprovados; registrados testes mínimos de Whisper.cpp, yt-dlp, Real SFX, Three.js, HyperFrames e ComfyUI.
+- Corrigidos STATUS, HANDOFF, ROADMAP e manifesto; registrado o render preto do Blender como problema aberto.

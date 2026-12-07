@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "project_id": "proposta-comercial-lume",
+  "assets": [
+    {
+      "id": "voice-1",
+      "kind": "audio",
+      "path": "media/voice-1.wav",
+      "sha256": "68f02e1fa078746ed90e431d89dfbd0b36d1ff955034c8acb50b40b20459bf95",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "voice-2",
+      "kind": "audio",
+      "path": "media/voice-2.wav",
+      "sha256": "07a6420b43a4d990d468b357459683ec96258a64559bde1b0b7e18bee5fc44d2",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "voice-3",
+      "kind": "audio",
+      "path": "media/voice-3.wav",
+      "sha256": "214f23e81091ee7a01349d465370d262e893fe4900da841094e76c8e45d199a1",
+      "source": "synthetic: eSpeak NG pt-br, local guide voice, scripts/build_demonstratives.py",
+      "license": "Synthetic guide; no cloned voice; review before commercial use"
+    },
+    {
+      "id": "music-guide",
+      "kind": "audio",
+      "path": "media/music-guide.wav",
+      "sha256": "8910f24eeedf24ee1d3393baf2fbd176cdf7be2df6828eba00f27e1f5b27cfc2",
+      "source": "procedural original sine chord; scripts/build_demonstratives.py",
+      "license": "Original studio demonstration signal"
+    },
+    {
+      "id": "sfx-guide",
+      "kind": "audio",
+      "path": "media/sfx-guide.wav",
+      "sha256": "aaa6494caec24ec7b4d84c3635c2196e97c9ff88f4fe475cb9daaf863aa08d14",
+      "source": "procedural original decaying pulse; scripts/build_demonstratives.py",
+      "license": "Original studio demonstration signal"
+    },
+    {
+      "id": "visual-1",
+      "kind": "video",
+      "path": "media/visual-1.mp4",
+      "sha256": "f221e8226ce36e0ee9fecf7282068778443ef8f13bb3c73e49d8415f6be84791",
+      "source": "procedural original commercial animatic scene s01; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    },
+    {
+      "id": "visual-2",
+      "kind": "video",
+      "path": "media/visual-2.mp4",
+      "sha256": "0a18723050f4066373967c08ac61701a07e9d9ac631429f6f333d0128ab8ea7d",
+      "source": "procedural original commercial animatic scene s02; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    },
+    {
+      "id": "visual-3",
+      "kind": "video",
+      "path": "media/visual-3.mp4",
+      "sha256": "30ae5d36a80edd73f788cfc3afaae123a0073f8416eb94a2bbc4fec66040dbd7",
+      "source": "procedural original commercial animatic scene s03; scripts/build_demonstratives.py",
+      "license": "Original studio synthetic demonstration"
+    }
+  ]
+}

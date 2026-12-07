@@ -1,0 +1,25 @@
+{
+  "global": {
+    "nodes": 32,
+    "edges": 149,
+    "stats": "Global · 32/32 notas · 149 links dirigidos"
+  },
+  "category_filter": 1,
+  "search_filter": 1,
+  "local": {
+    "nodes": 7,
+    "edges": 22
+  },
+  "local_depth0": 1,
+  "selected": {
+    "title": "Geometria, câmera e iluminação de produto",
+    "links": 2,
+    "backlinks": 2
+  },
+  "labels_hidden": 0,
+  "local_artifact_initial_nodes": 7,
+  "runtime_exceptions": [],
+  "browser": "Chrome headless with isolated temporary profile",
+  "scope": "Offline HTML DOM, filters, local depth, selection, links and screenshots",
+  "network_service_calls": false
+}

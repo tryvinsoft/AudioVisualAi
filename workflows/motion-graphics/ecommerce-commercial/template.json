@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "status": {
+    "parameterized_plan": "implemented",
+    "template_validation": "pending",
+    "preview": "renderer_subset_pending_test",
+    "campaign": "not_produced"
+  },
+  "time_model": "Integer frames. end_frame is exclusive; total duration is duration_frames/fps. Rescale boundaries together when duration changes.",
+  "input_contract": {
+    "source_evidence": "assets.json records origin, author, licence and consent. External claims reference a source URL/file and review status.",
+    "missing_input": "Use labelled synthetic demonstrations; never invent brand assets, product functions, historical data, prices or delivery conditions."
+  },
+  "production_flow": [
+    "briefing",
+    "reference-analysis",
+    "creative-direction",
+    "story-bible",
+    "script",
+    "storyboard",
+    "animatic",
+    "storyboard-approval",
+    "narration-if-needed",
+    "editable-assets",
+    "animation",
+    "camera",
+    "sound-design",
+    "subtitles",
+    "timeline",
+    "preview",
+    "quality-control",
+    "export"
+  ],
+  "audio": {
+    "narration": "Optional. When speech exists, record/generate it after approved storyboard, then retime dependent motion using measured duration.",
+    "music": "Original/licensed instrumental; store licence, stems and selected cut points.",
+    "sync": "Cue frames live in timeline.events; convert once via fps. No private voice samples in Git.",
+    "demo": "No claim of TTS/music integration from a silent render or technical tone.",
+    "mix_quality": [
+      "Speech remains intelligible",
+      "No clipping or abrupt tails",
+      "Cue transient matches visual event",
+      "Measure loudness and document listening limitations"
+    ]
+  },
+  "editable_sources": [
+    "PROJECT.md",
+    "STATUS.md",
+    "TASKS.md",
+    "DECISIONS.md",
+    "HANDOFF.md",
+    "manifest.json",
+    "timeline.json",
+    "assets.json",
+    "approvals.json",
+    "storyboard.md",
+    "source components and parameter files",
+    "audio stems and SRT/VTT when applicable"
+  ],
+  "export": {
+    "container": "mp4",
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac when audio exists",
+    "final_requires": "Storyboard approval tied to current storyboard/timeline hash; QC reviewed; licensed assets; actual brand/content inputs.",
+    "partial_render": "Keep global frame positions; select scene ID. Check transitions to neighbouring scenes before replacing final cut."
+  },
+  "agent_compatibility": {
+    "contract": "Shared CLI and repository state; no provider-specific implementation.",
+    "codex": "Use AGENTS.md + STUDIO.md + project handoff.",
+    "claude_code": "Use CLAUDE.md + STUDIO.md + same project handoff.",
+    "validated_scope": "Static shared contract and template checks; end-to-end agent sessions must be evidenced separately."
+  },
+  "id": "ecommerce-commercial",
+  "aliases": [],
+  "tags": [
+    "e-commerce",
+    "ecommerce",
+    "loja",
+    "compra",
+    "produto",
+    "entrega",
+    "venda",
+    "marketplace"
+  ],
+  "title": "Da escolha à experiência",
+  "defaults": {
+    "fps": 60,
+    "resolution": {
+      "width": 1080,
+      "height": 1920
+    },
+    "duration_frames": 900
+  },
+  "motion_spec": {
+    "template": "ecommerce-commercial",
+    "title": "Da escolha à experiência",
+    "palette": [
+      "#F4D83D",
+      "#171A1E",
+      "#F8F6EE",
+      "#25866D"
+    ],
+    "motion_blur": 2,
+    "product": {
+      "label": "Produto demonstrativo",
+      "kind": "card"
+    },
+    "claims": []
+  },
+  "inputs": [
+    {
+      "name": "brand_reference",
+      "required_for_brand_final": true,
+      "description": "URL/capturas autorizadas e identidade comprovada; não baixar por padrão."
+    },
+    {
+      "name": "products",
+      "required_for_final": true,
+      "description": "Imagens e medidas reais; mesma SKU em todas as cenas."
+    },
+    {
+      "name": "commercial_claims",
+      "required_for_final": true,
+      "description": "Cada preço/prazo/frete/benefício com fonte vigente."
+    },
+    {
+      "name": "cta",
+      "default": "Conheça a coleção",
+      "description": "Trocar por chamada real autorizada."
+    }
+  ],
+  "art_direction": {
+    "selection_rationale": "Apresentar seleção/compra/percurso de um produto preservando sua continuidade.",
+    "palette_rule": "Usar identidade fornecida; o baseline usa paleta genérica e nenhum logo.",
+    "typography": "Mensagens curtas e fortes que funcionem sem áudio.",
+    "composition": "Produto grande, UI essencial, um elemento conduz a próxima cena.",
+    "originality": "Não reconstruir campanha da referência sem assets e autorização; adaptar estrutura narrativa."
+  },
+  "sequence": [
+    {
+      "id": "selection",
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "purpose": "Apresentar seleção",
+      "elements": [
+        "three product cards",
+        "kinetic headline"
+      ],
+      "motion": [
+        "staggered card entrances",
+        "scale settle",
+        "select one consistent object"
+      ],
+      "text": "Escolha o seu",
+      "camera": "Graphic push towards chosen card",
+      "sfx": [
+        "selection ticks"
+      ],
+      "keyframe": "Produto selecionado recebe ID persistente.",
+      "start_frame": 0,
+      "end_frame": 180
+    },
+    {
+      "id": "interaction",
+      "start_seconds": 3,
+      "end_seconds": 6,
+      "purpose": "Tornar a escolha uma ação",
+      "elements": [
+        "listing card",
+        "button",
+        "selection mark"
+      ],
+      "motion": [
+        "animated clip mask",
+        "button state",
+        "match shape into package"
+      ],
+      "text": "Uma escolha.",
+      "camera": "Push through interaction shape",
+      "sfx": [
+        "click",
+        "confirmation"
+      ],
+      "keyframe": "Interação identificada como demo se a interface for fictícia.",
+      "start_frame": 180,
+      "end_frame": 360
+    },
+    {
+      "id": "journey",
+      "start_seconds": 6,
+      "end_seconds": 11,
+      "purpose": "Continuar movimento do mesmo produto",
+      "elements": [
+        "package",
+        "trajectory",
+        "short text"
+      ],
+      "motion": [
+        "fold-like graphic closure",
+        "eased translation",
+        "overlapping text reveal"
+      ],
+      "text": "Uma experiência.",
+      "camera": "Track the same package",
+      "sfx": [
+        "package close",
+        "whoosh"
+      ],
+      "keyframe": "Nenhuma promessa de prazo ou benefício sem fonte.",
+      "start_frame": 360,
+      "end_frame": 660
+    },
+    {
+      "id": "reveal",
+      "start_seconds": 11,
+      "end_seconds": 15,
+      "purpose": "Revelação e leitura",
+      "elements": [
+        "same selected object",
+        "package",
+        "CTA"
+      ],
+      "motion": [
+        "ease out",
+        "reveal mask",
+        "hold last2s from frame780"
+      ],
+      "text": "Conheça a coleção",
+      "camera": "Settle into final composition",
+      "sfx": [
+        "arrival accent"
+      ],
+      "keyframe": "Produto, embalagem e CTA em composição estável.",
+      "start_frame": 660,
+      "end_frame": 900
+    }
+  ],
+  "transitions": [
+    "Selected product retains object ID across cards/listing/package",
+    "Mask originates in clicked UI element",
+    "Match cut keeps object centre/size aligned",
+    "Preserve motion direction across cut"
+  ],
+  "camera": {
+    "preview": "Graphic 2.5D scale/translation with masks; no claim of photographed product reconstruction.",
+    "production": "Use licensed cutouts when only front photos exist; true 3D requires geometry."
+  },
+  "quality_control": [
+    "Same product proportions and appearance throughout",
+    "No invented price/shipping/deadline",
+    "CTA legible without audio",
+    "Brand/Full seal only from authorized asset",
+    "No stretching product photos",
+    "Final2s stable",
+    "Motion blur does not smear reading frames"
+  ],
+  "render_capabilities": {
+    "preview_supported_subset": [
+      "generic cards and package geometry",
+      "animated masks",
+      "shape match cut",
+      "easing",
+      "kinetic text",
+      "temporal supersampling preview"
+    ],
+    "planned_or_external": [
+      "real SKU imports/photoreal cutouts",
+      "brand assets and valid offers",
+      "recorded Foley/music",
+      "physical package simulation"
+    ],
+    "limits": "Procedural CPU baseline is a technical animatic. It does not validate the finish, identity or factual accuracy of the original campaign.",
+    "renderer": "core/studio/motion.py; check capabilities and tests before production"
+  },
+  "reference_prompt": "referencias/prompts/motion-graphics/02-ecommerce-commercial.md"
+}

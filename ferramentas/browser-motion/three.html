@@ -1,0 +1,28 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Estudo de ótica</title>
+<style>html,body,canvas{display:block;margin:0;width:480px;height:270px;background:#102235}</style>
+<canvas></canvas><script type="module">
+import * as THREE from './three.module.js';
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x132738);
+const camera = new THREE.PerspectiveCamera(32,480/270,.1,100);
+const renderer = new THREE.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(480,270,false);
+const group = new THREE.Group();
+scene.add(group);
+for (let i=0;i<3;i++) {
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(0.85 + i*0.13,0.065,18,100),
+    new THREE.MeshStandardMaterial({color:[0xe8aa62,0x4ea7bb,0xe9dcae][i],metalness:.42,roughness:.28}));
+  ring.rotation.set(i*.55,i*.6,i*.25);
+  group.add(ring);
+}
+scene.add(new THREE.HemisphereLight(0xfff7df,0x496776,2));
+const key = new THREE.DirectionalLight(0xffe6be,3.4);
+key.position.set(2,4,3);
+scene.add(key);
+window.drawFrame = (t) => {
+  group.rotation.set(.25,t*1.7,.12);
+  camera.position.set(Math.sin(t*.7)*1.4,.25,4.8);
+  camera.lookAt(0,0,0);renderer.render(scene,camera);
+};
+window.drawFrame(0);
+</script></html>

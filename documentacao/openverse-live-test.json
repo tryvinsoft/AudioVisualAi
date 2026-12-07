@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-07T04:43:11+00:00",
+  "status": "passed",
+  "test": "anonymous metadata search; no media download",
+  "result_count": 240,
+  "results": [
+    {
+      "id": "43427866-ed2f-4318-bdcd-ada3662177d5",
+      "title": "011 Door opens and shuts.wav",
+      "license": "by",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "foreign_landing_url": "https://freesound.org/people/FreqMan/sounds/23168"
+    }
+  ]
+}

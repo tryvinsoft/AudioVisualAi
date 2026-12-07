@@ -1,0 +1,34 @@
+{
+  "template": "product-3d",
+  "confidence": "rule-match",
+  "reason": "Termos encontrados: 3d, produto, fisico",
+  "candidates": [
+    {
+      "template": "product-3d",
+      "score": 10,
+      "matched_terms": [
+        "3d",
+        "produto",
+        "fisico"
+      ]
+    },
+    {
+      "template": "editorial-documentary",
+      "score": 0,
+      "matched_terms": []
+    },
+    {
+      "template": "ecommerce-commercial",
+      "score": 0,
+      "matched_terms": []
+    },
+    {
+      "template": "software-advertisement",
+      "score": 0,
+      "matched_terms": []
+    }
+  ],
+  "method": "Regras locais transparentes; não equivale a avaliação artística ou análise de marca.",
+  "selected_template": "product-3d",
+  "override": false
+}

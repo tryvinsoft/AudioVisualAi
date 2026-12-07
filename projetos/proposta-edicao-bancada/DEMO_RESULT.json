@@ -1,0 +1,16 @@
+{
+  "project": "/home/thxssio/AudioVisualAi/projetos/proposta-edicao-bancada",
+  "preview": "/home/thxssio/AudioVisualAi/projetos/proposta-edicao-bancada/previews/animatic.mp4",
+  "storyboard": "/home/thxssio/AudioVisualAi/projetos/proposta-edicao-bancada/storyboard/STORYBOARD.md",
+  "duration_frames": 216,
+  "fps": 24,
+  "resolution": [
+    640,
+    360
+  ],
+  "qc_passed": true,
+  "approval": "approved_for_local_export",
+  "source_sha256": "63ddc0002aa7924162c396b680f3cb95e99fdfbea1dcc4989185e7f7a95d6f98",
+  "export": "exportacoes/final-all-9ef6752e35.mp4",
+  "approval_sha256": "e1888da9fe1d281fe3bbf813b0debb067bacaba3f240406850cffe5cf01ccfd9"
+}

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:480px;height:270px;overflow:hidden;background:#162e36;color:#f3efdc;font:700 58px/1 sans-serif}
+#card{position:absolute;inset:40px 30px;overflow:hidden;border-block:2px solid #d7ac60}
+#word{position:absolute;left:0;bottom:16px}
+#rule{position:absolute;left:0;top:28px;background:#d7ac60;width:76px;height:12px}
+</style><script src="gsap.min.js"></script></head><body>
+<main id="root" data-composition-id="main" data-start="0" data-duration="2" data-width="480" data-height="270">
+<div id="card" class="clip" data-start="0" data-duration="2" data-track-index="0"><div id="rule"></div><div id="word">TRAÇO</div></div>
+</main><script>
+const timeline = gsap.timeline({paused:true});
+timeline.fromTo("#word",{y:110},{y:0,duration:0.85,ease:"power3.out"},0.1)
+  .fromTo("#rule",{scaleX:0,transformOrigin:"left"},{scaleX:4.9,duration:1.25,ease:"power2.inOut"},0.1);
+window.__timelines = window.__timelines || {};
+window.__timelines.main = timeline;
+</script></body></html>

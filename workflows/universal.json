@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "stages": [
+    {
+      "id": "briefing",
+      "depends_on": [],
+      "execution": "agent-or-adapter",
+      "status": "implemented",
+      "note": "Planejamento/registro apenas; n\u00e3o implica produ\u00e7\u00e3o automatizada."
+    },
+    {
+      "id": "research",
+      "depends_on": [
+        "briefing"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "creative-direction",
+      "depends_on": [
+        "research"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "storytelling",
+      "depends_on": [
+        "creative-direction"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "story-bible",
+      "depends_on": [
+        "storytelling"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "script",
+      "depends_on": [
+        "story-bible"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "storyboard",
+      "depends_on": [
+        "script"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "implemented",
+      "note": "Planejamento/registro apenas; n\u00e3o implica produ\u00e7\u00e3o automatizada."
+    },
+    {
+      "id": "approval",
+      "depends_on": [
+        "storyboard"
+      ],
+      "execution": "human-gate",
+      "status": "implemented",
+      "note": ""
+    },
+    {
+      "id": "narration",
+      "depends_on": [
+        "approval"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "visual-production",
+      "depends_on": [
+        "narration"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "animation",
+      "depends_on": [
+        "visual-production"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "camera",
+      "depends_on": [
+        "animation"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "lip-sync",
+      "depends_on": [
+        "camera"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "sound-design",
+      "depends_on": [
+        "lip-sync"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "motion-graphics",
+      "depends_on": [
+        "sound-design"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "subtitles",
+      "depends_on": [
+        "motion-graphics"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "timeline",
+      "depends_on": [
+        "subtitles"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "implemented",
+      "note": ""
+    },
+    {
+      "id": "editing",
+      "depends_on": [
+        "timeline"
+      ],
+      "execution": "agent-or-adapter",
+      "status": "planned",
+      "note": ""
+    },
+    {
+      "id": "preview",
+      "depends_on": [
+        "editing"
+      ],
+      "execution": "local-adapter",
+      "status": "implemented",
+      "note": ""
+    },
+    {
+      "id": "quality-control",
+      "depends_on": [
+        "preview"
+      ],
+      "execution": "local-adapter",
+      "status": "implemented",
+      "note": ""
+    },
+    {
+      "id": "export",
+      "depends_on": [
+        "quality-control"
+      ],
+      "execution": "local-adapter",
+      "status": "implemented",
+      "note": ""
+    }
+  ]
+}

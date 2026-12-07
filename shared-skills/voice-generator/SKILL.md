@@ -1,0 +1,12 @@
+---
+name: voice-generator
+description: "Planeja e gera voz autorizada para narração ou diálogo usando serviços/adaptadores disponíveis; use para escolher voz, ritmo, emoção e registrar custo e proveniência."
+---
+
+Leia roteiro, storyboard e perfis de voz existentes. Defina idioma, pronúncia, intenção, ritmo e emoção por trecho. Para clonagem, usar apenas voz/amostras autorizadas e guardá-las fora do Git; os adaptadores atuais não implementam upload/clonagem.
+
+Consulte as fichas Fish Audio/ElevenLabs no Vault e core/studio/adapters/README.md. Planeje payload sem credencial com `python3 -m studio tts-plan --provider fish --text TEXTO --voice-id ID_REAL` ou provider elevenlabs. Não presumir ID da voz Mario - Excited; disponibilidade pertence à conta.
+
+Antes de uma chamada paga, calcular estimativa com o modelo/unidade atuais e verificar autorização explícita de custo e conteúdo. A função synthesize exige allow_paid=True como declaração do caller, não substitui approvals.json nem concede aprovação. Chaves vêm do ambiente e nunca são incluídas em logs/payloads de documentação. Não repetir chamadas faturáveis automaticamente para corrigir estética.
+
+Gere trechos curtos com nomes claros, registre provedor/modelo/voz/texto, meça duração com probe e examine clipping, pausas e inteligibilidade. Cadastre o arquivo como asset com origem/licença e posicione narração/diálogo na timeline. Ajuste animação à voz medida. Um mock HTTP ou arquivo criado não comprova naturalidade: registrar análise objetiva, audição real quando disponível e revisão pendente quando não. Preserve stems e atualize o handoff.

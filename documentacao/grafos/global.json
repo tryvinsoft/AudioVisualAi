@@ -1,0 +1,2711 @@
+{
+  "schema_version": "1.0",
+  "mode": "global",
+  "focus_id": null,
+  "depth": null,
+  "vault": "/home/thxssio/AudioVisualAi/conhecimento",
+  "vault_name": "conhecimento",
+  "nodes": [
+    {
+      "id": "ads-claims-continuity",
+      "title": "Evidência comercial e continuidade",
+      "file": "publicidade/CLAIMS-E-CONTINUIDADE.md",
+      "category": "publicidade",
+      "status": "experimental",
+      "tags": [
+        "publicidade"
+      ],
+      "description": "Técnica operacional derivada dos estudos de motion, com limites explícitos de validação.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "art-direction-systems",
+          "title": "Sistemas visuais derivados das referências",
+          "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "prompt-ecommerce-commercial",
+          "title": "E-commerce — estudo @o.bonatti",
+          "file": "prompts/02-ecommerce-commercial.md"
+        },
+        {
+          "id": "prompt-software-advertisement",
+          "title": "Software — estudo @o.bonatti",
+          "file": "prompts/03-software-advertisement.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "art-direction-systems",
+          "title": "Sistemas visuais derivados das referências",
+          "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "tool-elevenlabs",
+          "title": "ElevenLabs",
+          "file": "ferramentas/elevenlabs.md"
+        },
+        {
+          "id": "tool-instagram-skills",
+          "title": "Instagram Skills",
+          "file": "ferramentas/instagram-skills.md"
+        },
+        {
+          "id": "prompt-ecommerce-commercial",
+          "title": "E-commerce — estudo @o.bonatti",
+          "file": "prompts/02-ecommerce-commercial.md"
+        },
+        {
+          "id": "prompt-software-advertisement",
+          "title": "Software — estudo @o.bonatti",
+          "file": "prompts/03-software-advertisement.md"
+        }
+      ],
+      "degree": 6
+    },
+    {
+      "id": "art-direction-systems",
+      "title": "Sistemas visuais derivados das referências",
+      "file": "direcao-de-arte/SISTEMAS-VISUAIS.md",
+      "category": "direcao-de-arte",
+      "status": "experimental",
+      "tags": [
+        "direcao-de-arte"
+      ],
+      "description": "Técnica operacional derivada dos estudos de motion, com limites explícitos de validação.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "vault-prompts",
+          "title": "Prompts e estudos de motion",
+          "file": "PROMPTS.md"
+        },
+        {
+          "id": "prompt-editorial-documentary",
+          "title": "Editorial documental — estudo @o.bonatti",
+          "file": "prompts/01-editorial-documentary.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "degree": 6
+    },
+    {
+      "id": "experimento-ffmpeg-timeline-v1",
+      "title": "Timeline e montagem verificável com FFmpeg",
+      "file": "experimentos/ffmpeg-timeline.md",
+      "category": "experimentos",
+      "status": "testado",
+      "tags": [
+        "timeline",
+        "renderizacao",
+        "audio",
+        "continuidade"
+      ],
+      "description": "Evidências locais de renderização, continuidade e sincronização do núcleo.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        }
+      ],
+      "degree": 1
+    },
+    {
+      "id": "product-geometry-light",
+      "title": "Geometria, câmera e iluminação de produto",
+      "file": "product-animation/GEOMETRIA-E-LUZ.md",
+      "category": "animacao-3d",
+      "status": "experimental",
+      "tags": [
+        "animacao-3d"
+      ],
+      "description": "Técnica operacional derivada dos estudos de motion, com limites explícitos de validação.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-blender",
+          "title": "Blender",
+          "file": "ferramentas/blender.md"
+        },
+        {
+          "id": "tool-threejs",
+          "title": "Three.js",
+          "file": "ferramentas/threejs.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "prompt-product-3d",
+          "title": "Produto 3D — estudo @o.bonatti",
+          "file": "prompts/04-product-3d.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-blender",
+          "title": "Blender",
+          "file": "ferramentas/blender.md"
+        },
+        {
+          "id": "tool-threejs",
+          "title": "Three.js",
+          "file": "ferramentas/threejs.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "prompt-product-3d",
+          "title": "Produto 3D — estudo @o.bonatti",
+          "file": "prompts/04-product-3d.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "degree": 6
+    },
+    {
+      "id": "prompt-ecommerce-commercial",
+      "title": "E-commerce — estudo @o.bonatti",
+      "file": "prompts/02-ecommerce-commercial.md",
+      "category": "prompts",
+      "status": "experimental",
+      "tags": [
+        "prompts",
+        "motion-graphics",
+        "referencias"
+      ],
+      "description": "Referência de continuidade de produto e interação; prazos/preços/frete dependem de fonte real.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-prompts",
+          "title": "Prompts e estudos de motion",
+          "file": "PROMPTS.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        }
+      ],
+      "degree": 5
+    },
+    {
+      "id": "prompt-editorial-documentary",
+      "title": "Editorial documental — estudo @o.bonatti",
+      "file": "prompts/01-editorial-documentary.md",
+      "category": "prompts",
+      "status": "experimental",
+      "tags": [
+        "prompts",
+        "motion-graphics",
+        "referencias"
+      ],
+      "description": "Referência de linguagem editorial, mapas e colagens; mapa de estudo sintético não comprova fronteira histórica.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "art-direction-systems",
+          "title": "Sistemas visuais derivados das referências",
+          "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-prompts",
+          "title": "Prompts e estudos de motion",
+          "file": "PROMPTS.md"
+        },
+        {
+          "id": "tool-flux",
+          "title": "FLUX",
+          "file": "ferramentas/flux.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        }
+      ],
+      "degree": 6
+    },
+    {
+      "id": "prompt-product-3d",
+      "title": "Produto 3D — estudo @o.bonatti",
+      "file": "prompts/04-product-3d.md",
+      "category": "prompts",
+      "status": "experimental",
+      "tags": [
+        "prompts",
+        "motion-graphics",
+        "referencias"
+      ],
+      "description": "Referência de geometria/luz/interface; baseline CPU não comprova PBR, DOF ou acabamento premium.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-blender",
+          "title": "Blender",
+          "file": "ferramentas/blender.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-prompts",
+          "title": "Prompts e estudos de motion",
+          "file": "PROMPTS.md"
+        },
+        {
+          "id": "tool-blender",
+          "title": "Blender",
+          "file": "ferramentas/blender.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        }
+      ],
+      "degree": 5
+    },
+    {
+      "id": "prompt-software-advertisement",
+      "title": "Software — estudo @o.bonatti",
+      "file": "prompts/03-software-advertisement.md",
+      "category": "prompts",
+      "status": "experimental",
+      "tags": [
+        "prompts",
+        "motion-graphics",
+        "referencias"
+      ],
+      "description": "Referência de UI e dispositivo; telas/funcionalidades e oferta grátis precisam comprovação.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ui-component-states",
+          "title": "Interfaces como componentes e estados",
+          "file": "animacao-de-interface/ESTADOS.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-prompts",
+          "title": "Prompts e estudos de motion",
+          "file": "PROMPTS.md"
+        },
+        {
+          "id": "ui-component-states",
+          "title": "Interfaces como componentes e estados",
+          "file": "animacao-de-interface/ESTADOS.md"
+        },
+        {
+          "id": "tool-threejs",
+          "title": "Three.js",
+          "file": "ferramentas/threejs.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        }
+      ],
+      "degree": 6
+    },
+    {
+      "id": "tech-motion-design",
+      "title": "Movimento determinístico e composição",
+      "file": "motion-design/TECNICAS.md",
+      "category": "motion-graphics",
+      "status": "experimental",
+      "tags": [
+        "motion-graphics"
+      ],
+      "description": "Técnica operacional derivada dos estudos de motion, com limites explícitos de validação.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ui-component-states",
+          "title": "Interfaces como componentes e estados",
+          "file": "animacao-de-interface/ESTADOS.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        },
+        {
+          "id": "prompt-editorial-documentary",
+          "title": "Editorial documental — estudo @o.bonatti",
+          "file": "prompts/01-editorial-documentary.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ui-component-states",
+          "title": "Interfaces como componentes e estados",
+          "file": "animacao-de-interface/ESTADOS.md"
+        },
+        {
+          "id": "art-direction-systems",
+          "title": "Sistemas visuais derivados das referências",
+          "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "tool-ffmpeg",
+          "title": "FFmpeg e FFprobe",
+          "file": "ferramentas/ffmpeg.md"
+        },
+        {
+          "id": "tool-lemo-opuscar",
+          "title": "Lemo-Opuscar",
+          "file": "ferramentas/lemo-opuscar.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        },
+        {
+          "id": "prompt-editorial-documentary",
+          "title": "Editorial documental — estudo @o.bonatti",
+          "file": "prompts/01-editorial-documentary.md"
+        },
+        {
+          "id": "prompt-ecommerce-commercial",
+          "title": "E-commerce — estudo @o.bonatti",
+          "file": "prompts/02-ecommerce-commercial.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "degree": 9
+    },
+    {
+      "id": "tool-blender",
+      "title": "Blender",
+      "file": "ferramentas/blender.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "3D, rigs, animação e câmera",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        },
+        {
+          "id": "prompt-product-3d",
+          "title": "Produto 3D — estudo @o.bonatti",
+          "file": "prompts/04-product-3d.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        },
+        {
+          "id": "prompt-product-3d",
+          "title": "Produto 3D — estudo @o.bonatti",
+          "file": "prompts/04-product-3d.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "tool-comfyui",
+      "title": "ComfyUI",
+      "file": "ferramentas/comfyui.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Servidor de workflows generativos",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-flux",
+          "title": "FLUX",
+          "file": "ferramentas/flux.md"
+        },
+        {
+          "id": "tool-ltx",
+          "title": "LTX",
+          "file": "ferramentas/ltx.md"
+        },
+        {
+          "id": "tool-open-higgsfield-skills",
+          "title": "Open Higgsfield Skills",
+          "file": "ferramentas/open-higgsfield-skills.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-flux",
+          "title": "FLUX",
+          "file": "ferramentas/flux.md"
+        },
+        {
+          "id": "tool-ltx",
+          "title": "LTX",
+          "file": "ferramentas/ltx.md"
+        },
+        {
+          "id": "tool-open-higgsfield-skills",
+          "title": "Open Higgsfield Skills",
+          "file": "ferramentas/open-higgsfield-skills.md"
+        }
+      ],
+      "degree": 5
+    },
+    {
+      "id": "tool-earshot",
+      "title": "Earshot",
+      "file": "ferramentas/earshot.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "SFX proceduralCPU e análise opcional de áudio",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-openverse",
+          "title": "Openverse",
+          "file": "ferramentas/openverse.md"
+        },
+        {
+          "id": "tool-real-sfx",
+          "title": "Real SFX",
+          "file": "ferramentas/real-sfx.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-openverse",
+          "title": "Openverse",
+          "file": "ferramentas/openverse.md"
+        },
+        {
+          "id": "tool-real-sfx",
+          "title": "Real SFX",
+          "file": "ferramentas/real-sfx.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "tool-elevenlabs",
+      "title": "ElevenLabs",
+      "file": "ferramentas/elevenlabs.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "TTS, STT, alinhamento e SFX complementares",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-fish-audio",
+          "title": "Fish Audio",
+          "file": "ferramentas/fish-audio.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-fish-audio",
+          "title": "Fish Audio",
+          "file": "ferramentas/fish-audio.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "tool-ffmpeg",
+      "title": "FFmpeg e FFprobe",
+      "file": "ferramentas/ffmpeg.md",
+      "category": "ferramentas",
+      "status": "testado",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Composição, áudio, edição e exportação",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-hyperframes",
+          "title": "HyperFrames",
+          "file": "ferramentas/hyperframes.md"
+        },
+        {
+          "id": "tool-real-sfx",
+          "title": "Real SFX",
+          "file": "ferramentas/real-sfx.md"
+        },
+        {
+          "id": "tool-whisper",
+          "title": "Whisper",
+          "file": "ferramentas/whisper.md"
+        },
+        {
+          "id": "tool-yt-dlp",
+          "title": "yt-dlp",
+          "file": "ferramentas/yt-dlp.md"
+        }
+      ],
+      "degree": 8
+    },
+    {
+      "id": "tool-fish-audio",
+      "title": "Fish Audio",
+      "file": "ferramentas/fish-audio.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "TTS expressivo e ASR",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-elevenlabs",
+          "title": "ElevenLabs",
+          "file": "ferramentas/elevenlabs.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-elevenlabs",
+          "title": "ElevenLabs",
+          "file": "ferramentas/elevenlabs.md"
+        },
+        {
+          "id": "tool-whisper",
+          "title": "Whisper",
+          "file": "ferramentas/whisper.md"
+        }
+      ],
+      "degree": 5
+    },
+    {
+      "id": "tool-flux",
+      "title": "FLUX",
+      "file": "ferramentas/flux.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Stills e keyframes",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-comfyui",
+          "title": "ComfyUI",
+          "file": "ferramentas/comfyui.md"
+        },
+        {
+          "id": "prompt-editorial-documentary",
+          "title": "Editorial documental — estudo @o.bonatti",
+          "file": "prompts/01-editorial-documentary.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-comfyui",
+          "title": "ComfyUI",
+          "file": "ferramentas/comfyui.md"
+        },
+        {
+          "id": "tool-open-higgsfield-skills",
+          "title": "Open Higgsfield Skills",
+          "file": "ferramentas/open-higgsfield-skills.md"
+        }
+      ],
+      "degree": 5
+    },
+    {
+      "id": "tool-hyperframes",
+      "title": "HyperFrames",
+      "file": "ferramentas/hyperframes.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Motion graphics HTML para MP4",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ui-component-states",
+          "title": "Interfaces como componentes e estados",
+          "file": "animacao-de-interface/ESTADOS.md"
+        },
+        {
+          "id": "tool-ffmpeg",
+          "title": "FFmpeg e FFprobe",
+          "file": "ferramentas/ffmpeg.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ui-component-states",
+          "title": "Interfaces como componentes e estados",
+          "file": "animacao-de-interface/ESTADOS.md"
+        },
+        {
+          "id": "tool-lemo-opuscar",
+          "title": "Lemo-Opuscar",
+          "file": "ferramentas/lemo-opuscar.md"
+        }
+      ],
+      "degree": 5
+    },
+    {
+      "id": "tool-instagram-skills",
+      "title": "Instagram Skills",
+      "file": "ferramentas/instagram-skills.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas",
+        "instagram"
+      ],
+      "description": "Nove skills de legenda, carrossel, gancho, hashtags, planejamento e perfil para Instagram",
+      "outgoing": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "tool-lemo-opuscar",
+      "title": "Lemo-Opuscar",
+      "file": "ferramentas/lemo-opuscar.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Estilos e ferramentas cinematográficas por código",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-hyperframes",
+          "title": "HyperFrames",
+          "file": "ferramentas/hyperframes.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "tool-ltx",
+      "title": "LTX",
+      "file": "ferramentas/ltx.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Geração/animação audiovisual",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-comfyui",
+          "title": "ComfyUI",
+          "file": "ferramentas/comfyui.md"
+        },
+        {
+          "id": "tool-open-higgsfield-skills",
+          "title": "Open Higgsfield Skills",
+          "file": "ferramentas/open-higgsfield-skills.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-comfyui",
+          "title": "ComfyUI",
+          "file": "ferramentas/comfyui.md"
+        },
+        {
+          "id": "tool-open-higgsfield-skills",
+          "title": "Open Higgsfield Skills",
+          "file": "ferramentas/open-higgsfield-skills.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "tool-open-higgsfield-skills",
+      "title": "Open Higgsfield Skills",
+      "file": "ferramentas/open-higgsfield-skills.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Direção e workflows audiovisuais em ComfyUI",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-comfyui",
+          "title": "ComfyUI",
+          "file": "ferramentas/comfyui.md"
+        },
+        {
+          "id": "tool-flux",
+          "title": "FLUX",
+          "file": "ferramentas/flux.md"
+        },
+        {
+          "id": "tool-ltx",
+          "title": "LTX",
+          "file": "ferramentas/ltx.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-comfyui",
+          "title": "ComfyUI",
+          "file": "ferramentas/comfyui.md"
+        },
+        {
+          "id": "tool-ltx",
+          "title": "LTX",
+          "file": "ferramentas/ltx.md"
+        }
+      ],
+      "degree": 5
+    },
+    {
+      "id": "tool-openverse",
+      "title": "Openverse",
+      "file": "ferramentas/openverse.md",
+      "category": "ferramentas",
+      "status": "testado",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Busca de áudio/imagens licenciados",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-earshot",
+          "title": "Earshot",
+          "file": "ferramentas/earshot.md"
+        },
+        {
+          "id": "tool-real-sfx",
+          "title": "Real SFX",
+          "file": "ferramentas/real-sfx.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "tool-earshot",
+          "title": "Earshot",
+          "file": "ferramentas/earshot.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "tool-real-sfx",
+      "title": "Real SFX",
+      "file": "ferramentas/real-sfx.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Foley/SFX de gravações reais alinhados a eventos",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-earshot",
+          "title": "Earshot",
+          "file": "ferramentas/earshot.md"
+        },
+        {
+          "id": "tool-ffmpeg",
+          "title": "FFmpeg e FFprobe",
+          "file": "ferramentas/ffmpeg.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-earshot",
+          "title": "Earshot",
+          "file": "ferramentas/earshot.md"
+        },
+        {
+          "id": "tool-openverse",
+          "title": "Openverse",
+          "file": "ferramentas/openverse.md"
+        }
+      ],
+      "degree": 5
+    },
+    {
+      "id": "tool-threejs",
+      "title": "Three.js",
+      "file": "ferramentas/threejs.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "3D programático em browser",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        },
+        {
+          "id": "prompt-software-advertisement",
+          "title": "Software — estudo @o.bonatti",
+          "file": "prompts/03-software-advertisement.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "tool-whisper",
+      "title": "Whisper",
+      "file": "ferramentas/whisper.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Transcrição local e legendas",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-ffmpeg",
+          "title": "FFmpeg e FFprobe",
+          "file": "ferramentas/ffmpeg.md"
+        },
+        {
+          "id": "tool-fish-audio",
+          "title": "Fish Audio",
+          "file": "ferramentas/fish-audio.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-yt-dlp",
+          "title": "yt-dlp",
+          "file": "ferramentas/yt-dlp.md"
+        }
+      ],
+      "degree": 5
+    },
+    {
+      "id": "tool-yt-dlp",
+      "title": "yt-dlp",
+      "file": "ferramentas/yt-dlp.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Metadados e obtenção autorizada de referências",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-ffmpeg",
+          "title": "FFmpeg e FFprobe",
+          "file": "ferramentas/ffmpeg.md"
+        },
+        {
+          "id": "tool-whisper",
+          "title": "Whisper",
+          "file": "ferramentas/whisper.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "ui-component-states",
+      "title": "Interfaces como componentes e estados",
+      "file": "animacao-de-interface/ESTADOS.md",
+      "category": "animacao-2d",
+      "status": "experimental",
+      "tags": [
+        "animacao-2d"
+      ],
+      "description": "Técnica operacional derivada dos estudos de motion, com limites explícitos de validação.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-hyperframes",
+          "title": "HyperFrames",
+          "file": "ferramentas/hyperframes.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "prompt-software-advertisement",
+          "title": "Software — estudo @o.bonatti",
+          "file": "prompts/03-software-advertisement.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "tool-hyperframes",
+          "title": "HyperFrames",
+          "file": "ferramentas/hyperframes.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "prompt-software-advertisement",
+          "title": "Software — estudo @o.bonatti",
+          "file": "prompts/03-software-advertisement.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "vault-home",
+      "title": "Conhecimento compartilhado do estúdio",
+      "file": "HOME.md",
+      "category": "boas-praticas",
+      "status": "experimental",
+      "tags": [
+        "boas-praticas"
+      ],
+      "description": "Índice central do Vault compartilhado e estado das categorias.",
+      "outgoing": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-metadata",
+          "title": "Contrato das notas",
+          "file": "METADADOS.md"
+        },
+        {
+          "id": "vault-prompts",
+          "title": "Prompts e estudos de motion",
+          "file": "PROMPTS.md"
+        },
+        {
+          "id": "ui-component-states",
+          "title": "Interfaces como componentes e estados",
+          "file": "animacao-de-interface/ESTADOS.md"
+        },
+        {
+          "id": "art-direction-systems",
+          "title": "Sistemas visuais derivados das referências",
+          "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "experimento-ffmpeg-timeline-v1",
+          "title": "Timeline e montagem verificável com FFmpeg",
+          "file": "experimentos/ffmpeg-timeline.md"
+        },
+        {
+          "id": "tool-comfyui",
+          "title": "ComfyUI",
+          "file": "ferramentas/comfyui.md"
+        },
+        {
+          "id": "tool-earshot",
+          "title": "Earshot",
+          "file": "ferramentas/earshot.md"
+        },
+        {
+          "id": "tool-elevenlabs",
+          "title": "ElevenLabs",
+          "file": "ferramentas/elevenlabs.md"
+        },
+        {
+          "id": "tool-ffmpeg",
+          "title": "FFmpeg e FFprobe",
+          "file": "ferramentas/ffmpeg.md"
+        },
+        {
+          "id": "tool-fish-audio",
+          "title": "Fish Audio",
+          "file": "ferramentas/fish-audio.md"
+        },
+        {
+          "id": "tool-flux",
+          "title": "FLUX",
+          "file": "ferramentas/flux.md"
+        },
+        {
+          "id": "tool-hyperframes",
+          "title": "HyperFrames",
+          "file": "ferramentas/hyperframes.md"
+        },
+        {
+          "id": "tool-ltx",
+          "title": "LTX",
+          "file": "ferramentas/ltx.md"
+        },
+        {
+          "id": "tool-open-higgsfield-skills",
+          "title": "Open Higgsfield Skills",
+          "file": "ferramentas/open-higgsfield-skills.md"
+        },
+        {
+          "id": "tool-real-sfx",
+          "title": "Real SFX",
+          "file": "ferramentas/real-sfx.md"
+        },
+        {
+          "id": "tool-whisper",
+          "title": "Whisper",
+          "file": "ferramentas/whisper.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        },
+        {
+          "id": "workflow-knowledge",
+          "title": "Ciclo de consulta e reutilização",
+          "file": "workflows/CONHECIMENTO.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-metadata",
+          "title": "Contrato das notas",
+          "file": "METADADOS.md"
+        },
+        {
+          "id": "vault-prompts",
+          "title": "Prompts e estudos de motion",
+          "file": "PROMPTS.md"
+        },
+        {
+          "id": "ui-component-states",
+          "title": "Interfaces como componentes e estados",
+          "file": "animacao-de-interface/ESTADOS.md"
+        },
+        {
+          "id": "art-direction-systems",
+          "title": "Sistemas visuais derivados das referências",
+          "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "experimento-ffmpeg-timeline-v1",
+          "title": "Timeline e montagem verificável com FFmpeg",
+          "file": "experimentos/ffmpeg-timeline.md"
+        },
+        {
+          "id": "tool-blender",
+          "title": "Blender",
+          "file": "ferramentas/blender.md"
+        },
+        {
+          "id": "tool-comfyui",
+          "title": "ComfyUI",
+          "file": "ferramentas/comfyui.md"
+        },
+        {
+          "id": "tool-earshot",
+          "title": "Earshot",
+          "file": "ferramentas/earshot.md"
+        },
+        {
+          "id": "tool-elevenlabs",
+          "title": "ElevenLabs",
+          "file": "ferramentas/elevenlabs.md"
+        },
+        {
+          "id": "tool-ffmpeg",
+          "title": "FFmpeg e FFprobe",
+          "file": "ferramentas/ffmpeg.md"
+        },
+        {
+          "id": "tool-fish-audio",
+          "title": "Fish Audio",
+          "file": "ferramentas/fish-audio.md"
+        },
+        {
+          "id": "tool-flux",
+          "title": "FLUX",
+          "file": "ferramentas/flux.md"
+        },
+        {
+          "id": "tool-hyperframes",
+          "title": "HyperFrames",
+          "file": "ferramentas/hyperframes.md"
+        },
+        {
+          "id": "tool-instagram-skills",
+          "title": "Instagram Skills",
+          "file": "ferramentas/instagram-skills.md"
+        },
+        {
+          "id": "tool-lemo-opuscar",
+          "title": "Lemo-Opuscar",
+          "file": "ferramentas/lemo-opuscar.md"
+        },
+        {
+          "id": "tool-ltx",
+          "title": "LTX",
+          "file": "ferramentas/ltx.md"
+        },
+        {
+          "id": "tool-open-higgsfield-skills",
+          "title": "Open Higgsfield Skills",
+          "file": "ferramentas/open-higgsfield-skills.md"
+        },
+        {
+          "id": "tool-openverse",
+          "title": "Openverse",
+          "file": "ferramentas/openverse.md"
+        },
+        {
+          "id": "tool-real-sfx",
+          "title": "Real SFX",
+          "file": "ferramentas/real-sfx.md"
+        },
+        {
+          "id": "tool-threejs",
+          "title": "Three.js",
+          "file": "ferramentas/threejs.md"
+        },
+        {
+          "id": "tool-whisper",
+          "title": "Whisper",
+          "file": "ferramentas/whisper.md"
+        },
+        {
+          "id": "tool-yt-dlp",
+          "title": "yt-dlp",
+          "file": "ferramentas/yt-dlp.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        },
+        {
+          "id": "prompt-editorial-documentary",
+          "title": "Editorial documental — estudo @o.bonatti",
+          "file": "prompts/01-editorial-documentary.md"
+        },
+        {
+          "id": "prompt-ecommerce-commercial",
+          "title": "E-commerce — estudo @o.bonatti",
+          "file": "prompts/02-ecommerce-commercial.md"
+        },
+        {
+          "id": "prompt-software-advertisement",
+          "title": "Software — estudo @o.bonatti",
+          "file": "prompts/03-software-advertisement.md"
+        },
+        {
+          "id": "prompt-product-3d",
+          "title": "Produto 3D — estudo @o.bonatti",
+          "file": "prompts/04-product-3d.md"
+        },
+        {
+          "id": "ads-claims-continuity",
+          "title": "Evidência comercial e continuidade",
+          "file": "publicidade/CLAIMS-E-CONTINUIDADE.md"
+        },
+        {
+          "id": "workflow-knowledge",
+          "title": "Ciclo de consulta e reutilização",
+          "file": "workflows/CONHECIMENTO.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "degree": 32
+    },
+    {
+      "id": "vault-metadata",
+      "title": "Contrato das notas",
+      "file": "METADADOS.md",
+      "category": "boas-praticas",
+      "status": "experimental",
+      "tags": [
+        "boas-praticas"
+      ],
+      "description": "Schema e critérios de promoção do conhecimento.",
+      "outgoing": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "vault-prompts",
+          "title": "Prompts e estudos de motion",
+          "file": "PROMPTS.md"
+        },
+        {
+          "id": "workflow-knowledge",
+          "title": "Ciclo de consulta e reutilização",
+          "file": "workflows/CONHECIMENTO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "workflow-knowledge",
+          "title": "Ciclo de consulta e reutilização",
+          "file": "workflows/CONHECIMENTO.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "vault-prompts",
+      "title": "Prompts e estudos de motion",
+      "file": "PROMPTS.md",
+      "category": "prompts",
+      "status": "experimental",
+      "tags": [
+        "prompts"
+      ],
+      "description": "Índice dos quatro estudos de autoria preservada.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "art-direction-systems",
+          "title": "Sistemas visuais derivados das referências",
+          "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "prompt-editorial-documentary",
+          "title": "Editorial documental — estudo @o.bonatti",
+          "file": "prompts/01-editorial-documentary.md"
+        },
+        {
+          "id": "prompt-ecommerce-commercial",
+          "title": "E-commerce — estudo @o.bonatti",
+          "file": "prompts/02-ecommerce-commercial.md"
+        },
+        {
+          "id": "prompt-software-advertisement",
+          "title": "Software — estudo @o.bonatti",
+          "file": "prompts/03-software-advertisement.md"
+        },
+        {
+          "id": "prompt-product-3d",
+          "title": "Produto 3D — estudo @o.bonatti",
+          "file": "prompts/04-product-3d.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "vault-metadata",
+          "title": "Contrato das notas",
+          "file": "METADADOS.md"
+        }
+      ],
+      "degree": 8
+    },
+    {
+      "id": "vault-tools",
+      "title": "Ferramentas no Vault",
+      "file": "FERRAMENTAS.md",
+      "category": "ferramentas",
+      "status": "experimental",
+      "tags": [
+        "ferramentas"
+      ],
+      "description": "Índice das dezessete fichas-ponte para a documentação canônica.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "vault-metadata",
+          "title": "Contrato das notas",
+          "file": "METADADOS.md"
+        },
+        {
+          "id": "tool-blender",
+          "title": "Blender",
+          "file": "ferramentas/blender.md"
+        },
+        {
+          "id": "tool-comfyui",
+          "title": "ComfyUI",
+          "file": "ferramentas/comfyui.md"
+        },
+        {
+          "id": "tool-earshot",
+          "title": "Earshot",
+          "file": "ferramentas/earshot.md"
+        },
+        {
+          "id": "tool-elevenlabs",
+          "title": "ElevenLabs",
+          "file": "ferramentas/elevenlabs.md"
+        },
+        {
+          "id": "tool-ffmpeg",
+          "title": "FFmpeg e FFprobe",
+          "file": "ferramentas/ffmpeg.md"
+        },
+        {
+          "id": "tool-fish-audio",
+          "title": "Fish Audio",
+          "file": "ferramentas/fish-audio.md"
+        },
+        {
+          "id": "tool-flux",
+          "title": "FLUX",
+          "file": "ferramentas/flux.md"
+        },
+        {
+          "id": "tool-hyperframes",
+          "title": "HyperFrames",
+          "file": "ferramentas/hyperframes.md"
+        },
+        {
+          "id": "tool-instagram-skills",
+          "title": "Instagram Skills",
+          "file": "ferramentas/instagram-skills.md"
+        },
+        {
+          "id": "tool-lemo-opuscar",
+          "title": "Lemo-Opuscar",
+          "file": "ferramentas/lemo-opuscar.md"
+        },
+        {
+          "id": "tool-ltx",
+          "title": "LTX",
+          "file": "ferramentas/ltx.md"
+        },
+        {
+          "id": "tool-open-higgsfield-skills",
+          "title": "Open Higgsfield Skills",
+          "file": "ferramentas/open-higgsfield-skills.md"
+        },
+        {
+          "id": "tool-openverse",
+          "title": "Openverse",
+          "file": "ferramentas/openverse.md"
+        },
+        {
+          "id": "tool-real-sfx",
+          "title": "Real SFX",
+          "file": "ferramentas/real-sfx.md"
+        },
+        {
+          "id": "tool-threejs",
+          "title": "Three.js",
+          "file": "ferramentas/threejs.md"
+        },
+        {
+          "id": "tool-whisper",
+          "title": "Whisper",
+          "file": "ferramentas/whisper.md"
+        },
+        {
+          "id": "tool-yt-dlp",
+          "title": "yt-dlp",
+          "file": "ferramentas/yt-dlp.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "vault-metadata",
+          "title": "Contrato das notas",
+          "file": "METADADOS.md"
+        },
+        {
+          "id": "tool-instagram-skills",
+          "title": "Instagram Skills",
+          "file": "ferramentas/instagram-skills.md"
+        },
+        {
+          "id": "workflow-knowledge",
+          "title": "Ciclo de consulta e reutilização",
+          "file": "workflows/CONHECIMENTO.md"
+        }
+      ],
+      "degree": 21
+    },
+    {
+      "id": "workflow-knowledge",
+      "title": "Ciclo de consulta e reutilização",
+      "file": "workflows/CONHECIMENTO.md",
+      "category": "workflows",
+      "status": "experimental",
+      "tags": [
+        "workflows"
+      ],
+      "description": "Busca textual e manutenção do conhecimento sem RAG prematuro.",
+      "outgoing": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "vault-metadata",
+          "title": "Contrato das notas",
+          "file": "METADADOS.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "vault-metadata",
+          "title": "Contrato das notas",
+          "file": "METADADOS.md"
+        },
+        {
+          "id": "workflow-universal",
+          "title": "Conhecimento durante a produção",
+          "file": "workflows/PRODUCAO.md"
+        }
+      ],
+      "degree": 4
+    },
+    {
+      "id": "workflow-universal",
+      "title": "Conhecimento durante a produção",
+      "file": "workflows/PRODUCAO.md",
+      "category": "workflows",
+      "status": "experimental",
+      "tags": [
+        "workflows"
+      ],
+      "description": "Ponte entre decisões do Vault e pipeline/timeline operacionais.",
+      "outgoing": [
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "art-direction-systems",
+          "title": "Sistemas visuais derivados das referências",
+          "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "tech-motion-design",
+          "title": "Movimento determinístico e composição",
+          "file": "motion-design/TECNICAS.md"
+        },
+        {
+          "id": "product-geometry-light",
+          "title": "Geometria, câmera e iluminação de produto",
+          "file": "product-animation/GEOMETRIA-E-LUZ.md"
+        },
+        {
+          "id": "workflow-knowledge",
+          "title": "Ciclo de consulta e reutilização",
+          "file": "workflows/CONHECIMENTO.md"
+        }
+      ],
+      "backlinks": [
+        {
+          "id": "vault-tools",
+          "title": "Ferramentas no Vault",
+          "file": "FERRAMENTAS.md"
+        },
+        {
+          "id": "vault-home",
+          "title": "Conhecimento compartilhado do estúdio",
+          "file": "HOME.md"
+        },
+        {
+          "id": "vault-prompts",
+          "title": "Prompts e estudos de motion",
+          "file": "PROMPTS.md"
+        },
+        {
+          "id": "art-direction-systems",
+          "title": "Sistemas visuais derivados das referências",
+          "file": "direcao-de-arte/SISTEMAS-VISUAIS.md"
+        },
+        {
+          "id": "tool-ffmpeg",
+          "title": "FFmpeg e FFprobe",
+          "file": "ferramentas/ffmpeg.md"
+        },
+        {
+          "id": "tool-fish-audio",
+          "title": "Fish Audio",
+          "file": "ferramentas/fish-audio.md"
+        },
+        {
+          "id": "tool-instagram-skills",
+          "title": "Instagram Skills",
+          "file": "ferramentas/instagram-skills.md"
+        },
+        {
+          "id": "prompt-editorial-documentary",
+          "title": "Editorial documental — estudo @o.bonatti",
+          "file": "prompts/01-editorial-documentary.md"
+        },
+        {
+          "id": "prompt-ecommerce-commercial",
+          "title": "E-commerce — estudo @o.bonatti",
+          "file": "prompts/02-ecommerce-commercial.md"
+        },
+        {
+          "id": "prompt-software-advertisement",
+          "title": "Software — estudo @o.bonatti",
+          "file": "prompts/03-software-advertisement.md"
+        },
+        {
+          "id": "prompt-product-3d",
+          "title": "Produto 3D — estudo @o.bonatti",
+          "file": "prompts/04-product-3d.md"
+        },
+        {
+          "id": "workflow-knowledge",
+          "title": "Ciclo de consulta e reutilização",
+          "file": "workflows/CONHECIMENTO.md"
+        }
+      ],
+      "degree": 14
+    }
+  ],
+  "edges": [
+    {
+      "source": "ads-claims-continuity",
+      "target": "vault-home"
+    },
+    {
+      "source": "ads-claims-continuity",
+      "target": "art-direction-systems"
+    },
+    {
+      "source": "ads-claims-continuity",
+      "target": "prompt-ecommerce-commercial"
+    },
+    {
+      "source": "ads-claims-continuity",
+      "target": "prompt-software-advertisement"
+    },
+    {
+      "source": "art-direction-systems",
+      "target": "vault-home"
+    },
+    {
+      "source": "art-direction-systems",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "art-direction-systems",
+      "target": "ads-claims-continuity"
+    },
+    {
+      "source": "art-direction-systems",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "experimento-ffmpeg-timeline-v1",
+      "target": "vault-home"
+    },
+    {
+      "source": "product-geometry-light",
+      "target": "vault-home"
+    },
+    {
+      "source": "product-geometry-light",
+      "target": "tool-blender"
+    },
+    {
+      "source": "product-geometry-light",
+      "target": "tool-threejs"
+    },
+    {
+      "source": "product-geometry-light",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "product-geometry-light",
+      "target": "prompt-product-3d"
+    },
+    {
+      "source": "prompt-ecommerce-commercial",
+      "target": "vault-home"
+    },
+    {
+      "source": "prompt-ecommerce-commercial",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "prompt-ecommerce-commercial",
+      "target": "ads-claims-continuity"
+    },
+    {
+      "source": "prompt-ecommerce-commercial",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "prompt-editorial-documentary",
+      "target": "vault-home"
+    },
+    {
+      "source": "prompt-editorial-documentary",
+      "target": "art-direction-systems"
+    },
+    {
+      "source": "prompt-editorial-documentary",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "prompt-editorial-documentary",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "prompt-product-3d",
+      "target": "vault-home"
+    },
+    {
+      "source": "prompt-product-3d",
+      "target": "tool-blender"
+    },
+    {
+      "source": "prompt-product-3d",
+      "target": "product-geometry-light"
+    },
+    {
+      "source": "prompt-product-3d",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "prompt-software-advertisement",
+      "target": "vault-home"
+    },
+    {
+      "source": "prompt-software-advertisement",
+      "target": "ui-component-states"
+    },
+    {
+      "source": "prompt-software-advertisement",
+      "target": "ads-claims-continuity"
+    },
+    {
+      "source": "prompt-software-advertisement",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "tech-motion-design",
+      "target": "vault-home"
+    },
+    {
+      "source": "tech-motion-design",
+      "target": "ui-component-states"
+    },
+    {
+      "source": "tech-motion-design",
+      "target": "product-geometry-light"
+    },
+    {
+      "source": "tech-motion-design",
+      "target": "prompt-editorial-documentary"
+    },
+    {
+      "source": "tool-blender",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-blender",
+      "target": "product-geometry-light"
+    },
+    {
+      "source": "tool-blender",
+      "target": "prompt-product-3d"
+    },
+    {
+      "source": "tool-comfyui",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-comfyui",
+      "target": "tool-flux"
+    },
+    {
+      "source": "tool-comfyui",
+      "target": "tool-ltx"
+    },
+    {
+      "source": "tool-comfyui",
+      "target": "tool-open-higgsfield-skills"
+    },
+    {
+      "source": "tool-earshot",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-earshot",
+      "target": "tool-openverse"
+    },
+    {
+      "source": "tool-earshot",
+      "target": "tool-real-sfx"
+    },
+    {
+      "source": "tool-elevenlabs",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-elevenlabs",
+      "target": "tool-fish-audio"
+    },
+    {
+      "source": "tool-elevenlabs",
+      "target": "ads-claims-continuity"
+    },
+    {
+      "source": "tool-ffmpeg",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-ffmpeg",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "tool-ffmpeg",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "tool-fish-audio",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-fish-audio",
+      "target": "tool-elevenlabs"
+    },
+    {
+      "source": "tool-fish-audio",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "tool-flux",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-flux",
+      "target": "tool-comfyui"
+    },
+    {
+      "source": "tool-flux",
+      "target": "prompt-editorial-documentary"
+    },
+    {
+      "source": "tool-hyperframes",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-hyperframes",
+      "target": "ui-component-states"
+    },
+    {
+      "source": "tool-hyperframes",
+      "target": "tool-ffmpeg"
+    },
+    {
+      "source": "tool-instagram-skills",
+      "target": "vault-tools"
+    },
+    {
+      "source": "tool-instagram-skills",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-instagram-skills",
+      "target": "ads-claims-continuity"
+    },
+    {
+      "source": "tool-instagram-skills",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "tool-lemo-opuscar",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-lemo-opuscar",
+      "target": "tool-hyperframes"
+    },
+    {
+      "source": "tool-lemo-opuscar",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "tool-ltx",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-ltx",
+      "target": "tool-comfyui"
+    },
+    {
+      "source": "tool-ltx",
+      "target": "tool-open-higgsfield-skills"
+    },
+    {
+      "source": "tool-open-higgsfield-skills",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-open-higgsfield-skills",
+      "target": "tool-comfyui"
+    },
+    {
+      "source": "tool-open-higgsfield-skills",
+      "target": "tool-flux"
+    },
+    {
+      "source": "tool-open-higgsfield-skills",
+      "target": "tool-ltx"
+    },
+    {
+      "source": "tool-openverse",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-openverse",
+      "target": "tool-earshot"
+    },
+    {
+      "source": "tool-openverse",
+      "target": "tool-real-sfx"
+    },
+    {
+      "source": "tool-real-sfx",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-real-sfx",
+      "target": "tool-earshot"
+    },
+    {
+      "source": "tool-real-sfx",
+      "target": "tool-ffmpeg"
+    },
+    {
+      "source": "tool-threejs",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-threejs",
+      "target": "product-geometry-light"
+    },
+    {
+      "source": "tool-threejs",
+      "target": "prompt-software-advertisement"
+    },
+    {
+      "source": "tool-whisper",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-whisper",
+      "target": "tool-ffmpeg"
+    },
+    {
+      "source": "tool-whisper",
+      "target": "tool-fish-audio"
+    },
+    {
+      "source": "tool-yt-dlp",
+      "target": "vault-home"
+    },
+    {
+      "source": "tool-yt-dlp",
+      "target": "tool-ffmpeg"
+    },
+    {
+      "source": "tool-yt-dlp",
+      "target": "tool-whisper"
+    },
+    {
+      "source": "ui-component-states",
+      "target": "vault-home"
+    },
+    {
+      "source": "ui-component-states",
+      "target": "tool-hyperframes"
+    },
+    {
+      "source": "ui-component-states",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "ui-component-states",
+      "target": "prompt-software-advertisement"
+    },
+    {
+      "source": "vault-home",
+      "target": "vault-tools"
+    },
+    {
+      "source": "vault-home",
+      "target": "vault-metadata"
+    },
+    {
+      "source": "vault-home",
+      "target": "vault-prompts"
+    },
+    {
+      "source": "vault-home",
+      "target": "ui-component-states"
+    },
+    {
+      "source": "vault-home",
+      "target": "art-direction-systems"
+    },
+    {
+      "source": "vault-home",
+      "target": "experimento-ffmpeg-timeline-v1"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-comfyui"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-earshot"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-elevenlabs"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-ffmpeg"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-fish-audio"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-flux"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-hyperframes"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-ltx"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-open-higgsfield-skills"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-real-sfx"
+    },
+    {
+      "source": "vault-home",
+      "target": "tool-whisper"
+    },
+    {
+      "source": "vault-home",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "vault-home",
+      "target": "product-geometry-light"
+    },
+    {
+      "source": "vault-home",
+      "target": "ads-claims-continuity"
+    },
+    {
+      "source": "vault-home",
+      "target": "workflow-knowledge"
+    },
+    {
+      "source": "vault-home",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "vault-metadata",
+      "target": "vault-tools"
+    },
+    {
+      "source": "vault-metadata",
+      "target": "vault-home"
+    },
+    {
+      "source": "vault-metadata",
+      "target": "vault-prompts"
+    },
+    {
+      "source": "vault-metadata",
+      "target": "workflow-knowledge"
+    },
+    {
+      "source": "vault-prompts",
+      "target": "vault-home"
+    },
+    {
+      "source": "vault-prompts",
+      "target": "art-direction-systems"
+    },
+    {
+      "source": "vault-prompts",
+      "target": "prompt-editorial-documentary"
+    },
+    {
+      "source": "vault-prompts",
+      "target": "prompt-ecommerce-commercial"
+    },
+    {
+      "source": "vault-prompts",
+      "target": "prompt-software-advertisement"
+    },
+    {
+      "source": "vault-prompts",
+      "target": "prompt-product-3d"
+    },
+    {
+      "source": "vault-prompts",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "vault-tools",
+      "target": "vault-home"
+    },
+    {
+      "source": "vault-tools",
+      "target": "vault-metadata"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-blender"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-comfyui"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-earshot"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-elevenlabs"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-ffmpeg"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-fish-audio"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-flux"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-hyperframes"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-instagram-skills"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-lemo-opuscar"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-ltx"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-open-higgsfield-skills"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-openverse"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-real-sfx"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-threejs"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-whisper"
+    },
+    {
+      "source": "vault-tools",
+      "target": "tool-yt-dlp"
+    },
+    {
+      "source": "vault-tools",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "workflow-knowledge",
+      "target": "vault-tools"
+    },
+    {
+      "source": "workflow-knowledge",
+      "target": "vault-home"
+    },
+    {
+      "source": "workflow-knowledge",
+      "target": "vault-metadata"
+    },
+    {
+      "source": "workflow-knowledge",
+      "target": "workflow-universal"
+    },
+    {
+      "source": "workflow-universal",
+      "target": "vault-home"
+    },
+    {
+      "source": "workflow-universal",
+      "target": "art-direction-systems"
+    },
+    {
+      "source": "workflow-universal",
+      "target": "tech-motion-design"
+    },
+    {
+      "source": "workflow-universal",
+      "target": "product-geometry-light"
+    },
+    {
+      "source": "workflow-universal",
+      "target": "workflow-knowledge"
+    }
+  ],
+  "scope": "Explicit links between valid Markdown notes inside the Vault; templates, external files, tags as nodes and semantic inference excluded.",
+  "direction": "Links are directed; local distance follows outgoing links and backlinks.",
+  "rag_implemented": false
+}

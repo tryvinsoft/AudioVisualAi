@@ -1,0 +1,41 @@
+[
+  {
+    "project": "projetos/demo-infraestrutura",
+    "output": "/home/thxssio/AudioVisualAi/projetos/demo-infraestrutura/previews/preview-all-92f9d71ea4.mp4",
+    "qc": "/home/thxssio/AudioVisualAi/projetos/demo-infraestrutura/previews/preview-all-92f9d71ea4.qc.json",
+    "frames": 96,
+    "note": "Preview técnico; revisão criativa/auditiva ainda necessária"
+  },
+  {
+    "project": "projetos/demo-editorial-documentary",
+    "selected_template": "editorial-documentary",
+    "output": "/home/thxssio/AudioVisualAi/projetos/demo-editorial-documentary/previews/preview-all-aeb690c41e.mp4",
+    "qc": "/home/thxssio/AudioVisualAi/projetos/demo-editorial-documentary/previews/preview-all-aeb690c41e.qc.json",
+    "frames": 48,
+    "note": "Preview técnico; revisão criativa/auditiva ainda necessária"
+  },
+  {
+    "project": "projetos/demo-ecommerce-commercial",
+    "selected_template": "ecommerce-commercial",
+    "output": "/home/thxssio/AudioVisualAi/projetos/demo-ecommerce-commercial/previews/preview-all-c08ee9d90f.mp4",
+    "qc": "/home/thxssio/AudioVisualAi/projetos/demo-ecommerce-commercial/previews/preview-all-c08ee9d90f.qc.json",
+    "frames": 48,
+    "note": "Preview técnico; revisão criativa/auditiva ainda necessária"
+  },
+  {
+    "project": "projetos/demo-software-advertisement",
+    "selected_template": "software-advertisement",
+    "output": "/home/thxssio/AudioVisualAi/projetos/demo-software-advertisement/previews/preview-all-7b1a5ae51a.mp4",
+    "qc": "/home/thxssio/AudioVisualAi/projetos/demo-software-advertisement/previews/preview-all-7b1a5ae51a.qc.json",
+    "frames": 48,
+    "note": "Preview técnico; revisão criativa/auditiva ainda necessária"
+  },
+  {
+    "project": "projetos/demo-product-3d",
+    "selected_template": "product-3d",
+    "output": "/home/thxssio/AudioVisualAi/projetos/demo-product-3d/previews/preview-all-21ffe1ef0f.mp4",
+    "qc": "/home/thxssio/AudioVisualAi/projetos/demo-product-3d/previews/preview-all-21ffe1ef0f.qc.json",
+    "frames": 48,
+    "note": "Preview técnico; revisão criativa/auditiva ainda necessária"
+  }
+]

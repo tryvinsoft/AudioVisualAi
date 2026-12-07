@@ -1,0 +1,33 @@
+{
+  "template": "editorial-documentary",
+  "confidence": "rule-match",
+  "reason": "Termos encontrados: documentario, editorial",
+  "candidates": [
+    {
+      "template": "editorial-documentary",
+      "score": 7,
+      "matched_terms": [
+        "documentario",
+        "editorial"
+      ]
+    },
+    {
+      "template": "ecommerce-commercial",
+      "score": 0,
+      "matched_terms": []
+    },
+    {
+      "template": "software-advertisement",
+      "score": 0,
+      "matched_terms": []
+    },
+    {
+      "template": "product-3d",
+      "score": 0,
+      "matched_terms": []
+    }
+  ],
+  "method": "Regras locais transparentes; não equivale a avaliação artística ou análise de marca.",
+  "selected_template": "editorial-documentary",
+  "override": false
+}

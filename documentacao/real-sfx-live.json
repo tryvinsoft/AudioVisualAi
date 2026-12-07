@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "commit": "edbefcbc3474869e6cc1e8a7ca583b0efd0dab7e",
+  "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+  "source_subset_files": 45,
+  "fixture": {
+    "origin": "Sons e vídeo sintéticos autorais criados pelo script; não são gravações reais de Foley",
+    "duration": 2,
+    "fps": 24,
+    "frames": 48,
+    "cue_frames": [
+      12,
+      36
+    ],
+    "cue_seconds": [
+      0.5,
+      1.5
+    ]
+  },
+  "verification": {
+    "rows": [
+      {
+        "n": 0,
+        "t": 0.5,
+        "label": "frame12",
+        "role": "click",
+        "anchor": "peak",
+        "judged": true,
+        "off_ms": 0,
+        "ok": true,
+        "layer": false,
+        "tol_ms": 40.0,
+        "present": true
+      },
+      {
+        "n": 1,
+        "t": 1.5,
+        "label": "frame36",
+        "role": "click",
+        "anchor": "peak",
+        "judged": true,
+        "off_ms": 0,
+        "ok": true,
+        "layer": false,
+        "tol_ms": 40.0,
+        "present": true
+      }
+    ],
+    "peak_db": -21.97618855242874,
+    "bad": 0,
+    "mono": {
+      "loss_db": 0.0,
+      "bad": []
+    }
+  },
+  "output_bytes": 13128,
+  "sfx_track_bytes": 576102,
+  "output_sha256": "f2222812bbeb0dbc490527597131ecb35e9c3b1404f256c0551a8b880b36d635",
+  "runtime_log": "cues: 2 (2 library, 0 uisfx), 1 distinct files\nvideo: /tmp/studio-real-sfx-3wnbcz6o/result.mp4\nsfx track: /tmp/studio-real-sfx-3wnbcz6o/result_sfx_track.wav (before the master gain; for analysis and for stacking under your own mix)\nloudness: sfx -38.6 LUFS, final -38.7 LUFS, true peak -21.8 dBTP\nreport: /tmp/studio-real-sfx-3wnbcz6o/result_cue_report.md\nresolved cues: /tmp/studio-real-sfx-3wnbcz6o/result_resolved_cues.json   (use this one with verify.py, review.py and critique.py)\n",
+  "limitations": [
+    "Valida motor de mixagem e alinhamento; não valida seleção de Foley real, naturalidade ou audição.",
+    "Nenhuma biblioteca externa de SFX, uisfx, YAMNet, ONNX ou pacote opcional foi instalado.",
+    "Subset scripts sem instalação da skill upstream (frontmatter YAML defeituoso); nenhuma modificação de source.",
+    "Nenhum storyboard ou vídeo final de produção foi aprovado por esse teste."
+  ]
+}

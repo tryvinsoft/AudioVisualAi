@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "source_sha256": "b8bb855c7ac50ee40fd85d7a391d65cffba681aedd14151eac29d3089a109edb",
+  "source": "MOTION_GRAPHICS_PROMPTS.md",
+  "prompts": [
+    {
+      "file": "01-editorial-documentary.md",
+      "sha256": "63b27405bdd82b6cf2ada252c98227ee83a39adfb464bb1d8ef59f4856b45482",
+      "original_credit": "@o.bonatti",
+      "source": "MOTION_GRAPHICS_PROMPTS.md / Anexo — quatro prompts originais",
+      "preservation": "bytes da seção original; apenas separador entre prompts excluído"
+    },
+    {
+      "file": "02-ecommerce-commercial.md",
+      "sha256": "da7f502f57a519c452340da85e6238739d420bd21e5ea413e479059126973cc8",
+      "original_credit": "@o.bonatti",
+      "source": "MOTION_GRAPHICS_PROMPTS.md / Anexo — quatro prompts originais",
+      "preservation": "bytes da seção original; apenas separador entre prompts excluído"
+    },
+    {
+      "file": "03-software-advertisement.md",
+      "sha256": "4945afa94c2187f6aa0508575dea0b27d5d7e6034aa2efb55b66bbfdb08ad844",
+      "original_credit": "@o.bonatti",
+      "source": "MOTION_GRAPHICS_PROMPTS.md / Anexo — quatro prompts originais",
+      "preservation": "bytes da seção original; apenas separador entre prompts excluído"
+    },
+    {
+      "file": "04-product-3d.md",
+      "sha256": "0466338becac57c53d8ebdbbdb6dcc559d4597f5df591ce41b1baf57e21c2320",
+      "original_credit": "@o.bonatti",
+      "source": "MOTION_GRAPHICS_PROMPTS.md / Anexo — quatro prompts originais",
+      "preservation": "bytes da seção original; apenas separador entre prompts excluído"
+    }
+  ]
+}

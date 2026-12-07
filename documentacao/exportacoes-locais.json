@@ -1,0 +1,66 @@
+[
+  {
+    "project": "proposta-comercial-lume",
+    "file": "projetos/proposta-comercial-lume/exportacoes/final-all-a5e224be16.mp4",
+    "sha256": "e82cbac7ccff887159ccaff0d9ba555669dd4323f1eb1a5d7d4a00ff79f48b91",
+    "qc": "projetos/proposta-comercial-lume/exportacoes/final-all-a5e224be16.qc.json",
+    "approval_sha256": "3d3e3cc6019ac701b167a2b44bfb92b2e68f8cea42de452c324fe76632f35757",
+    "frames": 220,
+    "fps": "24/1",
+    "size": [
+      640,
+      360
+    ],
+    "video": "h264",
+    "audio": "aac",
+    "quality_control": "passed"
+  },
+  {
+    "project": "proposta-e-se-gravidade",
+    "file": "projetos/proposta-e-se-gravidade/exportacoes/final-all-8ed580651e.mp4",
+    "sha256": "28300f5c52ea7c6aa2a11ca7646da608d1b15e7d586976f9b67372f37387fc6e",
+    "qc": "projetos/proposta-e-se-gravidade/exportacoes/final-all-8ed580651e.qc.json",
+    "approval_sha256": "4392145f8fa2a03a4d077f9b367c60a7f9bd0fecedf2cd2157259d0f0dddacf2",
+    "frames": 220,
+    "fps": "24/1",
+    "size": [
+      640,
+      360
+    ],
+    "video": "h264",
+    "audio": "aac",
+    "quality_control": "passed"
+  },
+  {
+    "project": "proposta-edicao-bancada",
+    "file": "projetos/proposta-edicao-bancada/exportacoes/final-all-9ef6752e35.mp4",
+    "sha256": "ba1540bc94603d8222fd46bb12c03a506d60256891e074018b78cde8d9c46ffb",
+    "qc": "projetos/proposta-edicao-bancada/exportacoes/final-all-9ef6752e35.qc.json",
+    "approval_sha256": "e1888da9fe1d281fe3bbf813b0debb067bacaba3f240406850cffe5cf01ccfd9",
+    "frames": 216,
+    "fps": "24/1",
+    "size": [
+      640,
+      360
+    ],
+    "video": "h264",
+    "audio": "aac",
+    "quality_control": "passed"
+  },
+  {
+    "project": "proposta-pov-estufa",
+    "file": "projetos/proposta-pov-estufa/exportacoes/final-all-c37ff294d9.mp4",
+    "sha256": "206276d2e265441fda60faedc7c0aebb5c317feae2cc1be6616436706b70ab0e",
+    "qc": "projetos/proposta-pov-estufa/exportacoes/final-all-c37ff294d9.qc.json",
+    "approval_sha256": "a2e552b1698ae77308cb97da965a6d71a34f52dff8c2c733e6ded8f90943f7d0",
+    "frames": 219,
+    "fps": "24/1",
+    "size": [
+      640,
+      360
+    ],
+    "video": "h264",
+    "audio": "aac",
+    "quality_control": "passed"
+  }
+]

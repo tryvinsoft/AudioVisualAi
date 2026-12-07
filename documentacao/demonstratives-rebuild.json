@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "test": "rebuild_all_four_in_new_empty_destination",
+  "base": "/tmp/ai-studio-demos-clean-20261207",
+  "script_sha256": "9328e58b9eb80e7057326a53963b693d5c771c9f8c069f11c5601b8df71f3368",
+  "results": [
+    {
+      "project": "proposta-comercial-lume",
+      "frames": 220,
+      "regenerated_assets": 8,
+      "qc_passed": true,
+      "approvals": 0
+    },
+    {
+      "project": "proposta-e-se-gravidade",
+      "frames": 220,
+      "regenerated_assets": 8,
+      "qc_passed": true,
+      "approvals": 0
+    },
+    {
+      "project": "proposta-edicao-bancada",
+      "frames": 216,
+      "regenerated_assets": 6,
+      "qc_passed": true,
+      "approvals": 0
+    },
+    {
+      "project": "proposta-pov-estufa",
+      "frames": 219,
+      "regenerated_assets": 8,
+      "qc_passed": true,
+      "approvals": 0
+    }
+  ],
+  "limits": "Local environment reconstruction test with same installed FFmpeg, fonts and eSpeak NG library; not yet executed on another operating system. No network, paid API, approval or final export."
+}

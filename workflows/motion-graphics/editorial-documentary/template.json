@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "status": {
+    "parameterized_plan": "implemented",
+    "template_validation": "pending",
+    "preview": "renderer_subset_pending_test",
+    "campaign": "not_produced"
+  },
+  "time_model": "Integer frames. end_frame is exclusive; total duration is duration_frames/fps. Rescale boundaries together when duration changes.",
+  "input_contract": {
+    "source_evidence": "assets.json records origin, author, licence and consent. External claims reference a source URL/file and review status.",
+    "missing_input": "Use labelled synthetic demonstrations; never invent brand assets, product functions, historical data, prices or delivery conditions."
+  },
+  "production_flow": [
+    "briefing",
+    "reference-analysis",
+    "creative-direction",
+    "story-bible",
+    "script",
+    "storyboard",
+    "animatic",
+    "storyboard-approval",
+    "narration-if-needed",
+    "editable-assets",
+    "animation",
+    "camera",
+    "sound-design",
+    "subtitles",
+    "timeline",
+    "preview",
+    "quality-control",
+    "export"
+  ],
+  "audio": {
+    "narration": "Optional. When speech exists, record/generate it after approved storyboard, then retime dependent motion using measured duration.",
+    "music": "Original/licensed instrumental; store licence, stems and selected cut points.",
+    "sync": "Cue frames live in timeline.events; convert once via fps. No private voice samples in Git.",
+    "demo": "No claim of TTS/music integration from a silent render or technical tone.",
+    "mix_quality": [
+      "Speech remains intelligible",
+      "No clipping or abrupt tails",
+      "Cue transient matches visual event",
+      "Measure loudness and document listening limitations"
+    ]
+  },
+  "editable_sources": [
+    "PROJECT.md",
+    "STATUS.md",
+    "TASKS.md",
+    "DECISIONS.md",
+    "HANDOFF.md",
+    "manifest.json",
+    "timeline.json",
+    "assets.json",
+    "approvals.json",
+    "storyboard.md",
+    "source components and parameter files",
+    "audio stems and SRT/VTT when applicable"
+  ],
+  "export": {
+    "container": "mp4",
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac when audio exists",
+    "final_requires": "Storyboard approval tied to current storyboard/timeline hash; QC reviewed; licensed assets; actual brand/content inputs.",
+    "partial_render": "Keep global frame positions; select scene ID. Check transitions to neighbouring scenes before replacing final cut."
+  },
+  "agent_compatibility": {
+    "contract": "Shared CLI and repository state; no provider-specific implementation.",
+    "codex": "Use AGENTS.md + STUDIO.md + project handoff.",
+    "claude_code": "Use CLAUDE.md + STUDIO.md + same project handoff.",
+    "validated_scope": "Static shared contract and template checks; end-to-end agent sessions must be evidenced separately."
+  },
+  "id": "editorial-documentary",
+  "aliases": [],
+  "tags": [
+    "documentário",
+    "documentario",
+    "editorial",
+    "mapa",
+    "mapas",
+    "história",
+    "historia",
+    "explicativo",
+    "dados",
+    "colagem"
+  ],
+  "title": "Mapa de uma ideia",
+  "defaults": {
+    "fps": 30,
+    "resolution": {
+      "width": 1080,
+      "height": 1920
+    },
+    "duration_frames": 450
+  },
+  "motion_spec": {
+    "template": "editorial-documentary",
+    "title": "Mapa de uma ideia",
+    "palette": [
+      "#F2EBDD",
+      "#181818",
+      "#F2CB30",
+      "#C9463D"
+    ],
+    "motion_blur": 2,
+    "product": {
+      "label": "Estudo editorial",
+      "kind": "card"
+    },
+    "claims": []
+  },
+  "inputs": [
+    {
+      "name": "topic",
+      "required": true,
+      "description": "Tema e mensagem central."
+    },
+    {
+      "name": "facts",
+      "required_for_final": true,
+      "description": "Fatos com fonte, data e incerteza explícita; não inferir fatos do prompt de referência."
+    },
+    {
+      "name": "map_geometry",
+      "required_for_geographic_final": true,
+      "description": "GeoJSON/projeção/licença/época da base; territórios e rotas em camadas separadas."
+    },
+    {
+      "name": "cutout_portraits",
+      "required_for_portrait_final": true,
+      "description": "Retratos com autorização/licença e recorte."
+    },
+    {
+      "name": "language",
+      "default": "pt-BR"
+    },
+    {
+      "name": "duration_and_ratio",
+      "default": "15s;9:16"
+    }
+  ],
+  "art_direction": {
+    "selection_rationale": "Explicar lugar, evento ou transformação verificável com hierarquia editorial e dados.",
+    "palette_rule": "Papel claro, texto de alto contraste, amarelo para foco e cor distinta para área.",
+    "typography": "Fonte fornecida/licenciada; título forte e legendas pequenas porém legíveis.",
+    "composition": "Colagem em camadas, mapa/diagrama central, título final estável.",
+    "originality": "Estudar gramática editorial; desenhar mapas/peças originais."
+  },
+  "sequence": [
+    {
+      "id": "context",
+      "start_seconds": 0,
+      "end_seconds": 4,
+      "purpose": "Estabelecer contexto espacial",
+      "elements": [
+        "synthetic map or licensed geography",
+        "separate route line",
+        "context label"
+      ],
+      "motion": [
+        "reveal region contour",
+        "draw route progressively",
+        "stagger labels"
+      ],
+      "text": "Onde a ideia começa",
+      "camera": "Pullback and lateral parallax",
+      "sfx": [
+        "paper reveal at frame0",
+        "marker at frame45"
+      ],
+      "keyframe": "Mapa/diagrama legível com região e rota separadas.",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "id": "event",
+      "start_seconds": 4,
+      "end_seconds": 9,
+      "purpose": "Apresentar personagem/evento comprovado",
+      "elements": [
+        "editable cutout",
+        "name",
+        "highlight strip"
+      ],
+      "motion": [
+        "cutout layered entry",
+        "highlight wipe",
+        "type replacement"
+      ],
+      "text": "Uma mudança ganha forma",
+      "camera": "Pass through graphic layers",
+      "sfx": [
+        "paper placement at frame120"
+      ],
+      "keyframe": "Recorte original e marca-texto preservam leitura.",
+      "start_frame": 120,
+      "end_frame": 270
+    },
+    {
+      "id": "transformation",
+      "start_seconds": 9,
+      "end_seconds": 15,
+      "purpose": "Mostrar progressão e conclusão",
+      "elements": [
+        "progressive areas",
+        "route arrows",
+        "conclusion"
+      ],
+      "motion": [
+        "area growth separately from route travel",
+        "camera pullback",
+        "hold final composition from frame390"
+      ],
+      "text": "Veja a transformação",
+      "camera": "Reveal scale then stop for last2s",
+      "sfx": [
+        "subtle progression ticks"
+      ],
+      "keyframe": "Conclusão com composição estável e sem alegação histórica sintética.",
+      "start_frame": 270,
+      "end_frame": 450
+    }
+  ],
+  "transitions": [
+    "Layered object movement bridges shots",
+    "Highlight mask becomes next scene frame",
+    "Keep territorial fill separate from route arrows"
+  ],
+  "camera": {
+    "preview": "2.5D parallax offsets on drawn layers; no historical camera reconstruction.",
+    "production": "Motivated planar moves or 3D camera through collage planes; keep type readable."
+  },
+  "quality_control": [
+    "Verify every date/name/border against cited source",
+    "Clearly label synthetic map as schematic",
+    "Separate territory controlled from military route",
+    "Check geography projection, era and source licence",
+    "Inspect type at phone size",
+    "Last2s stable",
+    "No uncredited historical portrait"
+  ],
+  "render_capabilities": {
+    "preview_supported_subset": [
+      "synthetic schematic polygon map",
+      "progressive route/area layers",
+      "paper-like collage",
+      "parallax",
+      "highlight mask",
+      "kinetic title"
+    ],
+    "planned_or_external": [
+      "historically verified boundaries/data",
+      "licensed portrait import",
+      "real paper Foley/narration",
+      "fact-checking of a specific documentary"
+    ],
+    "limits": "Procedural CPU baseline is a technical animatic. It does not validate the finish, identity or factual accuracy of the original campaign.",
+    "renderer": "core/studio/motion.py; check capabilities and tests before production"
+  },
+  "reference_prompt": "referencias/prompts/motion-graphics/01-editorial-documentary.md"
+}

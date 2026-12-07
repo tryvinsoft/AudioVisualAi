@@ -1,0 +1,43 @@
+{
+  "captured_at": "2026-12-07T05:15:52+00:00",
+  "unit_tests": {
+    "command": ".venv/bin/python -m unittest discover -s testes -v",
+    "passed": 92,
+    "elapsed_seconds": 15.54,
+    "failures": 0
+  },
+  "projects_validated_without_approval": [
+    "demo-ecommerce-commercial",
+    "demo-editorial-documentary",
+    "demo-infraestrutura",
+    "demo-product-3d",
+    "demo-software-advertisement"
+  ],
+  "skill_links": 84,
+  "vault_check": {
+    "valid": true,
+    "vault": "/home/thxssio/AudioVisualAi/conhecimento",
+    "documents": 33,
+    "canvases": 1,
+    "links": 154,
+    "errors": [],
+    "limitations": [
+      "Evidência em testes é um registro; este comando não reexecuta testes nem valida afirmações externas."
+    ]
+  },
+  "master_original_prefix_preserved": true,
+  "paid_api_calls": 0,
+  "large_model_downloads": 0,
+  "limitations": [
+    "Blender render is black",
+    "Whisper tiny validated only on a two-word human sample",
+    "Live TTS, Instagram services and GPU workloads not tested",
+    "RAG not implemented"
+  ],
+  "projects_approved_and_exported": [
+    "proposta-comercial-lume",
+    "proposta-e-se-gravidade",
+    "proposta-edicao-bancada",
+    "proposta-pov-estufa"
+  ]
+}
