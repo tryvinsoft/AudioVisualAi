@@ -1,6 +1,6 @@
 # Validação — 7 de dezembro de 2026
 
-**95 testes passaram** no ambiente isolado Python3.10.12, executando `.venv/bin/python -m unittest discover -s testes -v`. Resultado bruto em [test-results.txt](test-results.txt); resumo estruturado em [validation.json](validation.json). Não são testes de qualidade publicitária nem sessões reais de troca de clientes.
+**104 testes passaram** no ambiente isolado Python3.10.12, executando `.venv/bin/python -m unittest discover -s testes -v`. Resultado bruto em [test-results.txt](test-results.txt); resumo estruturado em [validation.json](validation.json). Não são testes de qualidade publicitária nem sessões reais de troca de clientes.
 
 ## Atualização após a expansão
 

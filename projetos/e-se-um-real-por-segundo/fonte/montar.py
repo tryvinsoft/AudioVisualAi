@@ -11,7 +11,14 @@ def add(path, ident, kind, source, lic):
     r = subprocess.run([sys.executable, "-m", "studio", "add-asset", str(project), str(path), "--id", ident, "--kind", kind,
                         "--source", source, "--license", lic], cwd=root, text=True, capture_output=True)
     if r.returncode: raise SystemExit(r.stderr or r.stdout)
+for i, s in enumerate(cfg["scenes"], 1):  # antes de importar qualquer arquivo
+    if s["voice"] + frames(voz / f"v{i}.wav") > s["dur"]: raise SystemExit(f"Fala {i} não cabe na cena {s['id']}; ajuste tempos.json e renderize de novo")
 add(video, f"visual-{rev}", "video", "Three.js 0.187.0, fonte/cena.html e fonte/render.mjs", "Original do estúdio")
+# voz.json vem de voice-generate; sem ele, as falas são do Piper local.
+origem = ("Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95", "Dados da voz CC0; modelo rhasspy/piper-voices")
+if (voz / "voz.json").exists():
+    v = json.loads((voz / "voz.json").read_text())
+    origem = (f"{v['provider']}, modelo {v['model']}, voz {v['voice_id']}", f"Termos da conta {v['provider']} e da voz; confirmar antes de publicar")
 scenes, events, cur = [], [], 0
 def ev(ident, kind, a, b, params, asset=None):
     e = {"id": ident, "kind": kind, "start_frame": a, "end_frame": b, "params": params}
@@ -19,11 +26,12 @@ def ev(ident, kind, a, b, params, asset=None):
     events.append(e)
 for i, s in enumerate(cfg["scenes"], 1):
     scenes.append({"id": s["id"], "start_frame": cur, "end_frame": cur + s["dur"], "source": "video", "asset_id": f"visual-{rev}", "source_in_frame": cur})
-    add(voz / f"v{i}.wav", f"voz-{i}-{rev}", "audio", "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.95", "Dados da voz CC0; modelo rhasspy/piper-voices")
+    add(voz / f"v{i}.wav", f"voz-{i}-{rev}", "audio", *origem)
     ev(f"voz-{i}", "narration", cur + s["voice"], cur + s["voice"] + frames(voz / f"v{i}.wav"), {"gain_db": -1}, f"voz-{i}-{rev}")
     cur += s["dur"]
-sfx = [("moeda", C["coin1"], -7), ("chuva", 112, -19), ("baque", C["pizza"], -7), ("chuva", 225, -13), ("pulo", C["jump"], -13), ("impacto", C["land"], -5),
-       ("surge", C["land"] + 10, -14), ("surge", C["rise"] + 4, -14), ("surge", C["rise"] + 14, -16), ("confete", C["m1mi"], -8), ("parada", C["stop"], -10),
+A = [s["start_frame"] for s in scenes]
+sfx = [("vento", C["coin1"] - 34, -20), ("moeda", C["coin1"], -7), ("chuva", A[1] + 10, -19), ("baque", C["pizza"], -7), ("chuva", A[2] + 3, -13), ("pulo", C["jump"], -13), ("impacto", C["land"], -5),
+       ("surge", C["land"] + 10, -14), ("surge", C["rise"] + 4, -14), ("surge", C["rise"] + 14, -16), ("confete", C["m1mi"], -8), ("pato", C["squeak"], -14), ("parada", C["stop"], -10),
        ("vento", C["tank"] - 14, -14), ("moeda", C["m1bi"], -12), ("moeda", C["coin2"], -6)]
 f, step = C["wait"] + 4, 15.0
 while f < C["m1bi"] - 4: sfx.append(("tique", round(f), -16)); f += step; step = max(4, step * .93)

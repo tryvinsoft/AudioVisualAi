@@ -17,3 +17,11 @@ Câmera: Plano aberto contínuo com objetos em camadas.
 Narração-guia fora de quadro: Até o café pede licença para voltar.
 
 Câmera: Retorno ao eixo inicial; pausa para a reação.
+
+## Proposta de fala natural — não aprovada
+
+O vídeo exportado usa as falas anteriores.
+
+1. Gente, e se a gravidade tirasse uma folguinha?
+2. Um minuto só, e pronto: tá tudo voando!
+3. Ih, ó o café voltando. Calma, calma... ufa!

@@ -34,7 +34,7 @@ Grafos utilizáveis: [Global Graph offline](../documentacao/grafos/global.html) 
 | --- | --- | --- |
 | Cinematografia | [[product-animation/GEOMETRIA-E-LUZ]] | Fundamentos/câmera; acabamento cinematográfico pendente |
 | Direção de arte | [[direcao-de-arte/SISTEMAS-VISUAIS]] | Metodologia em uso experimental |
-| Storytelling | [[workflows/PRODUCAO]] | Fluxo estruturado; técnicas narrativas específicas planejadas |
+| Storytelling | [[storytelling/FALA-NATURAL]] · [[workflows/PRODUCAO]] | Oralidade em português; outras técnicas narrativas planejadas |
 | Motion graphics | [[motion-design/TECNICAS]] | Técnicas e subset CPU; qualidade final por produção |
 | Animação 2D | [[animacao-de-interface/ESTADOS]] | UI/máscaras/cursores; personagens 2D planejados |
 | Animação 3D | [[product-animation/GEOMETRIA-E-LUZ]] | Mesh simples CPU; animação avançada planejada |

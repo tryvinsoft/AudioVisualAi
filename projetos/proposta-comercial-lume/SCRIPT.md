@@ -17,3 +17,11 @@ Câmera: Mudança de escala para detalhe e continuidade do mesmo produto.
 Narração-guia fora de quadro: Imagine a sua versão.
 
 Câmera: Retorno a composição aberta com texto e produto em equilíbrio.
+
+## Proposta de fala natural — não aprovada
+
+O vídeo exportado usa as falas anteriores.
+
+1. Sabe quando a ideia vem assim, do nada?
+2. Aí uma puxa a outra, né? Lume.
+3. E a sua, hein? Como é que ia ser?

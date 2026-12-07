@@ -8,6 +8,14 @@
       "reference": "Mensagem do usuário de 2026-12-07 após a apresentação da prévia e do storyboard: \"aprovo, pode exportar em 1080x1920 e fazer o commit e push\".",
       "at": "2026-12-07T05:36:21+00:00",
       "artifact_sha256": "eceabd215fcd93c4c753d3e7e823d040896c6fbc6c7fb0c6ecad1d850867eda6"
+    },
+    {
+      "subject": "storyboard",
+      "decision": "approved",
+      "by": "human",
+      "reference": "Mensagem do usuário de 2026-12-07 após a apresentação da prévia r3 (assistir-r3.mp4): \"aprovo, pode exportar e fazer o commit e push\".",
+      "at": "2026-12-07T06:13:35+00:00",
+      "artifact_sha256": "90f8df05d19b2fcf731b3ff4f6e4950c02589ac1f8c93e5a22a66074866dd05a"
     }
   ]
 }

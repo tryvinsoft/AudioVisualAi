@@ -7,7 +7,8 @@ Leia STUDIO.md, STATUS.md e ROADMAP.md. Nenhuma decisão necessária à continui
 3. Consulte `knowledge-search`, HOME e notas relevantes antes de adicionar técnicas ou ferramentas. `knowledge-check` e `knowledge-maturity` verificam a base; RAG é plano, não dependência implementada.
 4. Para projetos existentes, execute status/validate/plan e leia os dez arquivos. Os cinco `demo-*` são fixtures sem aprovação. As quatro `proposta-*` foram aprovadas e exportadas localmente; mudanças em storyboard, timeline ou assets exigem nova aprovação. Essa aprovação não autoriza publicação.
 5. `.venv/bin/python -m unittest discover -s testes -v` é a verificação do núcleo. VALIDACAO.md descreve o último resultado e os limites; não trocar testes mock por alegação de validação remota.
-6. `projetos/e-se-um-real-por-segundo` foi aprovado e exportado. Próxima tarefa: colher a avaliação de voz e mixagem; trocar a voz exige nova revisão e aprovação. O player do VS Code não reproduz AAC: para revisar nele, gerar uma cópia com áudio MP3. Não baixar modelos grandes ou ativar despesas sem autorização.
+6. `projetos/e-se-um-real-por-segundo` teve a r3 aprovada e exportada, com a voz Eduardo e 34,8s. O áudio veio do modelo de testes: antes de uso comercial, confirmar a licença, gerar no modelo pago e pedir nova aprovação. O player do VS Code não reproduz AAC: para revisar nele, gerar uma cópia com áudio MP3. Não baixar modelos grandes ou ativar despesas sem autorização.
+7. Voz remota: o usuário preenche `FISH_API_KEY` e/ou `ELEVENLABS_API_KEY` no `.env` local. Depois, `voice-status`, `voice-list` e `voice-estimate`; `voice-generate` só após autorização de custo, voz e texto. `fonte/montar.py` do Reel lê `voz.json` e recusa falas maiores que a cena.
 
 ## Decisões e cuidados
 

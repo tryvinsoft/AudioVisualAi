@@ -1,77 +1,102 @@
 [
  {
-  "a": 0,
-  "b": 39,
-  "html": "E se você ganhasse"
+  "a": 3,
+  "b": 46,
+  "html": "Cara, imagina cair"
  },
  {
-  "a": 39,
-  "b": 93,
-  "html": "<b>R$ 1 por segundo?</b>"
+  "a": 46,
+  "b": 86,
+  "html": "<b>R$ 1 por segundo</b>"
  },
  {
-  "a": 111,
-  "b": 133,
+  "a": 86,
+  "b": 128,
+  "html": "na sua <b>cabeça.</b>"
+ },
+ {
+  "a": 138,
+  "b": 171,
   "html": "Em um minuto,"
  },
  {
-  "a": 133,
-  "b": 178,
-  "html": "<b>60 reais.</b>"
- },
- {
-  "a": 178,
+  "a": 171,
   "b": 219,
-  "html": "Dá uma <b>pizza!</b>"
+  "html": "já deu <b>60 conto.</b>"
  },
  {
-  "a": 231,
-  "b": 251,
-  "html": "Em uma hora,"
+  "a": 219,
+  "b": 264,
+  "html": "Ó a <b>pizza</b> aí!"
  },
  {
-  "a": 251,
-  "b": 313,
+  "a": 273,
+  "b": 300,
+  "html": "Uma hora,"
+ },
+ {
+  "a": 300,
+  "b": 356,
   "html": "<b>3.600.</b>"
  },
  {
-  "a": 327,
-  "b": 350,
-  "html": "Em um dia,"
+  "a": 356,
+  "b": 402,
+  "html": "Ele nem tá<br>acreditando!"
  },
  {
-  "a": 350,
-  "b": 420,
-  "html": "mais de <b>86 mil!</b>"
+  "a": 408,
+  "b": 437,
+  "html": "Um dia?"
  },
  {
-  "a": 438,
-  "b": 472,
-  "html": "E em menos de<br><b>12 dias...</b>"
+  "a": 437,
+  "b": 491,
+  "html": "<b>86 mil.</b>"
  },
  {
-  "a": 472,
-  "b": 540,
-  "html": "você é <b>milionário!</b>"
+  "a": 491,
+  "b": 538,
+  "html": "Tchau, <b>quartinho!</b>"
  },
  {
-  "a": 564,
-  "b": 575,
-  "html": "Mas,"
+  "a": 549,
+  "b": 580,
+  "html": "Nem 12 dias"
  },
  {
-  "a": 575,
-  "b": 618,
-  "html": "e pra chegar a<br><b>1 bilhão?</b>"
+  "a": 580,
+  "b": 630,
+  "html": "e o cara tá<br><b>milionário.</b>"
  },
  {
-  "a": 660,
-  "b": 696,
-  "html": "Aí você ia esperar..."
+  "a": 630,
+  "b": 690,
+  "html": "Tem até <b>pato</b><br>na piscina!"
  },
  {
-  "a": 696,
-  "b": 771,
-  "html": "quase <b>32 anos.</b>"
+  "a": 705,
+  "b": 736,
+  "html": "Aí ele pensa:"
+ },
+ {
+  "a": 736,
+  "b": 792,
+  "html": "ah, <b>1 bilhão</b><br>é rapidinho..."
+ },
+ {
+  "a": 845,
+  "b": 897,
+  "html": "É... rapidinho nada."
+ },
+ {
+  "a": 897,
+  "b": 939,
+  "html": "Quase <b>32 anos.</b>"
+ },
+ {
+  "a": 948,
+  "b": 990,
+  "html": "Olha a <b>barba</b><br>do homem!"
  }
 ]

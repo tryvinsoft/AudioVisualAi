@@ -6,6 +6,7 @@ import numpy as np
 SR = 48000
 here = Path(__file__).parent
 cfg = json.loads((here / "tempos.json").read_text())
+A = [sum(s["dur"] for s in cfg["scenes"][:i]) for i in range(len(cfg["scenes"]))]  # início das cenas
 FPS, C = cfg["fps"], cfg["cues"]
 TOTAL = sum(s["dur"] for s in cfg["scenes"])
 rng = np.random.default_rng(7)
@@ -49,11 +50,14 @@ y += highpass(rng.normal(size=len(x)), 900) * env(x, .001, .03) * 1.5 + thud(1.6
 y += .12 * highpass(rng.normal(size=len(x)), 3500) * env(x, .05, .5); save("confete", y)
 x = t(.9); save("parada", sum(np.sin(2 * np.pi * np.cumsum(f * (1 - x / .9) ** 1.6) / SR) for f in (262, 330, 392)) * (1 - x / .9) ** .5)
 x = t(.09); save("tique", highpass(rng.normal(size=len(x)), 1500) * env(x, .0005, .008) + np.sin(2 * np.pi * 1900 * x) * env(x, .0005, .012), .6)
-sec = (C["m3600"] - 225) / FPS; x = t(sec + .5); y = np.zeros_like(x)  # chuva de moedas
+sec = (C["m3600"] - A[2] - 3) / FPS; x = t(sec + .5); y = np.zeros_like(x)  # chuva de moedas
 for i in range(48):
     k = int((i / 48) ** .7 * sec * SR); c = coin(.35, .85 + .5 * rng.random()); e = min(len(y), k + len(c)); y[k:e] += c[:e - k] * (.3 + .5 * rng.random())
 save("chuva", y, .7)
 x = t(1.2); y = lowpass(rng.normal(size=len(x)), 1400); save("vento", y * np.sin(np.pi * x / 1.2) ** 2)
+
+x = t(.34); f = 900 + 700 * np.sin(np.pi * x / .34); y = np.sin(2 * np.pi * np.cumsum(f) / SR)  # patinho de borracha
+save("pato", (y + .4 * np.sign(y)) * np.sin(np.pi * x / .34) ** .7, .6)
 
 # Trilha: marimba, baixo e percussão; cresce por cena, silencia na virada.
 N = int(TOTAL / FPS * SR); m = np.zeros(N + SR * 3)
@@ -73,7 +77,7 @@ while at < stop:
     if big: put(mar(hz(ch[(note + 1) % 3] + 24), .15), at, .13)
     if i % 4 == 0: put(bass(hz(ch[0] - 24)), at, .34)
     if i % 4 == 3: put(bass(hz(ch[2] - 24)), at, .2)
-    if at > 222 / FPS:
+    if at > A[2] / FPS:
         if i % 4 == 0: put(thud(.3, 130, 45), at, .42)
         if i % 2: h = t(.05); put(highpass(rng.normal(size=len(h)), 6000) * env(h, .0005, .012), at, .05)
         if big and i % 4 == 2: h = t(.16); put(highpass(rng.normal(size=len(h)), 1200) * env(h, .001, .045), at, .12)

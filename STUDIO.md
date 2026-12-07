@@ -59,6 +59,8 @@ O padrão é entregar rascunho para postagem manual. Publicar ou agendar exige a
 
 Cada movimento deve orientar atenção, revelar informação, motivar cortes e sustentar emoção. Evite apresentações de slides narradas. Busque peso, fluidez, consistência de personagem, composição e continuidade. Lip sync exige alinhamento de fala/visemas; abrir e fechar a boca aleatoriamente não satisfaz o requisito.
 
+Roteiros devem soar como fala brasileira natural, em tom semiformal por padrão: correto, leve e com poucas marcas de conversa. Gírias só quando o personagem ou o usuário pedir. Siga `conhecimento/storytelling/FALA-NATURAL.md`.
+
 Produza narração antes das animações dependentes. Separe fala, música, Foley, SFX e ambiência; posicione impactos no frame certo e preserve inteligibilidade. Confira clipping, volume, ruído e transições. Legendas devem respeitar tempo, contraste e áreas seguras, com SRT/VTT separados.
 
 Faça previews leves, inspeção de frames/contact sheets, decodificação, FPS, duração e mixagem. `qc` verifica aspectos técnicos e mede volume; não certifica narrativa, anatomia, voz ou qualidade cinematográfica. Não afirme ter ouvido áudio se só mediu metadados. Registre revisão perceptual pendente quando aplicável. Os fixtures de engenharia não representam a qualidade criativa final.

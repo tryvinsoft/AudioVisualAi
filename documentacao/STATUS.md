@@ -23,10 +23,10 @@ Fundação funcional, 42 skills compartilhadas e quatro demonstrativos aprovados
 - **Blender 3.0.1 corrigido:** o render saía preto porque o denoiser vinha ligado num pacote compilado sem OpenImageDenoise. O script agora o desliga quando falta suporte e rejeita imagens pretas. Sem denoiser, o ruído exige mais amostras; só a visualização Standard está disponível.
 - Disco com cerca de 149 GiB livres; RAM de 7,5 GiB.
 - RTX 3050 com 4 GiB de VRAM: Three.js renderizou 840 frames 1080×1920 via Chrome/Vulkan. Modelos de IA ainda não testados na GPU.
-- Fish Audio e ElevenLabs sem áudio real; FLUX e LTX sem pesos instalados.
+- Fish Audio e ElevenLabs com comandos de saldo, vozes, estimativa e geração com teto; consultas reais funcionaram nos dois. A Fish gerou falas de teste e cobrou também no modelo anunciado como grátis. O Reel r3, com a voz Eduardo, foi aprovado e exportado; o áudio é de teste, só para uso não comercial; FLUX e LTX sem pesos instalados.
 - Instagram somente em rascunho/manual; Publora, Apify e Pixfaro não configurados.
 - Nenhuma avaliação por audição. QC técnico não certifica qualidade artística.
 
 ## Próximo marco
 
-Colher a avaliação do usuário sobre voz e mixagem de `e-se-um-real-por-segundo` e preparar a publicação manual.
+Definir se `e-se-um-real-por-segundo` terá uso comercial, o que exige confirmar a licença e gerar a voz no modelo pago, e preparar a publicação manual.

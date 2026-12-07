@@ -14,4 +14,4 @@ Reel, TikTok e Shorts; público geral brasileiro; 28s; humor e surpresa. Mensage
 
 ## Reproduzir
 
-Gerar as falas de `fonte/narracao.json` com Piper (`v1.wav` a `v7.wav`), executar `fonte/audio.py PASTA`, `node fonte/render.mjs VIDEO.mp4` e `fonte/montar.py VOZ AUDIO VIDEO REVISAO`.
+Gerar as falas de `fonte/narracao.json` com Piper ou `voice-generate` (`v1.wav` a `v7.wav`), executar `fonte/audio.py PASTA`, `node fonte/render.mjs VIDEO.mp4` e `fonte/montar.py VOZ AUDIO VIDEO REVISAO`.

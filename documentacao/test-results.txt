@@ -93,8 +93,17 @@ test_relative_links_resolve_to_same_source_and_update_immediately (test_skills.S
 test_second_install_is_idempotent (test_skills.SkillInstallationTests) ... ok
 test_symlink_destination_is_not_followed (test_skills.SkillInstallationTests) ... ok
 test_untrusted_name_cannot_escape_skill_source (test_skills.SkillInstallationTests) ... ok
+test_changed_text_or_voice_requires_new_folder (test_voice.VoiceTests) ... ok
+test_conversion_failure_keeps_paid_audio (test_voice.VoiceTests) ... ok
+test_env_file_loads_only_voice_names_and_keeps_environment (test_voice.VoiceTests) ... ok
+test_estimate_uses_each_provider_unit (test_voice.VoiceTests) ... ok
+test_guards_block_before_synthesis (test_voice.VoiceTests) ... ok
+test_missing_or_malformed_key_never_leaks (test_voice.VoiceTests) ... ok
+test_rerun_after_failure_does_not_pay_twice (test_voice.VoiceTests) ... ok
+test_status_is_read_only_and_omits_account_ids (test_voice.VoiceTests) ... ok
+test_voice_lists_are_normalized (test_voice.VoiceTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 95 tests in 19.599s
+Ran 104 tests in 31.568s
 
 OK

@@ -82,7 +82,7 @@
       "installed": false,
       "research_confirmed": true,
       "pinned_revision": null,
-      "integration_status": "adapter_tested_live_pending",
+      "integration_status": "live_synthesis_tested_listening_pending",
       "requirements": [
         "FISH_API_KEY",
         "reference_id autorizado",
@@ -93,8 +93,8 @@
       "cost": "s3-pro US$15/M bytes UTF-8; s3-pro-free US$0 sujeito a fair use; confirmar preços no uso",
       "license": "Serviço sujeito a termos da conta; Fish Speech local tem licença própria",
       "limitations": [
-        "sem áudio real gerado",
-        "skills/API apresentam divergência de modelo padrão; enviar model sempre"
+        "skills/API apresentam divergência de modelo padrão; enviar model sempre",
+        "s3-pro-free cobrado a preço de s3-pro em 2026-12-07"
       ],
       "agents_compatible": [
         "codex",
@@ -103,10 +103,14 @@
       "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
       "tests_performed": [
         "Consulta documental oficial; não constitui execução real.",
-        "Contratos e guardas exercitados em testes/test_adapters.py; mocks não validam serviço/modelo real."
+        "Contratos e guardas exercitados em testes/test_adapters.py; mocks não validam serviço/modelo real.",
+        "Comandos voice-* exercitados em testes/test_voice.py com rede simulada.",
+        "Busca pública de vozes em português executada sem chave em 2026-12-07.",
+        "Síntese real de 21 falas em três vozes licenciadas em 2026-12-07; audição humana pendente."
       ],
       "tests_pending": [
-        "Artefato real mínimo, inspeção da saída e evidência registrada."
+        "Audição humana e escolha da voz.",
+        "Esclarecer a cobrança do s3-pro-free."
       ],
       "adapter_implemented": true
     },
@@ -138,7 +142,8 @@
       "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
       "tests_performed": [
         "Consulta documental oficial; não constitui execução real.",
-        "Contratos e guardas exercitados em testes/test_adapters.py; mocks não validam serviço/modelo real."
+        "Contratos e guardas exercitados em testes/test_adapters.py; mocks não validam serviço/modelo real.",
+        "Comandos voice-* exercitados em testes/test_voice.py com rede simulada."
       ],
       "tests_pending": [
         "Artefato real mínimo, inspeção da saída e evidência registrada."

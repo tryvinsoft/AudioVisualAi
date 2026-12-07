@@ -27,6 +27,26 @@ de caracteres por pedido. Não existe garantia de custo por esse limite; consult
 preço/modelo da conta antes de autorizar. Exceções omitem corpos de erro e segredos;
 redirecionamentos HTTP são recusados. Geração recebida ainda exige FFprobe e QC.
 
+### Narração por roteiro
+
+```bash
+python3 -m studio voice-status --provider fish --env-file .env        # chave e saldo, sem gerar
+python3 -m studio voice-list --provider elevenlabs --env-file .env    # vozes em português
+python3 -m studio voice-estimate --provider fish --script falas.json  # custo, sem rede
+python3 -m studio voice-generate projetos/NOME --provider fish --script falas.json \
+  --voice-id ID --output-dir .cache/NOME/voz --max-usd 0.01 --allow-paid --env-file .env
+```
+
+`falas.json` é uma lista de textos. `voice-generate` exige projeto com aprovação atual,
+teto em dólar e `--allow-paid`, usados só após o usuário autorizar custo, voz e texto.
+Cria `vN.mp3`, `vN.wav` (48 kHz mono) e `voz.json` com a proveniência. Se falhar no meio,
+repetir o comando reaproveita as falas já recebidas. Trocar texto, voz ou modelo exige
+pasta nova. `--env-file` lê somente as quatro variáveis de voz, e o ambiente prevalece.
+Preços ficam em `voice.py`, com fonte e data; modelos sem preço conferido são recusados.
+A estimativa não inclui plano, impostos ou câmbio. Na Fish, soma US$ 15 por milhão de bytes
+à tabela, conforme o débito observado com vozes licenciadas. O teto compara a estimativa,
+não o débito real: confira `voice-status` cerca de um minuto depois.
+
 `eleven_voices(search="Mario - Excited", timeout=20)` consulta a primeira página
 da conta em `/v2/voices`; preserve `has_more`/`next_page_token` e verifique a
 disponibilidade. O adaptador não assume identificador, timbre, licença ou preço

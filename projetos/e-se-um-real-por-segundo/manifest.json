@@ -3,8 +3,8 @@
   "id": "e-se-um-real-por-segundo",
   "title": "E se você ganhasse R$ 1 por segundo?",
   "created_at": "2026-12-07T05:24:14+00:00",
-  "updated_at": "2026-12-07T05:37:08+00:00",
-  "revision": 2,
+  "updated_at": "2026-12-07T06:14:06+00:00",
+  "revision": 4,
   "stage": "export",
   "history": [
     {
@@ -20,7 +20,21 @@
       "stage": "export",
       "summary": "Aprovado pelo usuário e exportado em 1080x1920, 840 frames a 30fps; QC técnico passou. Narração confirmada por transcrição e medição.",
       "next_action": "Colher avaliação do usuário sobre voz e mixagem; mudanças geram nova revisão."
+    },
+    {
+      "at": "2026-12-07T06:12:14+00:00",
+      "agent": "claude",
+      "stage": "preview",
+      "summary": "Revisão r3 de 34,8s com texto v3 e voz Eduardo (Fish, áudio de teste); ações, legendas e trilha sincronizadas; QC técnico passou; sem audição pelo agente nem aprovação.",
+      "next_action": "Usuário assistir previews/assistir-r3.mp4 e aprovar ou pedir ajustes; definir uso comercial antes da exportação."
+    },
+    {
+      "at": "2026-12-07T06:14:06+00:00",
+      "agent": "claude",
+      "stage": "export",
+      "summary": "Revisão r3 aprovada pelo usuário e exportada em 1080x1920, 1044 frames a 30fps, voz Eduardo; QC técnico passou.",
+      "next_action": "Definir se haverá uso comercial antes de publicar; preparar legenda para publicação manual."
     }
   ],
-  "next_action": "Colher avaliação do usuário sobre voz e mixagem; mudanças geram nova revisão."
+  "next_action": "Definir se haverá uso comercial antes de publicar; preparar legenda para publicação manual."
 }
