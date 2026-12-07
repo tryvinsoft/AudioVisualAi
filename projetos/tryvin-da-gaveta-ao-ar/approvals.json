@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "approvals": [
+    {
+      "subject": "storyboard",
+      "decision": "approved",
+      "by": "human",
+      "reference": "Mensagem do usuário de 2026-12-07 17:29 UTC, \"Sim\", em resposta à pergunta se aprova as cenas como estão na prévia r1 e o gasto de até US$ 0,05 na Fish com a voz Eduardo.",
+      "at": "2026-12-07T17:29:15+00:00",
+      "artifact_sha256": "f9541ccb646d1f111b1992f0c47e363597aad94c0cf194a105b0d92ef200225b"
+    }
+  ]
+}

@@ -107,6 +107,7 @@ def _groups(words, size, gap=.6):
 @effect("legenda-palavra", "Legenda palavra a palavra", "fala", "Grupos de uma a quatro palavras, com a palavra falada em evidência.",
         {"palavras": Param("words", [{"text": "Cada", "start": .0, "end": .3}, {"text": "palavra", "start": .3, "end": .8}, {"text": "entra", "start": .9, "end": 1.2}, {"text": "na hora", "start": 1.2, "end": 1.8}], "Transcrição com tempos relativos ao evento"),
          "por_grupo": Param("integer", 3, "Palavras por grupo", 1, 6), "y": Y(.66), "tamanho": SIZE(.065), "realce": Param("bool", True, "Colorir a palavra atual"),
+         "contorno": Param("color", "#0b0d10", "Cor do contorno; em fundo claro use a cor do fundo"),
          "maiusculas": Param("bool", False, "Converter para maiúsculas")},
         ["Talking head", "Reels", "Cortes de podcast"], ["A precisão é a da transcrição; revise texto e tempos.", "Grupos largos reduzem a fonte."],
         inspired_by="Legenda de 1 a 3 palavras da folha de tutorial de Fernando DS")
@@ -128,7 +129,7 @@ def captions(image, ctx, p):
         for text, word in zip(texts, group):
             active = p["realce"] and word["start"] - 1e-9 <= ctx.t < max(word["end"], word["start"] + 1 / ctx.fps)
             draw.text((x, image.height * p["y"]), text, font=face, fill=p["destaque"] if active else p["texto_cor"], anchor="lm",
-                      stroke_width=max(1, round(size * .07)), stroke_fill="#0b0d10")
+                      stroke_width=max(1, round(size * .07)), stroke_fill=p["contorno"])
             x += face.getlength(text + " ")
         return result
     return image
