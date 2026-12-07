@@ -21,3 +21,19 @@
 18. **`software-commercial` aponta para o workflow existente**, em vez de criar outra versão.
 19. **RAG textual antecipado:** por decisão do usuário, o piloto começou antes dos sinais de necessidade da decisão 10. Índice SQLite/FTS5 derivado e embeddings por Ollama local, sem dependência nova. Alternativa adiada: banco vetorial dedicado, sem necessidade demonstrada no volume atual. Busca híbrida com `embeddinggemma:300m` adotada após comparar três modelos: 45 de 54 acertos entre os cinco primeiros, contra 29 do BM25.
 20. **Vozes locais por um contrato único:** VoiceStudio e Chatterbox usam `/v1/audio/speech` em loopback. O Chatterbox roda em ambiente próprio, com um servidor pequeno, para não levar PyTorch ao núcleo. Só entram modelos com licença dos pesos conferida. Alternativa rejeitada: usar o motor ativo do VoiceStudio, que pode ser o não comercial.
+
+## Agência multiagentes — 2026-12-07
+
+Contexto em [AGENCIA_AUDITORIA](AGENCIA_AUDITORIA.md). As decisões 21 a 25 e 28 já têm código; as demais orientam as próximas fases e podem mudar com a revisão do usuário.
+
+21. **Agente é papel, não processo próprio:** permissões, entradas e saídas ficam em `workflows/agencia/agency.json`; Claude Code ou Codex executa. Alternativa rejeitada: framework de agentes ou SDK no núcleo, que prenderia o estúdio a um fornecedor e duplicaria as skills. Consequência: nada roda sozinho até existir execução agendada e restrita.
+22. **Um schema para todos os contratos:** tipos compartilhados em `agency.schema.json`, validados por nome. Alternativa rejeitada: um arquivo por contrato, com definições repetidas.
+23. **Referência por versão e hash:** um documento alterado vira nova versão e não herda revisão ou aprovação. Estende a decisão 8.
+24. **Sem campo para métrica privada de concorrente:** o schema recusa gasto, receita, conversão e ROAS de terceiros, em vez de confiar só na instrução.
+25. **Resultado externo desconhecido para o fluxo:** `uncertain` exige conferência e nunca repete sozinho. Alternativa rejeitada: repetição automática, que poderia duplicar post ou cobrança. Estende a decisão 13.
+26. **SQLite para a fila, JSON para os documentos:** transações e chave única sem serviço novo; arquivos continuam legíveis e versionáveis. Alternativas rejeitadas: Redis, Celery ou Temporal, desnecessários em uma máquina; só arquivos, que tornam frágil a disputa por tarefas.
+27. **Coleta assistida onde não há API permitida:** a API da Biblioteca de Anúncios não cobre anúncios comerciais só do Brasil, e a Research API do TikTok exclui uso comercial. Alternativa rejeitada: raspagem como padrão, pelo risco de violar termos e pela fragilidade.
+28. **Critério não avaliado impede aprovação:** o Revisor não recebe nota presumida para som ou outro aspecto que não percebe.
+29. **Buffer antes das APIs de publicação:** o canal já está ligado e dispensa aplicativo próprio. Custo: só o Claude alcança o conector; o recibo no repositório mantém a continuidade.
+30. **Remotion não entra agora:** não há uso no repositório e HyperFrames, Three.js e o motor próprio atendem. Reavaliar diante de um caso concreto, conferindo a licença.
+31. **Autonomia cresce por evidência:** padrão assistido; níveis superiores dependem de processos restritos, política aprovada e histórico.

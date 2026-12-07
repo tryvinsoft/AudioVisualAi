@@ -1,0 +1,568 @@
+{
+ "note": "Dados inventados para mostrar e testar os contratos. Não são pesquisa, produção ou resultado real.",
+ "brand": {
+  "schema_version": "1.0",
+  "id": "marca-ficticia",
+  "name": "Marca Fictícia",
+  "visual_identities": [
+   "neutro-grafite"
+  ],
+  "audience": "Pequenos negócios",
+  "voice": "Clara e semiformal",
+  "products": [
+   "Sistema de pedidos"
+  ],
+  "competitors": [
+   {
+    "name": "Concorrente fictício",
+    "url": "https://example.com"
+   }
+  ],
+  "goals": [
+   "Gerar conversas"
+  ],
+  "budget": {
+   "ai_monthly": null,
+   "ads_monthly": null
+  },
+  "channels": [
+   {
+    "platform": "instagram",
+    "handle": "@marca.ficticia",
+    "mode": "manual"
+   }
+  ],
+  "credential_refs": {
+   "youtube": "MARCA_FICTICIA_YOUTUBE_API_KEY"
+  },
+  "confidential": false
+ },
+ "task": {
+  "schema_version": "1.0",
+  "id": "tarefa-dossier",
+  "brand_id": "marca-ficticia",
+  "assignee": "market-intelligence",
+  "requested_by": "director",
+  "objective": "Produzir o dossiê orgânico da semana",
+  "priority": 50,
+  "inputs": [],
+  "depends_on": [],
+  "status": "queued",
+  "expected_outputs": [
+   "dossier"
+  ],
+  "version": 1,
+  "idempotency_key": "marca-ficticia:dossie-organico:2026-01-05",
+  "capabilities": [
+   "assisted-research"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "estimated_cost": null,
+  "actual_cost": null,
+  "approval": {
+   "required": false,
+   "reason": "Somente leitura",
+   "granted": null
+  },
+  "history": [
+   {
+    "at": "2026-01-05T12:00:00+00:00",
+    "actor": "director",
+    "from": null,
+    "to": "queued",
+    "note": "Criada"
+   }
+  ]
+ },
+ "event": {
+  "schema_version": "1.0",
+  "id": "evento-1",
+  "brand_id": "marca-ficticia",
+  "task_id": "tarefa-dossier",
+  "at": "2026-01-05T12:00:00+00:00",
+  "actor": "director",
+  "type": "task-created",
+  "data": {}
+ },
+ "artifacts": [
+  {
+   "schema_version": "1.0",
+   "kind": "dossier",
+   "id": "exemplo-dossier",
+   "brand_id": "marca-ficticia",
+   "version": 1,
+   "created_at": "2026-01-05T12:00:00+00:00",
+   "produced_by": "market-intelligence",
+   "task_id": "tarefa-dossier",
+   "content": {
+    "type": "organic",
+    "period": {
+     "from": "2026-01-01",
+     "to": "2026-01-05"
+    },
+    "sources": [
+     "Consulta assistida"
+    ],
+    "references": [
+     {
+      "id": "ref-1",
+      "url": "https://example.com/video",
+      "author": "Autor fictício",
+      "platform": "youtube",
+      "niche": "software",
+      "metrics": {
+       "views": 1200
+      },
+      "evidence": [
+       {
+        "source": "Página pública fictícia",
+        "observed_at": "2026-01-05T12:00:00+00:00",
+        "method": "human",
+        "url": "https://example.com/video"
+       }
+      ],
+      "findings": [
+       {
+        "statement": "O vídeo abre com uma pergunta.",
+        "nature": "fact",
+        "confidence": "high",
+        "evidence": [
+         {
+          "source": "Página pública fictícia",
+          "observed_at": "2026-01-05T12:00:00+00:00",
+          "method": "human",
+          "url": "https://example.com/video"
+         }
+        ]
+       },
+       {
+        "statement": "A pergunta pode ter ajudado a retenção.",
+        "nature": "hypothesis",
+        "confidence": "low",
+        "evidence": []
+       }
+      ],
+      "duration_seconds": 30,
+      "hook": "Pergunta direta"
+     }
+    ],
+    "patterns": [
+     {
+      "statement": "A pergunta pode ter ajudado a retenção.",
+      "nature": "hypothesis",
+      "confidence": "low",
+      "evidence": []
+     }
+    ],
+    "opportunities": [
+     {
+      "statement": "A pergunta pode ter ajudado a retenção.",
+      "nature": "hypothesis",
+      "confidence": "low",
+      "evidence": []
+     }
+    ],
+    "gaps": [
+     "Retenção não é pública."
+    ]
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "kind": "script",
+   "id": "exemplo-script",
+   "brand_id": "marca-ficticia",
+   "version": 1,
+   "created_at": "2026-01-05T12:00:00+00:00",
+   "produced_by": "market-intelligence",
+   "task_id": "tarefa-script",
+   "content": {
+    "title": "Exemplo",
+    "dossier": {
+     "kind": "dossier",
+     "id": "exemplo-dossier",
+     "version": 1,
+     "sha256": "b6287cab445f73df38b2b0ec36ca954f40d27890a90cc32ec51b70293f9ebcf4"
+    },
+    "reference_ids": [
+     "ref-1"
+    ],
+    "hook": "Você ainda anota pedidos no papel?",
+    "beats": [
+     {
+      "purpose": "gancho",
+      "speech": "Você ainda anota pedidos no papel?",
+      "visual": "Caderno cheio"
+     }
+    ],
+    "cta": "Fale com a gente",
+    "originality_note": "Usa só o princípio da pergunta inicial."
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "kind": "content-brief",
+   "id": "exemplo-content-brief",
+   "brand_id": "marca-ficticia",
+   "version": 1,
+   "created_at": "2026-01-05T12:00:00+00:00",
+   "produced_by": "social-media",
+   "task_id": "tarefa-content-brief",
+   "content": {
+    "objective": "Gerar conversas",
+    "audience": "Pequenos negócios",
+    "platform": "instagram",
+    "format": "vertical",
+    "duration_seconds": 30,
+    "distribution": "organic",
+    "script": {
+     "kind": "script",
+     "id": "exemplo-script",
+     "version": 1,
+     "sha256": "ca835fcc316e615f052e8705cdd1687c21b8817bc32e2eafce8a957299b8a9fb"
+    },
+    "narration": "Voz calma, semiformal",
+    "visual_direction": "Objetos reais e interface",
+    "references": [
+     "https://example.com/video"
+    ],
+    "visual_identity": "neutro-grafite",
+    "style_sheet": "comercial-saas",
+    "cta": "Fale com a gente",
+    "schedule": {
+     "draft_due": "2026-01-10",
+     "publish_on": null
+    },
+    "expected_metrics": [
+     {
+      "name": "comentarios",
+      "target": null,
+      "basis": "Sem histórico para definir meta."
+     }
+    ]
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "kind": "production",
+   "id": "exemplo-production",
+   "brand_id": "marca-ficticia",
+   "version": 1,
+   "created_at": "2026-01-05T12:00:00+00:00",
+   "produced_by": "video-editor",
+   "task_id": "tarefa-production",
+   "content": {
+    "project_id": "producao-ficticia",
+    "brief": {
+     "kind": "content-brief",
+     "id": "exemplo-content-brief",
+     "version": 1,
+     "sha256": "b6ba2e01de32c98cbeefd4ed31d841a68d26baad1e43c873d43222d4c9179489"
+    },
+    "storyboard_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "media": [
+     {
+      "path": "previews/exemplo.mp4",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "qc_path": "previews/exemplo.qc.json"
+     }
+    ],
+    "attempt": 1
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "kind": "review-report",
+   "id": "exemplo-review-report",
+   "brand_id": "marca-ficticia",
+   "version": 1,
+   "created_at": "2026-01-05T12:00:00+00:00",
+   "produced_by": "reviewer",
+   "task_id": "tarefa-review-report",
+   "content": {
+    "production": {
+     "kind": "production",
+     "id": "exemplo-production",
+     "version": 1,
+     "sha256": "fc78ede3336f260432e9e43cf154696f5c82d0f5f7c4978e6b5b727ee464226b"
+    },
+    "attempt": 1,
+    "criteria": [
+     {
+      "id": "visual-quality",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "audio-quality",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "language",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "legibility",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "composition",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "storytelling",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "clarity",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "sync",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "pacing",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "brand-identity",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "hook",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "cta",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "retention-potential",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "script-consistency",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "copyright",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "platform-policy",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "factual-accuracy",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     },
+     {
+      "id": "technical-export",
+      "score": 95,
+      "method": "human",
+      "note": "Exemplo"
+     }
+    ],
+    "issues": [],
+    "score": 95.0,
+    "verdict": "approved"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "kind": "publication",
+   "id": "exemplo-publication",
+   "brand_id": "marca-ficticia",
+   "version": 1,
+   "created_at": "2026-01-05T12:00:00+00:00",
+   "produced_by": "social-media",
+   "task_id": "tarefa-publication",
+   "content": {
+    "platform": "instagram",
+    "account": "@marca.ficticia",
+    "review": {
+     "kind": "review-report",
+     "id": "exemplo-review-report",
+     "version": 1,
+     "sha256": "31e3fde8bd7882e8f45e23089df3185eda36cef4e1ef32bfa2cd3ef6092223c6"
+    },
+    "media_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "text": "Legenda de exemplo",
+    "scheduled_at": null,
+    "state": "draft"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "kind": "campaign-plan",
+   "id": "exemplo-campaign-plan",
+   "brand_id": "marca-ficticia",
+   "version": 1,
+   "created_at": "2026-01-05T12:00:00+00:00",
+   "produced_by": "traffic-manager",
+   "task_id": "tarefa-campaign-plan",
+   "content": {
+    "platform": "meta",
+    "objective": "Conversas",
+    "review": {
+     "kind": "review-report",
+     "id": "exemplo-review-report",
+     "version": 1,
+     "sha256": "31e3fde8bd7882e8f45e23089df3185eda36cef4e1ef32bfa2cd3ef6092223c6"
+    },
+    "autonomy": "assisted",
+    "initial_status": "PAUSED",
+    "daily_budget": {
+     "currency": "BRL",
+     "micros": 20000000
+    },
+    "total_budget": {
+     "currency": "BRL",
+     "micros": 100000000
+    },
+    "audience": "Pequenos negócios no Brasil",
+    "placements": [
+     "instagram-reels"
+    ],
+    "hypothesis": "A pergunta inicial atrai donos de negócio.",
+    "stop_rules": [
+     "Parar ao atingir o total."
+    ],
+    "creatives": [
+     {
+      "media_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "text": "Texto de exemplo",
+      "cta": "Enviar mensagem"
+     }
+    ]
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "kind": "metrics-report",
+   "id": "exemplo-metrics-report",
+   "brand_id": "marca-ficticia",
+   "version": 1,
+   "created_at": "2026-01-05T12:00:00+00:00",
+   "produced_by": "performance-analyst",
+   "task_id": "tarefa-metrics-report",
+   "content": {
+    "subject": "exemplo-publication",
+    "from": "2026-01-06T00:00:00+00:00",
+    "to": "2026-01-13T00:00:00+00:00",
+    "metrics": [
+     {
+      "name": "views",
+      "value": 300,
+      "unit": "count",
+      "evidence": {
+       "source": "Página pública fictícia",
+       "observed_at": "2026-01-05T12:00:00+00:00",
+       "method": "human",
+       "url": "https://example.com/video"
+      }
+     }
+    ],
+    "missing": [
+     "Retenção por trecho"
+    ],
+    "findings": [
+     {
+      "statement": "A pergunta pode ter ajudado a retenção.",
+      "nature": "hypothesis",
+      "confidence": "low",
+      "evidence": []
+     }
+    ]
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "kind": "learning",
+   "id": "exemplo-learning",
+   "brand_id": "marca-ficticia",
+   "version": 1,
+   "created_at": "2026-01-05T12:00:00+00:00",
+   "produced_by": "performance-analyst",
+   "task_id": "tarefa-learning",
+   "content": {
+    "finding": {
+     "statement": "A pergunta pode ter ajudado a retenção.",
+     "nature": "hypothesis",
+     "confidence": "low",
+     "evidence": []
+    },
+    "reports": [
+     {
+      "kind": "metrics-report",
+      "id": "exemplo-metrics-report",
+      "version": 1,
+      "sha256": "8cf2608a6159586e66cc9264fb6aa21f5954d2a97c6a0049f52de8fab0facd13"
+     }
+    ],
+    "recipients": [
+     "market-intelligence",
+     "social-media"
+    ],
+    "proposed_change": "Testar duas aberturas com o mesmo corpo.",
+    "state": "proposed"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "kind": "operations-report",
+   "id": "exemplo-operations-report",
+   "brand_id": "marca-ficticia",
+   "version": 1,
+   "created_at": "2026-01-05T12:00:00+00:00",
+   "produced_by": "director",
+   "task_id": "tarefa-operations-report",
+   "content": {
+    "from": "2026-01-05T00:00:00+00:00",
+    "to": "2026-01-12T00:00:00+00:00",
+    "tasks": {
+     "succeeded": 9
+    },
+    "costs": [],
+    "pending_approvals": [],
+    "failures": [],
+    "recommendations": []
+   }
+  }
+ ]
+}

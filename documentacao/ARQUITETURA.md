@@ -16,7 +16,7 @@ flowchart LR
   P --> K
 ```
 
-`storage.py` oferece escrita atômica e journal para alterações de vários arquivos; `project.py` gera estado/handoff, checkpoint e aprovação; `validation.py` combina JSON Schema 2020-12 com intervalos/IDs/checksums. `render.py` monta cenas e mixa áudio; `motion/` gera frames programáticos. `reference.py` produz evidências locais e proposta de planejamento. `knowledge.py` consulta o Vault; não há RAG implementado.
+`storage.py` oferece escrita atômica e journal para alterações de vários arquivos; `project.py` gera estado/handoff, checkpoint e aprovação; `validation.py` combina JSON Schema 2020-12 com intervalos/IDs/checksums. `render.py` monta cenas e mixa áudio; `motion/` gera frames programáticos. `reference.py` produz evidências locais e proposta de planejamento. `knowledge.py` consulta o Vault e `rag.py` faz a busca híbrida. `agency.py` valida os contratos da [agência multiagentes](AGENCIA_ARQUITETURA.md), ainda sem agentes ativos.
 
 ## Persistência
 

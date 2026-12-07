@@ -1,0 +1,1921 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://ai-video-studio.local/schemas/agency.schema.json",
+ "title": "agency",
+ "description": "Contratos entre os agentes. Validar por tipo com core/studio/agency.py: $defs/task, event, brand e cada artifact_kind.",
+ "$defs": {
+  "text": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+  },
+  "datetime": {
+   "type": "string",
+   "format": "date-time",
+   "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$"
+  },
+  "sha256": {
+   "type": "string",
+   "pattern": "^[a-f0-9]{64}$"
+  },
+  "url": {
+   "type": "string",
+   "pattern": "^https?://[^\\s]+$"
+  },
+  "agent_id": {
+   "enum": [
+    "director",
+    "market-intelligence",
+    "social-media",
+    "video-editor",
+    "reviewer",
+    "traffic-manager",
+    "performance-analyst"
+   ]
+  },
+  "requester": {
+   "anyOf": [
+    {
+     "$ref": "#/$defs/agent_id"
+    },
+    {
+     "const": "human"
+    }
+   ]
+  },
+  "artifact_kind": {
+   "enum": [
+    "dossier",
+    "script",
+    "content-brief",
+    "production",
+    "review-report",
+    "publication",
+    "campaign-plan",
+    "metrics-report",
+    "learning",
+    "operations-report"
+   ]
+  },
+  "money": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "currency",
+    "micros"
+   ],
+   "properties": {
+    "currency": {
+     "type": "string",
+     "pattern": "^[A-Z]{3}$"
+    },
+    "micros": {
+     "type": "integer",
+     "minimum": 0
+    }
+   }
+  },
+  "artifact_ref": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "kind",
+    "id",
+    "version",
+    "sha256"
+   ],
+   "properties": {
+    "kind": {
+     "$ref": "#/$defs/artifact_kind"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "sha256": {
+     "$ref": "#/$defs/sha256"
+    }
+   }
+  },
+  "evidence": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "source",
+    "observed_at",
+    "method"
+   ],
+   "properties": {
+    "source": {
+     "$ref": "#/$defs/text"
+    },
+    "observed_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "method": {
+     "enum": [
+      "api",
+      "connector",
+      "browser",
+      "human",
+      "local-tool"
+     ]
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "file": {
+     "$ref": "#/$defs/text"
+    }
+   }
+  },
+  "finding": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "statement",
+    "nature",
+    "confidence",
+    "evidence"
+   ],
+   "properties": {
+    "statement": {
+     "$ref": "#/$defs/text"
+    },
+    "nature": {
+     "enum": [
+      "fact",
+      "hypothesis"
+     ]
+    },
+    "confidence": {
+     "enum": [
+      "low",
+      "medium",
+      "high"
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     }
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "nature": {
+        "const": "fact"
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "evidence": {
+        "minItems": 1
+       }
+      }
+     }
+    }
+   ]
+  },
+  "metric": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "name",
+    "value",
+    "unit",
+    "evidence"
+   ],
+   "properties": {
+    "name": {
+     "$ref": "#/$defs/text"
+    },
+    "value": {
+     "type": "number"
+    },
+    "unit": {
+     "$ref": "#/$defs/text"
+    },
+    "evidence": {
+     "$ref": "#/$defs/evidence"
+    }
+   }
+  },
+  "public_metrics": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "views": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "likes": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "comments": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "shares": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "saves": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "active_ads": {
+     "type": "integer",
+     "minimum": 0
+    }
+   }
+  },
+  "reference": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "id",
+    "url",
+    "author",
+    "platform",
+    "niche",
+    "metrics",
+    "evidence",
+    "findings"
+   ],
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "author": {
+     "$ref": "#/$defs/text"
+    },
+    "platform": {
+     "enum": [
+      "instagram",
+      "tiktok",
+      "youtube",
+      "facebook",
+      "other"
+     ]
+    },
+    "niche": {
+     "$ref": "#/$defs/text"
+    },
+    "metrics": {
+     "$ref": "#/$defs/public_metrics"
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/evidence"
+     },
+     "minItems": 1
+    },
+    "findings": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/finding"
+     }
+    },
+    "published_at": {
+     "type": "string",
+     "format": "date"
+    },
+    "active_since": {
+     "type": "string",
+     "format": "date"
+    },
+    "duration_seconds": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "hook": {
+     "$ref": "#/$defs/text"
+    },
+    "narrative": {
+     "$ref": "#/$defs/text"
+    },
+    "offer": {
+     "$ref": "#/$defs/text"
+    },
+    "cta": {
+     "$ref": "#/$defs/text"
+    },
+    "audiovisual": {
+     "$ref": "#/$defs/text"
+    },
+    "adaptation": {
+     "$ref": "#/$defs/text"
+    }
+   }
+  },
+  "issue": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "criterion",
+    "severity",
+    "category",
+    "problem",
+    "reason",
+    "fix",
+    "assignee"
+   ],
+   "properties": {
+    "criterion": {
+     "$ref": "#/$defs/id"
+    },
+    "severity": {
+     "enum": [
+      "critical",
+      "major",
+      "minor"
+     ]
+    },
+    "problem": {
+     "$ref": "#/$defs/text"
+    },
+    "reason": {
+     "$ref": "#/$defs/text"
+    },
+    "fix": {
+     "$ref": "#/$defs/text"
+    },
+    "assignee": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "start_frame": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "end_frame": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "category": {
+     "enum": [
+      "copyright",
+      "false-information",
+      "brand-identity",
+      "compliance",
+      "quality"
+     ]
+    }
+   },
+   "dependentRequired": {
+    "start_frame": [
+     "end_frame"
+    ],
+    "end_frame": [
+     "start_frame"
+    ]
+   }
+  },
+  "approval": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "by",
+    "reference",
+    "at",
+    "subject_sha256"
+   ],
+   "properties": {
+    "by": {
+     "const": "human"
+    },
+    "reference": {
+     "$ref": "#/$defs/text"
+    },
+    "at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "subject_sha256": {
+     "$ref": "#/$defs/sha256"
+    },
+    "spend_limit": {
+     "$ref": "#/$defs/money"
+    },
+    "expires_at": {
+     "$ref": "#/$defs/datetime"
+    }
+   }
+  },
+  "dossier": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "version",
+    "created_at",
+    "produced_by",
+    "task_id",
+    "kind",
+    "content"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "created_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "produced_by": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "task_id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "dossier"
+    },
+    "content": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "type",
+      "period",
+      "sources",
+      "references",
+      "patterns",
+      "opportunities",
+      "gaps"
+     ],
+     "properties": {
+      "type": {
+       "enum": [
+        "organic",
+        "ads"
+       ]
+      },
+      "period": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "from",
+        "to"
+       ],
+       "properties": {
+        "from": {
+         "type": "string",
+         "format": "date"
+        },
+        "to": {
+         "type": "string",
+         "format": "date"
+        }
+       }
+      },
+      "sources": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/text"
+       },
+       "minItems": 1
+      },
+      "references": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/reference"
+       }
+      },
+      "patterns": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/finding"
+       }
+      },
+      "opportunities": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/finding"
+       }
+      },
+      "gaps": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/text"
+       }
+      }
+     }
+    }
+   }
+  },
+  "script": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "version",
+    "created_at",
+    "produced_by",
+    "task_id",
+    "kind",
+    "content"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "created_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "produced_by": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "task_id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "script"
+    },
+    "content": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "title",
+      "dossier",
+      "reference_ids",
+      "hook",
+      "beats",
+      "cta",
+      "originality_note"
+     ],
+     "properties": {
+      "title": {
+       "$ref": "#/$defs/text"
+      },
+      "dossier": {
+       "$ref": "#/$defs/artifact_ref"
+      },
+      "reference_ids": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/id"
+       },
+       "minItems": 1
+      },
+      "hook": {
+       "$ref": "#/$defs/text"
+      },
+      "beats": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "purpose",
+         "speech",
+         "visual"
+        ],
+        "properties": {
+         "purpose": {
+          "$ref": "#/$defs/text"
+         },
+         "speech": {
+          "$ref": "#/$defs/text"
+         },
+         "visual": {
+          "$ref": "#/$defs/text"
+         }
+        }
+       },
+       "minItems": 1
+      },
+      "cta": {
+       "$ref": "#/$defs/text"
+      },
+      "originality_note": {
+       "$ref": "#/$defs/text"
+      }
+     }
+    }
+   }
+  },
+  "content-brief": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "version",
+    "created_at",
+    "produced_by",
+    "task_id",
+    "kind",
+    "content"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "created_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "produced_by": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "task_id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "content-brief"
+    },
+    "content": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "objective",
+      "audience",
+      "platform",
+      "format",
+      "duration_seconds",
+      "distribution",
+      "script",
+      "narration",
+      "visual_direction",
+      "references",
+      "visual_identity",
+      "style_sheet",
+      "cta",
+      "schedule",
+      "expected_metrics"
+     ],
+     "properties": {
+      "objective": {
+       "$ref": "#/$defs/text"
+      },
+      "audience": {
+       "$ref": "#/$defs/text"
+      },
+      "platform": {
+       "enum": [
+        "instagram",
+        "tiktok",
+        "youtube",
+        "facebook",
+        "other"
+       ]
+      },
+      "format": {
+       "enum": [
+        "vertical",
+        "horizontal",
+        "quadrado",
+        "feed",
+        "4k"
+       ]
+      },
+      "duration_seconds": {
+       "type": "number",
+       "exclusiveMinimum": 0
+      },
+      "distribution": {
+       "enum": [
+        "organic",
+        "paid",
+        "both"
+       ]
+      },
+      "script": {
+       "$ref": "#/$defs/artifact_ref"
+      },
+      "narration": {
+       "$ref": "#/$defs/text"
+      },
+      "visual_direction": {
+       "$ref": "#/$defs/text"
+      },
+      "references": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/text"
+       }
+      },
+      "visual_identity": {
+       "$ref": "#/$defs/id"
+      },
+      "style_sheet": {
+       "$ref": "#/$defs/id"
+      },
+      "cta": {
+       "$ref": "#/$defs/text"
+      },
+      "schedule": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "draft_due",
+        "publish_on"
+       ],
+       "properties": {
+        "draft_due": {
+         "type": "string",
+         "format": "date"
+        },
+        "publish_on": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "format": "date"
+        }
+       }
+      },
+      "expected_metrics": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "name",
+         "target",
+         "basis"
+        ],
+        "properties": {
+         "name": {
+          "$ref": "#/$defs/text"
+         },
+         "target": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "basis": {
+          "$ref": "#/$defs/text"
+         }
+        }
+       },
+       "minItems": 1
+      },
+      "caption": {
+       "$ref": "#/$defs/text"
+      }
+     }
+    }
+   }
+  },
+  "production": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "version",
+    "created_at",
+    "produced_by",
+    "task_id",
+    "kind",
+    "content"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "created_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "produced_by": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "task_id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "production"
+    },
+    "content": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "project_id",
+      "brief",
+      "storyboard_sha256",
+      "media",
+      "attempt"
+     ],
+     "properties": {
+      "project_id": {
+       "$ref": "#/$defs/id"
+      },
+      "brief": {
+       "$ref": "#/$defs/artifact_ref"
+      },
+      "storyboard_sha256": {
+       "$ref": "#/$defs/sha256"
+      },
+      "media": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "path",
+         "sha256",
+         "qc_path"
+        ],
+        "properties": {
+         "path": {
+          "$ref": "#/$defs/text"
+         },
+         "sha256": {
+          "$ref": "#/$defs/sha256"
+         },
+         "qc_path": {
+          "$ref": "#/$defs/text"
+         }
+        }
+       },
+       "minItems": 1
+      },
+      "attempt": {
+       "type": "integer",
+       "minimum": 1
+      }
+     }
+    }
+   }
+  },
+  "review-report": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "version",
+    "created_at",
+    "produced_by",
+    "task_id",
+    "kind",
+    "content"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "created_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "produced_by": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "task_id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "review-report"
+    },
+    "content": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "production",
+      "attempt",
+      "criteria",
+      "issues",
+      "score",
+      "verdict"
+     ],
+     "properties": {
+      "production": {
+       "$ref": "#/$defs/artifact_ref"
+      },
+      "attempt": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "criteria": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "id",
+         "score",
+         "method",
+         "note"
+        ],
+        "properties": {
+         "id": {
+          "$ref": "#/$defs/id"
+         },
+         "score": {
+          "type": [
+           "number",
+           "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+         },
+         "method": {
+          "enum": [
+           "tool",
+           "agent",
+           "human",
+           "pending"
+          ]
+         },
+         "note": {
+          "$ref": "#/$defs/text"
+         }
+        }
+       },
+       "minItems": 1
+      },
+      "issues": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/issue"
+       }
+      },
+      "score": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "minimum": 0,
+       "maximum": 100
+      },
+      "verdict": {
+       "enum": [
+        "approved",
+        "changes-requested",
+        "rejected",
+        "pending-human"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "publication": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "version",
+    "created_at",
+    "produced_by",
+    "task_id",
+    "kind",
+    "content"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "created_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "produced_by": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "task_id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "publication"
+    },
+    "content": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "platform",
+      "account",
+      "review",
+      "media_sha256",
+      "text",
+      "scheduled_at",
+      "state"
+     ],
+     "properties": {
+      "platform": {
+       "enum": [
+        "instagram",
+        "tiktok",
+        "youtube",
+        "facebook",
+        "other"
+       ]
+      },
+      "account": {
+       "$ref": "#/$defs/text"
+      },
+      "review": {
+       "$ref": "#/$defs/artifact_ref"
+      },
+      "media_sha256": {
+       "$ref": "#/$defs/sha256"
+      },
+      "text": {
+       "$ref": "#/$defs/text"
+      },
+      "scheduled_at": {
+       "anyOf": [
+        {
+         "$ref": "#/$defs/datetime"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "state": {
+       "enum": [
+        "draft",
+        "approved",
+        "submitted",
+        "published",
+        "failed",
+        "uncertain"
+       ]
+      },
+      "external_id": {
+       "$ref": "#/$defs/text"
+      },
+      "url": {
+       "$ref": "#/$defs/url"
+      }
+     }
+    }
+   }
+  },
+  "campaign-plan": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "version",
+    "created_at",
+    "produced_by",
+    "task_id",
+    "kind",
+    "content"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "created_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "produced_by": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "task_id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "campaign-plan"
+    },
+    "content": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "platform",
+      "objective",
+      "review",
+      "autonomy",
+      "initial_status",
+      "daily_budget",
+      "total_budget",
+      "audience",
+      "placements",
+      "hypothesis",
+      "stop_rules",
+      "creatives"
+     ],
+     "properties": {
+      "platform": {
+       "const": "meta"
+      },
+      "objective": {
+       "$ref": "#/$defs/text"
+      },
+      "review": {
+       "$ref": "#/$defs/artifact_ref"
+      },
+      "autonomy": {
+       "enum": [
+        "advisory",
+        "assisted",
+        "semi-autonomous",
+        "controlled-autonomous"
+       ]
+      },
+      "initial_status": {
+       "const": "PAUSED"
+      },
+      "daily_budget": {
+       "$ref": "#/$defs/money"
+      },
+      "total_budget": {
+       "$ref": "#/$defs/money"
+      },
+      "audience": {
+       "$ref": "#/$defs/text"
+      },
+      "placements": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/text"
+       },
+       "minItems": 1
+      },
+      "hypothesis": {
+       "$ref": "#/$defs/text"
+      },
+      "stop_rules": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/text"
+       },
+       "minItems": 1
+      },
+      "creatives": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "media_sha256",
+         "text",
+         "cta"
+        ],
+        "properties": {
+         "media_sha256": {
+          "$ref": "#/$defs/sha256"
+         },
+         "text": {
+          "$ref": "#/$defs/text"
+         },
+         "cta": {
+          "$ref": "#/$defs/text"
+         }
+        }
+       },
+       "minItems": 1
+      }
+     }
+    }
+   }
+  },
+  "metrics-report": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "version",
+    "created_at",
+    "produced_by",
+    "task_id",
+    "kind",
+    "content"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "created_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "produced_by": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "task_id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "metrics-report"
+    },
+    "content": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "subject",
+      "from",
+      "to",
+      "metrics",
+      "missing",
+      "findings"
+     ],
+     "properties": {
+      "subject": {
+       "$ref": "#/$defs/text"
+      },
+      "from": {
+       "$ref": "#/$defs/datetime"
+      },
+      "to": {
+       "$ref": "#/$defs/datetime"
+      },
+      "metrics": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/metric"
+       }
+      },
+      "missing": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/text"
+       }
+      },
+      "findings": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/finding"
+       }
+      }
+     }
+    }
+   }
+  },
+  "learning": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "version",
+    "created_at",
+    "produced_by",
+    "task_id",
+    "kind",
+    "content"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "created_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "produced_by": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "task_id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "learning"
+    },
+    "content": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "finding",
+      "reports",
+      "recipients",
+      "proposed_change",
+      "state"
+     ],
+     "properties": {
+      "finding": {
+       "$ref": "#/$defs/finding"
+      },
+      "reports": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/artifact_ref"
+       },
+       "minItems": 1
+      },
+      "recipients": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/agent_id"
+       },
+       "minItems": 1
+      },
+      "proposed_change": {
+       "$ref": "#/$defs/text"
+      },
+      "state": {
+       "enum": [
+        "proposed",
+        "accepted",
+        "rejected"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "operations-report": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "version",
+    "created_at",
+    "produced_by",
+    "task_id",
+    "kind",
+    "content"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "created_at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "produced_by": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "task_id": {
+     "$ref": "#/$defs/id"
+    },
+    "kind": {
+     "const": "operations-report"
+    },
+    "content": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "from",
+      "to",
+      "tasks",
+      "costs",
+      "pending_approvals",
+      "failures",
+      "recommendations"
+     ],
+     "properties": {
+      "from": {
+       "$ref": "#/$defs/datetime"
+      },
+      "to": {
+       "$ref": "#/$defs/datetime"
+      },
+      "tasks": {
+       "type": "object",
+       "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+       }
+      },
+      "costs": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/money"
+       }
+      },
+      "pending_approvals": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/id"
+       }
+      },
+      "failures": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/text"
+       }
+      },
+      "recommendations": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/text"
+       }
+      }
+     }
+    }
+   }
+  },
+  "task": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "assignee",
+    "requested_by",
+    "objective",
+    "priority",
+    "inputs",
+    "depends_on",
+    "status",
+    "expected_outputs",
+    "version",
+    "idempotency_key",
+    "capabilities",
+    "attempt",
+    "max_attempts",
+    "estimated_cost",
+    "actual_cost",
+    "approval",
+    "history"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "assignee": {
+     "$ref": "#/$defs/agent_id"
+    },
+    "requested_by": {
+     "$ref": "#/$defs/requester"
+    },
+    "objective": {
+     "$ref": "#/$defs/text"
+    },
+    "priority": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "inputs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/artifact_ref"
+     }
+    },
+    "depends_on": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/id"
+     },
+     "uniqueItems": true
+    },
+    "status": {
+     "enum": [
+      "queued",
+      "running",
+      "waiting-approval",
+      "blocked",
+      "uncertain",
+      "succeeded",
+      "failed",
+      "cancelled"
+     ]
+    },
+    "expected_outputs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/artifact_kind"
+     },
+     "minItems": 1
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "idempotency_key": {
+     "$ref": "#/$defs/text"
+    },
+    "capabilities": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/id"
+     },
+     "uniqueItems": true
+    },
+    "attempt": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "max_attempts": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 10
+    },
+    "estimated_cost": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "actual_cost": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/money"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "approval": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "required",
+      "reason",
+      "granted"
+     ],
+     "properties": {
+      "required": {
+       "type": "boolean"
+      },
+      "reason": {
+       "$ref": "#/$defs/text"
+      },
+      "granted": {
+       "anyOf": [
+        {
+         "$ref": "#/$defs/approval"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      }
+     }
+    },
+    "history": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "at",
+       "actor",
+       "from",
+       "to",
+       "note"
+      ],
+      "properties": {
+       "at": {
+        "$ref": "#/$defs/datetime"
+       },
+       "actor": {
+        "$ref": "#/$defs/text"
+       },
+       "from": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "to": {
+        "$ref": "#/$defs/text"
+       },
+       "note": {
+        "$ref": "#/$defs/text"
+       }
+      }
+     },
+     "minItems": 1
+    },
+    "production_id": {
+     "$ref": "#/$defs/id"
+    },
+    "outputs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/artifact_ref"
+     }
+    }
+   }
+  },
+  "event": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "brand_id",
+    "task_id",
+    "at",
+    "actor",
+    "type",
+    "data"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "brand_id": {
+     "$ref": "#/$defs/id"
+    },
+    "task_id": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/id"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "at": {
+     "$ref": "#/$defs/datetime"
+    },
+    "actor": {
+     "$ref": "#/$defs/text"
+    },
+    "type": {
+     "enum": [
+      "task-created",
+      "task-status-changed",
+      "artifact-created",
+      "approval-granted",
+      "approval-revoked",
+      "cost-recorded",
+      "external-call-started",
+      "external-call-finished"
+     ]
+    },
+    "data": {
+     "type": "object"
+    }
+   }
+  },
+  "brand": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "schema_version",
+    "id",
+    "name",
+    "visual_identities",
+    "audience",
+    "voice",
+    "products",
+    "competitors",
+    "goals",
+    "budget",
+    "channels",
+    "credential_refs",
+    "confidential"
+   ],
+   "properties": {
+    "schema_version": {
+     "const": "1.0"
+    },
+    "id": {
+     "$ref": "#/$defs/id"
+    },
+    "name": {
+     "$ref": "#/$defs/text"
+    },
+    "visual_identities": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/id"
+     },
+     "minItems": 1
+    },
+    "audience": {
+     "$ref": "#/$defs/text"
+    },
+    "voice": {
+     "$ref": "#/$defs/text"
+    },
+    "products": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/text"
+     }
+    },
+    "competitors": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "name",
+       "url"
+      ],
+      "properties": {
+       "name": {
+        "$ref": "#/$defs/text"
+       },
+       "url": {
+        "$ref": "#/$defs/url"
+       }
+      }
+     }
+    },
+    "goals": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/text"
+     }
+    },
+    "budget": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "ai_monthly",
+      "ads_monthly"
+     ],
+     "properties": {
+      "ai_monthly": {
+       "anyOf": [
+        {
+         "$ref": "#/$defs/money"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "ads_monthly": {
+       "anyOf": [
+        {
+         "$ref": "#/$defs/money"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      }
+     }
+    },
+    "channels": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "platform",
+       "handle",
+       "mode"
+      ],
+      "properties": {
+       "platform": {
+        "enum": [
+         "instagram",
+         "tiktok",
+         "youtube",
+         "facebook",
+         "other"
+        ]
+       },
+       "handle": {
+        "$ref": "#/$defs/text"
+       },
+       "mode": {
+        "enum": [
+         "manual",
+         "connector",
+         "api"
+        ]
+       }
+      }
+     }
+    },
+    "credential_refs": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]+$"
+     }
+    },
+    "confidential": {
+     "type": "boolean"
+    }
+   }
+  }
+ }
+}

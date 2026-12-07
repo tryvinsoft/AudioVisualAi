@@ -1,5 +1,9 @@
 # Histórico do estúdio
 
+## Agência multiagentes — 2026-12-07
+
+- Fase 1: auditoria, arquitetura, roadmap e decisões 21 a 31; contratos, permissões e política de revisão em `agency.json` e `agency.schema.json`, com `agency-show`, `agency-check` e testes. Nenhum agente ativo.
+
 ## 0.1.0 — 2026-12-07
 
 - Preservadas especificação original e extensões de motion graphics, Obsidian e planejamento de RAG, com proveniência por hashes.

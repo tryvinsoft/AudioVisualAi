@@ -31,6 +31,10 @@ Fundação funcional, 48 skills compartilhadas e quatro demonstrativos aprovados
 - Instagram somente em rascunho/manual; Publora, Apify e Pixfaro não configurados.
 - Nenhuma avaliação por audição. QC técnico não certifica qualidade artística.
 
+## Agência multiagentes
+
+Fase 1 concluída em código e documentação, aguardando revisão do usuário: [auditoria](AGENCIA_AUDITORIA.md), [arquitetura](AGENCIA_ARQUITETURA.md) e [roadmap](AGENCIA_ROADMAP.md). Só contratos e regras são executáveis; nenhum dos sete agentes está ativo.
+
 ## Próximo marco
 
 Definir se `e-se-um-real-por-segundo` terá uso comercial, o que exige confirmar a licença e gerar a voz no modelo pago, e preparar a publicação manual.

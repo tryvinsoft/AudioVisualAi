@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0",
+  "note": "Nenhum agente está ativo na Fase 1. O estado de cada capacidade é conferido por testes/test_agency.py.",
+  "default_autonomy": "assisted",
+  "capabilities": {
+    "knowledge-read": {
+      "effect": "read",
+      "status": "available",
+      "commands": [
+        "rag-search",
+        "knowledge-search"
+      ]
+    },
+    "knowledge-write": {
+      "effect": "write-local",
+      "status": "available",
+      "commands": [
+        "knowledge-check"
+      ],
+      "skills": [
+        "knowledge-curator"
+      ]
+    },
+    "reference-metadata": {
+      "effect": "external-read",
+      "status": "available",
+      "commands": [
+        "reference-info"
+      ]
+    },
+    "reference-analysis": {
+      "effect": "write-local",
+      "status": "available",
+      "commands": [
+        "reference-analyze",
+        "style-learn"
+      ],
+      "skills": [
+        "reference-video-analysis",
+        "viral-research"
+      ]
+    },
+    "assisted-research": {
+      "effect": "external-read",
+      "status": "manual",
+      "skills": [
+        "viral-research",
+        "ig-hook-extractor"
+      ],
+      "blocker": "Depende da busca ou do navegador da sessão; cada dado é registrado com fonte e data."
+    },
+    "youtube-research": {
+      "effect": "external-read",
+      "status": "disabled",
+      "blocker": "Falta chave gratuita da YouTube Data API; adaptador previsto na Fase 2.",
+      "credentials": [
+        "youtube"
+      ]
+    },
+    "instagram-research": {
+      "effect": "external-read",
+      "status": "disabled",
+      "skills": [
+        "ig-audience-insights"
+      ],
+      "blocker": "Busca por hashtag exige App Review da Meta; a alternativa Apify é paga e está sem token.",
+      "credentials": [
+        "apify"
+      ]
+    },
+    "meta-ad-library-api": {
+      "effect": "external-read",
+      "status": "disabled",
+      "blocker": "A API só devolve anúncios comerciais que alcançaram a UE; anúncios só do Brasil ficam na consulta assistida."
+    },
+    "tiktok-research": {
+      "effect": "external-read",
+      "status": "disabled",
+      "blocker": "Research API restrita a pesquisa não comercial."
+    },
+    "google-trends-api": {
+      "effect": "external-read",
+      "status": "disabled",
+      "blocker": "API em alfa, com acesso por candidatura."
+    },
+    "editorial-planning": {
+      "effect": "write-local",
+      "status": "available",
+      "skills": [
+        "storytelling",
+        "ig-content-planner",
+        "ig-caption-writer",
+        "ig-carousel-planner",
+        "ig-hashtag-strategist",
+        "ig-repurposer",
+        "brand-style-guide"
+      ]
+    },
+    "production-plan": {
+      "effect": "write-local",
+      "status": "available",
+      "commands": [
+        "init",
+        "edit-init",
+        "motion-init",
+        "checkpoint"
+      ],
+      "skills": [
+        "video-director",
+        "storyboard"
+      ]
+    },
+    "production-render": {
+      "effect": "write-local",
+      "status": "available",
+      "commands": [
+        "render",
+        "transcribe",
+        "cut-plan",
+        "semantic-plan"
+      ],
+      "skills": [
+        "video-editor",
+        "motion-effects",
+        "sound-designer",
+        "subtitles",
+        "rendering"
+      ]
+    },
+    "voice-local": {
+      "effect": "write-local",
+      "status": "disabled",
+      "commands": [
+        "voice-generate"
+      ],
+      "blocker": "Chatterbox e VoiceStudio não estão instalados neste computador."
+    },
+    "voice-paid": {
+      "effect": "spend",
+      "status": "available",
+      "commands": [
+        "voice-estimate",
+        "voice-generate"
+      ],
+      "skills": [
+        "voice-generator"
+      ],
+      "credentials": [
+        "fish",
+        "elevenlabs"
+      ]
+    },
+    "media-inspect": {
+      "effect": "read",
+      "status": "available",
+      "commands": [
+        "probe",
+        "qc",
+        "validate"
+      ],
+      "skills": [
+        "quality-control",
+        "motion-design-review",
+        "ig-humanizer"
+      ]
+    },
+    "publish-buffer": {
+      "effect": "external-write",
+      "status": "disabled",
+      "blocker": "Há um canal do Instagram ligado ao conector Buffer do Claude, mas falta o registro de aprovação e recibo da Fase 4. O Codex e a CLI não alcançam esse conector."
+    },
+    "publish-instagram-api": {
+      "effect": "external-write",
+      "status": "disabled",
+      "blocker": "Faltam aplicativo Meta, token e mídia em endereço público ou envio retomável.",
+      "credentials": [
+        "instagram"
+      ]
+    },
+    "publish-tiktok-api": {
+      "effect": "external-write",
+      "status": "disabled",
+      "blocker": "Aplicativo sem auditoria só publica em modo privado.",
+      "credentials": [
+        "tiktok"
+      ]
+    },
+    "ads-plan": {
+      "effect": "write-local",
+      "status": "manual",
+      "blocker": "Plano em documento; regras e validação financeira na Fase 4."
+    },
+    "ads-read": {
+      "effect": "external-read",
+      "status": "disabled",
+      "blocker": "Faltam aplicativo Meta, conta de anúncios e permissão ads_read.",
+      "credentials": [
+        "meta-ads"
+      ]
+    },
+    "ads-create-paused": {
+      "effect": "external-write",
+      "status": "disabled",
+      "blocker": "Faltam credenciais e permissão ads_management; campanhas nascem pausadas.",
+      "credentials": [
+        "meta-ads"
+      ]
+    },
+    "ads-activate": {
+      "effect": "spend",
+      "status": "disabled",
+      "blocker": "Exige teto financeiro e aprovação humana, além das credenciais.",
+      "credentials": [
+        "meta-ads"
+      ]
+    },
+    "metrics-buffer": {
+      "effect": "external-read",
+      "status": "manual",
+      "blocker": "Leitura pelo conector Buffer do Claude; importação com evidência na Fase 5."
+    },
+    "metrics-import": {
+      "effect": "write-local",
+      "status": "disabled",
+      "blocker": "Importador de CSV/JSON previsto na Fase 5."
+    },
+    "task-coordination": {
+      "effect": "write-local",
+      "status": "disabled",
+      "blocker": "Fila, eventos e custos entram no início da Fase 2."
+    }
+  },
+  "agents": [
+    {
+      "id": "director",
+      "name": "AI Director",
+      "phase": 2,
+      "status": "planned",
+      "purpose": "Cria e prioriza tarefas, controla dependências, custos e aprovações.",
+      "capabilities": [
+        "task-coordination",
+        "knowledge-read"
+      ],
+      "consumes": [
+        "metrics-report",
+        "learning"
+      ],
+      "produces": [
+        "operations-report"
+      ]
+    },
+    {
+      "id": "market-intelligence",
+      "name": "Espião",
+      "phase": 2,
+      "status": "planned",
+      "purpose": "Coleta referências com evidência e produz dossiês e roteiros originais.",
+      "capabilities": [
+        "knowledge-read",
+        "reference-metadata",
+        "reference-analysis",
+        "assisted-research",
+        "youtube-research",
+        "instagram-research",
+        "meta-ad-library-api",
+        "tiktok-research",
+        "google-trends-api"
+      ],
+      "consumes": [
+        "learning"
+      ],
+      "produces": [
+        "dossier",
+        "script"
+      ]
+    },
+    {
+      "id": "social-media",
+      "name": "Social Media",
+      "phase": 3,
+      "status": "planned",
+      "purpose": "Adapta roteiros à marca, escreve briefings e prepara publicações.",
+      "capabilities": [
+        "knowledge-read",
+        "editorial-planning",
+        "publish-buffer",
+        "publish-instagram-api",
+        "publish-tiktok-api"
+      ],
+      "consumes": [
+        "dossier",
+        "script",
+        "review-report",
+        "learning"
+      ],
+      "produces": [
+        "content-brief",
+        "publication"
+      ]
+    },
+    {
+      "id": "video-editor",
+      "name": "Video Editor",
+      "phase": 3,
+      "status": "planned",
+      "purpose": "Transforma o briefing em produção pela timeline comum e corrige o que a revisão apontar.",
+      "capabilities": [
+        "knowledge-read",
+        "production-plan",
+        "production-render",
+        "voice-local",
+        "voice-paid",
+        "media-inspect"
+      ],
+      "consumes": [
+        "content-brief",
+        "review-report",
+        "learning"
+      ],
+      "produces": [
+        "production"
+      ]
+    },
+    {
+      "id": "reviewer",
+      "name": "Revisor",
+      "phase": 3,
+      "status": "planned",
+      "purpose": "Avalia sem editar, pontua por critério e devolve correções com o instante do problema.",
+      "capabilities": [
+        "knowledge-read",
+        "media-inspect"
+      ],
+      "consumes": [
+        "content-brief",
+        "production"
+      ],
+      "produces": [
+        "review-report"
+      ]
+    },
+    {
+      "id": "traffic-manager",
+      "name": "Gestor de Tráfego",
+      "phase": 4,
+      "status": "planned",
+      "purpose": "Planeja campanhas e recomenda ajustes dentro do nível de autonomia autorizado.",
+      "capabilities": [
+        "knowledge-read",
+        "ads-plan",
+        "ads-read",
+        "ads-create-paused",
+        "ads-activate"
+      ],
+      "consumes": [
+        "review-report",
+        "production",
+        "metrics-report",
+        "learning"
+      ],
+      "produces": [
+        "campaign-plan"
+      ]
+    },
+    {
+      "id": "performance-analyst",
+      "name": "Analista de Performance",
+      "phase": 5,
+      "status": "planned",
+      "purpose": "Consolida métricas com origem, testa hipóteses e propõe aprendizados.",
+      "capabilities": [
+        "knowledge-read",
+        "knowledge-write",
+        "metrics-buffer",
+        "metrics-import",
+        "ads-read"
+      ],
+      "consumes": [
+        "publication",
+        "campaign-plan"
+      ],
+      "produces": [
+        "metrics-report",
+        "learning"
+      ]
+    }
+  ],
+  "review_policy": {
+    "approve_at": 90,
+    "adjust_at": 75,
+    "max_attempts": 3,
+    "weights": {
+      "visual-quality": 8,
+      "audio-quality": 8,
+      "language": 6,
+      "legibility": 6,
+      "composition": 4,
+      "storytelling": 6,
+      "clarity": 8,
+      "sync": 6,
+      "pacing": 5,
+      "brand-identity": 7,
+      "hook": 8,
+      "cta": 4,
+      "retention-potential": 4,
+      "script-consistency": 4,
+      "copyright": 4,
+      "platform-policy": 4,
+      "factual-accuracy": 4,
+      "technical-export": 4
+    }
+  }
+}
