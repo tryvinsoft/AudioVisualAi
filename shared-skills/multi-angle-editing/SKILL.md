@@ -8,6 +8,7 @@ Leia `STUDIO.md`, `conhecimento/tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS.md`
 Escolha o caminho antes de editar e diga ao usuário o que cada um entrega:
 
 - **Recorte local, grátis e padrão.** Muda distância, posição e perspectiva aparente. Não mostra o que a câmera não viu.
+- **Refilmagem na própria GPU, grátis e experimental.** Pede outro PC com cerca de 12 GB de VRAM. Ainda não executada pelo estúdio.
 - **Refilmagem por IA, paga.** Cria um ângulo novo de verdade, com risco de alterar rosto, mãos e boca. O estúdio só prepara os arquivos.
 
 ## Recorte local
@@ -30,6 +31,22 @@ python3 -m studio angle-plan take.mp4 --face 0.42,0.36,0.58,0.48 --hands 0.36,0.
 O formato do plano precisa ser o da folha; para outro, refaça com `--width` e `--height`. Plano com giro usa `angulo-virtual`; se o rosto deformar, zere `giro` e `inclinacao`.
 
 Complementos pela skill `motion-effects`: `camera-na-mao`, `camera-segue` (com `track-object`), `mudanca-de-luz` e `troca-de-cenario`, que exige máscara da pessoa. Use um por vez e com motivo na fala.
+
+## Refilmagem na própria GPU
+
+Usa o WanGP com LTX-2.3 e a LoRA CrossView. Leia fontes, licenças e limites em `referencias/kairogen/README.md`. O primeiro uso baixa cerca de 35 a 40 GB: confirme com o usuário o download, a placa, a RAM e o disco do PC que vai rodar.
+
+```bash
+python3 -m studio refilm-plan take.mp4 --engine local --output-dir refilmagem-local --cameras lateral-esquerda,close,lateral-direita
+```
+
+Cada trecho tem até 5 s e uma câmera. No PC com GPU, com o WanGP instalado e a LoRA em `loras/ltx2/`, valide e gere um trecho só:
+
+```bash
+python3 scripts/refilm_local.py refilmagem-local PASTA_DO_WANGP --python PYTHON_DO_WANGP --only trecho-01 --dry-run
+```
+
+Sem `--dry-run`, o script gera a imagem e devolve o áudio original em `trecho-01-refilmado.mp4`. Meça tempo e VRAM, compare rosto, boca e mãos com o original, e só então rode os demais. Prefira mudanças pequenas de ângulo.
 
 ## Refilmagem por IA
 

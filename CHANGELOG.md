@@ -20,4 +20,5 @@
 - Adicionadas 18 folhas de estilo, quatro identidades neutras, 48 efeitos programáticos, cortes por fala, edição semântica e aprendizado de estilo, com cinco skills (47 no total, 94 links) e cinco workflows. Estudo de Fernando DS registrado com créditos.
 - A timeline aceita efeitos da biblioteca e enquadramento por cena; a transcrição local passa a ter tempos estimados por palavra.
 - Adicionados vários ângulos a partir de uma câmera parada: `angle-plan`, `refilm-plan`, `edit-init --angles`, cinco efeitos (53) e a skill `multi-angle-editing` (48, 96 links), a partir de artigo de Gabriel Adamuchi, com crédito. Corrigidos falso congelamento em plano aberto e fio preto na borda de recortes.
+- Adicionado `refilm-plan --engine local` e `scripts/refilm_local.py`, que preparam e rodam novos ângulos na GPU do usuário pelo WanGP. Testado só com gerador simulado; nenhum modelo baixado.
 - Adicionado o piloto de RAG textual: `rag-index`, `rag-search`, `rag-status` e `rag-eval`. Busca híbrida com `embeddinggemma:300m` local, escolhida por comparação entre três modelos.

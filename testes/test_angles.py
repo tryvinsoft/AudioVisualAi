@@ -4,19 +4,21 @@ import math
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 import tempfile
 import unittest
 import wave
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageStat
 
-from core.studio.angles import angle_plan, apply_marks, check_angles, framings, prompt, refilm_plan, split_take
+from core.studio.angles import CROSSVIEW, CROSSVIEW_LORA, angle_plan, apply_marks, check_angles, crossview_plan, crossview_settings, framings, prompt, refilm_plan, split_take
 from core.studio.editing import init_edit
 from core.studio.effects import REGISTRY, Ctx, demo_frame, normalize
 from core.studio.effects.camera import tilt
 from core.studio.effects.engine import read_frames, writer
+from core.studio.media import probe
 from core.studio.render import render_project
-from core.studio.storage import read_json
+from core.studio.storage import ROOT, read_json
 
 FACE, HANDS = [.42, .3, .58, .42], [.35, .55, .65, .68]
 
@@ -178,6 +180,38 @@ class FlowTests(unittest.TestCase):
         self.assertTrue((self.dir / "r/trecho-02.mp4").is_file())
         with self.assertRaises(FileExistsError):
             refilm_plan(take, self.dir / "r")
+
+    def test_local_engine_prepares_and_runs_with_a_simulated_generator(self):
+        take = self.take(9, [(.3, 4), (4.6, 8.5)])
+        plan = crossview_plan(take, self.dir / "local")
+        self.assertAlmostEqual(plan["trechos"][0]["end"], 4.3, delta=.1)
+        captions = {f"crossview. new camera angle: {a}, {e}, {d}." for a in ("same angle", *(f"{k}to the {side}" for k in ("slightly ", "", "far ") for side in ("left", "right")))
+                    for e in ("lower", "same height", "higher") for d in ("closer", "same distance", "further")}
+        self.assertEqual(len(captions), 63)
+        self.assertLessEqual({crossview_settings("t", c, 17, 64, 64)["prompt"] for c in CROSSVIEW}, captions)
+        for part in plan["trechos"]:
+            settings = read_json(self.dir / "local" / part["ajustes"])
+            self.assertEqual(settings["video_length"] % 8, 1)
+            stream = next(s for s in probe(self.dir / "local" / part["video"])["streams"] if s["codec_type"] == "video")
+            self.assertEqual((int(stream["nb_frames"]), f"{stream['width']}x{stream['height']}"), (settings["video_length"], settings["resolution"]))
+            self.assertEqual((stream["width"] % 32, stream["height"] % 32), (0, 0))
+        with self.assertRaisesRegex(ValueError, "Câmeras"):
+            crossview_plan(take, self.dir / "x", cameras=("maos",))
+        # Gerador simulado: confere os argumentos e devolve o vídeo espelhado, sem som.
+        wangp = self.dir / "wangp"
+        (wangp / "loras/ltx2").mkdir(parents=True)
+        (wangp / "wgp.py").write_text("import json, subprocess, sys\na = sys.argv\ns = json.load(open(a[a.index('--process') + 1]))\n"
+            "if '--dry-run' not in a:\n    subprocess.run(['ffmpeg', '-v', 'error', '-i', s['video_guide'], '-vf', 'hflip', '-an', a[a.index('--output-dir') + 1] + '/o.mp4'], check=True)\n")
+        command = [sys.executable, ROOT / "scripts/refilm_local.py", self.dir / "local", wangp, "--only", "trecho-01"]
+        refused = subprocess.run(command, capture_output=True, text=True)
+        self.assertIn("huggingface.co/Cseti", refused.stderr)
+        (wangp / "loras/ltx2" / CROSSVIEW_LORA).touch()
+        subprocess.run([*command, "--dry-run"], check=True, capture_output=True)
+        self.assertFalse((self.dir / "local/trecho-01-refilmado.mp4").exists())
+        subprocess.run(command, check=True, capture_output=True)
+        made = probe(self.dir / "local/trecho-01-refilmado.mp4")
+        self.assertEqual({s["codec_type"] for s in made["streams"]}, {"video", "audio"})
+        self.assertAlmostEqual(float(made["format"]["duration"]), plan["trechos"][0]["duracao_util_s"], delta=.06)
 
 
 if __name__ == "__main__":

@@ -201,6 +201,17 @@ CAMERAS = {
 }
 DEFAULT_CAMERAS = ("medio-lateral", "plongee", "close", "maos")
 
+# Modelo aberto, na GPU do usuário: LTX-2.3 com a LoRA CrossView de Cseti, pelo WanGP.
+# O vocabulário é fixo e cada geração tem uma câmera só; passos pequenos são os confiáveis.
+CROSSVIEW = {
+    "lateral-esquerda": "slightly to the left, same height, same distance", "lateral-direita": "slightly to the right, same height, same distance",
+    "medio-lateral": "to the left, same height, same distance", "plongee": "same angle, higher, same distance",
+    "contra-plongee": "same angle, lower, same distance", "close": "same angle, same height, closer", "aberto": "same angle, same height, further",
+}
+CROSSVIEW_CAMERAS = ("lateral-esquerda", "close", "lateral-direita")
+CROSSVIEW_LORA = "LTX2.3-22B_IC-LoRA-CrossView-Prompt_v0.9_13700.safetensors"
+CROSSVIEW_FPS = 24
+
 
 def split_take(duration, pauses, shortest=10.0, longest=20.0):
     """Trechos entre `shortest` e `longest`, cortados no meio da maior pausa próxima."""
@@ -229,6 +240,55 @@ def prompt(length, shots, people="the same person", changes="", actions=()):
     lines += [f"{a:g}-{b:g}s: {CAMERAS[name]}." for a, b, name in shots]
     lines.append(f"Total length: {length:g}s.")
     return "\n".join(lines)
+
+
+def crossview_settings(name, camera, frames, width, height):
+    """Ajustes no formato do WanGP. `video_guide` recebe o caminho completo na hora de rodar."""
+    return {"model_type": "ltx2_22B_distilled_gguf_q4_k_m", "prompt": f"crossview. new camera angle: {CROSSVIEW[camera]}.", "video_prompt_type": "VG", "video_guide": f"{name}.mp4",
+            "activated_loras": [CROSSVIEW_LORA], "loras_multipliers": "1.3", "num_inference_steps": 8, "video_length": frames, "force_fps": str(CROSSVIEW_FPS), "resolution": f"{width}x{height}", "seed": 7}
+
+
+def crossview_plan(video, output, transcript=None, cameras=CROSSVIEW_CAMERAS, shortest=2.5, longest=5.0, side=960):
+    """Trechos curtos, uma câmera em cada, para `scripts/refilm_local.py` rodar no PC com GPU."""
+    video, output = Path(video).resolve(strict=True), Path(output)
+    if output.exists():
+        raise FileExistsError(output)
+    if not output.parent.is_dir():
+        raise ValueError("Pasta de saída deve ter um diretório pai existente")
+    if not cameras or set(cameras) - set(CROSSVIEW):
+        raise ValueError("Câmeras do modelo local: " + ", ".join(CROSSVIEW))
+    if isinstance(side, bool) or not isinstance(side, int) or not 320 <= side <= 1280:
+        raise ValueError("Lado maior entre 320 e 1280 pixels")
+    info = probe(video)
+    if {"video", "audio"} - {s["codec_type"] for s in info["streams"]}:
+        raise ValueError("O take precisa de vídeo e áudio")
+    duration = float(info["format"]["duration"])
+    if not 1 <= duration <= 600:
+        raise ValueError("Take entre 1 segundo e 10 minutos")
+    regions, audio = speech_regions(envelope(video))
+    pauses = [(a[1], b[0]) for a, b in zip(regions, regions[1:])] if audio["reliable"] else []
+    parts, words = split_take(duration, pauses, shortest, longest), _words(transcript)
+    iw, ih = picture_size(video)
+    width, height = (max(64, round(v * side / max(iw, ih) / 32) * 32) for v in (iw, ih))
+    with tempfile.TemporaryDirectory(prefix=".refilmar-", dir=output.parent) as temp:
+        work = Path(temp) / "plano"
+        work.mkdir()
+        for n, part in enumerate(parts, 1):
+            name, camera, length = f"trecho-{n:02}", cameras[(n - 1) % len(cameras)], part["end"] - part["start"]
+            frames = max(17, 8 * math.ceil((length * CROSSVIEW_FPS - 1) / 8 - 1e-6) + 1)  # O modelo só aceita 8n+1.
+            seconds = frames / CROSSVIEW_FPS
+            run(["ffmpeg", "-v", "error", "-nostdin", "-n", "-ss", str(part["start"]), "-t", str(length), "-i", str(video), "-map", "0:v:0", "-map", "0:a:0",
+                 "-vf", f"fps={CROSSVIEW_FPS},scale={width}:{height}:force_original_aspect_ratio=increase,crop={width}:{height},setsar=1,tpad=stop_mode=clone:stop_duration=1", "-af", "apad", "-t", str(seconds), "-frames:v", str(frames),
+                 "-c:v", "libx264", "-threads", "2", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(work / f"{name}.mp4")], timeout=600)
+            (work / f"{name}.json").write_text(json_text(crossview_settings(name, camera, frames, width, height)), encoding="utf-8")
+            part.update(id=name, video=f"{name}.mp4", ajustes=f"{name}.json", camera=camera, frames=frames, duracao_util_s=round(length, 3),
+                        fala=" ".join(w["text"] for w in words if part["start"] <= (w["start"] + w["end"]) / 2 < part["end"]))
+        plan = {"tipo": "refilmagem-local", "origem": video.name, "duracao_s": round(duration, 3), "resolucao": {"largura": width, "altura": height}, "fps": CROSSVIEW_FPS, "trechos": parts, "enviado": False,
+                "warnings": [f"{p['id']} termina sem pausa próxima." for p in parts if not p["em_pausa"]],
+                "limitations": ["Nada foi gerado. A LoRA é um piloto: o ângulo pedido nem sempre sai.", "O modelo pode alterar rosto, mãos e boca; compare com o original.", "Ajustes do WanGP ainda não executados numa GPU real."]}
+        (work / "plano.json").write_text(json_text(plan), encoding="utf-8")
+        os.rename(work, output)
+    return {"output": str(output), **{k: plan[k] for k in ("trechos", "resolucao", "warnings")}, "next": f"No PC com GPU: python3 scripts/refilm_local.py {output} PASTA_DO_WANGP --only trecho-01 --dry-run"}
 
 
 def refilm_plan(video, output, transcript=None, cameras=DEFAULT_CAMERAS, people="the same person", changes="", actions=(), shortest=10.0, longest=20.0, price=None):

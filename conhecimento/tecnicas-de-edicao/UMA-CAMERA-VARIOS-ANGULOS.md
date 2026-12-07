@@ -14,9 +14,11 @@ ferramentas:
 fontes:
 - https://app.kairogen.ai/blog/video-parado-vira-dinamico-varios-angulos
 - https://fal.ai/models/bytedance/seedance-2.5/us/reference-to-video
+- https://huggingface.co/Cseti/LTX2.3-22B_IC-LoRA-CrossView-Prompt
+- https://github.com/deepbeepmeep/WanGP
 criado_em: '2026-12-07'
 ultima_revisao: '2026-12-07'
-versao: 1.0.0
+versao: 1.1.0
 status: testado
 dependencias:
 - tech-cortes-de-fala
@@ -30,6 +32,7 @@ limitacoes:
 - Recorte e perspectiva não revelam o que a câmera não viu.
 - Rosto e mãos são marcados à mão.
 - Refilmagem por IA só preparada; nenhum modelo foi chamado.
+- O caminho na própria GPU só foi testado com gerador simulado.
 agente_responsavel: claude
 efeitos:
 - angulo-virtual
@@ -63,6 +66,10 @@ Take desenhado de 2160×3840 e 16,5 s, com quatro frases do Piper, saída 9:16 e
 
 - **Plano aberto tratado como imagem congelada.** A pessoa ocupava poucos pixels e o limite de -55 dB cobria a fala com texto. Passou a -70 dB; congelamento real continua detectado.
 - **Fio preto na borda do recorte.** O arredondamento do corte deixava uma linha de preenchimento. Cenas com `framing` agora são ajustadas direto ao tamanho da tela.
+
+## Refilmagem na própria GPU
+
+Hipótese a testar: LTX-2.3 quantizado com a LoRA CrossView, pelo WanGP, gera um ângulo próximo numa placa de 12 GB. `refilm-plan --engine local` corta trechos de até 5 s em pausas, a 24 fps e com 8n+1 frames, e `scripts/refilm_local.py` roda no outro PC e devolve o áudio original. [Comparação das opções](../../referencias/kairogen/README.md). Registrar no primeiro teste: placa, RAM, VRAM máxima, tempo por trecho e mudanças no rosto e na boca.
 
 Execução: `angle-plan`, `edit-init --angles` e `refilm-plan`; código em [angles.py](../../core/studio/angles.py) e [camera.py](../../core/studio/effects/camera.py).
 

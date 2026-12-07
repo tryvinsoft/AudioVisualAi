@@ -87,7 +87,8 @@ def register(sub):
     d.add_argument("video", type=Path)
     d.add_argument("--output-dir", required=True, type=Path)
     d.add_argument("--transcript", type=Path)
-    d.add_argument("--cameras", default="medio-lateral,plongee,close,maos")
+    d.add_argument("--engine", choices=("servico", "local"), default="servico", help="local: trechos e ajustes para o WanGP na sua GPU")
+    d.add_argument("--cameras", help="Lista separada por vírgulas; o padrão depende do motor")
     d.add_argument("--people", default="the same person", help="Descrição de quem aparece, em inglês")
     d.add_argument("--change", default="", help="Mudança de luz ou cenário, em inglês; vazio mantém tudo")
     d.add_argument("--actions", type=Path, help='JSON [[segundo, "stands up"], …] para travar a atuação')
@@ -176,7 +177,12 @@ def execute(args):
         plan = angle_plan(args.video, box(args.face), box(args.hands), args.width, args.height, args.at, args.max_upscale, not args.no_track, args.contact)
         return {**_emit(plan, args.output), "planos": [s["nome"] for s in plan["enquadramentos"]], "warnings": plan["warnings"]} if args.output else plan
     if cmd == "refilm-plan":
-        from .angles import refilm_plan
-        return refilm_plan(args.video, args.output_dir, _optional(args.transcript), tuple(args.cameras.split(",")), args.people, args.change, _optional(args.actions) or (), price=args.price_per_second)
+        from .angles import CROSSVIEW_CAMERAS, DEFAULT_CAMERAS, crossview_plan, refilm_plan
+        cameras = tuple(args.cameras.split(",")) if args.cameras else CROSSVIEW_CAMERAS if args.engine == "local" else DEFAULT_CAMERAS
+        if args.engine == "local":
+            if args.change or args.actions or args.price_per_second or args.people != "the same person":
+                raise ValueError("O modelo local só troca a câmera: --people, --change, --actions e --price-per-second não se aplicam")
+            return crossview_plan(args.video, args.output_dir, _optional(args.transcript), cameras)
+        return refilm_plan(args.video, args.output_dir, _optional(args.transcript), cameras, args.people, args.change, _optional(args.actions) or (), price=args.price_per_second)
     from .editing import init_edit
     return init_edit(args.base, args.slug, args.title, args.video, read_json(args.transcript), args.source, args.license, args.sheet, args.identity, args.changes, _optional(args.cues), _optional(args.apps), _optional(args.broll), _optional(args.angles))
