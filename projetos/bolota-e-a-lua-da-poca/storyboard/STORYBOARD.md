@@ -1,12 +1,12 @@
-# Storyboard — revisão r1 (aprovação em approvals.json)
+# Storyboard — revisão r2 (aprovação em approvals.json)
 
-111.7s · 30fps · entrega 1920×1080 · voz provisória Piper, sem custo · [Animatic](../previews/animatic-r1.mp4)
+118.0s · 30fps · entrega 1920×1080 · Voz Feminina Calma (Fish Audio) · [Animatic](../previews/animatic-r2.mp4)
 
-Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a coreografia acompanha as falas.
+História, cenas, voz e custo aprovados pelo usuário na r1; a r2 troca a voz e os tempos e aguarda a aprovação para exportar. Trocar a voz muda a duração das cenas; a coreografia acompanha as falas.
 
 ![Visão geral](CONTACT_SHEET.jpg)
 
-## s01 · frames [0, 129) · 0.0s–4.3s
+## s01 · frames [0, 134) · 0.0s–4.5s
 
 ![s01](keyframes/s01.jpg)
 
@@ -21,7 +21,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s02 · frames [129, 346) · 4.3s–11.5s
+## s02 · frames [134, 405) · 4.5s–13.5s
 
 ![s02](keyframes/s02.jpg)
 
@@ -36,7 +36,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s03 · frames [346, 558) · 11.5s–18.6s
+## s03 · frames [405, 627) · 13.5s–20.9s
 
 ![s03](keyframes/s03.jpg)
 
@@ -51,7 +51,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s04 · frames [558, 799) · 18.6s–26.6s
+## s04 · frames [627, 887) · 20.9s–29.6s
 
 ![s04](keyframes/s04.jpg)
 
@@ -66,7 +66,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s05 · frames [799, 1097) · 26.6s–36.6s
+## s05 · frames [887, 1175) · 29.6s–39.2s
 
 ![s05](keyframes/s05.jpg)
 
@@ -81,7 +81,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s06 · frames [1097, 1288) · 36.6s–42.9s
+## s06 · frames [1175, 1374) · 39.2s–45.8s
 
 ![s06](keyframes/s06.jpg)
 
@@ -96,7 +96,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s07 · frames [1288, 1488) · 42.9s–49.6s
+## s07 · frames [1374, 1599) · 45.8s–53.3s
 
 ![s07](keyframes/s07.jpg)
 
@@ -111,7 +111,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s08 · frames [1488, 1743) · 49.6s–58.1s
+## s08 · frames [1599, 1867) · 53.3s–62.2s
 
 ![s08](keyframes/s08.jpg)
 
@@ -126,7 +126,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s09 · frames [1743, 2079) · 58.1s–69.3s
+## s09 · frames [1867, 2214) · 62.2s–73.8s
 
 ![s09](keyframes/s09.jpg)
 
@@ -141,7 +141,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s10 · frames [2079, 2482) · 69.3s–82.7s
+## s10 · frames [2214, 2602) · 73.8s–86.7s
 
 ![s10](keyframes/s10.jpg)
 
@@ -156,7 +156,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s11 · frames [2482, 2675) · 82.7s–89.2s
+## s11 · frames [2602, 2844) · 86.7s–94.8s
 
 ![s11](keyframes/s11.jpg)
 
@@ -171,7 +171,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s12 · frames [2675, 2999) · 89.2s–100.0s
+## s12 · frames [2844, 3179) · 94.8s–106.0s
 
 ![s12](keyframes/s12.jpg)
 
@@ -186,7 +186,7 @@ Aguarda aprovação do usuário. Trocar a voz muda a duração das cenas; a core
 - **Legenda:** só SRT e VTT
 - **Transição:** corte seco
 
-## s13 · frames [2999, 3351) · 100.0s–111.7s
+## s13 · frames [3179, 3539) · 106.0s–118.0s
 
 ![s13](keyframes/s13.jpg)
 

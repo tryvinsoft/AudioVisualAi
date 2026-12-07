@@ -497,6 +497,502 @@
       "sha256": "d60dc4141e0b3cb073f77ffa2ad7db76a39667cc1c0cd7f62e8e85d0a6bc3e9f",
       "source": "Síntese original, fonte/audio.py",
       "license": "Original do estúdio"
+    },
+    {
+      "id": "visual-r2",
+      "kind": "video",
+      "path": "media/visual-r2.mp4",
+      "sha256": "263c60149113cafd5529836b09227740138437ce24eb3e6f8df0cb4b483e9431",
+      "source": "Three.js, fonte/cena.html e fonte/render.mjs",
+      "license": "Original do estúdio; fonte Lato, OFL"
+    },
+    {
+      "id": "voz-1a-r2",
+      "kind": "audio",
+      "path": "media/voz-1a-r2.wav",
+      "sha256": "e7b9b99f76d6166be33f807a9a4739799ec4a5989c99a18dbae9dc10fb06e333",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-2a-r2",
+      "kind": "audio",
+      "path": "media/voz-2a-r2.wav",
+      "sha256": "92aad3100b8aad0c2e953462a23ab9cb4b718cc79fae002a2f3ad013463fc8dd",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-2b-r2",
+      "kind": "audio",
+      "path": "media/voz-2b-r2.wav",
+      "sha256": "8cac8af01f97abfc72c9e300044f2f645417c1b1cffe537fe6a9ea11eb95a33c",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-3a-r2",
+      "kind": "audio",
+      "path": "media/voz-3a-r2.wav",
+      "sha256": "8a02cbc7f698aff697c201358729a13093e084e3a57afe2cad3260cf716d721e",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-3b-r2",
+      "kind": "audio",
+      "path": "media/voz-3b-r2.wav",
+      "sha256": "fadabaf30e6dbe3ef15bfd6bfe3da9ec149957f85f4c53508327211054e9c35f",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-4a-r2",
+      "kind": "audio",
+      "path": "media/voz-4a-r2.wav",
+      "sha256": "c2ad7f088fe2e32bf2ad151fe7a180bef9a592822915e332b151fe90b7e4a868",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-4b-r2",
+      "kind": "audio",
+      "path": "media/voz-4b-r2.wav",
+      "sha256": "fca7da7334ed92b02db82ce63b21f16be4979f9641a8cc2b90e86108816bbdfa",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-4c-r2",
+      "kind": "audio",
+      "path": "media/voz-4c-r2.wav",
+      "sha256": "7a2788b78fb78cb2050c41db70c5a23429c5155861dbd2a37009f2f34aa98fb3",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-5a-r2",
+      "kind": "audio",
+      "path": "media/voz-5a-r2.wav",
+      "sha256": "e16803a96cc2f5b9f5db6667201cf9ec94c9b0ca2b88ba990773c1e5e9fa8505",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-5b-r2",
+      "kind": "audio",
+      "path": "media/voz-5b-r2.wav",
+      "sha256": "60f2143958fded41cf125c22bd49d86797f653b1ef804adc30c0a325b52d4e15",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-5c-r2",
+      "kind": "audio",
+      "path": "media/voz-5c-r2.wav",
+      "sha256": "5ac354e0eed8088b9a6c0477f547a86eee23448e478990dd5d886a564db00341",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-6a-r2",
+      "kind": "audio",
+      "path": "media/voz-6a-r2.wav",
+      "sha256": "99fb96540fd56b98af6591da930722dbdef56c6cbb8aee390786e5902294b312",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-6b-r2",
+      "kind": "audio",
+      "path": "media/voz-6b-r2.wav",
+      "sha256": "57bf6b2c20e162ec2d580a7ffbd1621f53ed1f84ecf22971309f5cae0b56111f",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-7a-r2",
+      "kind": "audio",
+      "path": "media/voz-7a-r2.wav",
+      "sha256": "7a37c46bf380f12246c28d349c87e3c595a3e56cb121669d8edb9b209cb6e4ac",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-7b-r2",
+      "kind": "audio",
+      "path": "media/voz-7b-r2.wav",
+      "sha256": "b498a63c32b573ee9aea097b95c76e93c58e05e0c970a8ab19868ca6fd44e06b",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-8a-r2",
+      "kind": "audio",
+      "path": "media/voz-8a-r2.wav",
+      "sha256": "9a4a00e281b20c2b12558827520db350f0cfb35465716a54092ae8e5b688f9a6",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-8b-r2",
+      "kind": "audio",
+      "path": "media/voz-8b-r2.wav",
+      "sha256": "e1e5f78a1d52f7a876c9042b56bcebdce5db962f484a9ac8cbde660d8bcbf86e",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-9a-r2",
+      "kind": "audio",
+      "path": "media/voz-9a-r2.wav",
+      "sha256": "1fb604f28028a4bdd0cba1460c23321d210c9d5e0dcb247c03d1e41af237bbed",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-9b-r2",
+      "kind": "audio",
+      "path": "media/voz-9b-r2.wav",
+      "sha256": "2ee8fe10476cf498676d108e37073ae02c42b205bba3af897f4e3736588ab0a0",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-10a-r2",
+      "kind": "audio",
+      "path": "media/voz-10a-r2.wav",
+      "sha256": "2ade0ee5bc778a1c3f9a738ce7d302c59b79386dddfcd97d02dd1d4d3a7da117",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-10b-r2",
+      "kind": "audio",
+      "path": "media/voz-10b-r2.wav",
+      "sha256": "452bfb3941e3e3ed300bfafdf43bbdaef0b6094a2ac81cd5a96800279d41ddd6",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-10c-r2",
+      "kind": "audio",
+      "path": "media/voz-10c-r2.wav",
+      "sha256": "e7d8a93d77bc4ba063c2651ea19f896b183333545da121ac3042925cd89b5e75",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-10d-r2",
+      "kind": "audio",
+      "path": "media/voz-10d-r2.wav",
+      "sha256": "aa3f304bee380cfd6710c4b69d8d4bf8b8a09d5fe41e551c63691c3d89fa0c84",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-11a-r2",
+      "kind": "audio",
+      "path": "media/voz-11a-r2.wav",
+      "sha256": "761db2a4eb66ac4e52f52c97ef9d203eafc115a9c9738e109ceaaa33b1d2ab83",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-11b-r2",
+      "kind": "audio",
+      "path": "media/voz-11b-r2.wav",
+      "sha256": "4357ff9bd3996410dda86cf6cca1cb1e16b2b8c61b4d73a53db6a3c9bf912f9e",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-12a-r2",
+      "kind": "audio",
+      "path": "media/voz-12a-r2.wav",
+      "sha256": "d9e2e655f02088caff80076fc54e14ec814f1c4004aea91e8757c98152881fd9",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-12b-r2",
+      "kind": "audio",
+      "path": "media/voz-12b-r2.wav",
+      "sha256": "400ccf67677b47a1fbafd90279f25dad4bdb1532f3a2e3d6ee4af738f17740c2",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-13a-r2",
+      "kind": "audio",
+      "path": "media/voz-13a-r2.wav",
+      "sha256": "0af9c5cbc58620b6c81efc811710f21a57ac36012887b1a485dfb5290daf1918",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-13b-r2",
+      "kind": "audio",
+      "path": "media/voz-13b-r2.wav",
+      "sha256": "32659b0abbf811c77f032a2d2b76e60f1dc0ca6857ce6d6b4e860832360bc2d1",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "voz-13c-r2",
+      "kind": "audio",
+      "path": "media/voz-13c-r2.wav",
+      "sha256": "3855602e235258d96a3718daeee0a77510111d6601e377e0b873a5b734b0c22f",
+      "source": "fish, modelo s3-pro, voz 6fbaf5cf18744f4aa1fbcdf94fdbc609; atempo 1,14",
+      "license": "Termos da conta fish e da voz; conferir antes de publicar"
+    },
+    {
+      "id": "enrola-r2",
+      "kind": "audio",
+      "path": "media/enrola-r2.wav",
+      "sha256": "5b9f08f52ad5ec96baecc0571d03d012bc9d3432fec1ef6edf9e9ec5421dec07",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "gotinha-r2",
+      "kind": "audio",
+      "path": "media/gotinha-r2.wav",
+      "sha256": "32734cd7982bbe86af9aea8f1401bfcddf56f8b0446761a9c7d1283b30dab8d7",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "musica-r2",
+      "kind": "audio",
+      "path": "media/musica-r2.wav",
+      "sha256": "8de4d9f8072a5605a363b7919ec4147ebbfdaf58c3c0ecf86ec039fd1ac149a8",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "noite-r2",
+      "kind": "audio",
+      "path": "media/noite-r2.wav",
+      "sha256": "f697ee8f959893168d1abb8ba36f77f1cd9d1a210327cb2363a030124db38f9c",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "pe-de-jabota-r2",
+      "kind": "audio",
+      "path": "media/pe-de-jabota-r2.wav",
+      "sha256": "b1906cb3e61270f70f6abe50546bf10ff87132c1bb2364a99d13871dcdfb3fd9",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-01-r2",
+      "kind": "audio",
+      "path": "media/peca-01-r2.wav",
+      "sha256": "80e07cd01dd7d0a1fbe3e39e01e325c27653ef17aec47cc0d9004a29911d5a05",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-02-r2",
+      "kind": "audio",
+      "path": "media/peca-02-r2.wav",
+      "sha256": "f3a219a6bb8058e310e3e2b48a7b1a689f734fdfa91e31c89389f06a348c24c4",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-03-r2",
+      "kind": "audio",
+      "path": "media/peca-03-r2.wav",
+      "sha256": "f1d2cd872097400c608c7a9f5531369cfc23d835fb0de20c9a853024e0d102d2",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-04-r2",
+      "kind": "audio",
+      "path": "media/peca-04-r2.wav",
+      "sha256": "9f0519edfc434f3760fbf1511970e30649ee0b3f59a6c5873fbcc6e07ddaebdb",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-05-r2",
+      "kind": "audio",
+      "path": "media/peca-05-r2.wav",
+      "sha256": "127c84ec1bd37b55d6f762ed80c3c31f5ea43a77d4a757141b2eaa29b03e2f6f",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-06-r2",
+      "kind": "audio",
+      "path": "media/peca-06-r2.wav",
+      "sha256": "c9e8cc784a65fd8cb17fbeea037723ef119885abaf9a800068fb967c1e311e70",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-07-r2",
+      "kind": "audio",
+      "path": "media/peca-07-r2.wav",
+      "sha256": "dec3da324218fa521bc73ffa649f176a1495565def4d37da32200318c15c2715",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-08-r2",
+      "kind": "audio",
+      "path": "media/peca-08-r2.wav",
+      "sha256": "f6de2f14c83f3cb323da9ebbc9eceb6b21f3970678a1d6769aeb1925a7cf95c0",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-09-r2",
+      "kind": "audio",
+      "path": "media/peca-09-r2.wav",
+      "sha256": "5b131c767697399ce33f48379f2d24e430c7e85ef658bf11f24f34f4ff06922a",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-10-r2",
+      "kind": "audio",
+      "path": "media/peca-10-r2.wav",
+      "sha256": "385084c3e898db11345719be3c9017f5152886c99f0ab406aac504e78e5642ae",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-11-r2",
+      "kind": "audio",
+      "path": "media/peca-11-r2.wav",
+      "sha256": "d208c70a1273e3bc6f8d97562a12835e54bba1721d512c16ac02564edf7b950a",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-12-r2",
+      "kind": "audio",
+      "path": "media/peca-12-r2.wav",
+      "sha256": "4d40899397c75b0781b3bb245fcbb372a18f933980f34e5eea3faec569c8ee5e",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-13-r2",
+      "kind": "audio",
+      "path": "media/peca-13-r2.wav",
+      "sha256": "267ac7470c78c8756383150d28217243c62db660550fc6e19cb711e1f5848b97",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-14-r2",
+      "kind": "audio",
+      "path": "media/peca-14-r2.wav",
+      "sha256": "0ba728ca6fd0b5f1de2be838416c95f31c56d621ef5db207b58267fbc97b4e24",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-15-r2",
+      "kind": "audio",
+      "path": "media/peca-15-r2.wav",
+      "sha256": "327ac0e65e566af36b26da181f4a78a54cf696125d36541cb4f393afd6c11429",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "peca-16-r2",
+      "kind": "audio",
+      "path": "media/peca-16-r2.wav",
+      "sha256": "6e886c82b9210f273c5658cc271b61b62c405af3d1f1a47098cbb082cfe5f05f",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "plim-r2",
+      "kind": "audio",
+      "path": "media/plim-r2.wav",
+      "sha256": "9805353197b03115a8c0132b345f62267a1b69b0e6b7cf76c438d41c2f3f6c2c",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "ploft-r2",
+      "kind": "audio",
+      "path": "media/ploft-r2.wav",
+      "sha256": "eede847470d9f1e1cb8cd1c18edd6b8088ed88b1a79747e5fb819ac2b789f2b7",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "pop-r2",
+      "kind": "audio",
+      "path": "media/pop-r2.wav",
+      "sha256": "5ef6f31bca219f9a026fdaa32677a80e95f637e22b22b3bf226eb4233466e91d",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "puxa-r2",
+      "kind": "audio",
+      "path": "media/puxa-r2.wav",
+      "sha256": "b9b5575c82dc48b79f3ba1d434305e6909cf9a34732a29ac017a4accbe8af289",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "rola-r2",
+      "kind": "audio",
+      "path": "media/rola-r2.wav",
+      "sha256": "dfe2f01b8a361d49f257fdf2146336cfbf79b2044e1a4075e1ba071a31e304e1",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "solta-r2",
+      "kind": "audio",
+      "path": "media/solta-r2.wav",
+      "sha256": "78377c33d4e877b3ba47c1f82d713d5231cac60e90e72366a1f896390cf892a8",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "susto-r2",
+      "kind": "audio",
+      "path": "media/susto-r2.wav",
+      "sha256": "41e50593e43021f04f0f9620dab9971150b6bee1a87dc92eed0fa15964a8b7e8",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "tap-r2",
+      "kind": "audio",
+      "path": "media/tap-r2.wav",
+      "sha256": "94b23fa418c75e475a29f276dcc2bb10d770b115f87e26a3410c4085aaa1fc5e",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "tchibum-r2",
+      "kind": "audio",
+      "path": "media/tchibum-r2.wav",
+      "sha256": "7437502f5bae67a54d249cbd831a414e1a0b78909ffd2d9e861492c407808830",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "vuuu-r2",
+      "kind": "audio",
+      "path": "media/vuuu-r2.wav",
+      "sha256": "d60dc4141e0b3cb073f77ffa2ad7db76a39667cc1c0cd7f62e8e85d0a6bc3e9f",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
     }
   ]
 }

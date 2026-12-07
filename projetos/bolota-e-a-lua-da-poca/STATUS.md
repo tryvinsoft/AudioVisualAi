@@ -1,7 +1,7 @@
 # Estado
 
-Revisão: 1 · Atualizado: 2026-12-07T21:54:16+00:00
+Revisão: 2 · Atualizado: 2026-12-07T22:36:57+00:00
 
 Etapa: approval
 
-Animatic r1 de 111,7s com voz Piper, trilha e efeitos originais; storyboard de 13 cenas; QC técnico do preview passou; sem audição humana.
+r2 de 118s com a Voz Feminina Calma, tempos realinhados e QC técnico do preview aprovado; sem audição humana.

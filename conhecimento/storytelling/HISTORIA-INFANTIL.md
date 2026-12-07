@@ -24,7 +24,7 @@ dependencias:
 projetos:
 - bolota-e-a-lua-da-poca
 testes:
-- Aplicada no animatic r1 de Bolota e a lua da poça; nenhuma criança assistiu ainda.
+- Aplicada em Bolota e a lua da poça; história e cenas aprovadas pelo usuário em 2026-12-07; nenhuma criança assistiu ainda.
 limitacoes:
 - Estrutura e tempos são direção do estúdio, sem teste com crianças.
 - A revisão consultada cobre efeitos imediatos e tem resultados conflitantes.

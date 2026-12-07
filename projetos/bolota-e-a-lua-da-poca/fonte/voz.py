@@ -27,6 +27,6 @@ a = {k: v["a"] for k, v in falas.items()}; b = {k: v["b"] for k, v in falas.item
 PECAS = 16; p0, p1 = a["11a"] + 24, b["11b"] - 4
 m = {"plim": a["5c"], "ploft": a["6b"], "tchibum": a["7b"], "susto": a["4b"], "bola": a["4c"] + 20,
      "passos": list(range(ini[3] + 9, a["3b"] + 1, 9)), "pecas": [round(p0 + (p1 - p0) * k / (PECAS - 1)) for k in range(PECAS)],
-     "puxa": [[a["10a"], a["10b"]], [b["10c"] - 22, a["10d"]]], "solta": [[a["10b"], b["10b"] + 66], [a["10d"], b["10d"] + 66]], "enrola": a["13a"] + round((b["13a"] - a["13a"]) * .62)}
+     "puxa": [[a["10a"], a["10b"]], [b["10c"] - 22, a["10d"]]], "solta": [[a["10b"], b["10b"] + 56], [a["10d"], b["10d"] + 56]], "enrola": a["13a"] + round((b["13a"] - a["13a"]) * .62)}
 (here / "tempos.json").write_text(json.dumps({"fps": FPS, "width": 1920, "height": 1080, "total": t, "marcos": m, "cenas": cenas, "falas": falas}, ensure_ascii=False, indent=1) + "\n")
 print(t, round(t / FPS, 1), "s"); [print(c) for c in cenas]

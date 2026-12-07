@@ -31,6 +31,7 @@ limitacoes:
 - Bonecos de perfil em três quartos, sem giro de corpo nem vista frontal
 - Sem lip sync; a emoção vem de olhos, sobrancelhas, orelhas e postura
 - Áudio sem audição humana
+- O montador aceita até 120s por vídeo
 agente_responsavel: claude
 ---
 
@@ -61,6 +62,8 @@ Módulo reutilizável em `biblioteca/teatro-de-papel/papel.js`.
 | Estilhaços abriam um buraco no centro | Deslocar cada pedaço em proporção à distância do centro |
 | Sobrancelha triste lia como brava | Ponta de dentro sobe na tristeza e desce na determinação |
 | Pata não alcançava a água | Inclinar o corpo, aproximar os pés e esticar o braço até 1,46 vez |
+| A voz definitiva durou 21% a mais que a provisória e passou do limite de 120s | Medir a voz antes do render; acelerar até 1,14 vez e encurtar pausas |
+| Com a fala mais longa, o recuo do personagem saía do quadro | Calcular a velocidade pela distância e pelo tempo da fala, sem valor fixo |
 | Folha cobria o rosto na preparação | Preparar o golpe para trás, com silhueta limpa |
 
 Conexões: [[storytelling/HISTORIA-INFANTIL]] · [[experimentos/personagem-threejs]] · [[ferramentas/threejs]] · [[HOME]].

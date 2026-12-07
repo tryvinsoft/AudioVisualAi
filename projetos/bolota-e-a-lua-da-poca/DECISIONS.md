@@ -12,3 +12,5 @@
 - **Sem legenda queimada:** o público ainda não lê; SRT e VTT acompanham. Só título, onomatopeias e "Fim" aparecem como letras de papel.
 - **Sem clarão nem piscada rápida; ataques sonoros suavizados.**
 - **Voz Piper na r1, sem custo.** A voz definitiva depende da aprovação do storyboard, da voz e do custo pelo usuário.
+- **Voz Feminina Calma na r2:** o usuário respondeu "ss" à pergunta sobre história, voz e custo; foi usada a voz recomendada (`6fbaf5cf18744f4aa1fbcdf94fdbc609`, `s3-pro`), licenciada segundo a Fish. Estimativa de US$ 0,03345, teto de US$ 0,05; o saldo ainda não mostrava o débito logo após a geração.
+- **Ritmo da r2:** com a voz original, o vídeo iria a 135,9s, acima do limite de 120s do montador. `atempo` 1,14 e pausas menores levaram a 118s. Os arquivos originais ficam em `media/voz-r2-original/`.

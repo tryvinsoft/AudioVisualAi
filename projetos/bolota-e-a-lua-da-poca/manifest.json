@@ -3,8 +3,8 @@
   "id": "bolota-e-a-lua-da-poca",
   "title": "Bolota e a lua da poça",
   "created_at": "2026-12-07T21:36:06+00:00",
-  "updated_at": "2026-12-07T21:54:16+00:00",
-  "revision": 1,
+  "updated_at": "2026-12-07T22:36:57+00:00",
+  "revision": 2,
   "stage": "approval",
   "history": [
     {
@@ -13,7 +13,14 @@
       "stage": "approval",
       "summary": "Animatic r1 de 111,7s com voz Piper, trilha e efeitos originais; storyboard de 13 cenas; QC técnico do preview passou; sem audição humana.",
       "next_action": "Obter do usuário a aprovação do storyboard, da voz e do custo; depois gerar a voz e montar a r2."
+    },
+    {
+      "at": "2026-12-07T22:36:57+00:00",
+      "agent": "claude",
+      "stage": "approval",
+      "summary": "r2 de 118s com a Voz Feminina Calma, tempos realinhados e QC técnico do preview aprovado; sem audição humana.",
+      "next_action": "Obter a aprovação da r2, exportar em 1920x1080 e fazer o merge do PR 10."
     }
   ],
-  "next_action": "Obter do usuário a aprovação do storyboard, da voz e do custo; depois gerar a voz e montar a r2."
+  "next_action": "Obter a aprovação da r2, exportar em 1920x1080 e fazer o merge do PR 10."
 }

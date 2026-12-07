@@ -22,6 +22,6 @@ try{
  await page.waitForFunction('window.ready',{timeout:60000});const total=await page.evaluate('TOTAL');
  const snap=async(f,o)=>{await page.evaluate(f=>drawFrame(f),f);if(bad)throw Error(bad);return Buffer.from(await page.screenshot(o))};
  if(still){await mkdir(args[2],{recursive:true});for(const f of args[1].split(',').map(Number))await writeFile(`${args[2]}/f${String(f).padStart(4,'0')}.jpg`,await snap(f,{type:'jpeg',quality:88}))}
- else{const {fps}=JSON.parse(await readFile(here+'/tempos.json'));const ff=spawn('ffmpeg',['-v','error','-n','-f','image2pipe','-c:v','mjpeg','-framerate',String(fps),'-i','-','-c:v','libx264','-preset','medium','-crf','17','-pix_fmt','yuv420p','-r',String(fps),args[0]],{stdio:['pipe','inherit','inherit']});const end=once(ff,'close');
+ else{const {fps}=JSON.parse(await readFile(here+'/tempos.json'));const ff=spawn('ffmpeg',['-v','error','-n','-f','image2pipe','-c:v','mjpeg','-framerate',String(fps),'-i','-','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-r',String(fps),args[0]],{stdio:['pipe','inherit','inherit']});const end=once(ff,'close');
   for(let f=0;f<total;f++){if(!ff.stdin.write(await snap(f,{type:'jpeg',quality:96})))await once(ff.stdin,'drain');if(f%120===0)console.log(f,'/',total)}ff.stdin.end();const [code]=await end;if(code)throw Error('ffmpeg '+code)}
 }finally{await browser.close();server.close()}

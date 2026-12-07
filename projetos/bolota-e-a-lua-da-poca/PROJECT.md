@@ -6,7 +6,7 @@ História infantil narrada: um tatu-bola acha que a lua caiu na poça, quebra o 
 
 ## Briefing
 
-Pedido do usuário: vídeo infantil contado como história, com tema e estética livres e originais, sem a identidade da tryvinsoft. O objetivo principal é evoluir a base de conhecimento do estúdio. Escolhas do agente, sujeitas à aprovação: público de 3 a 6 anos com um adulto por perto, hora de dormir, 16:9 para TV e tablet, cerca de 1min50. Sem publicação prevista, marca ou chamada comercial.
+Pedido do usuário: vídeo infantil contado como história, com tema e estética livres e originais, sem a identidade da tryvinsoft. O objetivo principal é evoluir a base de conhecimento do estúdio. Escolhas do agente, sujeitas à aprovação: público de 3 a 6 anos com um adulto por perto, hora de dormir, 16:9 para TV e tablet, cerca de 2 minutos. Sem publicação prevista, marca ou chamada comercial.
 
 Mensagem: quando tudo está agitado, respirar e esperar ajuda a enxergar. Fato por trás da história: o reflexo se desfaz com a água em movimento e volta quando ela para.
 
