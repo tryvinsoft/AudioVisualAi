@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "project_id": "tryvin-da-gaveta-ao-ar",
+  "assets": [
+    {
+      "id": "visual-r1",
+      "kind": "video",
+      "path": "media/visual-r1.mp4",
+      "sha256": "0b0a2aa002997120408220f41c20e6dfa960842a2fd73df96806e1308c87fe7f",
+      "source": "Canvas 2D no Chrome, fonte/cena.html e fonte/render.mjs",
+      "license": "Original do estúdio; marca tryvinsoft fornecida pelo usuário"
+    },
+    {
+      "id": "musica-r1",
+      "kind": "audio",
+      "path": "media/musica-r1.wav",
+      "sha256": "801216cd8cb36e5a9b358fd493cc7caddb05dc485f0da17d99f1956dfd7e76c2",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "voz-1-r1",
+      "kind": "audio",
+      "path": "media/voz-1-r1.wav",
+      "sha256": "a233cf789f979f2905ca851df6451d46b1bb52469e8ef1948a04605322d2b5e1",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 1.02",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-2-r1",
+      "kind": "audio",
+      "path": "media/voz-2-r1.wav",
+      "sha256": "4919d8dba29c65069039d0d31910eebec1c0c4e8373b08c230a4c3afec198e4e",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 1.02",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-3-r1",
+      "kind": "audio",
+      "path": "media/voz-3-r1.wav",
+      "sha256": "aa2c5293d29471cc6ec2ecf6b9107969e2ee6ed1e63574769e3f3d2113b76d0d",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 1.02",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-4-r1",
+      "kind": "audio",
+      "path": "media/voz-4-r1.wav",
+      "sha256": "da899df465da5db7d347cbb929185984748c720ae1e4254608db6eb43162cf0f",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 1.02",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-5-r1",
+      "kind": "audio",
+      "path": "media/voz-5-r1.wav",
+      "sha256": "b8686c18116d2e0ba87ddb09ed701c12c07e59660e091a87aab1a6fecbfad195",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 1.02",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-6-r1",
+      "kind": "audio",
+      "path": "media/voz-6-r1.wav",
+      "sha256": "3941f3113f01769249f19584d95710dc3048f9f9770252abf699f3f8ba6102c9",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 1.02",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "clique-r1",
+      "kind": "audio",
+      "path": "media/clique-r1.wav",
+      "sha256": "7d2199bc8b62883acb6920669fb2d5a7ec6f115b24b56b51fbcbe2e2c45c8a8d",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "ideia-r1",
+      "kind": "audio",
+      "path": "media/ideia-r1.wav",
+      "sha256": "ec148b0d9e30d297551411af84624e8dad2f6c15292f16595302bc95e1b5d524",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "impacto-r1",
+      "kind": "audio",
+      "path": "media/impacto-r1.wav",
+      "sha256": "8d24d70a31360a60cf41132cd1204e755937ffc237edc20b0bb492433f53daec",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "tecla-r1",
+      "kind": "audio",
+      "path": "media/tecla-r1.wav",
+      "sha256": "8f75e55e09b9bb0206b4a889461b9d8c6c989bdd03ae900a484690a81f8deb11",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "whoosh-r1",
+      "kind": "audio",
+      "path": "media/whoosh-r1.wav",
+      "sha256": "dd4bc5c4408cfa6534db7578058de07af3f47aec363bbebd2267cb37eb7670bb",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "marca-guia",
+      "kind": "image",
+      "path": "media/marca-guia.png",
+      "sha256": "31b538ead878a7e37783d19b7790c8b64ca08ff32fec2ef7438f35f78a3c7b41",
+      "source": "Pasta Identidade Visual do Drive enviada pelo usuário, 2026-12-07",
+      "license": "Marca tryvinsoft; uso autorizado pelo usuário nesta produção"
+    },
+    {
+      "id": "marca-logo-escuro",
+      "kind": "image",
+      "path": "media/marca-logo-escuro.png",
+      "sha256": "a295fb3316ba935260ab87e3b85db5c2fb3c477d54fab15a1a0e8a36a46898a3",
+      "source": "Pasta Identidade Visual do Drive enviada pelo usuário, 2026-12-07",
+      "license": "Marca tryvinsoft; uso autorizado pelo usuário nesta produção"
+    },
+    {
+      "id": "marca-vertical",
+      "kind": "image",
+      "path": "media/marca-vertical.png",
+      "sha256": "1469eb1c55ce738af9893671d88f5680f12ca0459a63578fb889ea717f66a12f",
+      "source": "Pasta Identidade Visual do Drive enviada pelo usuário, 2026-12-07",
+      "license": "Marca tryvinsoft; uso autorizado pelo usuário nesta produção"
+    }
+  ]
+}

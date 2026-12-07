@@ -20,3 +20,4 @@
 - Adicionadas 18 folhas de estilo, quatro identidades neutras, 48 efeitos programáticos, cortes por fala, edição semântica e aprendizado de estilo, com cinco skills (47 no total, 94 links) e cinco workflows. Estudo de Fernando DS registrado com créditos.
 - A timeline aceita efeitos da biblioteca e enquadramento por cena; a transcrição local passa a ter tempos estimados por palavra.
 - Adicionado o piloto de RAG textual: `rag-index`, `rag-search`, `rag-status` e `rag-eval`. Busca híbrida com `embeddinggemma:300m` local, escolhida por comparação entre três modelos.
+- Criado o Reel de teste `tryvin-da-gaveta-ao-ar`, com a marca tryvinsoft, aguardando aprovação; `legenda-palavra` ganhou o parâmetro `contorno` para fundos claros.
