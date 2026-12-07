@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "id": "tutorial-bolicho-do-juca",
+  "title": "Tutorial: Bolicho do Juca",
+  "created_at": "2026-12-07T20:20:22+00:00",
+  "updated_at": "2026-12-07T20:36:11+00:00",
+  "revision": 1,
+  "stage": "preview",
+  "history": [
+    {
+      "at": "2026-12-07T20:36:11+00:00",
+      "agent": "claude",
+      "stage": "preview",
+      "summary": "Animatic r1 de 43,2s com voz provisória Piper, trilha, efeitos e legendas; QC técnico passou; sem audição nem aprovação humana.",
+      "next_action": "Usuário aprovar o storyboard r1 e o custo da voz Eduardo; depois gerar a voz, realinhar e montar a r2."
+    }
+  ],
+  "next_action": "Usuário aprovar o storyboard r1 e o custo da voz Eduardo; depois gerar a voz, realinhar e montar a r2."
+}

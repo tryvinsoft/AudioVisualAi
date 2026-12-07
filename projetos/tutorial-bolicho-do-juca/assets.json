@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0",
+  "project_id": "tutorial-bolicho-do-juca",
+  "assets": [
+    {
+      "id": "visual-r1",
+      "kind": "video",
+      "path": "media/visual-r1.mp4",
+      "sha256": "67b7b66ffa4bc73ed71e4494f3e99979d556f631ef26e7f89bac9f005b5ae126",
+      "source": "Three.js, fonte/cena.html e fonte/render.mjs",
+      "license": "Original do estúdio; fonte Lato, OFL"
+    },
+    {
+      "id": "voz-1-r1",
+      "kind": "audio",
+      "path": "media/voz-1-r1.wav",
+      "sha256": "8b8f3736c907cf4b0ba9eb6ea1c438e0a88abdb4ae424c537cdd709788f38e2c",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.92 (voz provisória)",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-2-r1",
+      "kind": "audio",
+      "path": "media/voz-2-r1.wav",
+      "sha256": "eb5c9a19901824c373390adf054c875cd708246949a418436af5409746c8560a",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.92 (voz provisória)",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-3-r1",
+      "kind": "audio",
+      "path": "media/voz-3-r1.wav",
+      "sha256": "4f043f77d6717b94462c47d551f3c619b915781f3f6471f5689d2fab3f885109",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.92 (voz provisória)",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-4-r1",
+      "kind": "audio",
+      "path": "media/voz-4-r1.wav",
+      "sha256": "d94d259bd55fe31ce4af6da16375ecfe3a68c542c526f133d199bf9a26f4e0c9",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.92 (voz provisória)",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-5-r1",
+      "kind": "audio",
+      "path": "media/voz-5-r1.wav",
+      "sha256": "e990198e75a3115eb514938d9ba5432193b3fd427503b0b848a96f9f9b8cb0f2",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.92 (voz provisória)",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-6-r1",
+      "kind": "audio",
+      "path": "media/voz-6-r1.wav",
+      "sha256": "62ab532b89ad92c7b267ba4e3c7df5878b0eb0724286b540fd71f36d2f70f5bd",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.92 (voz provisória)",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-7-r1",
+      "kind": "audio",
+      "path": "media/voz-7-r1.wav",
+      "sha256": "d024ff9ed7423a289f38d45ff1c9f3f05a5eb07f0fdc3ee9f76ba1418dc9938c",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.92 (voz provisória)",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-8-r1",
+      "kind": "audio",
+      "path": "media/voz-8-r1.wav",
+      "sha256": "a6e64207feaff27f65ecd097be8c89a8c301f4887462438953b57f72382504cb",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.92 (voz provisória)",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "voz-9-r1",
+      "kind": "audio",
+      "path": "media/voz-9-r1.wav",
+      "sha256": "9aeef6eb1f3e9ceff970b1b57aead3fdf855ea829024826422b8d756e55a2458",
+      "source": "Piper 1.9.0, pt_BR-faber-medium, length-scale 0.92 (voz provisória)",
+      "license": "Dados da voz CC0; modelo rhasspy/piper-voices"
+    },
+    {
+      "id": "assobio-r1",
+      "kind": "audio",
+      "path": "media/assobio-r1.wav",
+      "sha256": "29aeb94ebd62d7c4f74698ee50542f31b5bdeab95eda05fa320177ee52e1b2cf",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "brilho-r1",
+      "kind": "audio",
+      "path": "media/brilho-r1.wav",
+      "sha256": "a79dd764b1708d04aab78a2c6bbe8216dacb5aebf9b2b097157a70da324f70a7",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "butias-r1",
+      "kind": "audio",
+      "path": "media/butias-r1.wav",
+      "sha256": "d18c2a3a7b75bb94aca0775d12e32d35264ef4394df3f47326ed8a11863c2953",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "caixa-r1",
+      "kind": "audio",
+      "path": "media/caixa-r1.wav",
+      "sha256": "4d28d6d76ab68e209bde87ae8ad4c67cd13fb3586ca6c2b750bf81f8b6354c20",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "carimbo-r1",
+      "kind": "audio",
+      "path": "media/carimbo-r1.wav",
+      "sha256": "6ad53fc617f6addb6347e1911fc77905186299be28459c6defeabcbd59643350",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "corneta-r1",
+      "kind": "audio",
+      "path": "media/corneta-r1.wav",
+      "sha256": "9e1553b127af023d36853fe318a891041176a56b59ecf38ab700bff5458d0b04",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "corrente-r1",
+      "kind": "audio",
+      "path": "media/corrente-r1.wav",
+      "sha256": "0e58a8436d78578936c5a3fddce14ee4b4583defb0cacb6de80d559f0f48119a",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "freio-r1",
+      "kind": "audio",
+      "path": "media/freio-r1.wav",
+      "sha256": "8f22087ba3e87284d2d22c2c39f6bddec9906a6d7d5ef90f33059f8ec46a9efc",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "galope-r1",
+      "kind": "audio",
+      "path": "media/galope-r1.wav",
+      "sha256": "1933b717472b3f0ef67dc1cc88de86ec601078540dce21e14dbf20a9db83782b",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "grade-r1",
+      "kind": "audio",
+      "path": "media/grade-r1.wav",
+      "sha256": "ca755dc2a4699b8d3eb55680821c7197b414722ded18c6f1d8b7e93046648ab8",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "hud-r1",
+      "kind": "audio",
+      "path": "media/hud-r1.wav",
+      "sha256": "ad7d0546be80e70926145898a56103c16a366dd55673b2bfb4159fa591c6bbd1",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "letreiro-r1",
+      "kind": "audio",
+      "path": "media/letreiro-r1.wav",
+      "sha256": "a74505700c26cd9d166be4c1a85ff038c5e04cdd41f7b454dc3e252747cbacff",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "mastiga-r1",
+      "kind": "audio",
+      "path": "media/mastiga-r1.wav",
+      "sha256": "ddf383541860245db0516daa89944888b2118abf99cec64edc54367256817df9",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "mola-r1",
+      "kind": "audio",
+      "path": "media/mola-r1.wav",
+      "sha256": "a2229d4553cb721d46d3f6c5a6327516c0d9acf3ad5917b48124bae6c3741c85",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "motor-r1",
+      "kind": "audio",
+      "path": "media/motor-r1.wav",
+      "sha256": "01ea6bd3acb8d7e3f83838c58dcece9da960f2e47947d06f1267afa14b3cf9ff",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "musica-r1",
+      "kind": "audio",
+      "path": "media/musica-r1.wav",
+      "sha256": "c290c6e97847c80084ded62079eb2593a91124cf12733a920d957dd68563c0ed",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "neon-r1",
+      "kind": "audio",
+      "path": "media/neon-r1.wav",
+      "sha256": "16554fbd79dc34c60f147b260f5f9105a1f00093f5dd4f1cf37ab601a0d74c35",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "passo-r1",
+      "kind": "audio",
+      "path": "media/passo-r1.wav",
+      "sha256": "94bfb9c9da641826da490cd72aed5fd9390dd05da6afb433761add4d0821aee3",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "rangido-r1",
+      "kind": "audio",
+      "path": "media/rangido-r1.wav",
+      "sha256": "74f02b267708f3f936f0cc507408dff08affc8cfd51a3a14add642984de6eef7",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "ronco-r1",
+      "kind": "audio",
+      "path": "media/ronco-r1.wav",
+      "sha256": "f146fda6111a66373da0e2c215d629c91ac5bcf42b5effda90cd1a249cebc83e",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "sirene-r1",
+      "kind": "audio",
+      "path": "media/sirene-r1.wav",
+      "sha256": "9b0fb689a60659d728c6e9294d522769f5e345f98e1ffe39fcf5b09480a567a7",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "tabuas-r1",
+      "kind": "audio",
+      "path": "media/tabuas-r1.wav",
+      "sha256": "dc367c0b2b0f1c7d308f8f0054225dc77e85530e83c43ba2d349cac7d9ee8d7e",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "vento-r1",
+      "kind": "audio",
+      "path": "media/vento-r1.wav",
+      "sha256": "8e3c8d6436ede67118ba815c7cc0ab1129dced8d8d925299e879197cf5435f62",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    }
+  ]
+}

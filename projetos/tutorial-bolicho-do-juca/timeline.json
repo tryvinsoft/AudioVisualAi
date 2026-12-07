@@ -1,0 +1,847 @@
+{
+  "schema_version": "1.0",
+  "project_id": "tutorial-bolicho-do-juca",
+  "fps": 30,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "duration_frames": 1296,
+  "scenes": [
+    {
+      "id": "s01",
+      "start_frame": 0,
+      "end_frame": 150,
+      "source": "video",
+      "asset_id": "visual-r1",
+      "source_in_frame": 0
+    },
+    {
+      "id": "s02",
+      "start_frame": 150,
+      "end_frame": 292,
+      "source": "video",
+      "asset_id": "visual-r1",
+      "source_in_frame": 150
+    },
+    {
+      "id": "s03",
+      "start_frame": 292,
+      "end_frame": 440,
+      "source": "video",
+      "asset_id": "visual-r1",
+      "source_in_frame": 292
+    },
+    {
+      "id": "s04",
+      "start_frame": 440,
+      "end_frame": 581,
+      "source": "video",
+      "asset_id": "visual-r1",
+      "source_in_frame": 440
+    },
+    {
+      "id": "s05",
+      "start_frame": 581,
+      "end_frame": 722,
+      "source": "video",
+      "asset_id": "visual-r1",
+      "source_in_frame": 581
+    },
+    {
+      "id": "s06",
+      "start_frame": 722,
+      "end_frame": 857,
+      "source": "video",
+      "asset_id": "visual-r1",
+      "source_in_frame": 722
+    },
+    {
+      "id": "s07",
+      "start_frame": 857,
+      "end_frame": 1009,
+      "source": "video",
+      "asset_id": "visual-r1",
+      "source_in_frame": 857
+    },
+    {
+      "id": "s08",
+      "start_frame": 1009,
+      "end_frame": 1124,
+      "source": "video",
+      "asset_id": "visual-r1",
+      "source_in_frame": 1009
+    },
+    {
+      "id": "s09",
+      "start_frame": 1124,
+      "end_frame": 1296,
+      "source": "video",
+      "asset_id": "visual-r1",
+      "source_in_frame": 1124
+    }
+  ],
+  "events": [
+    {
+      "id": "voz-1",
+      "kind": "narration",
+      "start_frame": 5,
+      "end_frame": 140,
+      "params": {
+        "gain_db": 1.0
+      },
+      "asset_id": "voz-1-r1"
+    },
+    {
+      "id": "texto-1-0",
+      "kind": "subtitle",
+      "start_frame": 12,
+      "end_frame": 39,
+      "params": {
+        "text": "Bah, tchê!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-1-2",
+      "kind": "subtitle",
+      "start_frame": 39,
+      "end_frame": 94,
+      "params": {
+        "text": "Quer abrir uma casa de apostas?",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-1-8",
+      "kind": "subtitle",
+      "start_frame": 94,
+      "end_frame": 143,
+      "params": {
+        "text": "Te liga no tutorial.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-2",
+      "kind": "narration",
+      "start_frame": 156,
+      "end_frame": 277,
+      "params": {
+        "gain_db": 1.0
+      },
+      "asset_id": "voz-2-r1"
+    },
+    {
+      "id": "texto-2-0",
+      "kind": "subtitle",
+      "start_frame": 164,
+      "end_frame": 198,
+      "params": {
+        "text": "Primeiro, arruma um ponto.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-2-4",
+      "kind": "subtitle",
+      "start_frame": 198,
+      "end_frame": 275,
+      "params": {
+        "text": "Esse bolicho caindo aos pedaços tá tri!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-3",
+      "kind": "narration",
+      "start_frame": 300,
+      "end_frame": 427,
+      "params": {
+        "gain_db": 1.0
+      },
+      "asset_id": "voz-3-r1"
+    },
+    {
+      "id": "texto-3-0",
+      "kind": "subtitle",
+      "start_frame": 307,
+      "end_frame": 374,
+      "params": {
+        "text": "Agora, o esporte: corrida de capivara.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-3-6",
+      "kind": "subtitle",
+      "start_frame": 374,
+      "end_frame": 428,
+      "params": {
+        "text": "Capaz que vai dar errado!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-4",
+      "kind": "narration",
+      "start_frame": 445,
+      "end_frame": 562,
+      "params": {
+        "gain_db": 1.0
+      },
+      "asset_id": "voz-4-r1"
+    },
+    {
+      "id": "texto-4-0",
+      "kind": "subtitle",
+      "start_frame": 452,
+      "end_frame": 467,
+      "params": {
+        "text": "Barbaridade!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-4-1",
+      "kind": "subtitle",
+      "start_frame": 467,
+      "end_frame": 511,
+      "params": {
+        "text": "Entrou tanto pila que me",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-4-6",
+      "kind": "subtitle",
+      "start_frame": 511,
+      "end_frame": 557,
+      "params": {
+        "text": "caiu os butiá do bolso!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-5",
+      "kind": "narration",
+      "start_frame": 588,
+      "end_frame": 707,
+      "params": {
+        "gain_db": 1.0
+      },
+      "asset_id": "voz-5-r1"
+    },
+    {
+      "id": "texto-5-0",
+      "kind": "subtitle",
+      "start_frame": 592,
+      "end_frame": 655,
+      "params": {
+        "text": "Aí o guri se achou: carrão, corrente",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-5-7",
+      "kind": "subtitle",
+      "start_frame": 655,
+      "end_frame": 705,
+      "params": {
+        "text": "de ouro e até cuia cromada.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-6",
+      "kind": "narration",
+      "start_frame": 729,
+      "end_frame": 828,
+      "params": {
+        "gain_db": 1.0
+      },
+      "asset_id": "voz-6-r1"
+    },
+    {
+      "id": "texto-6-0",
+      "kind": "subtitle",
+      "start_frame": 733,
+      "end_frame": 763,
+      "params": {
+        "text": "Só que o abobado botou o",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-6-6",
+      "kind": "subtitle",
+      "start_frame": 763,
+      "end_frame": 825,
+      "params": {
+        "text": "anúncio bem na frente da delegacia.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-7",
+      "kind": "narration",
+      "start_frame": 863,
+      "end_frame": 982,
+      "params": {
+        "gain_db": 1.0
+      },
+      "asset_id": "voz-7-r1"
+    },
+    {
+      "id": "texto-7-0",
+      "kind": "subtitle",
+      "start_frame": 870,
+      "end_frame": 919,
+      "params": {
+        "text": "Te some, vivente!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-7-3",
+      "kind": "subtitle",
+      "start_frame": 919,
+      "end_frame": 942,
+      "params": {
+        "text": "Fugiu de capivara...",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-7-6",
+      "kind": "subtitle",
+      "start_frame": 942,
+      "end_frame": 980,
+      "params": {
+        "text": "e ela parou pra pastar.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-8",
+      "kind": "narration",
+      "start_frame": 1021,
+      "end_frame": 1097,
+      "params": {
+        "gain_db": 1.0
+      },
+      "asset_id": "voz-8-r1"
+    },
+    {
+      "id": "texto-8-0",
+      "kind": "subtitle",
+      "start_frame": 1026,
+      "end_frame": 1073,
+      "params": {
+        "text": "Deu pra ti, magrão.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-8-4",
+      "kind": "subtitle",
+      "start_frame": 1073,
+      "end_frame": 1099,
+      "params": {
+        "text": "Tá preso!",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-9",
+      "kind": "narration",
+      "start_frame": 1140,
+      "end_frame": 1223,
+      "params": {
+        "gain_db": 1.0
+      },
+      "asset_id": "voz-9-r1"
+    },
+    {
+      "id": "texto-9-0",
+      "kind": "subtitle",
+      "start_frame": 1147,
+      "end_frame": 1185,
+      "params": {
+        "text": "Crime não compensa, tchê.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-9-4",
+      "kind": "subtitle",
+      "start_frame": 1185,
+      "end_frame": 1222,
+      "params": {
+        "text": "Nem de capivara.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "sfx-01-passo",
+      "kind": "sfx",
+      "start_frame": 5,
+      "end_frame": 8,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-02-passo",
+      "kind": "sfx",
+      "start_frame": 15,
+      "end_frame": 18,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-03-passo",
+      "kind": "sfx",
+      "start_frame": 25,
+      "end_frame": 28,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-04-passo",
+      "kind": "sfx",
+      "start_frame": 35,
+      "end_frame": 38,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-05-passo",
+      "kind": "sfx",
+      "start_frame": 45,
+      "end_frame": 48,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-06-passo",
+      "kind": "sfx",
+      "start_frame": 55,
+      "end_frame": 58,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-07-passo",
+      "kind": "sfx",
+      "start_frame": 65,
+      "end_frame": 68,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-08-passo",
+      "kind": "sfx",
+      "start_frame": 153,
+      "end_frame": 156,
+      "params": {
+        "gain_db": -19
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-09-passo",
+      "kind": "sfx",
+      "start_frame": 163,
+      "end_frame": 166,
+      "params": {
+        "gain_db": -19
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-10-passo",
+      "kind": "sfx",
+      "start_frame": 173,
+      "end_frame": 176,
+      "params": {
+        "gain_db": -19
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-11-passo",
+      "kind": "sfx",
+      "start_frame": 183,
+      "end_frame": 186,
+      "params": {
+        "gain_db": -19
+      },
+      "asset_id": "passo-r1"
+    },
+    {
+      "id": "sfx-12-hud",
+      "kind": "sfx",
+      "start_frame": 14,
+      "end_frame": 21,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "hud-r1"
+    },
+    {
+      "id": "sfx-13-hud",
+      "kind": "sfx",
+      "start_frame": 156,
+      "end_frame": 163,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "hud-r1"
+    },
+    {
+      "id": "sfx-14-hud",
+      "kind": "sfx",
+      "start_frame": 298,
+      "end_frame": 305,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "hud-r1"
+    },
+    {
+      "id": "sfx-15-hud",
+      "kind": "sfx",
+      "start_frame": 589,
+      "end_frame": 596,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "hud-r1"
+    },
+    {
+      "id": "sfx-16-hud",
+      "kind": "sfx",
+      "start_frame": 726,
+      "end_frame": 733,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "hud-r1"
+    },
+    {
+      "id": "sfx-17-hud",
+      "kind": "sfx",
+      "start_frame": 860,
+      "end_frame": 867,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "hud-r1"
+    },
+    {
+      "id": "sfx-18-hud",
+      "kind": "sfx",
+      "start_frame": 1226,
+      "end_frame": 1233,
+      "params": {
+        "gain_db": -17
+      },
+      "asset_id": "hud-r1"
+    },
+    {
+      "id": "sfx-19-caixa",
+      "kind": "sfx",
+      "start_frame": 198,
+      "end_frame": 231,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "caixa-r1"
+    },
+    {
+      "id": "sfx-20-rangido",
+      "kind": "sfx",
+      "start_frame": 247,
+      "end_frame": 265,
+      "params": {
+        "gain_db": -9
+      },
+      "asset_id": "rangido-r1"
+    },
+    {
+      "id": "sfx-21-tabuas",
+      "kind": "sfx",
+      "start_frame": 269,
+      "end_frame": 296,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "tabuas-r1"
+    },
+    {
+      "id": "sfx-22-neon",
+      "kind": "sfx",
+      "start_frame": 266,
+      "end_frame": 293,
+      "params": {
+        "gain_db": -15
+      },
+      "asset_id": "neon-r1"
+    },
+    {
+      "id": "sfx-23-corneta",
+      "kind": "sfx",
+      "start_frame": 329,
+      "end_frame": 351,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "corneta-r1"
+    },
+    {
+      "id": "sfx-24-galope",
+      "kind": "sfx",
+      "start_frame": 335,
+      "end_frame": 386,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "galope-r1"
+    },
+    {
+      "id": "sfx-25-ronco",
+      "kind": "sfx",
+      "start_frame": 380,
+      "end_frame": 419,
+      "params": {
+        "gain_db": -9
+      },
+      "asset_id": "ronco-r1"
+    },
+    {
+      "id": "sfx-26-ronco",
+      "kind": "sfx",
+      "start_frame": 416,
+      "end_frame": 455,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "ronco-r1"
+    },
+    {
+      "id": "sfx-27-caixa",
+      "kind": "sfx",
+      "start_frame": 467,
+      "end_frame": 500,
+      "params": {
+        "gain_db": -10
+      },
+      "asset_id": "caixa-r1"
+    },
+    {
+      "id": "sfx-28-caixa",
+      "kind": "sfx",
+      "start_frame": 483,
+      "end_frame": 516,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "caixa-r1"
+    },
+    {
+      "id": "sfx-29-butias",
+      "kind": "sfx",
+      "start_frame": 517,
+      "end_frame": 565,
+      "params": {
+        "gain_db": -8
+      },
+      "asset_id": "butias-r1"
+    },
+    {
+      "id": "sfx-30-motor",
+      "kind": "sfx",
+      "start_frame": 581,
+      "end_frame": 626,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "motor-r1"
+    },
+    {
+      "id": "sfx-31-mola",
+      "kind": "sfx",
+      "start_frame": 623,
+      "end_frame": 635,
+      "params": {
+        "gain_db": -11
+      },
+      "asset_id": "mola-r1"
+    },
+    {
+      "id": "sfx-32-mola",
+      "kind": "sfx",
+      "start_frame": 642,
+      "end_frame": 654,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "mola-r1"
+    },
+    {
+      "id": "sfx-33-corrente",
+      "kind": "sfx",
+      "start_frame": 640,
+      "end_frame": 658,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "corrente-r1"
+    },
+    {
+      "id": "sfx-34-brilho",
+      "kind": "sfx",
+      "start_frame": 685,
+      "end_frame": 715,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "brilho-r1"
+    },
+    {
+      "id": "sfx-35-vento",
+      "kind": "sfx",
+      "start_frame": 777,
+      "end_frame": 792,
+      "params": {
+        "gain_db": -12
+      },
+      "asset_id": "vento-r1"
+    },
+    {
+      "id": "sfx-36-letreiro",
+      "kind": "sfx",
+      "start_frame": 800,
+      "end_frame": 836,
+      "params": {
+        "gain_db": -7
+      },
+      "asset_id": "letreiro-r1"
+    },
+    {
+      "id": "sfx-37-sirene",
+      "kind": "sfx",
+      "start_frame": 810,
+      "end_frame": 957,
+      "params": {
+        "gain_db": -21
+      },
+      "asset_id": "sirene-r1"
+    },
+    {
+      "id": "sfx-38-galope",
+      "kind": "sfx",
+      "start_frame": 859,
+      "end_frame": 910,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "galope-r1"
+    },
+    {
+      "id": "sfx-39-freio",
+      "kind": "sfx",
+      "start_frame": 950,
+      "end_frame": 972,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "freio-r1"
+    },
+    {
+      "id": "sfx-40-mastiga",
+      "kind": "sfx",
+      "start_frame": 962,
+      "end_frame": 1007,
+      "params": {
+        "gain_db": -9
+      },
+      "asset_id": "mastiga-r1"
+    },
+    {
+      "id": "sfx-41-assobio",
+      "kind": "sfx",
+      "start_frame": 958,
+      "end_frame": 980,
+      "params": {
+        "gain_db": -15
+      },
+      "asset_id": "assobio-r1"
+    },
+    {
+      "id": "sfx-42-carimbo",
+      "kind": "sfx",
+      "start_frame": 1076,
+      "end_frame": 1100,
+      "params": {
+        "gain_db": -6
+      },
+      "asset_id": "carimbo-r1"
+    },
+    {
+      "id": "sfx-43-grade",
+      "kind": "sfx",
+      "start_frame": 1132,
+      "end_frame": 1186,
+      "params": {
+        "gain_db": -8
+      },
+      "asset_id": "grade-r1"
+    },
+    {
+      "id": "sfx-44-mastiga",
+      "kind": "sfx",
+      "start_frame": 1189,
+      "end_frame": 1234,
+      "params": {
+        "gain_db": -14
+      },
+      "asset_id": "mastiga-r1"
+    },
+    {
+      "id": "sfx-45-hud",
+      "kind": "sfx",
+      "start_frame": 1252,
+      "end_frame": 1259,
+      "params": {
+        "gain_db": -13
+      },
+      "asset_id": "hud-r1"
+    },
+    {
+      "id": "musica",
+      "kind": "music",
+      "start_frame": 0,
+      "end_frame": 1296,
+      "params": {
+        "gain_db": -9,
+        "duck_db": -6
+      },
+      "asset_id": "musica-r1"
+    }
+  ]
+}
