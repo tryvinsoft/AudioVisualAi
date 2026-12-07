@@ -31,6 +31,45 @@ REST `POST https://api.elevenlabs.io/v1/text-to-speech/{voice_id}` com `xi-api-k
 
 A página comercial consultada anuncia TTS v4/v3 a US$0,08/1.000 caracteres e Flash/Turbo a US$0,04/1.000; confirmar plano, modelo, impostos e termos antes de cada orçamento. Créditos e direitos comerciais dependem da contratação; não confundir licença de SDK com licença de voz. [Preços API](https://elevenlabs.io/pricing/api). Testes reais de TTS, alinhamento, STT e SFX pendentes; alternativa Fish Audio. Clonagem requer amostras e consentimento do titular, guardados fora do Git.
 
+### Vozes locais: VoiceStudio e Chatterbox
+
+Alternativas sem tarifa à Fish e à ElevenLabs, guardadas por decisão do usuário em 2026-12-07 para o outro computador dele, com mais memória. **Nada foi instalado nem sintetizado:** o cliente e o servidor passaram em testes com voz simulada. A Fish com a voz Eduardo continua como padrão.
+
+| | Chatterbox pt-BR | VoiceStudio |
+|---|---|---|
+| O que é | Modelo de voz feito para português do Brasil | Aplicativo com vários motores de voz |
+| Uso comercial | Sim: código e pesos MIT | Depende do motor: `voxcpm2` sim (Apache-2.0); `omnivoice`, o padrão do aplicativo, **não** (CC-BY-NC) |
+| Clonagem | Sim, por um WAV curto | Sim, por perfis criados no aplicativo |
+| Espaço | Cerca de 3,2 GB de pesos, mais o PyTorch | Cerca de 10 GB, mais 5 GB do VoxCPM2 |
+| Placa de vídeo | Requisito não publicado; medir no teste | 8 GB ou mais recomendados; CPU funciona, mais lenta |
+| Observação | Marca d'água inaudível em todo áudio | O aplicativo é AGPL-3.0 |
+
+Nos dois, a qualidade em português brasileiro ainda precisa ser ouvida. Antes de instalar, o Chatterbox pode ser ouvido na [demonstração oficial](https://huggingface.co/spaces/ResembleAI/Chatterbox-Multilingual-TTS-pt-br); não envie gravações privadas, pois ela roda no servidor deles. Clonar exige autorização do titular da voz. Não clonar a voz Eduardo a partir dos áudios da Fish sem direito comprovado.
+
+**Instalar o Chatterbox no outro computador.** Requer FFmpeg, uv e autorização para os downloads. O ambiente é separado do `.venv`:
+
+```bash
+uv venv ferramentas/vendor/chatterbox --python 3.11
+uv pip install --python ferramentas/vendor/chatterbox/bin/python "chatterbox-tts @ git+https://github.com/resemble-ai/chatterbox@ab55923c27757c90cfcc407baa57dc25a7d25217"
+ferramentas/vendor/chatterbox/bin/python scripts/chatterbox_server.py --download --voices-dir /pasta/privada/vozes
+```
+
+Depois do primeiro uso, omita `--download`. Sem placa NVIDIA, use `--device cpu`. Cada WAV da pasta vira uma voz com o nome do arquivo (letras sem acento, números, `-` e `_`); `default` é a voz que acompanha o modelo. Cada fala tem até 300 caracteres. O pacote fixa PyTorch 2.6, que pode não reconhecer placas NVIDIA mais novas que ele.
+
+**Instalar o VoiceStudio no outro computador.** Em 2026-12-07, a conta original `debpalash` estava fora do ar no GitHub e o [espelho](https://github.com/VoiceStudio-Labs/VoiceStudio), indicado pelo [site do autor](https://voicestudio.sh/blog/repo-mirror), tinha sido criado no mesmo dia. Antes de instalar, confirme que a situação foi esclarecida. Siga o [guia de Linux](https://github.com/VoiceStudio-Labs/VoiceStudio/blob/main/docs/install/linux.md), instale o motor VoxCPM2 pelo catálogo de modelos e crie o perfil de voz no aplicativo. A API local responde em `127.0.0.1:3900` sem chave; a instalação por Docker pode exigir chave, que o adaptador não envia.
+
+**Usar com o estúdio:**
+
+```bash
+python3 -m studio voice-status --provider chatterbox
+python3 -m studio voice-list --provider chatterbox
+python3 -m studio voice-generate projetos/NOME --provider chatterbox --script falas.json --voice-id default --output-dir .cache/NOME/voz-local
+```
+
+Troque por `--provider voicestudio` para o outro. `--max-usd` e `--allow-paid` não se aplicam, mas a aprovação do projeto continua obrigatória. A licença dos pesos aparece em `voice-estimate` e fica em `voz.json`. O adaptador só fala com o próprio computador. Se o estúdio estiver em uma máquina e a voz em outra, abra um túnel, por exemplo `ssh -L 3901:127.0.0.1:3901 usuario@outro-pc`.
+
+**Falta testar:** instalação, memória usada, tempo por fala, pronúncia e comparação às cegas com a Fish usando o mesmo roteiro.
+
 ### Whisper
 
 Transcrição local funcional usa agora [whisper.cpp](https://github.com/ggml-org/whisper.cpp), release **1.9.6**, commit `96ec4d9823e9d0211944172da35f9f29134af990`, compilada em CPU com CMake/Ninja/GCC e duas tarefas. A versão Python [openai/whisper](https://github.com/openai/whisper) continua não instalada: a alternativa C++ evita PyTorch neste host. Código e pesos Whisper são MIT; o tiny multilíngue convertido ocupa **77.691.713 bytes**. Não usar `.en` para português. Source, modelo e binário yt-dlp têm checksums no lock `ferramentas/essential-tools.lock.json`; recursos ficam ignorados em vendor/models.

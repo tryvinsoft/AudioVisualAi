@@ -151,6 +151,76 @@
       "adapter_implemented": true
     },
     {
+      "name": "chatterbox",
+      "purpose": "TTS e clonagem locais em português do Brasil",
+      "official_docs": "https://huggingface.co/ResembleAI/Chatterbox-Multilingual-pt-br",
+      "repository": "https://github.com/resemble-ai/chatterbox",
+      "installed": false,
+      "research_confirmed": true,
+      "pinned_revision": "ab55923c27757c90cfcc407baa57dc25a7d25217",
+      "integration_status": "adapter_mock_tested",
+      "requirements": [
+        "ambiente Python próprio",
+        "cerca de 3,2 GB de pesos, após autorização",
+        "FFmpeg",
+        "voz autorizada para clonagem"
+      ],
+      "api": "scripts/chatterbox_server.py: POST /v1/audio/speech em 127.0.0.1:3901",
+      "cost": "Sem tarifa; usa o próprio computador",
+      "license": "Código e pesos MIT",
+      "limitations": [
+        "até 300 caracteres por fala",
+        "marca d'água inaudível no áudio",
+        "memória de vídeo necessária não medida"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Contrato exercitado em testes/test_voice.py sem modelo real."
+      ],
+      "tests_pending": [
+        "Instalação, memória, tempo por fala e audição em português brasileiro."
+      ],
+      "adapter_implemented": true
+    },
+    {
+      "name": "voicestudio",
+      "purpose": "Aplicativo local de TTS e clonagem com vários motores",
+      "official_docs": "https://voicestudio.sh/",
+      "repository": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+      "installed": false,
+      "research_confirmed": true,
+      "pinned_revision": null,
+      "integration_status": "adapter_mock_tested",
+      "requirements": [
+        "aplicativo instalado pelo usuário",
+        "motor voxcpm2 para uso comercial",
+        "8 GB ou mais de VRAM recomendados"
+      ],
+      "api": "POST /v1/audio/speech em 127.0.0.1:3900",
+      "cost": "Sem tarifa na versão aberta",
+      "license": "Aplicativo AGPL-3.0; pesos VoxCPM2 Apache-2.0; pesos OmniVoice CC-BY-NC",
+      "limitations": [
+        "omnivoice proibido em uso comercial",
+        "repositório original fora do ar em 2026-12-07; confirmar o espelho antes de instalar"
+      ],
+      "agents_compatible": [
+        "codex",
+        "claude-code"
+      ],
+      "compatibility_scope": "Interfaces externas compartilháveis; execução entre agentes ainda depende de teste local de cada adaptador.",
+      "tests_performed": [
+        "Contrato exercitado em testes/test_voice.py sem modelo real."
+      ],
+      "tests_pending": [
+        "Instalação, memória, tempo por fala e audição em português brasileiro."
+      ],
+      "adapter_implemented": true
+    },
+    {
       "name": "lemo-opuscar",
       "purpose": "Estilos e ferramentas cinematográficas por código",
       "official_docs": "https://github.com/lemomo-ai/lemo-opuscar",

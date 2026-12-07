@@ -49,6 +49,8 @@ identidades:
 - feira-de-cor
 - neutro-grafite
 - papel-e-tinta
+- tryvinsoft
+- tryvinsoft-claro
 skills:
 - style-learning
 - brand-style-guide
@@ -229,6 +231,13 @@ Tornar um conceito abstrato compreensível. Uma ideia por vez, com pausa após c
 - `neutro-grafite`: Ponto de partida sóbrio, sem marca.
 - `papel-e-tinta`: Editorial claro para documentário e história.
 
-Marcas reais ficam na própria produção, pela skill `brand-style-guide`.
+## Marca da casa
+
+- `tryvinsoft`: fundo escuro, versão principal.
+- `tryvinsoft-claro`: fundo claro.
+
+Logos, fonte e regras em [MARCA.md](../../biblioteca/marcas/tryvinsoft/MARCA.md).
+
+Marcas de clientes ficam na própria produção, pela skill `brand-style-guide`.
 
 Conexões: [[analise-de-referencias/APRENDER-ESTILO]] · [[efeitos-visuais/BIBLIOTECA]] · [[direcao-de-arte/SISTEMAS-VISUAIS]] · [[tecnicas-de-edicao/CORTES-DE-FALA]] · [[publicidade/CLAIMS-E-CONTINUIDADE]] · [[HOME]].

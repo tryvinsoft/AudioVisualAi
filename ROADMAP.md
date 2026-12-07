@@ -28,6 +28,7 @@ Atualização: 2026-12-07. Estados: planejado → implementado → testado → v
 - [ ] Confrontar PBR/luz/DOF com referências e registrar limitações.
 - [x] Instalar Whisper.cpp isolado e transcrever uma fala curta conhecida.
 - [ ] Avaliar transcrição e alinhamento com fala humana mais longa; o modelo tiny falhou na amostra sintética.
+- [ ] Testar Chatterbox pt-BR e VoiceStudio no outro computador e comparar com a Fish.
 - [ ] Estimar custo e validar Fish/ElevenLabs com voz autorizada; confirmar disponibilidade de Mario na conta.
 - [ ] Selecionar um workflow mínimo de Lemo/Higgsfield/ComfyUI e revisar requisitos/commit/licença antes de instalar.
 
@@ -38,6 +39,7 @@ Atualização: 2026-12-07. Estados: planejado → implementado → testado → v
 - [x] Testar cortes, edição semântica e montagem completa com gravação sintética.
 - [x] Criar vários ângulos a partir de uma câmera parada, por recorte local, e preparar a refilmagem por IA.
 - [ ] Testar os ângulos em gravação humana aberta, de preferência em 4K.
+- [ ] Gerar um primeiro ângulo novo na GPU de 12 GB do usuário, conforme [o guia](documentacao/VARIOS_ANGULOS.md).
 - [ ] Editar uma gravação humana real e ouvir as emendas.
 - [ ] Produzir, avaliar e aprovar um demonstrativo por folha, começando por `tutorial-em-passos`; só então promover o status.
 - [ ] Completar um ciclo de `style-learning` com três a cinco referências do usuário.

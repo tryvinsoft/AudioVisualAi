@@ -69,7 +69,9 @@ Take desenhado de 2160×3840 e 16,5 s, com quatro frases do Piper, saída 9:16 e
 
 ## Refilmagem na própria GPU
 
-Hipótese a testar: LTX-2.3 quantizado com a LoRA CrossView, pelo WanGP, gera um ângulo próximo numa placa de 12 GB. `refilm-plan --engine local` corta trechos de até 5 s em pausas, a 24 fps e com 8n+1 frames, e `scripts/refilm_local.py` roda no outro PC e devolve o áudio original. [Comparação das opções](../../referencias/kairogen/README.md). Registrar no primeiro teste: placa, RAM, VRAM máxima, tempo por trecho e mudanças no rosto e na boca.
+Hipótese a testar: LTX-2.3 quantizado com a LoRA CrossView, pelo WanGP, gera um ângulo próximo numa placa de 12 GB. `refilm-plan --engine local` corta trechos de até 5 s em pausas, a 24 fps e com 8n+1 frames, e `scripts/refilm_local.py` roda no outro PC e devolve o áudio original. Registrar no primeiro teste: placa, RAM, VRAM máxima, tempo por trecho e mudanças no rosto e na boca.
+
+Escolha entre recorte, GPU própria e IA paga: [guia com custos e limites](../../documentacao/VARIOS_ANGULOS.md).
 
 Execução: `angle-plan`, `edit-init --angles` e `refilm-plan`; código em [angles.py](../../core/studio/angles.py) e [camera.py](../../core/studio/effects/camera.py).
 

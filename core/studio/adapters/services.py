@@ -74,6 +74,29 @@ def eleven_tts_spec(text, voice_id, model="eleven_multilingual_v2", *, max_chars
     }
 
 
+def local_url(provider):
+    """Servidor de voz neste computador. Outro PC entra por túnel SSH, nunca por endereço de rede."""
+    name, default = {"voicestudio": ("VOICESTUDIO_URL", "http://127.0.0.1:3900"),
+                     "chatterbox": ("CHATTERBOX_URL", "http://127.0.0.1:3901")}[provider]
+    url = os.environ.get(name, "").strip() or default
+    if not re.fullmatch(r"http://(127\.0\.0\.1|localhost)(:\d{1,5})?/?", url):
+        raise ValueError(f"{name} deve apontar para este computador, como {default}")
+    return url.rstrip("/")
+
+
+def local_tts_spec(provider, text, voice_id, model, *, max_chars=2000):
+    """Contrato /v1/audio/speech usado pelo VoiceStudio e por scripts/chatterbox_server.py."""
+    _text(text, max_chars)
+    _identifier(voice_id, "voice_id")
+    _identifier(model, "model")
+    return {
+        "provider": provider, "method": "POST", "url": local_url(provider) + "/v1/audio/speech",
+        "headers": {"Content-Type": "application/json"}, "credential_env": None,
+        "body": {"model": model, "input": text, "voice": voice_id, "response_format": "mp3", "language": "pt"},
+        "requires_paid_approval": False,
+    }
+
+
 def synthesize(provider, text, voice_id, output, *, model=None, allow_paid=False,
                max_chars=2000, timeout=60):
     """Sintetiza MP3 uma vez. Chamada exige aprovação/custo já resolvidos pelo caller.
@@ -85,20 +108,23 @@ def synthesize(provider, text, voice_id, output, *, model=None, allow_paid=False
         spec = fish_tts_spec(text, voice_id, model or "s3-pro", max_chars=max_chars)
     elif provider == "elevenlabs":
         spec = eleven_tts_spec(text, voice_id, model or "eleven_multilingual_v2", max_chars=max_chars)
+    elif provider in {"voicestudio", "chatterbox"}:
+        spec = local_tts_spec(provider, text, voice_id, model, max_chars=max_chars)
     else:
-        raise ValueError("provider deve ser fish ou elevenlabs")
-    if allow_paid is not True:
+        raise ValueError("provider deve ser fish, elevenlabs, voicestudio ou chatterbox")
+    if spec["requires_paid_approval"] and allow_paid is not True:
         raise AdapterError("Geração remota requer allow_paid=True após aprovação de custo")
-    key = os.environ.get(spec["credential_env"], "").strip()
-    if not key:
+    key = os.environ.get(spec["credential_env"], "").strip() if spec["credential_env"] else None
+    if spec["credential_env"] and not key:
         raise AdapterError(f"Variável {spec['credential_env']} ausente")
     target = Path(output)
     if target.suffix.lower() != ".mp3":
         raise ValueError("A saída deste adaptador deve usar extensão .mp3")
     headers = dict(spec["headers"])
-    headers["Authorization" if provider == "fish" else "xi-api-key"] = (
-        f"Bearer {key}" if provider == "fish" else key
-    )
+    if key:
+        headers["Authorization" if provider == "fish" else "xi-api-key"] = (
+            f"Bearer {key}" if provider == "fish" else key
+        )
     request = urllib.request.Request(
         spec["url"], data=json.dumps(spec["body"]).encode("utf-8"),
         headers=headers, method="POST",

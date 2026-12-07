@@ -30,6 +30,7 @@ Fichas-ponte com fontes e limitações; o manual de instalação/API/custo/licen
 - [[ferramentas/hyperframes|HyperFrames]]
 - [[ferramentas/fish-audio|Fish Audio]]
 - [[ferramentas/elevenlabs|ElevenLabs]]
+- [[ferramentas/vozes-locais|Vozes locais: Chatterbox e VoiceStudio]]
 - [[ferramentas/comfyui|ComfyUI]]
 - [[ferramentas/flux|FLUX]]
 - [[ferramentas/ltx|LTX]]

@@ -34,7 +34,7 @@ Complementos pela skill `motion-effects`: `camera-na-mao`, `camera-segue` (com `
 
 ## Refilmagem na própria GPU
 
-Usa o WanGP com LTX-2.3 e a LoRA CrossView. Leia fontes, licenças e limites em `referencias/kairogen/README.md`. O primeiro uso baixa cerca de 35 a 40 GB: confirme com o usuário o download, a placa, a RAM e o disco do PC que vai rodar.
+Usa o WanGP com LTX-2.3 e a LoRA CrossView. Leia fontes, licenças e limites em `documentacao/VARIOS_ANGULOS.md`. O primeiro uso baixa cerca de 35 a 40 GB: confirme com o usuário o download, a placa, a RAM e o disco do PC que vai rodar.
 
 ```bash
 python3 -m studio refilm-plan take.mp4 --engine local --output-dir refilmagem-local --cameras lateral-esquerda,close,lateral-direita
