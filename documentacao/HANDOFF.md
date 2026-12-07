@@ -11,6 +11,7 @@ Leia STUDIO.md, STATUS.md e ROADMAP.md. Nenhuma decisão necessária à continui
 7. Voz remota: o usuário preenche `FISH_API_KEY` e/ou `ELEVENLABS_API_KEY` no `.env` local. Depois, `voice-status`, `voice-list` e `voice-estimate`; `voice-generate` só após autorização de custo, voz e texto. `fonte/montar.py` do Reel lê `voz.json` e recusa falas maiores que a cena.
 8. Edição por fala: siga `workflows/talking-head/`; com câmera parada, use também `multi-angle-editing`. Próximo passo é uma gravação real do usuário e um demonstrativo de `tutorial-em-passos` para aprovação. `catalogo.json` e previews de efeitos são gerados por `effect-previews`; mude o código, não o catálogo.
 9. Vozes locais: o usuário quer testar Chatterbox e VoiceStudio no outro computador. Siga a seção de vozes locais em INTEGRACOES, confirme os downloads com ele e compare com a voz Eduardo usando o mesmo roteiro.
+10. Novos ângulos na GPU de 12 GB do usuário: siga [VARIOS_ANGULOS](VARIOS_ANGULOS.md). Faltam os dados do PC e o sim para o download de 35 a 40 GB; o PR 8 espera o primeiro teste real.
 
 ## Decisões e cuidados
 

@@ -64,6 +64,8 @@ Take desenhado de 2160×3840 e 16,5 s, com quatro frases do Piper, saída 9:16 e
 - **Plano aberto tratado como imagem congelada.** A pessoa ocupava poucos pixels e o limite de -55 dB cobria a fala com texto. Passou a -70 dB; congelamento real continua detectado.
 - **Fio preto na borda do recorte.** O arredondamento do corte deixava uma linha de preenchimento. Cenas com `framing` agora são ajustadas direto ao tamanho da tela.
 
+Escolha entre recorte, GPU própria e IA paga: [guia com custos e limites](../../documentacao/VARIOS_ANGULOS.md).
+
 Execução: `angle-plan`, `edit-init --angles` e `refilm-plan`; código em [angles.py](../../core/studio/angles.py) e [camera.py](../../core/studio/effects/camera.py).
 
 Conexões: [[tecnicas-de-edicao/CORTES-DE-FALA]] · [[efeitos-visuais/BIBLIOTECA]] · [[ferramentas/ffmpeg]] · [[HOME]].
