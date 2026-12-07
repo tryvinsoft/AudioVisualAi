@@ -8,7 +8,7 @@ Fundação funcional, 47 skills compartilhadas e quatro demonstrativos aprovados
 - FFmpeg/FFprobe: render, cortes, mixagem, legendas, cenas parciais e QC técnico.
 - Quatro workflows de motion em CPU e extração de evidências de referência local.
 - 47 skills (38 próprias e nove `ig-*` de terceiros), 94 links, reconhecidas por Codex e Claude Code sem enviar prompt aos modelos. [Evidência](client-skills-test.json).
-- Vault com 43 notas, busca textual e grafos. Graph, Local Graph, Canvas e Bases abriram no Obsidian 1.15.1 em cópia isolada. [Evidência](obsidian-native-test.json).
+- Vault com 44 notas, busca textual e grafos. Graph, Local Graph, Canvas e Bases abriram no Obsidian 1.15.1 em cópia isolada. [Evidência](obsidian-native-test.json).
 - 48 efeitos programáticos e 18 folhas de estilo; cortes, motion, legenda e som a partir da fala, testados numa [gravação sintética](../conhecimento/experimentos/edicao-por-fala.md). Gravação humana, máscaras reais e demonstrativos aprovados estão pendentes.
 - Whisper.cpp tiny: transcreveu duas palavras humanas em português, mas falhou numa amostra sintética de 11,6s. Não usar sem revisão.
 - yt-dlp com fixture local; Real SFX com sons sintéticos; consulta de metadados no Openverse.
@@ -18,7 +18,7 @@ Fundação funcional, 47 skills compartilhadas e quatro demonstrativos aprovados
 
 ## Produções
 
-`proposta-e-se-gravidade`, `proposta-pov-estufa`, `proposta-comercial-lume` e `proposta-edicao-bancada` foram aprovadas pelo usuário para exportação local e passaram no QC técnico. São vídeos de cerca de 9s em 640×360, com voz-guia sintética e visuais procedurais. [Detalhes](DEMONSTRATIVOS.md) e [arquivos](exportacoes-locais.json). `e-se-um-real-por-segundo` é um Reel 3D de 28s com personagem articulado, voz Piper e trilha original, aprovado pelo usuário e exportado em 1080×1920. Os cinco `demo-*` são fixtures técnicos sem aprovação.
+`proposta-e-se-gravidade`, `proposta-pov-estufa`, `proposta-comercial-lume` e `proposta-edicao-bancada` foram aprovadas pelo usuário para exportação local e passaram no QC técnico. São vídeos de cerca de 9s em 640×360, com voz-guia sintética e visuais procedurais. [Detalhes](DEMONSTRATIVOS.md) e [arquivos](exportacoes-locais.json). `e-se-um-real-por-segundo` é um Reel 3D de 28s com personagem articulado, voz Piper e trilha original, aprovado pelo usuário e exportado em 1080×1920. `tryvin-da-gaveta-ao-ar` é um Reel de marca de 31,7s, com a voz Eduardo da Fish, em animatic (r2) e aguardando aprovação. Os cinco `demo-*` são fixtures técnicos sem aprovação.
 
 ## Problemas e limites
 

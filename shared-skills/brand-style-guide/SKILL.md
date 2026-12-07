@@ -18,4 +18,4 @@ python3 -m studio style-show --sheet comercial-saas --identity projetos/NOME/ide
 python3 -m studio effect-render cartao-informativo teste.mp4 --options '{"fundo": "#14181f", "destaque": "#f2b544"}'
 ```
 
-Identidade de cliente fica na produção. Só vai para `biblioteca/estilos-visuais/` a identidade própria e sem marca de terceiros. Ajustes de ritmo para a marca entram por `--set` e são anotados em DECISIONS da produção; se servirem a outros vídeos, crie uma folha nova.
+Identidade de cliente fica na produção. Só vai para `biblioteca/estilos-visuais/` a identidade própria e sem marca de terceiros. A marca do usuário já está lá como `tryvinsoft` e `tryvinsoft-claro`; logos, fonte e regras em `biblioteca/marcas/tryvinsoft/MARCA.md`. Ajustes de ritmo para a marca entram por `--set` e são anotados em DECISIONS da produção; se servirem a outros vídeos, crie uma folha nova.

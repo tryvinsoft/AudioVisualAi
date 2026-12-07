@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "id": "tryvinsoft",
+  "nome": "tryvinsoft, fundo escuro",
+  "descricao": "Versão principal da marca: Ink, Paper e um único coral.",
+  "origem": "Guia rápido da marca, enviado pelo usuário em 2026-12-07; peças e evidências em biblioteca/marcas/tryvinsoft/MARCA.md",
+  "cores": {
+    "fundo": "#16121C",
+    "texto": "#FAF7F2",
+    "destaque": "#FF7A50",
+    "apoio": "#F2552C"
+  },
+  "fontes": {
+    "familia": "Outfit (600 títulos, 300 destaques, 400 textos)",
+    "licenca": "SIL OFL 1.1, biblioteca/marcas/tryvinsoft/fonte/OFL-Outfit.txt",
+    "arquivo": "biblioteca/marcas/tryvinsoft/fonte/Outfit-SemiBold.ttf"
+  },
+  "voz_da_marca": "Direta e próxima: a gente conversa, a gente constrói",
+  "evitar": [
+    "distorcer o logo ou trocar suas cores",
+    "coral #F2552C em texto sobre fundo escuro; usar #FF7A50",
+    "prometer prazo, preço ou métrica"
+  ]
+}

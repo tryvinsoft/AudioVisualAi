@@ -1,0 +1,1088 @@
+{
+  "schema_version": "1.0",
+  "project_id": "tryvin-da-gaveta-ao-ar",
+  "fps": 30,
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "duration_frames": 951,
+  "scenes": [
+    {
+      "id": "s01",
+      "start_frame": 0,
+      "end_frame": 109,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 0
+    },
+    {
+      "id": "s02",
+      "start_frame": 109,
+      "end_frame": 255,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 109
+    },
+    {
+      "id": "s03",
+      "start_frame": 255,
+      "end_frame": 444,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 255
+    },
+    {
+      "id": "s04",
+      "start_frame": 444,
+      "end_frame": 611,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 444
+    },
+    {
+      "id": "s05",
+      "start_frame": 611,
+      "end_frame": 775,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 611
+    },
+    {
+      "id": "s06",
+      "start_frame": 775,
+      "end_frame": 951,
+      "source": "video",
+      "asset_id": "visual-r2",
+      "source_in_frame": 775
+    }
+  ],
+  "events": [
+    {
+      "id": "voz-1",
+      "kind": "narration",
+      "start_frame": 6,
+      "end_frame": 86,
+      "params": {
+        "gain_db": 2.0
+      },
+      "asset_id": "voz-1-r2"
+    },
+    {
+      "id": "legenda-1",
+      "kind": "motion-graphic",
+      "start_frame": 6,
+      "end_frame": 90,
+      "params": {
+        "effect": "legenda-palavra",
+        "options": {
+          "fundo": "#16121C",
+          "destaque": "#FF7A50",
+          "fonte": "projetos/tryvin-da-gaveta-ao-ar/fonte/Outfit-SemiBold.ttf",
+          "texto_cor": "#FAF7F2",
+          "palavras": [
+            {
+              "text": "Sabe",
+              "start": 0.067,
+              "end": 0.267
+            },
+            {
+              "text": "aquela",
+              "start": 0.267,
+              "end": 0.567
+            },
+            {
+              "text": "ideia",
+              "start": 0.667,
+              "end": 0.867
+            },
+            {
+              "text": "que",
+              "start": 0.967,
+              "end": 1.133
+            },
+            {
+              "text": "está",
+              "start": 1.133,
+              "end": 1.367
+            },
+            {
+              "text": "parada",
+              "start": 1.367,
+              "end": 1.767
+            },
+            {
+              "text": "na",
+              "start": 1.767,
+              "end": 1.867
+            },
+            {
+              "text": "gaveta?",
+              "start": 1.867,
+              "end": 2.4
+            }
+          ],
+          "por_grupo": 3,
+          "y": 0.8,
+          "tamanho": 0.062
+        }
+      }
+    },
+    {
+      "id": "texto-1-0",
+      "kind": "subtitle",
+      "start_frame": 8,
+      "end_frame": 84,
+      "params": {
+        "text": "Sabe aquela ideia que está parada na gaveta?",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-2",
+      "kind": "narration",
+      "start_frame": 123,
+      "end_frame": 234,
+      "params": {
+        "gain_db": 2.0
+      },
+      "asset_id": "voz-2-r2"
+    },
+    {
+      "id": "legenda-2",
+      "kind": "motion-graphic",
+      "start_frame": 123,
+      "end_frame": 235,
+      "params": {
+        "effect": "legenda-palavra",
+        "options": {
+          "fundo": "#16121C",
+          "destaque": "#FF7A50",
+          "fonte": "projetos/tryvin-da-gaveta-ao-ar/fonte/Outfit-SemiBold.ttf",
+          "texto_cor": "#FAF7F2",
+          "palavras": [
+            {
+              "text": "Primeiro,",
+              "start": 0.033,
+              "end": 0.4
+            },
+            {
+              "text": "a",
+              "start": 0.667,
+              "end": 0.733
+            },
+            {
+              "text": "gente",
+              "start": 0.733,
+              "end": 1.1
+            },
+            {
+              "text": "conversa",
+              "start": 1.1,
+              "end": 1.6
+            },
+            {
+              "text": "e",
+              "start": 1.667,
+              "end": 1.7
+            },
+            {
+              "text": "entende",
+              "start": 1.7,
+              "end": 2.2
+            },
+            {
+              "text": "o",
+              "start": 2.2,
+              "end": 2.267
+            },
+            {
+              "text": "que",
+              "start": 2.267,
+              "end": 2.433
+            },
+            {
+              "text": "precisa",
+              "start": 2.5,
+              "end": 2.933
+            },
+            {
+              "text": "existir.",
+              "start": 2.933,
+              "end": 3.333
+            }
+          ],
+          "por_grupo": 3,
+          "y": 0.8,
+          "tamanho": 0.062
+        }
+      }
+    },
+    {
+      "id": "texto-2-0",
+      "kind": "subtitle",
+      "start_frame": 124,
+      "end_frame": 174,
+      "params": {
+        "text": "Primeiro, a gente conversa e",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-2-5",
+      "kind": "subtitle",
+      "start_frame": 174,
+      "end_frame": 229,
+      "params": {
+        "text": "entende o que precisa existir.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-3",
+      "kind": "narration",
+      "start_frame": 269,
+      "end_frame": 423,
+      "params": {
+        "gain_db": 2.0
+      },
+      "asset_id": "voz-3-r2"
+    },
+    {
+      "id": "legenda-3",
+      "kind": "motion-graphic",
+      "start_frame": 269,
+      "end_frame": 420,
+      "params": {
+        "effect": "legenda-palavra",
+        "options": {
+          "fundo": "#16121C",
+          "destaque": "#FF7A50",
+          "fonte": "projetos/tryvin-da-gaveta-ao-ar/fonte/Outfit-SemiBold.ttf",
+          "texto_cor": "#FAF7F2",
+          "palavras": [
+            {
+              "text": "Depois,",
+              "start": 0.067,
+              "end": 0.5
+            },
+            {
+              "text": "ela",
+              "start": 0.667,
+              "end": 0.8
+            },
+            {
+              "text": "vira",
+              "start": 0.8,
+              "end": 1.067
+            },
+            {
+              "text": "protótipo.",
+              "start": 1.167,
+              "end": 1.867
+            },
+            {
+              "text": "Você",
+              "start": 2.3,
+              "end": 2.433
+            },
+            {
+              "text": "valida",
+              "start": 2.467,
+              "end": 2.967
+            },
+            {
+              "text": "as",
+              "start": 2.967,
+              "end": 3.1
+            },
+            {
+              "text": "telas",
+              "start": 3.3,
+              "end": 3.533
+            },
+            {
+              "text": "antes",
+              "start": 3.533,
+              "end": 3.967
+            },
+            {
+              "text": "do",
+              "start": 3.967,
+              "end": 4.133
+            },
+            {
+              "text": "código.",
+              "start": 4.133,
+              "end": 4.633
+            }
+          ],
+          "por_grupo": 3,
+          "y": 0.8,
+          "tamanho": 0.062
+        }
+      }
+    },
+    {
+      "id": "texto-3-0",
+      "kind": "subtitle",
+      "start_frame": 271,
+      "end_frame": 338,
+      "params": {
+        "text": "Depois, ela vira protótipo.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-3-4",
+      "kind": "subtitle",
+      "start_frame": 338,
+      "end_frame": 414,
+      "params": {
+        "text": "Você valida as telas antes do código.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-4",
+      "kind": "narration",
+      "start_frame": 458,
+      "end_frame": 588,
+      "params": {
+        "gain_db": 2.0
+      },
+      "asset_id": "voz-4-r2"
+    },
+    {
+      "id": "legenda-4",
+      "kind": "motion-graphic",
+      "start_frame": 458,
+      "end_frame": 588,
+      "params": {
+        "effect": "legenda-palavra",
+        "options": {
+          "fundo": "#16121C",
+          "destaque": "#FF7A50",
+          "fonte": "projetos/tryvin-da-gaveta-ao-ar/fonte/Outfit-SemiBold.ttf",
+          "texto_cor": "#FAF7F2",
+          "palavras": [
+            {
+              "text": "Aí",
+              "start": 0.033,
+              "end": 0.133
+            },
+            {
+              "text": "começa",
+              "start": 0.133,
+              "end": 0.533
+            },
+            {
+              "text": "o",
+              "start": 0.6,
+              "end": 0.633
+            },
+            {
+              "text": "desenvolvimento,",
+              "start": 0.633,
+              "end": 1.5
+            },
+            {
+              "text": "em",
+              "start": 1.7,
+              "end": 1.833
+            },
+            {
+              "text": "ciclos",
+              "start": 1.833,
+              "end": 2.2
+            },
+            {
+              "text": "curtos,",
+              "start": 2.333,
+              "end": 2.633
+            },
+            {
+              "text": "com",
+              "start": 2.633,
+              "end": 2.767
+            },
+            {
+              "text": "você",
+              "start": 2.933,
+              "end": 3.133
+            },
+            {
+              "text": "acompanhando.",
+              "start": 3.267,
+              "end": 3.933
+            }
+          ],
+          "por_grupo": 3,
+          "y": 0.8,
+          "tamanho": 0.062
+        }
+      }
+    },
+    {
+      "id": "texto-4-0",
+      "kind": "subtitle",
+      "start_frame": 459,
+      "end_frame": 513,
+      "params": {
+        "text": "Aí começa o desenvolvimento, em",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-4-5",
+      "kind": "subtitle",
+      "start_frame": 513,
+      "end_frame": 582,
+      "params": {
+        "text": "ciclos curtos, com você acompanhando.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-5",
+      "kind": "narration",
+      "start_frame": 625,
+      "end_frame": 748,
+      "params": {
+        "gain_db": 2.0
+      },
+      "asset_id": "voz-5-r2"
+    },
+    {
+      "id": "legenda-5",
+      "kind": "motion-graphic",
+      "start_frame": 625,
+      "end_frame": 746,
+      "params": {
+        "effect": "legenda-palavra",
+        "options": {
+          "fundo": "#16121C",
+          "destaque": "#F2552C",
+          "fonte": "projetos/tryvin-da-gaveta-ao-ar/fonte/Outfit-SemiBold.ttf",
+          "texto_cor": "#16121C",
+          "contorno": "#FAF7F2",
+          "palavras": [
+            {
+              "text": "E",
+              "start": 0.033,
+              "end": 0.067
+            },
+            {
+              "text": "pronto:",
+              "start": 0.067,
+              "end": 0.367
+            },
+            {
+              "text": "o",
+              "start": 0.667,
+              "end": 0.7
+            },
+            {
+              "text": "produto",
+              "start": 0.7,
+              "end": 1.167
+            },
+            {
+              "text": "está",
+              "start": 1.267,
+              "end": 1.467
+            },
+            {
+              "text": "no",
+              "start": 1.467,
+              "end": 1.6
+            },
+            {
+              "text": "ar,",
+              "start": 1.6,
+              "end": 1.633
+            },
+            {
+              "text": "com",
+              "start": 1.9,
+              "end": 2.033
+            },
+            {
+              "text": "suporte",
+              "start": 2.067,
+              "end": 2.367
+            },
+            {
+              "text": "para",
+              "start": 2.467,
+              "end": 2.667
+            },
+            {
+              "text": "continuar",
+              "start": 2.667,
+              "end": 3.133
+            },
+            {
+              "text": "evoluindo.",
+              "start": 3.133,
+              "end": 3.633
+            }
+          ],
+          "por_grupo": 3,
+          "y": 0.8,
+          "tamanho": 0.062
+        }
+      }
+    },
+    {
+      "id": "texto-5-0",
+      "kind": "subtitle",
+      "start_frame": 626,
+      "end_frame": 673,
+      "params": {
+        "text": "E pronto: o produto está no",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-5-6",
+      "kind": "subtitle",
+      "start_frame": 673,
+      "end_frame": 740,
+      "params": {
+        "text": "ar, com suporte para continuar evoluindo.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "voz-6",
+      "kind": "narration",
+      "start_frame": 795,
+      "end_frame": 888,
+      "params": {
+        "gain_db": 2.0
+      },
+      "asset_id": "voz-6-r2"
+    },
+    {
+      "id": "texto-6-0",
+      "kind": "subtitle",
+      "start_frame": 796,
+      "end_frame": 847,
+      "params": {
+        "text": "Ideias que viram software.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "texto-6-4",
+      "kind": "subtitle",
+      "start_frame": 847,
+      "end_frame": 878,
+      "params": {
+        "text": "Manda a sua pra gente.",
+        "burn_in": false
+      }
+    },
+    {
+      "id": "iris-entrega",
+      "kind": "transition",
+      "start_frame": 611,
+      "end_frame": 627,
+      "params": {
+        "effect": "transicao-iris",
+        "options": {
+          "x": 0.33,
+          "y": 0.672
+        }
+      }
+    },
+    {
+      "id": "painel-marca",
+      "kind": "transition",
+      "start_frame": 775,
+      "end_frame": 793,
+      "params": {
+        "effect": "transicao-painel",
+        "options": {
+          "fundo": "#16121C",
+          "destaque": "#F2552C",
+          "fonte": "projetos/tryvin-da-gaveta-ao-ar/fonte/Outfit-SemiBold.ttf",
+          "texto_cor": "#FAF7F2",
+          "faixas": 3
+        }
+      }
+    },
+    {
+      "id": "sfx-01-whoosh",
+      "kind": "sfx",
+      "start_frame": 0,
+      "end_frame": 9,
+      "params": {
+        "gain_db": -15.2
+      },
+      "asset_id": "whoosh-r2"
+    },
+    {
+      "id": "sfx-02-impacto",
+      "kind": "sfx",
+      "start_frame": 8,
+      "end_frame": 24,
+      "params": {
+        "gain_db": -15.2
+      },
+      "asset_id": "impacto-r2"
+    },
+    {
+      "id": "sfx-03-whoosh",
+      "kind": "sfx",
+      "start_frame": 95,
+      "end_frame": 104,
+      "params": {
+        "gain_db": -13.2
+      },
+      "asset_id": "whoosh-r2"
+    },
+    {
+      "id": "sfx-04-clique",
+      "kind": "sfx",
+      "start_frame": 146,
+      "end_frame": 147,
+      "params": {
+        "gain_db": -11.2
+      },
+      "asset_id": "clique-r2"
+    },
+    {
+      "id": "sfx-05-ideia",
+      "kind": "sfx",
+      "start_frame": 172,
+      "end_frame": 190,
+      "params": {
+        "gain_db": -17.2
+      },
+      "asset_id": "ideia-r2"
+    },
+    {
+      "id": "sfx-06-clique",
+      "kind": "sfx",
+      "start_frame": 198,
+      "end_frame": 199,
+      "params": {
+        "gain_db": -11.2
+      },
+      "asset_id": "clique-r2"
+    },
+    {
+      "id": "sfx-07-ideia",
+      "kind": "sfx",
+      "start_frame": 216,
+      "end_frame": 234,
+      "params": {
+        "gain_db": -17.2
+      },
+      "asset_id": "ideia-r2"
+    },
+    {
+      "id": "sfx-08-whoosh",
+      "kind": "sfx",
+      "start_frame": 297,
+      "end_frame": 306,
+      "params": {
+        "gain_db": -12.2
+      },
+      "asset_id": "whoosh-r2"
+    },
+    {
+      "id": "sfx-09-clique",
+      "kind": "sfx",
+      "start_frame": 343,
+      "end_frame": 344,
+      "params": {
+        "gain_db": -6.2
+      },
+      "asset_id": "clique-r2"
+    },
+    {
+      "id": "sfx-10-ideia",
+      "kind": "sfx",
+      "start_frame": 368,
+      "end_frame": 386,
+      "params": {
+        "gain_db": -12.2
+      },
+      "asset_id": "ideia-r2"
+    },
+    {
+      "id": "sfx-11-whoosh",
+      "kind": "sfx",
+      "start_frame": 442,
+      "end_frame": 451,
+      "params": {
+        "gain_db": -15.2
+      },
+      "asset_id": "whoosh-r2"
+    },
+    {
+      "id": "sfx-12-tecla",
+      "kind": "sfx",
+      "start_frame": 454,
+      "end_frame": 455,
+      "params": {
+        "gain_db": -17.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-13-tecla",
+      "kind": "sfx",
+      "start_frame": 458,
+      "end_frame": 459,
+      "params": {
+        "gain_db": -18.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-14-tecla",
+      "kind": "sfx",
+      "start_frame": 462,
+      "end_frame": 463,
+      "params": {
+        "gain_db": -19.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-15-tecla",
+      "kind": "sfx",
+      "start_frame": 466,
+      "end_frame": 467,
+      "params": {
+        "gain_db": -17.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-16-tecla",
+      "kind": "sfx",
+      "start_frame": 470,
+      "end_frame": 471,
+      "params": {
+        "gain_db": -18.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-17-tecla",
+      "kind": "sfx",
+      "start_frame": 474,
+      "end_frame": 475,
+      "params": {
+        "gain_db": -19.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-18-tecla",
+      "kind": "sfx",
+      "start_frame": 478,
+      "end_frame": 479,
+      "params": {
+        "gain_db": -17.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-19-tecla",
+      "kind": "sfx",
+      "start_frame": 482,
+      "end_frame": 483,
+      "params": {
+        "gain_db": -18.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-20-tecla",
+      "kind": "sfx",
+      "start_frame": 486,
+      "end_frame": 487,
+      "params": {
+        "gain_db": -19.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-21-tecla",
+      "kind": "sfx",
+      "start_frame": 490,
+      "end_frame": 491,
+      "params": {
+        "gain_db": -17.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-22-tecla",
+      "kind": "sfx",
+      "start_frame": 494,
+      "end_frame": 495,
+      "params": {
+        "gain_db": -18.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-23-tecla",
+      "kind": "sfx",
+      "start_frame": 498,
+      "end_frame": 499,
+      "params": {
+        "gain_db": -19.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-24-tecla",
+      "kind": "sfx",
+      "start_frame": 502,
+      "end_frame": 503,
+      "params": {
+        "gain_db": -17.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-25-tecla",
+      "kind": "sfx",
+      "start_frame": 506,
+      "end_frame": 507,
+      "params": {
+        "gain_db": -18.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-26-tecla",
+      "kind": "sfx",
+      "start_frame": 510,
+      "end_frame": 511,
+      "params": {
+        "gain_db": -19.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-27-tecla",
+      "kind": "sfx",
+      "start_frame": 514,
+      "end_frame": 515,
+      "params": {
+        "gain_db": -17.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-28-tecla",
+      "kind": "sfx",
+      "start_frame": 518,
+      "end_frame": 519,
+      "params": {
+        "gain_db": -18.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-29-tecla",
+      "kind": "sfx",
+      "start_frame": 522,
+      "end_frame": 523,
+      "params": {
+        "gain_db": -19.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-30-tecla",
+      "kind": "sfx",
+      "start_frame": 526,
+      "end_frame": 527,
+      "params": {
+        "gain_db": -17.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-31-tecla",
+      "kind": "sfx",
+      "start_frame": 530,
+      "end_frame": 531,
+      "params": {
+        "gain_db": -18.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-32-tecla",
+      "kind": "sfx",
+      "start_frame": 534,
+      "end_frame": 535,
+      "params": {
+        "gain_db": -19.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-33-tecla",
+      "kind": "sfx",
+      "start_frame": 538,
+      "end_frame": 539,
+      "params": {
+        "gain_db": -17.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-34-tecla",
+      "kind": "sfx",
+      "start_frame": 542,
+      "end_frame": 543,
+      "params": {
+        "gain_db": -18.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-35-tecla",
+      "kind": "sfx",
+      "start_frame": 546,
+      "end_frame": 547,
+      "params": {
+        "gain_db": -19.2
+      },
+      "asset_id": "tecla-r2"
+    },
+    {
+      "id": "sfx-36-clique",
+      "kind": "sfx",
+      "start_frame": 486,
+      "end_frame": 487,
+      "params": {
+        "gain_db": -9.2
+      },
+      "asset_id": "clique-r2"
+    },
+    {
+      "id": "sfx-37-clique",
+      "kind": "sfx",
+      "start_frame": 535,
+      "end_frame": 536,
+      "params": {
+        "gain_db": -9.2
+      },
+      "asset_id": "clique-r2"
+    },
+    {
+      "id": "sfx-38-clique",
+      "kind": "sfx",
+      "start_frame": 572,
+      "end_frame": 573,
+      "params": {
+        "gain_db": -9.2
+      },
+      "asset_id": "clique-r2"
+    },
+    {
+      "id": "sfx-39-whoosh",
+      "kind": "sfx",
+      "start_frame": 609,
+      "end_frame": 618,
+      "params": {
+        "gain_db": -9.2
+      },
+      "asset_id": "whoosh-r2"
+    },
+    {
+      "id": "sfx-40-clique",
+      "kind": "sfx",
+      "start_frame": 649,
+      "end_frame": 650,
+      "params": {
+        "gain_db": -6.2
+      },
+      "asset_id": "clique-r2"
+    },
+    {
+      "id": "sfx-41-ideia",
+      "kind": "sfx",
+      "start_frame": 669,
+      "end_frame": 687,
+      "params": {
+        "gain_db": -10.2
+      },
+      "asset_id": "ideia-r2"
+    },
+    {
+      "id": "sfx-42-clique",
+      "kind": "sfx",
+      "start_frame": 687,
+      "end_frame": 688,
+      "params": {
+        "gain_db": -11.2
+      },
+      "asset_id": "clique-r2"
+    },
+    {
+      "id": "sfx-43-clique",
+      "kind": "sfx",
+      "start_frame": 705,
+      "end_frame": 706,
+      "params": {
+        "gain_db": -11.2
+      },
+      "asset_id": "clique-r2"
+    },
+    {
+      "id": "sfx-44-whoosh",
+      "kind": "sfx",
+      "start_frame": 772,
+      "end_frame": 781,
+      "params": {
+        "gain_db": -9.2
+      },
+      "asset_id": "whoosh-r2"
+    },
+    {
+      "id": "sfx-45-impacto",
+      "kind": "sfx",
+      "start_frame": 798,
+      "end_frame": 814,
+      "params": {
+        "gain_db": -8.2
+      },
+      "asset_id": "impacto-r2"
+    },
+    {
+      "id": "sfx-46-clique",
+      "kind": "sfx",
+      "start_frame": 847,
+      "end_frame": 848,
+      "params": {
+        "gain_db": -9.2
+      },
+      "asset_id": "clique-r2"
+    },
+    {
+      "id": "musica",
+      "kind": "music",
+      "start_frame": 0,
+      "end_frame": 951,
+      "params": {
+        "gain_db": -7.2,
+        "duck_db": -7
+      },
+      "asset_id": "musica-r2"
+    }
+  ]
+}
