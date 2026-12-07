@@ -10,7 +10,7 @@ Fundação funcional, 48 skills compartilhadas e quatro demonstrativos aprovados
 - 48 skills (39 próprias e nove `ig-*` de terceiros), 96 links, reconhecidas por Codex e Claude Code sem enviar prompt aos modelos. [Evidência](client-skills-test.json).
 - Vault com 46 notas, busca textual e grafos. Graph, Local Graph, Canvas e Bases abriram no Obsidian 1.15.1 em cópia isolada. [Evidência](obsidian-native-test.json).
 - 53 efeitos programáticos e 18 folhas de estilo; cortes, motion, legenda e som a partir da fala, testados numa [gravação sintética](../conhecimento/experimentos/edicao-por-fala.md). Gravação humana, máscaras reais e demonstrativos aprovados estão pendentes.
-- Vários ângulos a partir de uma câmera parada, testados com [personagem desenhado](../conhecimento/tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS.md). Refilmagem por IA só preparada, sem chamada a modelo. [Caminhos, custos e GPU própria](VARIOS_ANGULOS.md).
+- Vários ângulos a partir de uma câmera parada, testados com [personagem desenhado](../conhecimento/tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS.md). Refilmagem por IA só preparada, sem chamada a modelo. O caminho na GPU própria (`refilm-plan --engine local`) ainda não foi testado em hardware real. [Caminhos, custos e roteiro](VARIOS_ANGULOS.md).
 - Whisper.cpp tiny: transcreveu duas palavras humanas em português, mas falhou numa amostra sintética de 11,6s. Não usar sem revisão.
 - yt-dlp com fixture local; Real SFX com sons sintéticos; consulta de metadados no Openverse.
 - Three.js e HyperFrames geraram clipes curtos. ComfyUI executou um job sem modelo, em CPU. [Teste conjunto](multi-engine-test.json).

@@ -25,3 +25,5 @@ O artigo não fala de zoom ou recorte. Um modelo de vídeo refaz a imagem a part
 O artigo não informa preço. Na [página da fal](https://fal.ai/models/bytedance/seedance-2.5/us/reference-to-video), em 2026-12-07, o Seedance 2.5 custava cerca de US$ 0,47 por segundo em 720p e US$ 1,16 em 1080p, cobrando entrada e saída quando há vídeo de referência. Por essa conta, refazer 10 s em 1080p fica perto de US$ 23, por tentativa. O preço na Kairogen não foi consultado.
 
 Não confirmado: duração máxima do vídeo de entrada, preservação do áudio original, regra para rostos reais e termos de uso comercial.
+
+Alternativa grátis, na própria GPU: [comparação de modelos, licenças e roteiro](../../documentacao/VARIOS_ANGULOS.md).

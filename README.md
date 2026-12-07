@@ -79,7 +79,7 @@ A análise gera frames, contact sheet, cortes candidatos e propostas de storyboa
 
 O resultado é uma proposta com storyboard, motivos e pendências. O [workflow de fala](workflows/talking-head/README.md) explica cada etapa. Efeitos: `effect-list` e [previews](biblioteca/efeitos-visuais/).
 
-Gravou com uma câmera parada? `angle-plan` calcula vários ângulos por recorte e `edit-init --angles` monta com eles. `refilm-plan` prepara trechos e prompts para refilmagem por IA, sem enviar nada. O guia [Vários ângulos](documentacao/VARIOS_ANGULOS.md) compara recorte, GPU própria e IA paga. Detalhes na skill [multi-angle-editing](shared-skills/multi-angle-editing/SKILL.md).
+Gravou com uma câmera parada? `angle-plan` calcula vários ângulos por recorte e `edit-init --angles` monta com eles. `refilm-plan` prepara trechos e prompts para refilmagem por IA, sem enviar nada; com `--engine local`, prepara para uma GPU própria de cerca de 12 GB, ainda sem teste real. O guia [Vários ângulos](documentacao/VARIOS_ANGULOS.md) compara os caminhos. Detalhes na skill [multi-angle-editing](shared-skills/multi-angle-editing/SKILL.md).
 
 ## Conhecimento e Obsidian
 

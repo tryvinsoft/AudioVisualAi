@@ -7,7 +7,7 @@ Guia de escolha, custos e próximos passos. Consulta de preços, modelos e licen
 | Caminho | Custo | Onde roda | O que entrega | Estado |
 |---|---|---|---|---|
 | Recorte local | Grátis | PC atual | Planos aberto, médio, close, mãos e perspectiva aparente, com rosto e fala reais | Testado com personagem desenhado; falta gravação humana |
-| Própria GPU | Grátis, com download de 35 a 40 GB | Outro PC, com placa de 12 GB | Ângulo novo, em trechos de até 5 s e cerca de 960×544 | Código no [PR 8](https://github.com/tryvinsoft/AudioVisualAi/pull/8), testado só com gerador simulado |
+| Própria GPU | Grátis, com download de 35 a 40 GB | Outro PC, com placa de 12 GB | Ângulo novo, em trechos de até 5 s e cerca de 960×544 | **Não testado em GPU real**; código conferido só com gerador simulado |
 | IA paga | Cerca de US$ 9 por 10 s em 720p e US$ 23 em 1080p, por tentativa | Serviço externo | Ângulo, luz e cenário novos | Só o preparo dos arquivos; nenhum modelo chamado |
 
 Comece pelo recorte. Use a própria GPU para poucos trechos em que o ângulo novo faça diferença. Deixe a IA paga para quando houver orçamento aprovado.
@@ -51,11 +51,11 @@ Comparação por leitura de páginas e código. Nenhum modelo foi baixado ou exe
 
 ### Passo a passo no PC de 12 GB
 
-Roteiro ainda não executado. Os comandos do estúdio abaixo só existem na branch do PR 8.
+**Roteiro ainda não executado em GPU real.**
 
 1. Instale o WanGP pelo [guia oficial](https://github.com/deepbeepmeep/WanGP#readme), com o instalador ou manualmente. Os ajustes do estúdio foram conferidos no código do commit `58031cd9`; versões novas podem mudar os campos.
 2. Baixe `LTX2.3-22B_IC-LoRA-CrossView-Prompt_v0.9_13700.safetensors` da [página do CrossView](https://huggingface.co/Cseti/LTX2.3-22B_IC-LoRA-CrossView-Prompt) para `loras/ltx2/`, dentro da pasta do WanGP. O FFmpeg também precisa estar instalado.
-3. No estúdio, abra a branch `claude/angulos-gpu-local` e prepare os trechos. Esta etapa não usa GPU e pode ser feita no PC atual:
+3. No estúdio, prepare os trechos. Esta etapa não usa GPU e pode ser feita no PC atual:
 
 ```bash
 python3 -m studio refilm-plan take.mp4 --engine local --output-dir refilmagem-local --cameras lateral-esquerda,close,lateral-direita
@@ -68,7 +68,7 @@ python3 scripts/refilm_local.py refilmagem-local PASTA_DO_WANGP --python PYTHON_
 ```
 
 5. Repita sem `--dry-run`. A primeira geração baixa os modelos. O resultado é `trecho-01-refilmado.mp4`.
-6. Compare rosto, boca e mãos com o original. Anote placa, RAM, VRAM máxima, tempo e defeitos na [nota da técnica](../conhecimento/tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS.md). Só então gere os demais trechos e decida o merge do PR 8.
+6. Compare rosto, boca e mãos com o original. Anote placa, RAM, VRAM máxima, tempo e defeitos na [nota da técnica](../conhecimento/tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS.md). Só então gere os demais trechos.
 
 ## 3. IA paga
 
