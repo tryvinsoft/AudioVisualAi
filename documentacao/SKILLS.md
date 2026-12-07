@@ -141,4 +141,4 @@ Para atualizar, revise o diff do upstream, substitua os arquivos, regenere o loc
 
 ## Estilos e edição por fala
 
-`style-learning`, `semantic-video-editing`, `smart-cutting`, `motion-effects` e `brand-style-guide` elevam o total a 47 skills e 94 links, reconhecidos pelos dois clientes. `brand-style-guide` parte do resultado de `brand-analysis`; `semantic-video-editing` usa `smart-cutting` e `motion-effects`. A descoberta foi testada; o uso das instruções por um agente em produção real está pendente.
+`style-learning`, `semantic-video-editing`, `smart-cutting`, `motion-effects` e `brand-style-guide` elevam o total a 47 skills e 94 links, reconhecidos pelos dois clientes. `brand-style-guide` parte do resultado de `brand-analysis`; `semantic-video-editing` usa `smart-cutting` e `motion-effects`. `multi-angle-editing`, para câmera parada, veio depois e leva o total a 48 skills e 96 links. A descoberta foi testada; o uso das instruções por um agente em produção real está pendente.

@@ -103,7 +103,9 @@ def _render(project, scene_id, final):
                     raise ValueError("framing exige cena de vídeo ou imagem")
                 f = scene["framing"]
                 filters.append(f"crop=w='min(iw,ih*{width}/{height})/{f['scale']}':h='min(ih,iw*{height}/{width})/{f['scale']}':x='(iw-ow)*{f['x']}':y='(ih-oh)*{f['y']}'")
-            filters += [f"scale={width}:{height}:force_original_aspect_ratio=decrease", f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2", f"fps={fps}", "setsar=1", "setpts=PTS-STARTPTS"]
+            # O recorte já tem a proporção da tela; ajustar e preencher deixaria um fio preto na borda.
+            fit = [f"scale={width}:{height}"] if scene.get("framing") else [f"scale={width}:{height}:force_original_aspect_ratio=decrease", f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2"]
+            filters += [*fit, f"fps={fps}", "setsar=1", "setpts=PTS-STARTPTS"]
             if scene.get("color_grade"):
                 grade = scene["color_grade"]
                 filters.append("eq=" + ":".join(f"{name}={value}" for name, value in grade.items()))

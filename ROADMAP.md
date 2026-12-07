@@ -4,7 +4,7 @@ Atualização: 2026-12-07. Estados: planejado → implementado → testado → v
 
 | Fase | Estado atual | Evidência/critério restante |
 |---|---|---|
-| 1 Fundação | Implementada e testada | 47 skills reconhecidas pelos dois clientes; continuidade criativa em sessões reais consecutivas ainda pendente |
+| 1 Fundação | Implementada e testada | 48 skills reconhecidas pelos dois clientes; continuidade criativa em sessões reais consecutivas ainda pendente |
 | 2 Essenciais | FFmpeg validado em fixtures; Whisper.cpp e yt-dlp com testes mínimos | Transcrição de fala real mais longa e TTS real pendentes |
 | 3 Direção | Skills e planejamento implementados | Quatro estudos e templates; produção criativa com pesquisa 3–5 fontes/Story Bible/storyboard aprovado ainda pendente; Lemo/Higgsfield pesquisados |
 | 4 Visual | Motion CPU testado; Three.js, HyperFrames e ComfyUI com testes mínimos | Blender corrigido com um frame de produto; Three.js validado na GPU; FLUX/LTX, biblioteca de rigs e câmera avançada pendentes |
@@ -35,8 +35,10 @@ Atualização: 2026-12-07. Estados: planejado → implementado → testado → v
 ## Estilos e técnicas de edição
 
 - [x] Estudar a Central de Materiais de Fernando DS, com créditos.
-- [x] Criar 18 folhas de estilo, quatro identidades neutras e 48 efeitos com ficha, preview e teste.
+- [x] Criar 18 folhas de estilo, quatro identidades neutras e 53 efeitos com ficha, preview e teste.
 - [x] Testar cortes, edição semântica e montagem completa com gravação sintética.
+- [x] Criar vários ângulos a partir de uma câmera parada, por recorte local, e preparar a refilmagem por IA.
+- [ ] Testar os ângulos em gravação humana aberta, de preferência em 4K.
 - [ ] Editar uma gravação humana real e ouvir as emendas.
 - [ ] Produzir, avaliar e aprovar um demonstrativo por folha, começando por `tutorial-em-passos`; só então promover o status.
 - [ ] Completar um ciclo de `style-learning` com três a cinco referências do usuário.

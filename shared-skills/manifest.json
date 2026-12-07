@@ -4,8 +4,8 @@
   "portable_format": "Agent Skills: SKILL.md with name and description",
   "installation": "relative symlinks via scripts/sync_skills.py",
   "agent_runtime_validation": {
-    "codex": "47/47 por app-server skills/list, caminhos resolvidos no shared-skills",
-    "claude": "47/47 em commands por stream-json initialize",
+    "codex": "48/48 por app-server skills/list, caminhos resolvidos no shared-skills",
+    "claude": "48/48 em commands por stream-json initialize",
     "evidence": "documentacao/client-skills-test.json"
   },
   "behavioral_validation": {
@@ -1226,13 +1226,39 @@
         "claude"
       ],
       "implementation_status": "implemented",
-      "implementation_scope": "48 efeitos em 15 categorias, usados pela CLI e pela timeline",
+      "implementation_scope": "53 efeitos em 15 categorias, usados pela CLI e pela timeline",
       "tests": [
         "testes/test_effects.py"
       ],
       "known_limitations": [
         "Testes em cena sintética",
         "Profundidade exige máscara fornecida"
+      ]
+    },
+    {
+      "name": "multi-angle-editing",
+      "version": "0.1.0",
+      "purpose": "Vários ângulos, luz e cenário a partir de uma câmera parada",
+      "dependencies": [
+        "STUDIO.md",
+        "Python >=3.10",
+        "Pillow",
+        "FFmpeg",
+        "studio CLI: angle-plan, refilm-plan, edit-init --angles"
+      ],
+      "compatible_agents": [
+        "codex",
+        "claude"
+      ],
+      "implementation_status": "implemented",
+      "implementation_scope": "Recorte e perspectiva locais; refilmagem por IA só prepara trechos e prompts",
+      "tests": [
+        "testes/test_angles.py"
+      ],
+      "known_limitations": [
+        "Testada com personagem desenhado",
+        "Rosto e mãos marcados à mão",
+        "Nenhum modelo de vídeo foi chamado"
       ]
     },
     {

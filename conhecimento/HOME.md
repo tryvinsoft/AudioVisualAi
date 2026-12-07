@@ -47,9 +47,9 @@ Grafos utilizáveis: [Global Graph offline](../documentacao/grafos/global.html) 
 | Narração | [[ferramentas/fish-audio]] · [[ferramentas/elevenlabs]] · [[ferramentas/vozes-locais]] | Serviços pesquisados; vozes/custos pendentes |
 | Lip sync | [[ferramentas/open-higgsfield-skills]] | Planejado; nenhum alinhamento labial validado |
 | Legendagem | [[ferramentas/whisper]] · [[ferramentas/ffmpeg]] | Fontes/contratos; conferir backend e timestamps |
-| Edição | [[tecnicas-de-edicao/CORTES-DE-FALA]] · [[tecnicas-de-edicao/EDICAO-SEMANTICA]] · [[ferramentas/ffmpeg]] · [[workflows/PRODUCAO]] | Cortes e motion por fala testados com voz sintética |
+| Edição | [[tecnicas-de-edicao/CORTES-DE-FALA]] · [[tecnicas-de-edicao/EDICAO-SEMANTICA]] · [[tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS]] · [[ferramentas/ffmpeg]] · [[workflows/PRODUCAO]] | Cortes e motion por fala testados com voz sintética |
 | Folhas de estilo | [[folhas-de-estilo/FOLHAS]] · [[analise-de-referencias/APRENDER-ESTILO]] | 18 folhas experimentais; nenhum demonstrativo aprovado |
-| Efeitos visuais | [[efeitos-visuais/BIBLIOTECA]] | 48 efeitos testados em cena sintética |
+| Efeitos visuais | [[efeitos-visuais/BIBLIOTECA]] | 53 efeitos testados em cena sintética |
 | Retenção | [[retencao/PRINCIPIOS]] | Hipóteses, sem dados de audiência |
 | Renderização | [[ferramentas/ffmpeg]] · [[ferramentas/hyperframes]] | CPU subset; integrações externas pendentes |
 | Inteligência artificial | [[ferramentas/flux]] · [[ferramentas/ltx]] · [[ferramentas/comfyui]] | Pesquisa de modelos, recursos e licenças |

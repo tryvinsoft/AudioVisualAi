@@ -172,8 +172,11 @@ def _score(phrase):
 
 
 def visual_problems(source, duration):
-    """Trechos congelados ou pretos, candidatos a cobertura por motion graphics."""
-    result = subprocess.run(["ffmpeg", "-hide_banner", "-nostdin", "-i", str(source), "-an", "-vf", "scale=320:-2,freezedetect=n=-55dB:d=0.7,blackdetect=d=0.2:pix_th=0.08", "-f", "null", "-"],
+    """Trechos congelados ou pretos, candidatos a cobertura por motion graphics.
+
+    Em plano aberto, a pessoa ocupa poucos pixels: com -55 dB, fala normal parecia congelada.
+    """
+    result = subprocess.run(["ffmpeg", "-hide_banner", "-nostdin", "-i", str(source), "-an", "-vf", "scale=320:-2,freezedetect=n=-70dB:d=0.7,blackdetect=d=0.2:pix_th=0.08", "-f", "null", "-"],
                             capture_output=True, text=True, timeout=600)
     if result.returncode:
         raise ValueError("Inspeção de imagem falhou")

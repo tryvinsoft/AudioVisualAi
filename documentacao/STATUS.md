@@ -1,15 +1,16 @@
 # Estado do estúdio — 2026-12-07
 
-Fundação funcional, 47 skills compartilhadas e quatro demonstrativos aprovados e exportados localmente. O estúdio ainda não entrega acabamento profissional; o [roadmap](../ROADMAP.md) separa o que foi testado do que falta.
+Fundação funcional, 48 skills compartilhadas e quatro demonstrativos aprovados e exportados localmente. O estúdio ainda não entrega acabamento profissional; o [roadmap](../ROADMAP.md) separa o que foi testado do que falta.
 
 ## Executável e testado
 
 - CLI Python, projetos com dez arquivos de continuidade, checkpoint, lock/journal, schemas e aprovação por hash.
 - FFmpeg/FFprobe: render, cortes, mixagem, legendas, cenas parciais e QC técnico.
 - Quatro workflows de motion em CPU e extração de evidências de referência local.
-- 47 skills (38 próprias e nove `ig-*` de terceiros), 94 links, reconhecidas por Codex e Claude Code sem enviar prompt aos modelos. [Evidência](client-skills-test.json).
-- Vault com 45 notas, busca textual e grafos. Graph, Local Graph, Canvas e Bases abriram no Obsidian 1.15.1 em cópia isolada. [Evidência](obsidian-native-test.json).
-- 48 efeitos programáticos e 18 folhas de estilo; cortes, motion, legenda e som a partir da fala, testados numa [gravação sintética](../conhecimento/experimentos/edicao-por-fala.md). Gravação humana, máscaras reais e demonstrativos aprovados estão pendentes.
+- 48 skills (39 próprias e nove `ig-*` de terceiros), 96 links, reconhecidas por Codex e Claude Code sem enviar prompt aos modelos. [Evidência](client-skills-test.json).
+- Vault com 46 notas, busca textual e grafos. Graph, Local Graph, Canvas e Bases abriram no Obsidian 1.15.1 em cópia isolada. [Evidência](obsidian-native-test.json).
+- 53 efeitos programáticos e 18 folhas de estilo; cortes, motion, legenda e som a partir da fala, testados numa [gravação sintética](../conhecimento/experimentos/edicao-por-fala.md). Gravação humana, máscaras reais e demonstrativos aprovados estão pendentes.
+- Vários ângulos a partir de uma câmera parada, testados com [personagem desenhado](../conhecimento/tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS.md). Refilmagem por IA só preparada, sem chamada a modelo.
 - Whisper.cpp tiny: transcreveu duas palavras humanas em português, mas falhou numa amostra sintética de 11,6s. Não usar sem revisão.
 - yt-dlp com fixture local; Real SFX com sons sintéticos; consulta de metadados no Openverse.
 - Three.js e HyperFrames geraram clipes curtos. ComfyUI executou um job sem modelo, em CPU. [Teste conjunto](multi-engine-test.json).

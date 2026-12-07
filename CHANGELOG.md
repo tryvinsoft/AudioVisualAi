@@ -19,6 +19,7 @@
 - Adicionada a regra de fala natural nos roteiros, com propostas de novas falas para os demonstrativos. Reel remontado na revisão r3 com a voz Eduardo, aprovado e exportado.
 - Adicionadas 18 folhas de estilo, quatro identidades neutras, 48 efeitos programáticos, cortes por fala, edição semântica e aprendizado de estilo, com cinco skills (47 no total, 94 links) e cinco workflows. Estudo de Fernando DS registrado com créditos.
 - A timeline aceita efeitos da biblioteca e enquadramento por cena; a transcrição local passa a ter tempos estimados por palavra.
+- Adicionados vários ângulos a partir de uma câmera parada: `angle-plan`, `refilm-plan`, `edit-init --angles`, cinco efeitos (53) e a skill `multi-angle-editing` (48, 96 links), a partir de artigo de Gabriel Adamuchi, com crédito. Corrigidos falso congelamento em plano aberto e fio preto na borda de recortes.
 - Adicionado o piloto de RAG textual: `rag-index`, `rag-search`, `rag-status` e `rag-eval`. Busca híbrida com `embeddinggemma:300m` local, escolhida por comparação entre três modelos.
 - Adicionados `chatterbox` e `voicestudio` como provedores de voz locais opcionais, com servidor para o Chatterbox pt-BR. Sem modelo instalado; testes com voz simulada.
 - Criado o Reel de teste `tryvin-da-gaveta-ao-ar`, com a marca tryvinsoft, aguardando aprovação; `legenda-palavra` ganhou o parâmetro `contorno` para fundos claros.

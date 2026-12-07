@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 from .storage import ROOT, atomic_write, json_text, read_json
 
-NAMES = {"style-list", "style-show", "style-check", "style-learn", "style-save", "effect-list", "effect-show", "effect-render", "effect-previews", "track-object", "cut-plan", "semantic-plan", "edit-init"}
+NAMES = {"style-list", "style-show", "style-check", "style-learn", "style-save", "effect-list", "effect-show", "effect-render", "effect-previews", "track-object", "cut-plan", "semantic-plan", "edit-init", "angle-plan", "refilm-plan"}
 
 
 def register(sub):
@@ -51,6 +51,7 @@ def register(sub):
     d = add("cut-plan", "Planejar cortes de fala sem alterar a gravação")
     d.add_argument("video", type=Path)
     d.add_argument("--transcript", type=Path)
+    d.add_argument("--angles", type=Path, help="JSON de angle-plan")
     styled(d)
     d.add_argument("--output", type=Path)
     d = add("semantic-plan", "Planejar motion a partir da fala transcrita")
@@ -69,7 +70,28 @@ def register(sub):
     d.add_argument("--cues", type=Path)
     d.add_argument("--apps", type=Path, help='JSON {"nome falado": "captura.png"}')
     d.add_argument("--broll", type=Path, help="JSON com arquivo, ancora, origem, licenca e motivo")
+    d.add_argument("--angles", type=Path, help="JSON de angle-plan, no lugar dos enquadramentos da folha")
     d.add_argument("--base", type=Path, default=ROOT / "projetos")
+    d = add("angle-plan", "Calcular vários ângulos por recorte de uma câmera parada")
+    d.add_argument("video", type=Path)
+    d.add_argument("--face", required=True, help="Rosto: x0,y0,x1,y1 de 0 a 1 no instante --at")
+    d.add_argument("--hands", help="Mãos ou objeto, no mesmo formato")
+    d.add_argument("--at", type=float, default=0)
+    d.add_argument("--width", type=int, default=1080)
+    d.add_argument("--height", type=int, default=1920)
+    d.add_argument("--max-upscale", type=float, default=2.0)
+    d.add_argument("--no-track", action="store_true", help="Não medir o movimento do rosto")
+    d.add_argument("--contact", type=Path, help="Folha de contato .jpg dos recortes")
+    d.add_argument("--output", type=Path)
+    d = add("refilm-plan", "Preparar trechos e prompts para refilmagem por IA, sem enviar nada")
+    d.add_argument("video", type=Path)
+    d.add_argument("--output-dir", required=True, type=Path)
+    d.add_argument("--transcript", type=Path)
+    d.add_argument("--cameras", default="medio-lateral,plongee,close,maos")
+    d.add_argument("--people", default="the same person", help="Descrição de quem aparece, em inglês")
+    d.add_argument("--change", default="", help="Mudança de luz ou cenário, em inglês; vazio mantém tudo")
+    d.add_argument("--actions", type=Path, help='JSON [[segundo, "stands up"], …] para travar a atuação')
+    d.add_argument("--price-per-second", type=float, help="Preço consultado no dia, para estimar")
 
 
 def _optional(path):
@@ -131,11 +153,10 @@ def execute(args):
         from .effects import track_video
         return _emit(track_video(args.source, [float(v) for v in args.box.split(",")], args.seconds, args.start, args.fps), args.output)
     if cmd == "cut-plan":
-        from .cutting import cut_plan
+        from .editing import styled_cuts
         from .styles import resolve_style
         sheet = resolve_style(args.sheet, args.identity, args.changes)["folha"]
-        framings = [{k: f[k] for k in ("nome", "escala", "x", "y")} for f in sheet["enquadramentos"]]
-        return _emit(cut_plan(args.video, _optional(args.transcript), sheet["formato"]["fps"], sheet["corte"], framings), args.output)
+        return _emit(styled_cuts(args.video, _optional(args.transcript), sheet, _optional(args.angles)), args.output)
     if cmd == "semantic-plan":
         from .cutting import _words
         from .editing import semantic_rules
@@ -147,5 +168,15 @@ def execute(args):
             raise ValueError("Transcrição sem palavras com tempo; gere com transcribe")
         fps = style["folha"]["formato"]["fps"]
         return _emit(plan_visuals(words, fps, round((words[-1]["end"] + .5) * fps), semantic_rules(style["folha"]), _optional(args.cues), None, style["opcoes_de_efeito"]), args.output)
+    if cmd == "angle-plan":
+        from .angles import angle_plan
+        box = lambda value: [float(v) for v in value.split(",")] if value else None
+        if args.output and args.output.exists():
+            raise FileExistsError(args.output)
+        plan = angle_plan(args.video, box(args.face), box(args.hands), args.width, args.height, args.at, args.max_upscale, not args.no_track, args.contact)
+        return {**_emit(plan, args.output), "planos": [s["nome"] for s in plan["enquadramentos"]], "warnings": plan["warnings"]} if args.output else plan
+    if cmd == "refilm-plan":
+        from .angles import refilm_plan
+        return refilm_plan(args.video, args.output_dir, _optional(args.transcript), tuple(args.cameras.split(",")), args.people, args.change, _optional(args.actions) or (), price=args.price_per_second)
     from .editing import init_edit
-    return init_edit(args.base, args.slug, args.title, args.video, read_json(args.transcript), args.source, args.license, args.sheet, args.identity, args.changes, _optional(args.cues), _optional(args.apps), _optional(args.broll))
+    return init_edit(args.base, args.slug, args.title, args.video, read_json(args.transcript), args.source, args.license, args.sheet, args.identity, args.changes, _optional(args.cues), _optional(args.apps), _optional(args.broll), _optional(args.angles))

@@ -561,6 +561,159 @@
       "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
     },
     {
+      "id": "troca-de-cenario",
+      "nome": "Troca de cenário",
+      "categoria": "mascaras",
+      "descricao": "O ambiente atrás da pessoa é trocado por outro, revelado em onda a partir dela.",
+      "codigo": "core/studio/effects/camera.py::change_place",
+      "preview": "biblioteca/efeitos-visuais/troca-de-cenario.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "imagem": {
+          "tipo": "image",
+          "padrao": "",
+          "descricao": "Novo cenário; vazio usa uma montanha desenhada, só para teste"
+        },
+        "revelacao": {
+          "tipo": "number",
+          "padrao": 0.7,
+          "descricao": "Segundos da troca; 0 troca no primeiro frame",
+          "minimo": 0,
+          "maximo": 10
+        },
+        "ajuste_de_luz": {
+          "tipo": "number",
+          "padrao": 0.35,
+          "descricao": "Quanto a pessoa recebe o tom do novo cenário",
+          "minimo": 0,
+          "maximo": 1
+        },
+        "desfoque": {
+          "tipo": "number",
+          "padrao": 0.004,
+          "descricao": "Desfoque do cenário em fração da largura",
+          "minimo": 0,
+          "maximo": 0.05
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg",
+        "Máscara do sujeito"
+      ],
+      "exemplos": [
+        "Levar a fala para outro lugar",
+        "Ilustrar uma viagem ou hipótese"
+      ],
+      "limitacoes": [
+        "Exige máscara da pessoa; o estúdio não a gera.",
+        "Câmera precisa ficar parada: o cenário é uma imagem fixa.",
+        "Roupa, sombra no chão e objetos na mão não mudam."
+      ],
+      "inspirado_em": "Um take, vários ângulos, de Gabriel Adamuchi (https://app.kairogen.ai/blog/video-parado-vira-dinamico-varios-angulos); lá a imagem é refeita por IA, aqui é tratada localmente",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética com máscara sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "angulo-virtual",
+      "nome": "Ângulo virtual",
+      "categoria": "camera",
+      "descricao": "Gira a perspectiva do quadro para sugerir câmera de lado, de cima ou de baixo, parada ou em arco.",
+      "codigo": "core/studio/effects/camera.py::virtual_angle",
+      "preview": "biblioteca/efeitos-visuais/angulo-virtual.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "giro": {
+          "tipo": "number",
+          "padrao": 9,
+          "descricao": "Graus; positivo leva a câmera para a direita do quadro",
+          "minimo": -15,
+          "maximo": 15
+        },
+        "inclinacao": {
+          "tipo": "number",
+          "padrao": 0,
+          "descricao": "Graus; positivo põe a câmera acima",
+          "minimo": -15,
+          "maximo": 15
+        },
+        "giro_inicial": {
+          "tipo": "number",
+          "padrao": -9,
+          "descricao": "Giro no início do arco",
+          "minimo": -15,
+          "maximo": 15
+        },
+        "arco": {
+          "tipo": "bool",
+          "padrao": true,
+          "descricao": "Mover do giro inicial ao final; falso mantém parado"
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Segundo ângulo de uma fala",
+        "Arco lento numa frase importante"
+      ],
+      "limitacoes": [
+        "O quadro gira como uma fotografia plana: não revela o lado do rosto nem o que estava escondido.",
+        "Acima de 10 graus, rosto e linhas retas deformam.",
+        "Recorta as bordas para não mostrar vazio."
+      ],
+      "inspirado_em": "Um take, vários ângulos, de Gabriel Adamuchi (https://app.kairogen.ai/blog/video-parado-vira-dinamico-varios-angulos); lá a imagem é refeita por IA, aqui é tratada localmente",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
       "id": "aproximacao",
       "nome": "Aproximação de câmera",
       "categoria": "camera",
@@ -637,6 +790,153 @@
         "Recorte digital: perde nitidez acima da resolução da fonte."
       ],
       "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "camera-na-mao",
+      "nome": "Câmera na mão",
+      "categoria": "camera",
+      "descricao": "Balanço lento e irregular que tira a rigidez do tripé.",
+      "codigo": "core/studio/effects/camera.py::handheld",
+      "preview": "biblioteca/efeitos-visuais/camera-na-mao.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "forca": {
+          "tipo": "number",
+          "padrao": 0.008,
+          "descricao": "Amplitude em fração do quadro",
+          "minimo": 0,
+          "maximo": 0.03
+        },
+        "ritmo": {
+          "tipo": "number",
+          "padrao": 1,
+          "descricao": "Velocidade do balanço",
+          "minimo": 0.2,
+          "maximo": 3
+        },
+        "semente": {
+          "tipo": "integer",
+          "padrao": 1,
+          "descricao": "Muda o desenho do movimento",
+          "minimo": 0,
+          "maximo": 999
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Conversa informal",
+        "Dar vida a um plano fixo"
+      ],
+      "limitacoes": [
+        "Não cria paralaxe.",
+        "Não use sobre captura de tela ou texto que precisa ser lido."
+      ],
+      "inspirado_em": "",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "camera-segue",
+      "nome": "Câmera que segue",
+      "categoria": "camera",
+      "descricao": "O recorte acompanha a pessoa ou o objeto, com atraso suave de operador.",
+      "codigo": "core/studio/effects/camera.py::follow",
+      "preview": "biblioteca/efeitos-visuais/camera-segue.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "pontos": {
+          "tipo": "points",
+          "padrao": [
+            [
+              0.3,
+              0.4
+            ],
+            [
+              0.7,
+              0.45
+            ]
+          ],
+          "descricao": "Um ponto por frame, gerado por track-object; menos pontos são interpolados"
+        },
+        "escala": {
+          "tipo": "number",
+          "padrao": 1.5,
+          "descricao": "Aproximação",
+          "minimo": 1.05,
+          "maximo": 4
+        },
+        "suavidade": {
+          "tipo": "number",
+          "padrao": 0.5,
+          "descricao": "Segundos da média do movimento",
+          "minimo": 0,
+          "maximo": 3
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Pessoa que anda num plano aberto",
+        "Mostrar o que a mão faz"
+      ],
+      "limitacoes": [
+        "Recorte digital: perde nitidez acima da resolução da fonte.",
+        "Depende do rastreamento; confira os frames perdidos."
+      ],
+      "inspirado_em": "Um take, vários ângulos, de Gabriel Adamuchi (https://app.kairogen.ai/blog/video-parado-vira-dinamico-varios-angulos); lá a imagem é refeita por IA, aqui é tratada localmente",
       "testes": [
         "testes/test_effects.py"
       ],
@@ -1222,6 +1522,95 @@
         "Curto, com som de corte no mesmo frame."
       ],
       "inspirado_em": "Lâminas, de Fernando DS",
+      "testes": [
+        "testes/test_effects.py"
+      ],
+      "status": "testado",
+      "escopo_do_status": "Executado em cena sintética; acabamento e uso em gravação real exigem revisão por produção."
+    },
+    {
+      "id": "mudanca-de-luz",
+      "nome": "Mudança de luz",
+      "categoria": "tratamento",
+      "descricao": "A mesma gravação passa de dia para noite, lâmpada ou azul frio nos tempos marcados.",
+      "codigo": "core/studio/effects/camera.py::relight",
+      "preview": "biblioteca/efeitos-visuais/mudanca-de-luz.webp",
+      "parametros": {
+        "fundo": {
+          "tipo": "color",
+          "padrao": "#14181f",
+          "descricao": "Cor de superfície, vinda da identidade"
+        },
+        "texto_cor": {
+          "tipo": "color",
+          "padrao": "#f6f4ee",
+          "descricao": "Cor do texto, vinda da identidade"
+        },
+        "destaque": {
+          "tipo": "color",
+          "padrao": "#f2b544",
+          "descricao": "Cor de destaque única, vinda da identidade"
+        },
+        "fonte": {
+          "tipo": "text",
+          "padrao": "",
+          "descricao": "Arquivo TTF/OTF da identidade; vazio usa a fonte padrão"
+        },
+        "estados": {
+          "tipo": "texts",
+          "padrao": [
+            "original",
+            "noite",
+            "lampada",
+            "azul-frio",
+            "original"
+          ],
+          "descricao": "Sequência entre: original, noite, penumbra, lampada, azul-frio, por-do-sol"
+        },
+        "tempos": {
+          "tipo": "numbers",
+          "padrao": [
+            0,
+            0.6,
+            1.4,
+            2.2,
+            3.1
+          ],
+          "descricao": "Início de cada estado, em segundos do evento",
+          "minimo": 0,
+          "maximo": 3600
+        },
+        "troca": {
+          "tipo": "number",
+          "padrao": 0.35,
+          "descricao": "Segundos de passagem entre estados",
+          "minimo": 0,
+          "maximo": 5
+        },
+        "forca": {
+          "tipo": "number",
+          "padrao": 1,
+          "descricao": "Intensidade do tratamento",
+          "minimo": 0,
+          "maximo": 1
+        }
+      },
+      "ferramentas": [
+        "Python",
+        "Pillow",
+        "FFmpeg"
+      ],
+      "exemplos": [
+        "Marcar mudança de assunto",
+        "Passagem de tempo",
+        "Dar clima sem refletores"
+      ],
+      "limitacoes": [
+        "Tinge e escurece; não recalcula sombras nem a direção da luz no rosto.",
+        "Janela clara continua clara: disfarce ou evite no quadro.",
+        "Com máscara, a lâmpada fica atrás da pessoa; sem ela, ilumina tudo."
+      ],
+      "inspirado_em": "Um take, vários ângulos, de Gabriel Adamuchi (https://app.kairogen.ai/blog/video-parado-vira-dinamico-varios-angulos); lá a imagem é refeita por IA, aqui é tratada localmente",
       "testes": [
         "testes/test_effects.py"
       ],
