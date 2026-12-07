@@ -24,7 +24,7 @@ agente_responsavel: codex
 
 # Ciclo de consulta, experimento e reutilização
 
-1. Buscar o problema e a ferramenta: `knowledge-search "materiais PBR" --limit 5`.
+1. Buscar o problema e a ferramenta: `rag-search "pergunta em linguagem comum"` em todas as fontes ou `knowledge-search "materiais PBR" --limit 5` só no Vault.
 2. Filtrar se útil: `knowledge-search "motion" --category motion-graphics --status validado`. Nenhum resultado pode ser a resposta correta.
 3. Ler trechos, fontes e limites; localizar scripts/experimentos existentes. Não consumir toda a base como contexto.
 4. Executar tarefa e teste de escopo conhecido; guardar comando/entrada/versão/saída no projeto.
@@ -33,7 +33,7 @@ agente_responsavel: codex
 
 Os comandos são subcomandos de `.venv/bin/python studio.py` na raiz do repositório. `--record` na busca grava telemetria local opcional; não inventar números de consultas, dificuldade ou tokens quando não medidos. Maturidade deve combinar volume, diversidade, evidências, projetos e dificuldade de recuperação. Mais de cem notas é sinal para investigar, não aprovação automática de infraestrutura.
 
-A [estratégia RAG](../../documentacao/RAG_STRATEGY.md) permanece planejamento. Comparar pesquisa textual com candidatos semânticos quando houver necessidade demonstrada; embeddings/índices futuros serão derivados e reconstruíveis. Nenhum RAG, Graph RAG ou mecanismo multimodal foi ativado nesta fase.
+O RAG textual está em piloto; medições, limites e próximas etapas ficam na [estratégia RAG](../../documentacao/RAG_STRATEGY.md). O índice é derivado e reconstruível. Graph RAG e multimodal não foram ativados.
 
 Modelo de experimento útil: objetivo/hipótese → fundamento/fontes → requisitos → implementação/parâmetros → comandos/testes → resultado → erros/soluções → limites → recurso reutilizável. Templates sem execução não contam como experimentos concluídos.
 

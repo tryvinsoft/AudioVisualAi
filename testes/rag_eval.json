@@ -1,5 +1,5 @@
 {
- "descricao": "Consultas escritas pelo agente em 2026-12-07, antes de ver qualquer resultado do RAG; não são consultas reais do usuário. 'relevant' lista caminhos aceitos, com '#trecho do título' quando o documento é longo. 'reserva' não deve orientar ajustes.",
+ "descricao": "Consultas escritas pelo agente em 2026-12-07, antes de ver qualquer resultado do RAG; não são consultas reais do usuário. 'relevant' lista caminhos aceitos, com '#trecho do título' quando o documento é longo. 'reserva' não deve orientar ajustes. q45 a q56 e quatro rótulos (q20, q25, q31, q32) foram acrescentados quando a biblioteca de estilos e efeitos entrou, também antes de medir.",
  "cases": [
   {
    "id": "q01",
@@ -193,7 +193,8 @@
    "relevant": [
     "conhecimento/animacao-de-interface/ESTADOS.md",
     "shared-skills/ui-animation/SKILL.md",
-    "shared-skills/software-commercial/SKILL.md"
+    "shared-skills/software-commercial/SKILL.md",
+    "biblioteca/folhas-de-estilo/tutorial-de-software.json#tutorial-de-software"
    ]
   },
   {
@@ -241,7 +242,8 @@
    "kind": "parafrase",
    "query": "vídeo como se fosse pelos olhos da pessoa",
    "relevant": [
-    "shared-skills/pov-video/SKILL.md"
+    "shared-skills/pov-video/SKILL.md",
+    "biblioteca/folhas-de-estilo/pov.json#pov"
    ]
   },
   {
@@ -300,7 +302,8 @@
    "kind": "parafrase",
    "query": "escrever na tela o que está sendo falado",
    "relevant": [
-    "shared-skills/subtitles/SKILL.md"
+    "shared-skills/subtitles/SKILL.md",
+    "biblioteca/componentes-animados/catalogo.json#legenda-palavra"
    ]
   },
   {
@@ -311,7 +314,8 @@
    "relevant": [
     "shared-skills/animated-maps/SKILL.md",
     "shared-skills/editorial-motion-graphics/SKILL.md",
-    "conhecimento/prompts/01-editorial-documentary.md"
+    "conhecimento/prompts/01-editorial-documentary.md",
+    "biblioteca/folhas-de-estilo/documentario-animado.json#documentario-animado"
    ]
   },
   {
@@ -423,6 +427,117 @@
    "kind": "sem-resposta",
    "query": "configurar servidor de e-mail",
    "relevant": []
+  },
+  {
+   "id": "q45",
+   "split": "ajuste",
+   "kind": "biblioteca",
+   "query": "a pessoa se desfaz em pedacinhos",
+   "relevant": [
+    "biblioteca/efeitos-visuais/catalogo.json#desintegrar"
+   ]
+  },
+  {
+   "id": "q46",
+   "split": "reserva",
+   "kind": "biblioteca",
+   "query": "uma palavra enorme escondida atrás de quem está falando",
+   "relevant": [
+    "biblioteca/efeitos-visuais/catalogo.json#texto-atras"
+   ]
+  },
+  {
+   "id": "q47",
+   "split": "ajuste",
+   "kind": "biblioteca",
+   "query": "mostrar quanto tempo falta para acabar",
+   "relevant": [
+    "biblioteca/efeitos-visuais/catalogo.json#barra-de-progresso"
+   ]
+  },
+  {
+   "id": "q48",
+   "split": "reserva",
+   "kind": "biblioteca",
+   "query": "imagem com cara de história em quadrinhos",
+   "relevant": [
+    "biblioteca/efeitos-visuais/catalogo.json#gibi"
+   ]
+  },
+  {
+   "id": "q49",
+   "split": "ajuste",
+   "kind": "biblioteca",
+   "query": "seta com nome seguindo um objeto que se mexe",
+   "relevant": [
+    "biblioteca/efeitos-visuais/catalogo.json#rotulo-rastreado"
+   ]
+  },
+  {
+   "id": "q50",
+   "split": "reserva",
+   "kind": "biblioteca",
+   "query": "trocar de cena como se rasgasse uma folha",
+   "relevant": [
+    "biblioteca/transicoes/catalogo.json#transicao-papel-rasgado"
+   ]
+  },
+  {
+   "id": "q51",
+   "split": "ajuste",
+   "kind": "biblioteca",
+   "query": "número subindo até chegar no resultado",
+   "relevant": [
+    "biblioteca/componentes-animados/catalogo.json#contador"
+   ]
+  },
+  {
+   "id": "q52",
+   "split": "reserva",
+   "kind": "biblioteca",
+   "query": "pedir para comentarem uma palavra no final",
+   "relevant": [
+    "biblioteca/componentes-animados/catalogo.json#barra-de-comentario",
+    "biblioteca/componentes-animados/catalogo.json#teclado"
+   ]
+  },
+  {
+   "id": "q53",
+   "split": "ajuste",
+   "kind": "biblioteca",
+   "query": "modelo para vender um programa por assinatura",
+   "relevant": [
+    "biblioteca/folhas-de-estilo/comercial-saas.json#comercial-saas",
+    "shared-skills/software-commercial/SKILL.md"
+   ]
+  },
+  {
+   "id": "q54",
+   "split": "reserva",
+   "kind": "biblioteca",
+   "query": "tirar pedaços bons de uma entrevista longa",
+   "relevant": [
+    "biblioteca/folhas-de-estilo/podcast-cortes.json#podcast-cortes"
+   ]
+  },
+  {
+   "id": "q55",
+   "split": "ajuste",
+   "kind": "biblioteca",
+   "query": "visual escuro para falar de tecnologia",
+   "relevant": [
+    "biblioteca/estilos-visuais/estudio-noturno.json#estudio-noturno",
+    "biblioteca/folhas-de-estilo/tecnologia.json#tecnologia"
+   ]
+  },
+  {
+   "id": "q56",
+   "split": "reserva",
+   "kind": "biblioteca",
+   "query": "cortar silêncios e repetições da gravação",
+   "relevant": [
+    "shared-skills/smart-cutting/SKILL.md"
+   ]
   }
  ]
 }

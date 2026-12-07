@@ -1,6 +1,6 @@
 # Evolução da recuperação de conhecimento
 
-Estado em 7 de dezembro de 2026: etapas 1 e 2 **em piloto**. Ingestão, índice local, BM25, busca vetorial, busca híbrida e avaliação estão implementados. A busca padrão é híbrida, com `bge-m3` no Ollama local, e volta ao BM25 se o modelo faltar. Reranking, Graph RAG e multimodal continuam **planejados**. Este documento não autoriza downloads de modelos ou serviços pagos.
+Estado em 7 de dezembro de 2026: etapas 1 e 2 **em piloto**. Ingestão, índice local, BM25, busca vetorial, busca híbrida e avaliação estão implementados. A busca padrão é híbrida, com `embeddinggemma:300m` no Ollama local, e volta ao BM25 se o modelo faltar. Reranking, Graph RAG e multimodal continuam **planejados**. Este documento não autoriza downloads de modelos ou serviços pagos.
 
 ## Piloto textual
 
@@ -9,13 +9,13 @@ O usuário decidiu começar antes dos sinais de necessidade previstos abaixo, pa
 ```bash
 python3 -m studio rag-search "pergunta em linguagem comum" --limit 5
 python3 -m studio rag-search "voz" --source projeto
-ollama pull bge-m3   # uma vez por máquina, 1,2 GB, com autorização
+ollama pull embeddinggemma:300m   # uma vez por máquina, 622 MB, com autorização
 python3 -m studio rag-index
 python3 -m studio rag-status
-python3 -m studio rag-eval --model bge-m3
+python3 -m studio rag-eval --model embeddinggemma:300m
 ```
 
-- **Fontes:** notas do Vault, `shared-skills/*/SKILL.md`, Markdown de `biblioteca/`, `documentacao/` e `workflows/`, e PROJECT, DECISIONS e STORYBOARD das produções. Ficam de fora `biblioteca/vozes/`, pacotes de terceiros, templates e projetos `demo-*`. Uma nota nova que siga [METADADOS](../conhecimento/METADADOS.md) entra sozinha, inclusive com propriedades extras. Nota com YAML inválido não entra e gera aviso.
+- **Fontes:** notas do Vault, `shared-skills/*/SKILL.md`, registros de `biblioteca/`, Markdown de `documentacao/` e `workflows/`, e PROJECT, DECISIONS e STORYBOARD das produções. Ficam de fora `biblioteca/vozes/`, pacotes de terceiros, templates e projetos `demo-*`. Uma nota nova que siga [METADADOS](../conhecimento/METADADOS.md) entra sozinha, inclusive com propriedades extras. Nota com YAML inválido não entra e gera aviso. Na biblioteca, cada registro JSON com `id` e `nome` vira um documento, como `catalogo.json#transicao-iris`; números e cores ficam só no arquivo original.
 - **Índice:** SQLite com FTS5 em `conhecimento/.knowledge/rag.sqlite`, fora do Git. Cada busca confere os arquivos e reprocessa só o que mudou. `rag-index --rebuild` reconstrói tudo.
 - **Trechos:** seções por título, com até cerca de 1.400 caracteres, sem quebrar parágrafo, código ou tabela. O YAML vira um trecho próprio. Cada resultado traz arquivo, linhas, estado, fontes, limitações e notas ligadas.
 - **Embeddings:** Ollama somente em loopback. Vetores são identificados por conteúdo, digest do modelo e formato de entrada. Sem Ollama ou modelo, a busca padrão volta ao BM25 e avisa.
@@ -25,23 +25,25 @@ Foram escolhidos SQLite e Python próprio porque não acrescentam dependências 
 
 ### Medição e escolha do modelo
 
-São 44 consultas em `testes/rag_eval.json`, 42 com resposta esperada, escritas pelo agente antes de ver resultados. **Não são consultas reais do usuário.** Medição de 2026-12-07, com os modelos 100% na RTX 3050, em todas as fontes:
+São 56 consultas em `testes/rag_eval.json`, 54 com resposta esperada, escritas pelo agente antes de medir. **Não são consultas reais do usuário.** Medição de 2026-12-07 em todas as fontes, com 184 documentos e 509 trechos:
 
-| Busca | Certo em 1º | Certo entre os 5 | MRR@10 | p50 |
-|---|---|---|---|---|
-| BM25 | 15/42 | 28/42 | 0,465 | 1 ms |
-| Vetorial `qwen3-embedding:0.6b` | 24/42 | 32/42 | 0,654 | 126 ms |
-| Híbrida `qwen3-embedding:0.6b` | 25/42 | 33/42 | 0,681 | 124 ms |
-| Vetorial `embeddinggemma:300m` | 22/42 | 35/42 | 0,659 | 126 ms |
-| Híbrida `embeddinggemma:300m` | 24/42 | 35/42 | 0,678 | 137 ms |
-| Vetorial `bge-m3` | 20/42 | 33/42 | 0,614 | 172 ms |
-| **Híbrida `bge-m3`** | 21/42 | **37/42** | 0,633 | 168 ms |
+| Busca | Certo em 1º | Certo entre os 5 |
+|---|---|---|
+| BM25 | 17/54 | 29/54 |
+| Vetorial `qwen3-embedding:0.6b` | 26/54 | 39/54 |
+| Híbrida `qwen3-embedding:0.6b`, peso 10 | 25/54 | 40/54 |
+| Vetorial `bge-m3` | 22/54 | 41/54 |
+| Híbrida `bge-m3`, peso 10 | 24/54 | 39/54 |
+| Vetorial `embeddinggemma:300m` | 25/54 | 43/54 |
+| **Híbrida `embeddinggemma:300m`, peso 10** | 25/54 | **45/54** |
 
-O critério, definido antes do download, pedia pelo menos quatro acertos a mais que BM25 entre os cinco primeiros, sem piorar o grupo `reserva`, em até 1 s. As três buscas híbridas passaram. `bge-m3` foi adotado por ter mais acertos entre os cinco, que é o que o agente recebe por padrão, e por ter licença MIT. No grupo `reserva`, fez 17/21 contra 14/21 do BM25, empatado com `embeddinggemma`. A diferença de duas consultas entre esses dois não é conclusiva; `embeddinggemma` ordena melhor o primeiro resultado.
+O critério, definido antes do download, pedia pelo menos quatro acertos a mais que BM25 entre os cinco primeiros, sem piorar o grupo `reserva`, em até 1 s. Modelo e peso foram escolhidos no grupo `ajuste`, onde `embeddinggemma:300m` fez 23/27. No `reserva`, fez 22/27 contra 13/27 do BM25. Uma repetição após atualizar a documentação deu 45/54, contra 30/54 do BM25. A consulta leva cerca de 0,12 s com o modelo carregado na RTX 3050, sem contar a conferência de arquivos, e alguns segundos quando ele precisa carregar. Não houve medição só em CPU.
 
-Só no Vault, com 33 consultas, a busca `knowledge-search` acertou 24 entre os cinco, a híbrida `bge-m3` 26 e a vetorial `bge-m3` 29. Ali a fusão com BM25 perdeu para o vetor isolado; pesos diferentes são um experimento futuro.
+**A primeira conclusão mudou com o crescimento da base.** Com 96 documentos, a fusão com pesos iguais favorecia `bge-m3`, com 37/42. Depois que a biblioteca de estilos e efeitos entrou, essa configuração caiu para 35/54, abaixo do vetor isolado. Por isso a comparação deve ser repetida a cada crescimento relevante.
 
-A primeira indexação levou 22 s para os 336 trechos e cerca de 660 MB de memória de vídeo. Depois, só mudanças são processadas. A primeira consulta após o modelo sair da memória leva alguns segundos. Não houve medição só em CPU. Os tempos da tabela excluem a conferência de arquivos.
+Só no Vault, com 33 consultas, `knowledge-search` acertou 19 entre os cinco, BM25 20 e o vetor `embeddinggemma:300m` 26.
+
+`embeddinggemma` segue os Gemma Terms of Use, que têm restrições de uso próprias; não é MIT nem Apache. `bge-m3`, MIT, é a alternativa. O modelo lê até 2.048 tokens por trecho; blocos maiores são truncados no vetor, mas continuam inteiros no BM25.
 
 Em notas sintéticas, com vetores aleatórios de 1.024 dimensões, 10 mil trechos ocuparam 64 MB. A busca BM25 com conferência de arquivos levou 38 ms; a híbrida sem ela, 274 ms, sem contar o embedding da consulta. Isso mede escala, não qualidade.
 
@@ -123,7 +125,7 @@ O ciclo permanece receber tarefa → buscar → verificar → reutilizar/testar 
 
 1. **Ingestão:** ler somente notas e recursos autorizados; validar YAML, IDs, estado e vínculos; produzir manifesto com hashes. Processar somente mudanças e exclusões. Obsidian e Git permanecem a interface e a fonte.
 2. **Chunking:** segmentar por títulos e unidades úteis; manter comandos com contexto, tabelas e parâmetros juntos. Experimentar tamanhos e pequena sobreposição, sem fixá-los como receita. Herde os metadados e preserve relações com nota e seção originais. Um trecho não deve separar um resultado da limitação que o qualifica.
-3. **Representações:** comparar BM25 para termos, comandos e IDs com embeddings para paráfrases e relações em português. Registrar modelo, revisão, dimensão, normalização e requisitos de prefixo do modelo escolhido. No piloto, `bge-m3` superou os outros dois candidatos na comparação acima.
+3. **Representações:** comparar BM25 para termos, comandos e IDs com embeddings para paráfrases e relações em português. Registrar modelo, revisão, dimensão, normalização e requisitos de prefixo do modelo escolhido. No piloto, `embeddinggemma:300m` superou os outros dois candidatos na comparação acima.
 4. **Recuperação híbrida:** aplicar filtros por estado, categoria, ferramenta e permissões ao conjunto candidato. Comparar rankings lexical, vetorial e combinados. Fusão por ranking é um experimento possível para sinais em escalas diferentes, descrito na [documentação de busca híbrida do Qdrant](https://qdrant.tech/documentation/hybrid-queries/); usar esse exemplo não seleciona Qdrant como backend.
 5. **Reranking e expansão:** comparar reordenação de poucos candidatos com seu custo. Expandir somente seções vizinhas ou notas relacionadas necessárias, evitando carregar o vault inteiro. Retornar trechos, fonte, estado e limites dentro de um orçamento explícito de contexto.
 6. **Índice e cache:** armazenamento local derivado, reconstrução testada, invalidação por conteúdo e política de filtros. Cache deve incluir revisão do corpus, modelo e filtros na chave; uma resposta antiga não deve ressuscitar conhecimento removido ou desatualizado.

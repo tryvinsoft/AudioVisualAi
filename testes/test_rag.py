@@ -111,6 +111,20 @@ class RagTests(unittest.TestCase):
         note(self.vault / "glitch.md", "glitch", title="Glitch", body="## Uso\n\nTexto.", intensidade="frenetica", parametros={"fps": 12})
         self.assertEqual(self.paths("frenética"), ["conhecimento/glitch.md"])
 
+    def test_library_json_records_are_documents(self):
+        catalog = self.root / "biblioteca/efeitos/catalogo.json"
+        catalog.parent.mkdir(parents=True)
+        record = {"id": "iris", "nome": "Íris", "descricao": "Círculo revela o plano.", "status": "testado", "limitacoes": ["Só 1080p"],
+                  "parametros": {"fundo": {"descricao": "zebra"}, "raio": {"padrao": 2, "descricao": "Abertura inicial"}}}
+        catalog.write_text(json.dumps({"efeitos": [record, {**record, "id": "rasgo", "nome": "Rasgo", "descricao": "Papel."}]}, indent=1))
+        (catalog.parent / "fixture.json").write_text('{"colunas": [1, "circulo"]}')
+        result = rag.search("circulo", self.root, model=None)["results"]
+        self.assertEqual([r["path"] for r in result], ["biblioteca/efeitos/catalogo.json#iris"])
+        self.assertEqual((result[0]["status"], result[0]["limitacoes"]), ("testado", ["Só 1080p"]))
+        self.assertIn('"iris"', catalog.read_text().splitlines()[result[0]["lines"][0] - 1])
+        self.assertEqual(len(self.paths("abertura", status="testado")), 2)
+        self.assertEqual(self.paths("zebra"), [])
+
     def test_long_document_and_context_budget_are_bounded(self):
         body = "\n\n".join(f"## Parte {i}\n\n" + "cavalo " * 60 for i in range(6))
         note(self.vault / "longa.md", "longa", title="Longa", body=body)

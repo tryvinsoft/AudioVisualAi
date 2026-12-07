@@ -30,15 +30,18 @@ NAMES = ("rag-index", "rag-search", "rag-status", "rag-eval")
 SCHEMA_VERSION = "1"
 MODES = ("auto", "bm25", "vector", "hybrid")
 # Escolhido por comparação em rag-eval; veja documentacao/RAG_STRATEGY.md.
-DEFAULT_MODEL = "bge-m3"
+DEFAULT_MODEL = "embeddinggemma:300m"
 CHUNK_CHARS = 1400
 CANDIDATES = 50
 RRF_K = 60
+# Peso do ranking vetorial na fusão; o BM25 vale 1 e serve mais a comandos e termos exatos.
+# Ajustado no grupo `ajuste` e conferido no `reserva`.
+VECTOR_WEIGHT = 10
 # Fora do Vault, só entram estes caminhos. Pacotes de terceiros, vozes privadas,
 # fixtures demo-* e STATUS/HANDOFF gerados por projeto ficam de fora.
 SOURCES = {
     "skill": ("shared-skills/*/SKILL.md",),
-    "biblioteca": ("biblioteca/**/*.md",),
+    "biblioteca": ("biblioteca/**/*.md", "biblioteca/**/*.json"),
     "documentacao": ("documentacao/*.md",),
     "workflow": ("workflows/**/*.md",),
     "projeto": ("projetos/*/PROJECT.md", "projetos/*/DECISIONS.md", "projetos/*/storyboard/STORYBOARD.md"),
@@ -176,6 +179,46 @@ def _document(path, source, content, meta, lines, first):
             "fontes": strings("fontes"), "limitacoes": strings("limitacoes"), "chunks": chunks}
 
 
+def _library_records(path, content):
+    """Efeitos, folhas e identidades em JSON: cada registro com id e nome vira um documento."""
+    value = json.loads(content)
+    records = []
+    if isinstance(value, dict):
+        records = [value] + [item for group in value.values() if isinstance(group, list) for item in group]
+    records = [r for r in records if isinstance(r, dict) and isinstance(r.get("id"), str) and isinstance(r.get("nome"), str)]
+    lines = content.splitlines()
+
+    def words(item):
+        # Números e cores não ajudam a achar uma técnica; o agente abre o arquivo para usá-los.
+        if isinstance(item, str):
+            return [] if not item or item.startswith("#") else [item]
+        if isinstance(item, dict):
+            return [f"{k}: {', '.join(found)}" for k, v in item.items() if (found := words(v))]
+        return [w for v in item for w in words(v)] if isinstance(item, list) else []
+
+    for record in records:
+        skip = {"id", "nome", "schema_version", "codigo", "preview", "testes", "evidencias", "fontes", "workflow"}
+        body = {k: v for k, v in record.items() if k not in skip}
+        if isinstance(body.get("parametros"), dict):
+            # Cores e fonte repetem em todos os efeitos e só aproximariam registros diferentes.
+            body["parametros"] = {k: v.get("descricao") if isinstance(v, dict) else v for k, v in body["parametros"].items()
+                                  if k not in ("fundo", "texto_cor", "destaque", "fonte")}
+        marker = json.dumps(record["id"], ensure_ascii=False)
+        line = next((i for i, l in enumerate(lines, 1) if re.match(rf'\s*"id":\s*{re.escape(marker)}', l)), 1)
+        chunks, group = [], []
+        for row in words(body) + [None]:
+            if group and (row is None or sum(map(len, group)) + len(row) > CHUNK_CHARS):
+                chunks.append({"heading": "Ficha", "start": line, "end": line, "text": "\n".join(group)})
+                group = []
+            if row:
+                group.append(row)
+        meta = {"id": record["id"], "titulo": f"{record['nome']} ({path.split('/')[1]})", "status": record.get("status"),
+                "categoria": record.get("categoria") or path.split("/")[1],
+                "fontes": record.get("fontes"), "limitacoes": record.get("limitacoes")}
+        document = _document(f"{path}#{record['id']}", "biblioteca", json.dumps(record, sort_keys=True) + str(line), meta, [], 0)
+        yield {**document, "chunks": chunks}
+
+
 def load_corpus(root=ROOT):
     """Lê Vault e documentos permitidos. Retorna documentos, links do Vault e avisos."""
     root = Path(root).resolve()
@@ -202,7 +245,10 @@ def load_corpus(root=ROOT):
                 if path.stat().st_size > 1_000_000:
                     raise ValueError("Documento excede 1 MB")
                 content = path.read_text(encoding="utf-8")
-                documents.append(_document(relative, source, content, *_split_frontmatter(content)))
+                if path.suffix == ".json":
+                    documents.extend(_library_records(relative, content))
+                else:
+                    documents.append(_document(relative, source, content, *_split_frontmatter(content)))
             except (OSError, ValueError, yaml.YAMLError) as exc:
                 warnings.append({"path": relative, "message": f"Documento ignorado: {str(exc)[:200]}"})
     return documents, links, warnings
@@ -433,11 +479,11 @@ def _vector(db, vector, key, allowed):
     return [row for _, row in scored[:CANDIDATES]]
 
 
-def _fuse(*rankings):
+def _fuse(lexical, semantic):
     scores = {}
-    for ranking in rankings:
+    for ranking, weight in ((lexical, 1), (semantic, VECTOR_WEIGHT)):
         for position, row in enumerate(ranking, 1):
-            scores[row] = scores.get(row, 0) + 1 / (RRF_K + position)
+            scores[row] = scores.get(row, 0) + weight / (RRF_K + position)
     return sorted(scores, key=lambda row: (-scores[row], row))
 
 
@@ -523,7 +569,7 @@ def evaluate(cases_path, root=ROOT, models=(), split=None):
 
     def matches(target, item):
         path, _, heading = target.partition("#")
-        return item[0] == path and heading in item[1]
+        return item[0] == target or item[0] == path and heading in item[1]
 
     scopes = {"vault": {"atual": current, "bm25": engine("bm25", source="vault")}, "tudo": {"bm25": engine("bm25")}}
     for e in embedders:

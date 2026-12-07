@@ -48,7 +48,7 @@ Atualização: 2026-12-07. Estados: planejado → implementado → testado → v
 - [ ] **A cada fase concluída ou crescimento significativo**, executar `knowledge-check` e `knowledge-maturity`, atualizar `documentacao/knowledge-maturity.json` e `documentacao/RAG_STRATEGY.md`, e registrar decisão/motivo. Esta atividade volta a ficar pendente após cada revisão.
 - [ ] Medir consultas, dificuldade, repetições, contexto e qualidade por amostra de tarefas reais; métricas inexistentes permanecem desconhecidas. Uso de `--record` é opt-in, com log local ignorado pelo Git.
 - [x] Implementar o piloto de RAG textual com índice incremental, BM25, suporte a embeddings locais e avaliação.
-- [x] Comparar três modelos de embeddings e adotar `bge-m3` na busca híbrida.
+- [x] Comparar três modelos de embeddings e adotar `embeddinggemma:300m` na busca híbrida.
 - [ ] Acrescentar consultas reais do usuário à avaliação.
 - [ ] Graph RAG e multimodal ficam posteriores à avaliação do RAG textual; Markdown/Git e Obsidian permanecem independentes do mecanismo.
 
