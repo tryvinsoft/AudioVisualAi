@@ -47,6 +47,17 @@ Atualização: 2026-12-07. Estados: planejado → implementado → testado → v
 - [ ] Detectar rosto para posicionar componentes e identificar quem fala em podcasts.
 - [ ] Avaliar relógio, feed, camadas e rabisco, ainda sem equivalente na biblioteca.
 
+## Agência multiagentes
+
+Seis fases, com critérios de aceitação, backlog e riscos em [AGENCIA_ROADMAP](documentacao/AGENCIA_ROADMAP.md).
+
+- [x] Fase 1: auditoria, arquitetura, contratos e permissões testados; revisão do usuário pendente.
+- [ ] Fase 2: fila, marcas e Espião.
+- [ ] Fase 3: Social Media, Editor e Revisor.
+- [ ] Fase 4: publicação e tráfego pago.
+- [ ] Fase 5: métricas e Analista.
+- [ ] Fase 6: conhecimento e autonomia.
+
 ## Atividade permanente de conhecimento e RAG
 
 - [ ] **A cada fase concluída ou crescimento significativo**, executar `knowledge-check` e `knowledge-maturity`, atualizar `documentacao/knowledge-maturity.json` e `documentacao/RAG_STRATEGY.md`, e registrar decisão/motivo. Esta atividade volta a ficar pendente após cada revisão.

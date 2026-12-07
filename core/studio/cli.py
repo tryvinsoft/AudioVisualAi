@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 import shutil
 import sys
-from . import editing_cli, graphs, rag
+from . import agency, editing_cli, graphs, rag
 from .adapters import commands as adapter_commands, transcription_cli, voice, AdapterError
 from .doctor import doctor
 from .media import probe, inspect_media
@@ -95,6 +95,7 @@ def parser():
     d = sub.add_parser("direction-guide", help="Consultar estilos e guias locais de pré-produção")
     d.add_argument("source", choices=("lemo", "higgsfield"))
     d.add_argument("query", nargs="?", default="")
+    agency.register(sub)
     graphs.register(sub)
     rag.register(sub)
     editing_cli.register(sub)
@@ -187,6 +188,7 @@ def main(argv=None):
             from .reference import analyze_reference
             result = analyze_reference(args.file, args.output_dir, args.max_seconds, args.interval)
         elif cmd in ("graph-global", "graph-local"): result = graphs.execute(args)
+        elif cmd in agency.NAMES: result = agency.execute(args)
         elif cmd in rag.NAMES: result = rag.execute(args)
         elif cmd in editing_cli.NAMES: result = editing_cli.execute(args)
         elif cmd == "transcribe": result = transcription_cli.execute(args)
