@@ -44,7 +44,7 @@ Grafos utilizáveis: [Global Graph offline](../documentacao/grafos/global.html) 
 | Iluminação | [[product-animation/GEOMETRIA-E-LUZ]] | Lambert CPU; PBR/DOF Blender não validados |
 | Engenharia de áudio | [[ferramentas/ffmpeg]] | Inspeção/mixagem; evidências no relatório do estúdio |
 | Sound design | [[ferramentas/earshot]] · [[ferramentas/real-sfx]] | Pesquisa; geração/seleção real pendente |
-| Narração | [[ferramentas/fish-audio]] · [[ferramentas/elevenlabs]] | Serviços pesquisados; vozes/custos pendentes |
+| Narração | [[ferramentas/fish-audio]] · [[ferramentas/elevenlabs]] · [[ferramentas/vozes-locais]] | Serviços pesquisados; vozes/custos pendentes |
 | Lip sync | [[ferramentas/open-higgsfield-skills]] | Planejado; nenhum alinhamento labial validado |
 | Legendagem | [[ferramentas/whisper]] · [[ferramentas/ffmpeg]] | Fontes/contratos; conferir backend e timestamps |
 | Edição | [[tecnicas-de-edicao/CORTES-DE-FALA]] · [[tecnicas-de-edicao/EDICAO-SEMANTICA]] · [[tecnicas-de-edicao/UMA-CAMERA-VARIOS-ANGULOS]] · [[ferramentas/ffmpeg]] · [[workflows/PRODUCAO]] | Cortes e motion por fala testados com voz sintética |

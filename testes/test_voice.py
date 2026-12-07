@@ -4,10 +4,12 @@ import os
 from pathlib import Path
 import subprocess
 import tempfile
+import threading
 import unittest
 from unittest.mock import patch
 
 from core.studio.adapters import AdapterError, services, voice
+from scripts import chatterbox_server
 
 
 class VoiceTests(unittest.TestCase):
@@ -128,6 +130,55 @@ class VoiceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.run_generate(model="drama-3")
         self.assertEqual(len(self.calls), 2)
+
+    def test_local_providers_are_free_and_show_weight_license(self):
+        for provider, model, license_text in (("voicestudio", None, "Apache-2.0"), ("voicestudio", "omnivoice", "CC-BY-NC"),
+                                              ("chatterbox", None, "MIT")):
+            cost = voice.estimate(provider, ["Olá"], model)
+            self.assertEqual(cost["estimated_usd"], 0)
+            self.assertIn(license_text, cost["model_license"])
+        # tts-1 usaria o motor ativo do VoiceStudio, que pode ser o não comercial.
+        for provider, lines, model in (("voicestudio", ["a"], "tts-1"), ("chatterbox", ["a" * 301], None)):
+            with self.assertRaises(ValueError):
+                voice.estimate(provider, lines, model)
+
+    def test_local_url_stays_on_this_computer(self):
+        for url in ("http://192.168.0.5:3900", "https://exemplo.com", "http://127.0.0.1@exemplo.com", "http://localhost.exemplo.com"):
+            with patch.dict(os.environ, {"VOICESTUDIO_URL": url}), patch.object(services, "_open") as network:
+                with self.assertRaises(ValueError):
+                    voice.status("voicestudio")
+                network.assert_not_called()
+
+    def test_voicestudio_list_hides_openai_aliases(self):
+        data = {"voices": [{"voice_id": "alloy", "name": "Alloy", "type": "openai_alias"},
+                           {"voice_id": "p1", "name": "Minha voz", "type": "profile", "language": "pt"}]}
+        with patch.object(services, "_json_request", return_value=data):
+            self.assertEqual([v["voice_id"] for v in voice.voices("voicestudio", "minha")["voices"]], ["p1"])
+
+    def test_chatterbox_server_generates_without_cost_flags(self):
+        voices = self.base / "vozes"
+        voices.mkdir()
+        (voices / "thassio.wav").write_bytes(b"fixture")
+        used = []
+
+        def speak(text, reference):
+            used.append((text, reference))
+            return bytes(4 * 12000), 24000
+        server = chatterbox_server.make_server(speak, voices, 0)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        with patch.dict(os.environ, {"CHATTERBOX_URL": f"http://127.0.0.1:{server.server_port}"}):
+            self.assertEqual(voice.status("chatterbox")["voices"], 2)
+            result = voice.generate(self.project, "chatterbox", ["Olá"], "thassio", self.out)
+            with self.assertRaises(AdapterError):
+                services.synthesize("chatterbox", "Oi", "inexistente", self.base / "x.mp3", model="chatterbox-pt-br")
+            self.require_approval.side_effect = ValueError("sem aprovação")
+            with self.assertRaises(ValueError):
+                voice.generate(self.project, "chatterbox", ["Olá"], "thassio", self.base / "outra")
+        self.assertEqual(used, [("Olá", voices / "thassio.wav")])
+        self.assertAlmostEqual(result["durations_seconds"][0], .5, delta=.1)
+        self.assertEqual(json.loads((self.out / "voz.json").read_text())["model_license"], "MIT")
 
 
 if __name__ == "__main__":

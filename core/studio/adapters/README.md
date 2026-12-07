@@ -41,11 +41,16 @@ python3 -m studio voice-generate projetos/NOME --provider fish --script falas.js
 teto em dólar e `--allow-paid`, usados só após o usuário autorizar custo, voz e texto.
 Cria `vN.mp3`, `vN.wav` (48 kHz mono) e `voz.json` com a proveniência. Se falhar no meio,
 repetir o comando reaproveita as falas já recebidas. Trocar texto, voz ou modelo exige
-pasta nova. `--env-file` lê somente as quatro variáveis de voz, e o ambiente prevalece.
+pasta nova. `--env-file` lê somente as variáveis de voz, e o ambiente prevalece.
 Preços ficam em `voice.py`, com fonte e data; modelos sem preço conferido são recusados.
 A estimativa não inclui plano, impostos ou câmbio. Na Fish, soma US$ 15 por milhão de bytes
 à tabela, conforme o débito observado com vozes licenciadas. O teto compara a estimativa,
 não o débito real: confira `voice-status` cerca de um minuto depois.
+
+`--provider chatterbox` e `--provider voicestudio` usam um servidor de voz no próprio
+computador, sem tarifa, `--max-usd` ou `--allow-paid`. A aprovação do projeto continua
+obrigatória. Instalação, licenças e limites em [INTEGRACOES](../../../documentacao/INTEGRACOES.md).
+Nenhum dos dois foi testado com modelo real.
 
 `eleven_voices(search="Mario - Excited", timeout=20)` consulta a primeira página
 da conta em `/v2/voices`; preserve `has_more`/`next_page_token` e verifique a

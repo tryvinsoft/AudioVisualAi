@@ -21,3 +21,6 @@
 - A timeline aceita efeitos da biblioteca e enquadramento por cena; a transcrição local passa a ter tempos estimados por palavra.
 - Adicionados vários ângulos a partir de uma câmera parada: `angle-plan`, `refilm-plan`, `edit-init --angles`, cinco efeitos (53) e a skill `multi-angle-editing` (48, 96 links), a partir de artigo de Gabriel Adamuchi, com crédito. Corrigidos falso congelamento em plano aberto e fio preto na borda de recortes.
 - Adicionado o piloto de RAG textual: `rag-index`, `rag-search`, `rag-status` e `rag-eval`. Busca híbrida com `embeddinggemma:300m` local, escolhida por comparação entre três modelos.
+- Adicionados `chatterbox` e `voicestudio` como provedores de voz locais opcionais, com servidor para o Chatterbox pt-BR. Sem modelo instalado; testes com voz simulada.
+- Criado o Reel de teste `tryvin-da-gaveta-ao-ar`, com a marca tryvinsoft, aguardando aprovação; `legenda-palavra` ganhou o parâmetro `contorno` para fundos claros.
+- Salva a marca tryvinsoft na biblioteca: identidades `tryvinsoft` e `tryvinsoft-claro`, logos, símbolo em SVG, fonte Outfit e regras de uso.

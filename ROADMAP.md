@@ -28,6 +28,7 @@ Atualização: 2026-12-07. Estados: planejado → implementado → testado → v
 - [ ] Confrontar PBR/luz/DOF com referências e registrar limitações.
 - [x] Instalar Whisper.cpp isolado e transcrever uma fala curta conhecida.
 - [ ] Avaliar transcrição e alinhamento com fala humana mais longa; o modelo tiny falhou na amostra sintética.
+- [ ] Testar Chatterbox pt-BR e VoiceStudio no outro computador e comparar com a Fish.
 - [ ] Estimar custo e validar Fish/ElevenLabs com voz autorizada; confirmar disponibilidade de Mario na conta.
 - [ ] Selecionar um workflow mínimo de Lemo/Higgsfield/ComfyUI e revisar requisitos/commit/licença antes de instalar.
 

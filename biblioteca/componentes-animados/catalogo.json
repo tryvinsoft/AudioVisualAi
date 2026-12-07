@@ -1656,6 +1656,11 @@
           "padrao": true,
           "descricao": "Colorir a palavra atual"
         },
+        "contorno": {
+          "tipo": "color",
+          "padrao": "#0b0d10",
+          "descricao": "Cor do contorno; em fundo claro use a cor do fundo"
+        },
         "maiusculas": {
           "tipo": "bool",
           "padrao": false,

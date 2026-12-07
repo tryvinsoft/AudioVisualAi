@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "id": "tryvinsoft-claro",
+  "nome": "tryvinsoft, fundo claro",
+  "descricao": "Versão da marca sobre Paper, para cenas claras.",
+  "origem": "Guia rápido da marca, enviado pelo usuário em 2026-12-07; peças e evidências em biblioteca/marcas/tryvinsoft/MARCA.md",
+  "cores": {
+    "fundo": "#FAF7F2",
+    "texto": "#16121C",
+    "destaque": "#F2552C",
+    "apoio": "#FF7A50"
+  },
+  "fontes": {
+    "familia": "Outfit (600 títulos, 300 destaques, 400 textos)",
+    "licenca": "SIL OFL 1.1, biblioteca/marcas/tryvinsoft/fonte/OFL-Outfit.txt",
+    "arquivo": "biblioteca/marcas/tryvinsoft/fonte/Outfit-SemiBold.ttf"
+  },
+  "voz_da_marca": "Direta e próxima: a gente conversa, a gente constrói",
+  "evitar": [
+    "distorcer o logo ou trocar suas cores",
+    "coral em texto pequeno; usar só em títulos e destaques grandes",
+    "contorno escuro na legenda; passar contorno #FAF7F2",
+    "prometer prazo, preço ou métrica"
+  ]
+}
