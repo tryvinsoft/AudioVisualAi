@@ -10,6 +10,7 @@ Leia STUDIO.md, STATUS.md e ROADMAP.md. Nenhuma decisão necessária à continui
 6. `projetos/e-se-um-real-por-segundo` teve a r3 aprovada e exportada, com a voz Eduardo e 34,8s. O áudio veio do modelo de testes: antes de uso comercial, confirmar a licença, gerar no modelo pago e pedir nova aprovação. O player do VS Code não reproduz AAC: para revisar nele, gerar uma cópia com áudio MP3. Não baixar modelos grandes ou ativar despesas sem autorização.
 7. Voz remota: o usuário preenche `FISH_API_KEY` e/ou `ELEVENLABS_API_KEY` no `.env` local. Depois, `voice-status`, `voice-list` e `voice-estimate`; `voice-generate` só após autorização de custo, voz e texto. `fonte/montar.py` do Reel lê `voz.json` e recusa falas maiores que a cena.
 8. Edição por fala: siga `workflows/talking-head/`. Próximo passo é uma gravação real do usuário e um demonstrativo de `tutorial-em-passos` para aprovação. `catalogo.json` e previews de efeitos são gerados por `effect-previews`; mude o código, não o catálogo.
+9. Vozes locais: o usuário quer testar Chatterbox e VoiceStudio no outro computador. Siga a seção de vozes locais em INTEGRACOES, confirme os downloads com ele e compare com a voz Eduardo usando o mesmo roteiro.
 
 ## Decisões e cuidados
 

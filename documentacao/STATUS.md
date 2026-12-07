@@ -8,7 +8,7 @@ Fundação funcional, 47 skills compartilhadas e quatro demonstrativos aprovados
 - FFmpeg/FFprobe: render, cortes, mixagem, legendas, cenas parciais e QC técnico.
 - Quatro workflows de motion em CPU e extração de evidências de referência local.
 - 47 skills (38 próprias e nove `ig-*` de terceiros), 94 links, reconhecidas por Codex e Claude Code sem enviar prompt aos modelos. [Evidência](client-skills-test.json).
-- Vault com 44 notas, busca textual e grafos. Graph, Local Graph, Canvas e Bases abriram no Obsidian 1.15.1 em cópia isolada. [Evidência](obsidian-native-test.json).
+- Vault com 45 notas, busca textual e grafos. Graph, Local Graph, Canvas e Bases abriram no Obsidian 1.15.1 em cópia isolada. [Evidência](obsidian-native-test.json).
 - 48 efeitos programáticos e 18 folhas de estilo; cortes, motion, legenda e som a partir da fala, testados numa [gravação sintética](../conhecimento/experimentos/edicao-por-fala.md). Gravação humana, máscaras reais e demonstrativos aprovados estão pendentes.
 - Whisper.cpp tiny: transcreveu duas palavras humanas em português, mas falhou numa amostra sintética de 11,6s. Não usar sem revisão.
 - yt-dlp com fixture local; Real SFX com sons sintéticos; consulta de metadados no Openverse.
@@ -26,6 +26,7 @@ Fundação funcional, 47 skills compartilhadas e quatro demonstrativos aprovados
 - Disco com cerca de 149 GiB livres; RAM de 7,5 GiB.
 - RTX 3050 com 4 GiB de VRAM: Three.js renderizou 840 frames 1080×1920 via Chrome/Vulkan. Modelos de IA ainda não testados na GPU.
 - Fish Audio e ElevenLabs com comandos de saldo, vozes, estimativa e geração com teto; consultas reais funcionaram nos dois. A Fish gerou falas de teste e cobrou também no modelo anunciado como grátis. O Reel r3, com a voz Eduardo, foi aprovado e exportado; o áudio é de teste, só para uso não comercial; FLUX e LTX sem pesos instalados.
+- Chatterbox pt-BR e VoiceStudio são opções de voz local em `voice-generate`, para o outro computador do usuário. Testados só com voz simulada; nada instalado. [Instalação e licenças](INTEGRACOES.md).
 - Instagram somente em rascunho/manual; Publora, Apify e Pixfaro não configurados.
 - Nenhuma avaliação por audição. QC técnico não certifica qualidade artística.
 
