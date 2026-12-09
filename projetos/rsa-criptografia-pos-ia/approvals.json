@@ -8,6 +8,14 @@
       "reference": "Mensagem do usuário de 2026-12-09 20:43 UTC, \"aprovo esse\", em resposta ao pedido de aprovação das cenas e das 10 falas da prévia r1 e da geração da voz Eduardo (Fish) com teto de US$ 0,05.",
       "at": "2026-12-09T20:44:02+00:00",
       "artifact_sha256": "00ce93bbd616fbe363a72ee150edf8c83ea51b58e1443eab71db709d4ce4481a"
+    },
+    {
+      "subject": "storyboard",
+      "decision": "approved",
+      "by": "human",
+      "reference": "Escolha do usuário de 2026-12-09 21:01 UTC, \"As duas\", no cartão \"Qual versão exportar em 1080x1920?\" (\"Exporto a 2D e a 3D na resolução final, faço merge do PR 12 na main e te mando os arquivos\").",
+      "at": "2026-12-09T21:01:48+00:00",
+      "artifact_sha256": "7581ddee3aaa0e57b0310b353393061ba3b0bf2734dc7fe1cbcd27e9224f1c7e"
     }
   ]
 }

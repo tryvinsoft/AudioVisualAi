@@ -1,7 +1,7 @@
 # Estado
 
-Revisão: 2 · Atualizado: 2026-12-09T20:52:59+00:00
+Revisão: 3 · Atualizado: 2026-12-09T21:03:03+00:00
 
-Etapa: preview
+Etapa: export
 
-Prévia r2 de 66,1s com a voz Eduardo (Fish, ~US$ 0,049 no total), animação e legendas realinhadas; QC técnico passou (-13,5 LUFS, pico -1,4 dB), sem audição humana.
+Aprovada pelo usuário ("As duas", 21:01 UTC) e exportada em 1080×1920, 66,1s, H.264/AAC; QC técnico passou (-13,5 LUFS, pico -1,4 dBFS), sem audição humana. Versão leve em exportacoes/.

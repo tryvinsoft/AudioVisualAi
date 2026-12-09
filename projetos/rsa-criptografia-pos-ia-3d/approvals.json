@@ -1,4 +1,13 @@
 {
   "schema_version": "1.0",
-  "approvals": []
+  "approvals": [
+    {
+      "subject": "storyboard",
+      "decision": "approved",
+      "by": "human",
+      "reference": "Escolha do usuário de 2026-12-09 21:01 UTC, \"As duas\", no cartão \"Qual versão exportar em 1080x1920?\" (\"Exporto a 2D e a 3D na resolução final, faço merge do PR 12 na main e te mando os arquivos\").",
+      "at": "2026-12-09T21:02:01+00:00",
+      "artifact_sha256": "9a859ed3eaea6afa8e028489011bed1c3a1c531ec3a261771d90df596f08f570"
+    }
+  ]
 }
