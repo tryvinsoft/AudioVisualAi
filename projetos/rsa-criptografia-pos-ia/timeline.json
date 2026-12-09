@@ -6,87 +6,87 @@
     "width": 1080,
     "height": 1920
   },
-  "duration_frames": 1937,
+  "duration_frames": 1983,
   "scenes": [
     {
       "id": "s01",
       "start_frame": 0,
-      "end_frame": 189,
+      "end_frame": 181,
       "source": "video",
-      "asset_id": "visual-r1",
+      "asset_id": "visual-r2",
       "source_in_frame": 0
     },
     {
       "id": "s02",
-      "start_frame": 189,
-      "end_frame": 335,
+      "start_frame": 181,
+      "end_frame": 329,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 189
+      "asset_id": "visual-r2",
+      "source_in_frame": 181
     },
     {
       "id": "s03",
-      "start_frame": 335,
-      "end_frame": 539,
+      "start_frame": 329,
+      "end_frame": 527,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 335
+      "asset_id": "visual-r2",
+      "source_in_frame": 329
     },
     {
       "id": "s04",
-      "start_frame": 539,
-      "end_frame": 689,
+      "start_frame": 527,
+      "end_frame": 677,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 539
+      "asset_id": "visual-r2",
+      "source_in_frame": 527
     },
     {
       "id": "s05",
-      "start_frame": 689,
-      "end_frame": 892,
+      "start_frame": 677,
+      "end_frame": 921,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 689
+      "asset_id": "visual-r2",
+      "source_in_frame": 677
     },
     {
       "id": "s06",
-      "start_frame": 892,
-      "end_frame": 1115,
+      "start_frame": 921,
+      "end_frame": 1138,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 892
+      "asset_id": "visual-r2",
+      "source_in_frame": 921
     },
     {
       "id": "s07",
-      "start_frame": 1115,
-      "end_frame": 1343,
+      "start_frame": 1138,
+      "end_frame": 1355,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 1115
+      "asset_id": "visual-r2",
+      "source_in_frame": 1138
     },
     {
       "id": "s08",
-      "start_frame": 1343,
-      "end_frame": 1542,
+      "start_frame": 1355,
+      "end_frame": 1567,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 1343
+      "asset_id": "visual-r2",
+      "source_in_frame": 1355
     },
     {
       "id": "s09",
-      "start_frame": 1542,
-      "end_frame": 1766,
+      "start_frame": 1567,
+      "end_frame": 1794,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 1542
+      "asset_id": "visual-r2",
+      "source_in_frame": 1567
     },
     {
       "id": "s10",
-      "start_frame": 1766,
-      "end_frame": 1937,
+      "start_frame": 1794,
+      "end_frame": 1983,
       "source": "video",
-      "asset_id": "visual-r1",
-      "source_in_frame": 1766
+      "asset_id": "visual-r2",
+      "source_in_frame": 1794
     }
   ],
   "events": [
@@ -94,17 +94,17 @@
       "id": "voz-1",
       "kind": "narration",
       "start_frame": 6,
-      "end_frame": 176,
+      "end_frame": 168,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-1-r1"
+      "asset_id": "voz-1-r2"
     },
     {
       "id": "texto-1-0",
       "kind": "subtitle",
       "start_frame": 6,
-      "end_frame": 63,
+      "end_frame": 59,
       "params": {
         "text": "O CEO da Cloudflare postou",
         "burn_in": false
@@ -113,8 +113,8 @@
     {
       "id": "texto-1-5",
       "kind": "subtitle",
-      "start_frame": 63,
-      "end_frame": 111,
+      "start_frame": 59,
+      "end_frame": 118,
       "params": {
         "text": "no X: não ignorem isso.",
         "burn_in": false
@@ -123,8 +123,8 @@
     {
       "id": "texto-1-10",
       "kind": "subtitle",
-      "start_frame": 111,
-      "end_frame": 144,
+      "start_frame": 118,
+      "end_frame": 145,
       "params": {
         "text": "O assunto?",
         "burn_in": false
@@ -133,8 +133,8 @@
     {
       "id": "texto-1-12",
       "kind": "subtitle",
-      "start_frame": 144,
-      "end_frame": 162,
+      "start_frame": 145,
+      "end_frame": 167,
       "params": {
         "text": "RSA.",
         "burn_in": false
@@ -143,18 +143,18 @@
     {
       "id": "voz-2",
       "kind": "narration",
-      "start_frame": 197,
-      "end_frame": 324,
+      "start_frame": 189,
+      "end_frame": 318,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-2-r1"
+      "asset_id": "voz-2-r2"
     },
     {
       "id": "texto-2-0",
       "kind": "subtitle",
-      "start_frame": 197,
-      "end_frame": 261,
+      "start_frame": 189,
+      "end_frame": 255,
       "params": {
         "text": "É a criptografia do cadeado do site,",
         "burn_in": false
@@ -163,8 +163,8 @@
     {
       "id": "texto-2-7",
       "kind": "subtitle",
-      "start_frame": 261,
-      "end_frame": 322,
+      "start_frame": 255,
+      "end_frame": 317,
       "params": {
         "text": "do banco e das atualizações do celular.",
         "burn_in": false
@@ -173,18 +173,18 @@
     {
       "id": "voz-3",
       "kind": "narration",
-      "start_frame": 343,
-      "end_frame": 524,
+      "start_frame": 337,
+      "end_frame": 512,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-3-r1"
+      "asset_id": "voz-3-r2"
     },
     {
       "id": "texto-3-0",
       "kind": "subtitle",
-      "start_frame": 349,
-      "end_frame": 443,
+      "start_frame": 338,
+      "end_frame": 435,
       "params": {
         "text": "Funciona assim: dois primos gigantes, multiplicados.",
         "burn_in": false
@@ -193,8 +193,8 @@
     {
       "id": "texto-3-6",
       "kind": "subtitle",
-      "start_frame": 443,
-      "end_frame": 477,
+      "start_frame": 435,
+      "end_frame": 465,
       "params": {
         "text": "O resultado vira a chave",
         "burn_in": false
@@ -203,8 +203,8 @@
     {
       "id": "texto-3-11",
       "kind": "subtitle",
-      "start_frame": 477,
-      "end_frame": 521,
+      "start_frame": 465,
+      "end_frame": 506,
       "params": {
         "text": "pública, que todo mundo vê.",
         "burn_in": false
@@ -213,18 +213,18 @@
     {
       "id": "voz-4",
       "kind": "narration",
-      "start_frame": 547,
-      "end_frame": 674,
+      "start_frame": 535,
+      "end_frame": 662,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-4-r1"
+      "asset_id": "voz-4-r2"
     },
     {
       "id": "texto-4-0",
       "kind": "subtitle",
-      "start_frame": 554,
-      "end_frame": 603,
+      "start_frame": 537,
+      "end_frame": 601,
       "params": {
         "text": "Voltar aos primos levaria uma eternidade.",
         "burn_in": false
@@ -233,8 +233,8 @@
     {
       "id": "texto-4-6",
       "kind": "subtitle",
-      "start_frame": 603,
-      "end_frame": 673,
+      "start_frame": 601,
+      "end_frame": 660,
       "params": {
         "text": "Eles são a chave privada, só sua.",
         "burn_in": false
@@ -243,18 +243,18 @@
     {
       "id": "voz-5",
       "kind": "narration",
-      "start_frame": 699,
-      "end_frame": 879,
+      "start_frame": 687,
+      "end_frame": 908,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-5-r1"
+      "asset_id": "voz-5-r2"
     },
     {
       "id": "texto-5-0",
       "kind": "subtitle",
-      "start_frame": 704,
-      "end_frame": 769,
+      "start_frame": 688,
+      "end_frame": 786,
       "params": {
         "text": "Dia 2, a NSA mandou acelerar a troca para",
         "burn_in": false
@@ -263,8 +263,8 @@
     {
       "id": "texto-5-9",
       "kind": "subtitle",
-      "start_frame": 769,
-      "end_frame": 877,
+      "start_frame": 786,
+      "end_frame": 906,
       "params": {
         "text": "criptografia pós-quântica, citando descobertas de empresas de IA.",
         "burn_in": false
@@ -273,18 +273,18 @@
     {
       "id": "voz-6",
       "kind": "narration",
-      "start_frame": 900,
-      "end_frame": 1102,
+      "start_frame": 929,
+      "end_frame": 1125,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-6-r1"
+      "asset_id": "voz-6-r2"
     },
     {
       "id": "texto-6-0",
       "kind": "subtitle",
-      "start_frame": 907,
-      "end_frame": 992,
+      "start_frame": 930,
+      "end_frame": 1005,
       "params": {
         "text": "Prince confirmou: fomos informados, e é grave.",
         "burn_in": false
@@ -293,8 +293,8 @@
     {
       "id": "texto-6-7",
       "kind": "subtitle",
-      "start_frame": 992,
-      "end_frame": 1035,
+      "start_frame": 1005,
+      "end_frame": 1058,
       "params": {
         "text": "Para ele, tudo que usa RSA",
         "burn_in": false
@@ -303,8 +303,8 @@
     {
       "id": "texto-6-13",
       "kind": "subtitle",
-      "start_frame": 1035,
-      "end_frame": 1101,
+      "start_frame": 1058,
+      "end_frame": 1124,
       "params": {
         "text": "ou curva elíptica está em risco.",
         "burn_in": false
@@ -313,18 +313,18 @@
     {
       "id": "voz-7",
       "kind": "narration",
-      "start_frame": 1123,
-      "end_frame": 1328,
+      "start_frame": 1146,
+      "end_frame": 1340,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-7-r1"
+      "asset_id": "voz-7-r2"
     },
     {
       "id": "texto-7-0",
       "kind": "subtitle",
-      "start_frame": 1131,
-      "end_frame": 1261,
+      "start_frame": 1149,
+      "end_frame": 1272,
       "params": {
         "text": "Sobre o RSA-2048, respondeu: tem coisa pior.",
         "burn_in": false
@@ -333,8 +333,8 @@
     {
       "id": "texto-7-7",
       "kind": "subtitle",
-      "start_frame": 1261,
-      "end_frame": 1326,
+      "start_frame": 1272,
+      "end_frame": 1334,
       "params": {
         "text": "Mas garantiu: não estamos condenados.",
         "burn_in": false
@@ -343,48 +343,38 @@
     {
       "id": "voz-8",
       "kind": "narration",
-      "start_frame": 1353,
-      "end_frame": 1529,
+      "start_frame": 1365,
+      "end_frame": 1554,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-8-r1"
+      "asset_id": "voz-8-r2"
     },
     {
       "id": "texto-8-0",
       "kind": "subtitle",
-      "start_frame": 1360,
-      "end_frame": 1404,
+      "start_frame": 1366,
+      "end_frame": 1472,
       "params": {
-        "text": "Calma: não há prova pública",
-        "burn_in": false
-      }
-    },
-    {
-      "id": "texto-8-5",
-      "kind": "subtitle",
-      "start_frame": 1404,
-      "end_frame": 1443,
-      "params": {
-        "text": "de que o RSA caiu.",
+        "text": "Calma: não há prova pública de que o RSA caiu,",
         "burn_in": false
       }
     },
     {
       "id": "texto-8-10",
       "kind": "subtitle",
-      "start_frame": 1443,
-      "end_frame": 1475,
+      "start_frame": 1472,
+      "end_frame": 1506,
       "params": {
-        "text": "E o governo americano diz",
+        "text": "e o governo americano diz",
         "burn_in": false
       }
     },
     {
       "id": "texto-8-15",
       "kind": "subtitle",
-      "start_frame": 1475,
-      "end_frame": 1527,
+      "start_frame": 1506,
+      "end_frame": 1552,
       "params": {
         "text": "que não há ameaça imediata.",
         "burn_in": false
@@ -393,18 +383,18 @@
     {
       "id": "voz-9",
       "kind": "narration",
-      "start_frame": 1550,
-      "end_frame": 1753,
+      "start_frame": 1575,
+      "end_frame": 1781,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-9-r1"
+      "asset_id": "voz-9-r2"
     },
     {
       "id": "texto-9-0",
       "kind": "subtitle",
-      "start_frame": 1557,
-      "end_frame": 1605,
+      "start_frame": 1576,
+      "end_frame": 1630,
       "params": {
         "text": "Para você: mantenha tudo atualizado.",
         "burn_in": false
@@ -413,8 +403,8 @@
     {
       "id": "texto-9-5",
       "kind": "subtitle",
-      "start_frame": 1605,
-      "end_frame": 1661,
+      "start_frame": 1630,
+      "end_frame": 1680,
       "params": {
         "text": "Empresas: migrem já.",
         "burn_in": false
@@ -423,8 +413,8 @@
     {
       "id": "texto-9-8",
       "kind": "subtitle",
-      "start_frame": 1661,
-      "end_frame": 1751,
+      "start_frame": 1680,
+      "end_frame": 1779,
       "params": {
         "text": "A Cloudflare antecipou a dela para 2027.",
         "burn_in": false
@@ -433,18 +423,18 @@
     {
       "id": "voz-10",
       "kind": "narration",
-      "start_frame": 1778,
-      "end_frame": 1861,
+      "start_frame": 1806,
+      "end_frame": 1907,
       "params": {
-        "gain_db": 1.8
+        "gain_db": 2.0
       },
-      "asset_id": "voz-10-r1"
+      "asset_id": "voz-10-r2"
     },
     {
       "id": "texto-10-0",
       "kind": "subtitle",
-      "start_frame": 1785,
-      "end_frame": 1859,
+      "start_frame": 1807,
+      "end_frame": 1905,
       "params": {
         "text": "Prince até sugeriu um nome: criptografia pós-IA.",
         "burn_in": false
@@ -458,398 +448,398 @@
       "params": {
         "gain_db": -14.2
       },
-      "asset_id": "impacto-r1"
+      "asset_id": "impacto-r2"
     },
     {
       "id": "sfx-02-tecla",
       "kind": "sfx",
-      "start_frame": 76,
-      "end_frame": 77,
+      "start_frame": 73,
+      "end_frame": 74,
       "params": {
         "gain_db": -14.2
       },
-      "asset_id": "tecla-r1"
+      "asset_id": "tecla-r2"
     },
     {
       "id": "sfx-03-impacto",
       "kind": "sfx",
-      "start_frame": 142,
-      "end_frame": 158,
+      "start_frame": 143,
+      "end_frame": 159,
       "params": {
         "gain_db": -7.2
       },
-      "asset_id": "impacto-r1"
+      "asset_id": "impacto-r2"
     },
     {
       "id": "sfx-04-whoosh",
       "kind": "sfx",
-      "start_frame": 183,
-      "end_frame": 192,
+      "start_frame": 175,
+      "end_frame": 184,
       "params": {
         "gain_db": -13.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-05-ideia",
       "kind": "sfx",
-      "start_frame": 225,
-      "end_frame": 243,
+      "start_frame": 217,
+      "end_frame": 235,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "ideia-r1"
+      "asset_id": "ideia-r2"
     },
     {
       "id": "sfx-06-clique",
       "kind": "sfx",
-      "start_frame": 246,
-      "end_frame": 247,
+      "start_frame": 239,
+      "end_frame": 240,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-07-clique",
       "kind": "sfx",
-      "start_frame": 264,
-      "end_frame": 265,
+      "start_frame": 261,
+      "end_frame": 262,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-08-clique",
       "kind": "sfx",
-      "start_frame": 280,
-      "end_frame": 281,
+      "start_frame": 278,
+      "end_frame": 279,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-09-whoosh",
       "kind": "sfx",
-      "start_frame": 331,
-      "end_frame": 340,
+      "start_frame": 325,
+      "end_frame": 334,
       "params": {
         "gain_db": -14.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-10-clique",
       "kind": "sfx",
-      "start_frame": 377,
-      "end_frame": 378,
+      "start_frame": 365,
+      "end_frame": 366,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-11-clique",
       "kind": "sfx",
-      "start_frame": 381,
-      "end_frame": 382,
+      "start_frame": 369,
+      "end_frame": 370,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-12-impacto",
       "kind": "sfx",
-      "start_frame": 407,
-      "end_frame": 423,
+      "start_frame": 399,
+      "end_frame": 415,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "impacto-r1"
+      "asset_id": "impacto-r2"
     },
     {
       "id": "sfx-13-ideia",
       "kind": "sfx",
-      "start_frame": 469,
-      "end_frame": 487,
+      "start_frame": 457,
+      "end_frame": 475,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "ideia-r1"
+      "asset_id": "ideia-r2"
     },
     {
       "id": "sfx-14-whoosh",
       "kind": "sfx",
-      "start_frame": 535,
-      "end_frame": 544,
+      "start_frame": 523,
+      "end_frame": 532,
       "params": {
         "gain_db": -14.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-15-corte",
       "kind": "sfx",
-      "start_frame": 588,
-      "end_frame": 592,
+      "start_frame": 579,
+      "end_frame": 583,
       "params": {
         "gain_db": -12.2
       },
-      "asset_id": "corte-r1"
+      "asset_id": "corte-r2"
     },
     {
       "id": "sfx-16-ideia",
       "kind": "sfx",
-      "start_frame": 630,
-      "end_frame": 648,
+      "start_frame": 618,
+      "end_frame": 636,
       "params": {
         "gain_db": -9.2
       },
-      "asset_id": "ideia-r1"
+      "asset_id": "ideia-r2"
     },
     {
       "id": "sfx-17-whoosh",
       "kind": "sfx",
-      "start_frame": 685,
-      "end_frame": 694,
+      "start_frame": 673,
+      "end_frame": 682,
       "params": {
         "gain_db": -12.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-18-impacto",
       "kind": "sfx",
-      "start_frame": 703,
-      "end_frame": 719,
+      "start_frame": 687,
+      "end_frame": 703,
       "params": {
         "gain_db": -6.2
       },
-      "asset_id": "impacto-r1"
+      "asset_id": "impacto-r2"
     },
     {
       "id": "sfx-19-corte",
       "kind": "sfx",
-      "start_frame": 737,
-      "end_frame": 741,
+      "start_frame": 726,
+      "end_frame": 730,
       "params": {
         "gain_db": -13.2
       },
-      "asset_id": "corte-r1"
+      "asset_id": "corte-r2"
     },
     {
       "id": "sfx-20-clique",
       "kind": "sfx",
-      "start_frame": 844,
-      "end_frame": 845,
+      "start_frame": 866,
+      "end_frame": 867,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-21-whoosh",
       "kind": "sfx",
-      "start_frame": 888,
-      "end_frame": 897,
+      "start_frame": 917,
+      "end_frame": 926,
       "params": {
         "gain_db": -13.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-22-impacto",
       "kind": "sfx",
-      "start_frame": 1026,
-      "end_frame": 1042,
+      "start_frame": 1045,
+      "end_frame": 1061,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "impacto-r1"
+      "asset_id": "impacto-r2"
     },
     {
       "id": "sfx-23-impacto",
       "kind": "sfx",
-      "start_frame": 1038,
-      "end_frame": 1054,
+      "start_frame": 1065,
+      "end_frame": 1081,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "impacto-r1"
+      "asset_id": "impacto-r2"
     },
     {
       "id": "sfx-24-whoosh",
       "kind": "sfx",
-      "start_frame": 1111,
-      "end_frame": 1120,
+      "start_frame": 1134,
+      "end_frame": 1143,
       "params": {
         "gain_db": -13.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-25-clique",
       "kind": "sfx",
-      "start_frame": 1117,
-      "end_frame": 1118,
+      "start_frame": 1140,
+      "end_frame": 1141,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-26-whoosh",
       "kind": "sfx",
-      "start_frame": 1199,
-      "end_frame": 1208,
+      "start_frame": 1196,
+      "end_frame": 1205,
       "params": {
         "gain_db": -15.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-27-whoosh",
       "kind": "sfx",
-      "start_frame": 1255,
-      "end_frame": 1264,
+      "start_frame": 1270,
+      "end_frame": 1279,
       "params": {
         "gain_db": -15.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-28-whoosh",
       "kind": "sfx",
-      "start_frame": 1337,
-      "end_frame": 1346,
+      "start_frame": 1349,
+      "end_frame": 1358,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-29-clique",
       "kind": "sfx",
-      "start_frame": 1369,
-      "end_frame": 1370,
+      "start_frame": 1385,
+      "end_frame": 1386,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-30-clique",
       "kind": "sfx",
-      "start_frame": 1443,
-      "end_frame": 1444,
+      "start_frame": 1470,
+      "end_frame": 1471,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-31-whoosh",
       "kind": "sfx",
-      "start_frame": 1538,
-      "end_frame": 1547,
+      "start_frame": 1563,
+      "end_frame": 1572,
       "params": {
         "gain_db": -13.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-32-clique",
       "kind": "sfx",
-      "start_frame": 1557,
-      "end_frame": 1558,
+      "start_frame": 1585,
+      "end_frame": 1586,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-33-clique",
       "kind": "sfx",
-      "start_frame": 1605,
-      "end_frame": 1606,
+      "start_frame": 1630,
+      "end_frame": 1631,
       "params": {
         "gain_db": -11.2
       },
-      "asset_id": "clique-r1"
+      "asset_id": "clique-r2"
     },
     {
       "id": "sfx-34-whoosh",
       "kind": "sfx",
-      "start_frame": 1686,
-      "end_frame": 1695,
+      "start_frame": 1703,
+      "end_frame": 1712,
       "params": {
         "gain_db": -12.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-35-ideia",
       "kind": "sfx",
-      "start_frame": 1712,
-      "end_frame": 1730,
+      "start_frame": 1729,
+      "end_frame": 1747,
       "params": {
         "gain_db": -10.2
       },
-      "asset_id": "ideia-r1"
+      "asset_id": "ideia-r2"
     },
     {
       "id": "sfx-36-whoosh",
       "kind": "sfx",
-      "start_frame": 1762,
-      "end_frame": 1771,
+      "start_frame": 1790,
+      "end_frame": 1799,
       "params": {
         "gain_db": -14.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-37-impacto",
       "kind": "sfx",
-      "start_frame": 1837,
-      "end_frame": 1853,
+      "start_frame": 1871,
+      "end_frame": 1887,
       "params": {
         "gain_db": -7.2
       },
-      "asset_id": "impacto-r1"
+      "asset_id": "impacto-r2"
     },
     {
       "id": "sfx-38-whoosh",
       "kind": "sfx",
-      "start_frame": 1865,
-      "end_frame": 1874,
+      "start_frame": 1911,
+      "end_frame": 1920,
       "params": {
         "gain_db": -12.2
       },
-      "asset_id": "whoosh-r1"
+      "asset_id": "whoosh-r2"
     },
     {
       "id": "sfx-39-impacto",
       "kind": "sfx",
-      "start_frame": 1887,
-      "end_frame": 1903,
+      "start_frame": 1933,
+      "end_frame": 1949,
       "params": {
         "gain_db": -8.2
       },
-      "asset_id": "impacto-r1"
+      "asset_id": "impacto-r2"
     },
     {
       "id": "musica",
       "kind": "music",
       "start_frame": 0,
-      "end_frame": 1937,
+      "end_frame": 1983,
       "params": {
         "gain_db": -8,
         "duck_db": -7
       },
-      "asset_id": "musica-r1"
+      "asset_id": "musica-r2"
     }
   ]
 }

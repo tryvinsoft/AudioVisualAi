@@ -1,4 +1,13 @@
 {
   "schema_version": "1.0",
-  "approvals": []
+  "approvals": [
+    {
+      "subject": "storyboard",
+      "decision": "approved",
+      "by": "human",
+      "reference": "Mensagem do usuário de 2026-12-09 20:43 UTC, \"aprovo esse\", em resposta ao pedido de aprovação das cenas e das 10 falas da prévia r1 e da geração da voz Eduardo (Fish) com teto de US$ 0,05.",
+      "at": "2026-12-09T20:44:02+00:00",
+      "artifact_sha256": "00ce93bbd616fbe363a72ee150edf8c83ea51b58e1443eab71db709d4ce4481a"
+    }
+  ]
 }

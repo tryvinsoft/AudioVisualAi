@@ -24,13 +24,13 @@ Fontes: https://notebookcheck.net/Do-not-ignore-this-Cloudflare-CEO-urges-move-o
 
 ## Reproduzir
 
-Na raiz. A r1 usa a voz Piper provisória; com as falas de `voice-generate` em outra pasta, `voz.py` só alinha.
+Na raiz. A r2 usa a voz Eduardo em `media/voz-r2-ajustada` (origem em `voz-r2-original` e `voz-r2-correcao`); com os WAV já na pasta, `voz.py` só alinha.
 
 ```bash
 P=projetos/rsa-criptografia-pos-ia
-.venv/bin/python $P/fonte/voz.py $P/media/voz-r1
+.venv/bin/python $P/fonte/voz.py $P/media/voz-r2-ajustada
 ferramentas/vendor/piper-1.9.0/bin/python $P/fonte/audio.py MUSICA.wav
 node $P/fonte/render.mjs VISUAL.mp4
-.venv/bin/python $P/fonte/montar.py $P/media/voz-r1 MUSICA.wav VISUAL.mp4 r1
+.venv/bin/python $P/fonte/montar.py $P/media/voz-r2-ajustada MUSICA.wav VISUAL.mp4 r2
 .venv/bin/python -m studio render $P
 ```
