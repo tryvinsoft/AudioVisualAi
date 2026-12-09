@@ -1,0 +1,219 @@
+<!doctype html><meta charset="utf-8">
+<style>@font-face{font-family:Outfit;src:url(/Outfit-Variable.ttf);font-weight:100 900}body{margin:0;background:#16121C}canvas{display:block}</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+/* Cada frame é função só do índice. Explicativo sobre RSA: citações, cadeado, primos, chaves.
+   Zona da legenda (desenhada depois pelo estúdio): y > 1440. O conteúdo fica entre 170 e 1420. */
+const INK='#16121C',PAPER='#FAF7F2',CORAL='#F2552C',CORALC='#FF7A50',SLATE='#6B6473',CARD='#241D2D',CARD2='#30273B',LINE='#51455F',MUTE='#B9B2BC';
+const g=c.getContext('2d',{willReadFrequently:true});let T,W={},A=[];
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,t)=>a+(b-a)*t;
+const out=t=>1-Math.pow(1-cl(t),4),io=t=>{t=cl(t);return t<.5?8*t**4:1-Math.pow(-2*t+2,4)/2};
+const spring=t=>t<=0?0:1-Math.exp(-6.5*t)*Math.cos(9*t);           // t em segundos
+const sp=(f,a,k=1)=>spring((f-a)/30*k);
+const seg=(f,a,n)=>cl((f-a)/n);
+const hash=n=>{const x=Math.sin(n*127.1+11.7)*43758.5453;return (x-Math.floor(x))*2-1};
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const cor=(a,b,t)=>{const A=hex(a),B=hex(b);return `rgb(${A.map((v,i)=>Math.round(mix(v,B[i],cl(t)))).join()})`};
+const al=(h,a)=>`rgba(${hex(h).join()},${cl(a)})`;
+function on(fn,o={}){if((o.a??1)<=0)return;g.save();g.translate(o.x||0,o.y||0);if(o.r)g.rotate(o.r);const s=o.s??1;g.scale(Math.max(s,.0001),Math.max(s,.0001));g.globalAlpha*=cl(o.a??1);fn();g.restore()}
+function rr(x,y,w,h,r,fill,stroke,lw=4){g.beginPath();g.roundRect(x,y,w,h,r);if(fill){g.fillStyle=fill;g.fill()}if(stroke){g.strokeStyle=stroke;g.lineWidth=lw;g.stroke()}}
+function tx(s,x,y,size,w=600,fill=PAPER,align='left',ls=-.03){g.font=`${w} ${size}px Outfit`;g.letterSpacing=ls*size+'px';g.textAlign=align;g.textBaseline='alphabetic';g.fillStyle=fill;g.fillText(s,x,y)}
+function tw(s,size,w=600,ls=-.03){g.font=`${w} ${size}px Outfit`;g.letterSpacing=ls*size+'px';return g.measureText(s).width}
+function wrap(s,size,w,max,ls=-.02){const out=[];let cur='';for(const p of s.split(' ')){const t=cur?cur+' '+p:p;if(tw(t,size,w,ls)>max&&cur){out.push(cur);cur=p}else cur=t}if(cur)out.push(cur);return out}
+// parágrafo com revelação por caractere (n = quantos caracteres) ou inteiro
+function para(s,x,y,size,w,fill,max,lh,n=1e9,align='left',ls=-.02){let left=n;wrap(s,size,w,max,ls).forEach((L,i)=>{const k=cl(left,0,L.length);left-=L.length+1;if(k>0)tx(L.slice(0,k),x,y+i*lh,size,w,fill,align,ls)});return wrap(s,size,w,max,ls).length}
+function shadow(b,y,a){g.shadowColor=`rgba(8,5,12,${a})`;g.shadowBlur=b;g.shadowOffsetY=y}
+function noshadow(){g.shadowColor='transparent'}
+function fundo(luz=0){g.fillStyle=cor(INK,PAPER,luz);g.fillRect(0,0,1080,1920)}
+function brilho(x,y,r,a,color=CORAL){const q=g.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,al(color,a));q.addColorStop(1,al(color,0));g.fillStyle=q;g.fillRect(0,0,1080,1920)}
+function pontos(a,dy,col=PAPER){g.fillStyle=al(col,a);for(let y=-60;y<1980;y+=60)for(let x=30;x<1080;x+=60){g.beginPath();g.arc(x,y+((dy%60)+60)%60,2.2,0,7);g.fill()}}
+function check(x,y,s,col='#fff',d=1,lw=9){g.beginPath();g.moveTo(x-s,y);g.lineTo(x-s+mix(0,s*.75,cl(d*2)),y+mix(0,s*.75,cl(d*2)));if(d>.5)g.lineTo(x-s*.25+mix(0,s*1.3,d*2-1),y+s*.75-mix(0,s*1.5,d*2-1));g.strokeStyle=col;g.lineWidth=lw;g.lineCap=g.lineJoin='round';g.stroke()}
+
+/* ---------- ícones originais */
+function cadeado(s,abre=0,corpo=CORAL,arco=PAPER,brilhoK=0){on(()=>{ // centro no meio do corpo
+ g.beginPath();g.arc(0,-70-abre*40,62,Math.PI,0);g.lineTo(62,-70-abre*40+(abre?-10:0)+46);g.moveTo(-62,-70-abre*40);g.lineTo(-62,-24);g.strokeStyle=arco;g.lineWidth=26;g.lineCap='round';g.stroke();
+ shadow(40,18,.45);rr(-110,-50,220,170,34,corpo);noshadow();
+ g.beginPath();g.arc(0,20,22,0,7);g.fillStyle=INK;g.fill();rr(-9,28,18,48,9,INK);
+ if(brilhoK>0){g.globalAlpha*=brilhoK;rr(-84,-34,60,10,5,'rgba(255,255,255,.45)')}
+},{s})}
+function chave(s,col=CORALC,dente=PAPER){on(()=>{ // aro à esquerda
+ g.beginPath();g.arc(-90,0,52,0,7);g.arc(-90,0,22,0,7,true);g.fillStyle=col;g.fill('evenodd');
+ rr(-44,-14,170,28,8,col);rr(80,10,18,36,4,col);rr(108,10,18,26,4,col);
+},{s})}
+function olho(x,y,s,a){on(()=>{g.beginPath();g.moveTo(-40,0);g.quadraticCurveTo(0,-34,40,0);g.quadraticCurveTo(0,34,-40,0);g.strokeStyle=PAPER;g.lineWidth=5;g.stroke();g.beginPath();g.arc(0,0,11,0,7);g.fillStyle=PAPER;g.fill()},{x,y,s,a})}
+function avatar(x,y,r,ini){g.beginPath();g.arc(x,y,r,0,7);g.fillStyle=CORALC;g.fill();tx(ini,x,y+r*.36,r*.95,600,INK,'center',-.02)}
+function aviso(x,y,s,col=CORALC){on(()=>{g.beginPath();g.moveTo(0,-30);g.lineTo(32,26);g.lineTo(-32,26);g.closePath();g.fillStyle=col;g.fill();rr(-3.5,-12,7,22,3,INK);g.beginPath();g.arc(0,17,4.5,0,7);g.fillStyle=INK;g.fill()},{x,y,s})}
+
+/* Cartão de citação: nunca imita a interface do X; só nome, cargo, onde e quando. */
+function citacao(f,x,y,w,{en,pt,meta,t0,pt0,nome='Matthew Prince',tag=null,a=1,s=1}){
+ const k=sp(f,t0,1.1);if(k<=0)return;const enN=Math.floor((f-t0-6)*2.6),ptk=out(seg(f,pt0,14));
+ const ensz=50,ptsz=44,enL=wrap(en,ensz,500,w-100),ptL=wrap(pt,ptsz,300,w-100),h=170+enL.length*62+(ptL.length*56+30)*cl(ptk*3)+(tag?80:0);
+ on(()=>{shadow(60,28,.5);rr(0,0,w,h,40,CARD);noshadow();rr(0,0,10,h,5,CORALC);
+  avatar(84,86,40,'MP');tx(nome,146,78,38,600,PAPER);tx(meta,146,118,27,400,MUTE,'left',-.01);
+  para('“'+en+'”',50,214,ensz,500,PAPER,w-100,62,enN);
+  if(ptk>0)on(()=>para(pt,50,214+enL.length*62+34,ptsz,300,CORALC,w-100,56),{a:ptk,y:(1-ptk)*18});
+  if(tag&&f>tag[1]){const q=sp(f,tag[1]);on(()=>{const tw2=tw(tag[0],28,500,0)+48;rr(0,-26,tw2,52,26,null,MUTE,3);tx(tag[0],24,10,28,500,MUTE,'left',0)},{x:50,y:h-46,s:q,a:q})}
+ },{x:x+(1-k)*0,y:y+(1-cl(k))*60,s:s*mix(.94,1,cl(k)),a:a*cl(k*2)});
+ return h}
+function titulo(f,a,s,y=230,col=MUTE){const i=out(seg(f,a,16));on(()=>{tx(s.toUpperCase(),84,y,32,600,col,'left',.12);rr(84,y+22,80*i,5,3,CORALC)},{a:i,x:(1-i)*-30})}
+function chip(f,a,x,y,s,{fill=CARD2,col=PAPER,size=40,icone=null,anc='c'}={}){const k=sp(f,a);if(k<=0)return;const w=tw(s,size,600,-.02)+(icone?110:70),h=size*2.1;
+ on(()=>{shadow(30,12,.35);rr(-w/2,-h/2,w,h,h/2,fill);noshadow();if(icone)icone(-w/2+52,0);tx(s,icone?-w/2+92:0,size*.36,size,600,col,icone?'left':'center',-.02)},{x,y,s:k,a:cl(k*2)})}
+function digitos(seed,n){let s='';for(let i=0;i<n;i++)s+=Math.floor((hash(seed*91+i*7)+1)*4.999);return s}
+function numcard(x,y,w,label,seed,f,{col=PAPER,fill=CARD,q=false,glow=0}={}){ // número gigante em três linhas
+ on(()=>{shadow(40,18,.4);rr(0,0,w,232,32,fill);noshadow();if(glow)rr(0,0,w,232,32,null,al(CORALC,glow),5);
+  tx(label,36,68,46,600,CORALC);
+  g.save();g.beginPath();g.rect(30,92,w-60,130);g.clip();
+  for(let L=0;L<3;L++){const off=(f*.6+L*11)%10;tx(q?'? ? ? ? ? ? ? ? ? ? ? ? ? ?':digitos(seed+L,28),36-off*0,130+L*42,34,400,q?MUTE:col,'left',.06)}
+  const gr=g.createLinearGradient(w-170,0,w-30,0);gr.addColorStop(0,al(fill===CARD?CARD:fill,0));gr.addColorStop(1,fill);g.fillStyle=gr;g.fillRect(w-170,92,140,130);g.restore();
+  tx('…',w-60,218,40,600,MUTE,'right')},{x,y})}
+
+/* ---------- cenas */
+function cena1(f){const [a,b]=[A[0],A[1]];
+ // citação de abertura
+ const sai=io(seg(f,W.rsa1-10,14));
+ on(()=>citacao(f,70,330,940,{en:'Do not ignore this. Do not underestimate it.',pt:'Não ignorem isso. Não subestimem.',meta:'CEO da Cloudflare · no X · 3 dez 2026',t0:a+2,pt0:W.nao1}),{a:1-sai,y:-sai*200,s:1-sai*.1,x:sai*54});
+  // RSA em letras
+ 'RSA'.split('').forEach((L,i)=>{const k=sp(f,W.rsa1-4+i*3,1.2);if(k<=0)return;on(()=>tx(L,0,0,380,600,i===2?CORALC:PAPER,'center',-.04),{x:540+(i-1)*250,y:1000,s:k,r:(1-cl(k))*.25*(i-1)})});
+ if(f>W.rsa1+6){const k=out(seg(f,W.rsa1+6,16));on(()=>tx('Mas o que é isso?',540,1200,58,400,MUTE,'center',-.02),{a:k,y:(1-k)*24})}
+}
+function cena2(f){const a=A[1];
+ const sobe=io(seg(f,a,20));
+ // RSA vem da cena anterior e vira rótulo
+ on(()=>{['R','S','A'].forEach((L,i)=>tx(L,(i-1)*250,0,380,600,i===2?CORALC:PAPER,'center',-.04))},{x:540,y:mix(1000,300,sobe),s:mix(1,.34,sobe)});
+ const k=sp(f,W.cripto-4,.9);if(k>0){on(()=>tx('a criptografia de chave pública',540,0,40,400,MUTE,'center',-.01),{y:390,a:k})}
+ const lk=sp(f,W.cadeado-6,1);
+ brilho(540,860,520,.18*cl(lk));
+ on(()=>cadeado(1.6,0,CORAL,PAPER,1),{x:540,y:880,s:cl(lk,0,1.2),a:cl(lk*2)});
+ // ligações até os usos
+ const usos=[['Site','https',W.site,250,1210],['Banco','R$',W.banco,830,1210],['Atualizações','↻',W.atual,540,1345]];
+ usos.forEach(([s,ic,t,x,y])=>{const q=out(seg(f,t-6,14));if(q<=0)return;g.save();g.setLineDash([10,12]);g.beginPath();g.moveTo(540,1010);g.lineTo(mix(540,x,q),mix(1010,y-40,q));g.strokeStyle=al(PAPER,.35);g.lineWidth=4;g.stroke();g.restore();
+  chip(f,t-2,x,y,s,{icone:(X,Y)=>{g.beginPath();g.arc(X,Y,30,0,7);g.fillStyle=CORALC;g.fill();tx(ic,X,Y+(ic.length>2?8:12),ic.length>2?20:34,600,INK,'center',0)}})});
+}
+function cena3(f){const a=A[2];titulo(f,a,'Como funciona');
+ const p=sp(f,W.dois-6),q=sp(f,W.primos-2),mult=io(seg(f,W.multi-4,22)),pub=io(seg(f,W.publica-10,22)),todos=seg(f,W.todo-4,40);
+ // primos
+ const y0=mix(330,300,mult);
+ on(()=>numcard(70,0,940,'Primo p',3,f),{y:y0,a:cl(p*2)*(1-pub),x:(1-cl(p))*-120});
+ on(()=>numcard(70,0,940,'Primo q',9,f),{y:y0+290,a:cl(q*2)*(1-pub),x:(1-cl(q))*120});
+ if(f>=W.primos+4){const k=out(seg(f,W.primos+4,14));on(()=>tx('gigantes: centenas de dígitos',540,y0+590,34,400,MUTE,'center',0),{a:k*(1-mult)})}
+ // ×
+ if(mult>0){const k=sp(f,W.multi-4,1.2);on(()=>{g.beginPath();g.arc(0,0,58,0,7);g.fillStyle=CORALC;g.fill();tx('×',0,26,84,600,INK,'center',0)},{x:540,y:y0+275,s:cl(k,0,1.2)*(1-pub)})}
+ // n = p × q
+ const n=out(seg(f,W.multi+8,20));
+ if(n>0)on(()=>numcard(70,0,940,'p × q =',17,f,{glow:n*(1-pub)}),{y:mix(y0+290,880,n),a:n*(1-pub)});
+ // chave pública
+ if(pub>0){on(()=>{chave(2.2,PAPER)},{x:540,y:mix(1000,760,pub),s:cl(sp(f,W.publica-10,1),0,1.15),r:-.06});
+  on(()=>{tx('Chave pública',540,0,72,600,PAPER,'center');tx('todo mundo pode ver',540,58,38,300,CORALC,'center',-.01)},{y:1010,a:out(seg(f,W.publica-2,14))})}
+ if(todos>0)[[190,500],[890,520],[150,1200],[930,1180],[300,330],[780,320]].forEach(([x,y],i)=>{const k=sp(f,W.todo-4+i*4,1.3);olho(x,y,k*1.15,cl(k*2)*.8)});
+}
+function cena4(f){const a=A[3];titulo(f,a,'O segredo');
+ const volta=io(seg(f,a,20)),priv=io(seg(f,W.privada-10,20));
+ // o produto, público, no topo
+ on(()=>numcard(70,0,940,'p × q =',17,f),{y:mix(880,300,volta),a:1-priv*.6});
+ // seta para trás
+ if(volta>0){const k=out(seg(f,a+6,20));on(()=>{g.beginPath();g.moveTo(0,0);g.lineTo(0,140*k);g.strokeStyle=CORALC;g.lineWidth=8;g.lineCap='round';g.stroke();if(k>.9){g.beginPath();g.moveTo(-24,116);g.lineTo(0,142);g.lineTo(24,116);g.stroke()}},{x:540,y:560})}
+ const qk=sp(f,W.primos2-4);
+ [['p = ?',90],['q = ?',560]].forEach(([s,x],i)=>{if(qk<=0)return;const ok=priv;on(()=>{shadow(30,14,.4);rr(0,0,430,170,32,cor(CARD,CORAL,ok));noshadow();tx(ok?s.replace('?','✓'):s,215,110,72,600,ok>.5?'#fff':PAPER,'center',-.02)},{x,y:740,a:cl(qk*2),s:mix(.9,1,cl(qk))})});
+ // tentando…
+ const et=W.eterno,tk=out(seg(f,W.levaria-6,14));
+ if(tk>0)on(()=>{tx('tentando fatorar…',84,0,36,400,MUTE,'left',0);rr(84,30,912,22,11,CARD2);rr(84,30,912*Math.min(.012,(f-W.levaria)*.00008)+8,22,11,CORALC);
+  const inf=sp(f,et-2,1.1);if(inf>0)on(()=>tx('∞',0,0,170,300,CORALC,'center',0),{x:540+0,y:230,s:inf*(1+.04*Math.sin(f/6))});
+  if(f>et+6)on(()=>tx('uma eternidade',540,320,52,600,PAPER,'center'),{a:out(seg(f,et+6,12))})},{y:1010,a:tk*cl(1-priv*3)});
+ // chave privada
+ if(priv>0){on(()=>chave(2.2,CORALC),{x:540,y:1120,s:cl(sp(f,W.privada-8,1),0,1.15),r:.05});
+  on(()=>{tx('Chave privada',540,0,72,600,CORALC,'center');tx('só sua',540,60,42,300,PAPER,'center',-.01)},{y:1300,a:out(seg(f,W.privada,14))})}
+}
+function cena5(f){const a=A[4];titulo(f,a,'O alerta');
+ const doc=sp(f,a+2,.9);
+ on(()=>{shadow(60,26,.5);rr(0,0,920,800,36,PAPER);noshadow();
+  tx('NSA',56,90,56,600,INK);tx('Orientação · 2 dez 2026',170,88,32,400,SLATE,'left',0);rr(56,122,808,3,2,'#E2DCD6');
+  tx('Sistemas de segurança nacional',56,190,40,600,INK);
+  // linha marcada
+  const mk=out(seg(f,W.acelerar-4,20));rr(46,232,(828)*mk,150,16,'rgba(255,122,80,.30)');
+  para('Acelerar a migração para criptografia pós-quântica (CNSA 2.0).',56,288,46,500,INK,800,58);
+  [0,1,2].forEach(i=>rr(56,430+i*44,[760,690,540][i],16,8,'#E9E3DC'));
+  // motivo
+  const ia=out(seg(f,W.empresas-6,16));if(ia>0)on(()=>{rr(56,0,808,150,24,INK);para('Motivo citado: descobertas de empresas de IA de fronteira sobre sistemas criptográficos em uso.',86,58,34,400,PAPER,750,44)},{y:590,a:ia,x:(1-ia)*30})
+ },{x:80,y:mix(420,360,cl(doc)),a:cl(doc*2),r:(1-cl(doc))*.04});
+ // carimbo de data
+ const st=sp(f,W.dia-3,1.4);if(st>0)on(()=>{rr(-150,-62,300,124,18,null,CORALC,7);tx('2 DEZ',0,22,66,600,CORALC,'center',.02)},{x:840,y:370,s:mix(1.6,1,cl(st)),r:-.12,a:cl(st*3)});
+ if(f>W.empresas+18){const k=out(seg(f,W.empresas+18,16));on(()=>para('Apoio de Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle',540,1280,30,400,MUTE,880,40,1e9,'center',0),{a:k})}
+}
+function cena6(f){const a=A[5];
+ on(()=>citacao(f,70,250,940,{en:"Yes, we were briefed on something. Yes, it's a big deal.",pt:'Sim, fomos informados de algo. Sim, é grave.',meta:'no X · 3 dez 2026',t0:a+1,pt0:W.fomos}),{});
+ const qk=out(seg(f,W.para-4,14));if(qk>0)on(()=>tx('Quais sistemas?',84,0,40,600,MUTE,'left',0),{y:900,a:qk});
+ chip(f,W.rsa6-2,300,1010,'RSA',{size:56,fill:CARD2,icone:(X,Y)=>aviso(X,Y,.95)});
+ chip(f,W.curva-2,700,1010,'Curva elíptica',{size:46,fill:CARD2,icone:(X,Y)=>aviso(X,Y,.85)});
+ const rk=out(seg(f,W.risco-6,16));if(rk>0)on(()=>{para('“Assume anything that uses RSA or Elliptic Curve cryptography.”',540,0,34,500,PAPER,860,44,1e9,'center',0);para('Assuma que tudo que usa RSA ou curva elíptica entra na conta.',540,104,32,300,CORALC,860,42,1e9,'center',0)},{y:1180,a:rk})}
+function cena7(f){const a=A[6];
+ // pergunta de um leitor
+ const pk=sp(f,a+1);if(pk>0)on(()=>{const w=tw('O RSA-2048 foi quebrado?',46,500,-.02)+80;shadow(30,12,.35);rr(0,-56,w,112,[40,40,40,8],CARD2);noshadow();tx('O RSA-2048 foi quebrado?',40,16,46,500,PAPER)},{x:84,y:330,s:cl(pk,0,1.1),a:cl(pk*2)});
+ if(pk>0)on(()=>tx('pergunta de um leitor',84,0,28,400,MUTE,'left',0),{y:420,a:cl(pk*2)});
+ const h=citacao(f,70,490,940,{en:'There are things worse than that.',pt:'Tem coisa pior que isso.',meta:'no X · 3 dez 2026',t0:W.resp-6,pt0:W.tem,tag:['post depois apagado',W.tem+12]});
+ citacao(f,70,490+(h||420)+30,940,{en:"We're not doomed.",pt:'Não estamos condenados.',meta:'no X · depois',t0:W.garantiu-6,pt0:W.nao7});
+}
+function cena8(f){const a=A[7];const luz=io(seg(f,a-4,16));
+ titulo(f,a,'Calma',230,SLATE);
+ const lk=sp(f,a+2,.8);brilho(540,620,420,.16*luz);
+ on(()=>cadeado(1.5,0,INK,CORAL,0),{x:540,y:620+Math.sin(f/14)*6,s:cl(lk,0,1.15),a:cl(lk*2)});
+ [['Não há prova pública de que RSA ou curvas elípticas foram quebrados.',W.prova,900],['Governo dos EUA (ONCD, NSA, CISA): “não representam uma ameaça imediata e generalizada”.',W.governo,1130]].forEach(([s,t,y])=>{const k=sp(f,t-6);if(k<=0)return;
+  on(()=>{shadow(30,14,.12);rr(0,0,940,190,32,'#fff');noshadow();g.beginPath();g.arc(84,95,44,0,7);g.fillStyle=CORAL;g.fill();check(98,92,26,'#fff',out(seg(f,t-2,16)),9);para(s,156,82,36,500,INK,740,46)},{x:70,y,a:cl(k*2),s:mix(.94,1,cl(k))})});
+}
+function cena9(f){const a=A[8];titulo(f,a,'E agora?');
+ const col=(x,t,head,body,ic)=>{const k=sp(f,t-6);if(k<=0)return;on(()=>{shadow(40,18,.4);rr(0,0,450,470,36,CARD);noshadow();ic(225,120);tx(head,225,260,54,600,PAPER,'center');para(body,225,322,34,400,MUTE,380,44,1e9,'center',-.01)},{x,y:300,a:cl(k*2),y:300+(1-cl(k))*60})};
+ col(70,W.voce,'Você','Atualize navegador, celular e sistemas.',(x,y)=>{rr(x-44,y-76,88,152,18,null,PAPER,6);const r=(f-W.mantenha)/8;on(()=>{g.beginPath();g.arc(0,0,24,.3,5.6);g.strokeStyle=CORALC;g.lineWidth=7;g.lineCap='round';g.stroke();g.beginPath();g.moveTo(26,-16);g.lineTo(22,6);g.lineTo(4,-6);g.fillStyle=CORALC;g.fill()},{x,y,r:f>W.mantenha?r:0})});
+ col(560,W.empresas9,'Empresas','Migrar já para a criptografia pós-quântica.',(x,y)=>{[0,1,2].forEach(i=>{rr(x-80,y-70+i*48,160,38,10,null,PAPER,5);g.beginPath();g.arc(x+52,y-51+i*48,6,0,7);g.fillStyle=i===2?CORALC:PAPER;g.fill()})});
+ // linha do tempo da Cloudflare
+ const lt=out(seg(f,W.cloud9-6,16));if(lt<=0)return;
+ on(()=>{tx('Cloudflare: tudo pós-quântico até…',84,-60,38,600,PAPER,'left',-.01);
+  const X=y=>130+(y-2026)*270;rr(130,92,810,6,3,LINE);[2026,2027,2028,2029].forEach(y=>{g.beginPath();g.arc(X(y),95,9,0,7);g.fillStyle=LINE;g.fill();tx(String(y),X(y),160,32,400,MUTE,'center',0)});
+  const mv=io(seg(f,W.antecipou,26)),x=mix(X(2029),X(2027),mv);
+  if(mv>.2){g.save();g.globalAlpha*=.6;g.beginPath();g.arc(X(2029),95,22,0,7);g.strokeStyle=MUTE;g.lineWidth=4;g.stroke();g.beginPath();g.moveTo(X(2029)-14,81);g.lineTo(X(2029)+14,109);g.stroke();g.restore()}
+  g.beginPath();g.arc(x,95,24,0,7);g.fillStyle=CORALC;g.fill();
+  if(mv>=1){const k=sp(f,W.antecipou+26);on(()=>{rr(-80,-40,160,64,32,CORALC);tx('2027',0,8,36,600,INK,'center',0)},{x,y:24,s:k})}
+  const st=out(seg(f,W.antecipou+30,16));on(()=>para('Hoje, 73% das conexões humanas na rede da Cloudflare já usam criptografia pós-quântica. Os certificados ainda são RSA/curva elíptica.',84,230,30,400,MUTE,900,40,1e9,'left',0),{a:st})
+ },{y:930,a:lt});
+}
+function cena10(f){const a=A[9];
+ const fala=W.fim10;const sai=io(seg(f,fala+14,16));
+ on(()=>{const k=out(seg(f,W.nome-4,14));tx('um nome novo:',540,0,46,300,MUTE,'center',-.01);g.globalAlpha=1},{y:620,a:out(seg(f,a+2,14))});
+ const c=sp(f,W.cripto10-3,1);if(c>0)on(()=>tx('criptografia',0,0,120,600,PAPER,'center',-.04),{x:540,y:820,s:cl(c,0,1.1)});
+ const p=sp(f,W.pos-2,1.2);if(p>0)on(()=>tx('pós-IA',0,0,250,600,CORALC,'center',-.05),{x:540,y:1060,s:cl(p,0,1.15),r:(1-cl(p))*-.15});
+ if(f>W.pos+10)on(()=>tx('termo sugerido por Matthew Prince, no X',540,1150,32,400,MUTE,'center',0),{a:out(seg(f,W.pos+10,14))});
+ // assinatura tryvinsoft
+ if(sai>0){g.fillStyle=al(INK,sai);g.fillRect(0,0,1080,1920);const b=fala+20;
+  on(()=>{[[-20,PAPER],[0,PAPER],[20,CORALC]].forEach(([y,col],i)=>{const k=sp(f,b+i*5);if(k<=0)return;on(()=>{g.beginPath();g.moveTo(-40,0);g.lineTo(0,27);g.lineTo(40,0);g.strokeStyle=col;g.lineWidth=9;g.lineCap=g.lineJoin='round';g.stroke()},{y:mix(y-70,y,k),a:cl(k*8)})})},{x:540,y:640,s:3.2});
+  const t=out((f-b-16)/18),w1=tw('tryvin',140,600,-.045),w2=tw('soft',140,300,-.045);
+  g.save();g.beginPath();g.rect(0,770,1080,210);g.clip();tx('tryvin',540-(w1+w2)/2,920+(1-t)*190,140,600,PAPER,'left',-.045);tx('soft',540-(w1+w2)/2+w1,920+(1-t)*190,140,300,CORALC,'left',-.045);g.restore();
+  const s=out(seg(f,b+30,16));on(()=>{para('Fontes: posts de Matthew Prince no X (3/dez/2026); NSA e declaração ONCD/NSA/CISA (2/dez/2026); blog da Cloudflare, Project Quantum Leap (3/dez/2026).',540,0,28,400,MUTE,860,38,1e9,'center',0)},{y:1240,a:s})}
+}
+const CENAS=[cena1,cena2,cena3,cena4,cena5,cena6,cena7,cena8,cena9,cena10];
+function drawFrame(f){
+ g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;noshadow();
+ let i=A.findLastIndex(x=>f>=x);if(i<0)i=0;
+ const luz=i===7?io(seg(f,A[7]-4,16)):i===8?1-io(seg(f,A[8]-4,14)):0;
+ fundo(luz);pontos(.06*(1-luz)+.05*luz,-f*.5,luz>.5?INK:PAPER);brilho(540,700,820,.13*(1-luz));
+ // entrada: a cena sobe; saída: a anterior apaga nos últimos 8 frames
+ const fim=i<9?A[i+1]:T.total,sai=i<9?io(seg(f,fim-8,8)):0,ent=out(seg(f,A[i]-1,10));
+ on(()=>CENAS[i](f),{a:(1-sai)*(i?mix(.0,1,ent):1),y:(1-ent)*(i?40:0)-sai*40+(i<9?110:0)});
+ if(i<9)legenda(f,i);
+}
+/* Legenda queimada: grupos de até três palavras, quebrando na pontuação; a palavra falada fica em coral. */
+function grupos(c){const r=[];let cur=[];c.palavras.forEach(p=>{cur.push(p);if(cur.length===3||/[.,:?!]$/.test(p.t)){r.push(cur);cur=[]}});if(cur.length)r.push(cur);return r}
+function legenda(f,i){const G=grupos(T.cenas[i]);const k=G.findLastIndex(q=>f>=q[0].a-2);if(k<0)return;const q=G[k],fim=k+1<G.length?G[k+1][0].a-2:q.at(-1).b+14;if(f>=fim)return;
+ const size=66,gap=20,ws=q.map(p=>tw(p.t,size,600,-.02)),W2=ws.reduce((a,b)=>a+b,0)+gap*(q.length-1),e=out(seg(f,q[0].a-2,6));
+ on(()=>{shadow(30,10,.35);rr(-W2/2-40,-62,W2+80,108,30,'rgba(22,18,28,.88)');noshadow();let x=-W2/2;
+  q.forEach((p,j)=>{const ativo=f>=p.a-1&&(j===q.length-1||f<q[j+1].a-1);tx(p.t,x,size*.35-6,size,600,ativo?CORALC:PAPER,'left',-.02);x+=ws[j]+gap})},{x:540,y:1590,s:mix(.92,1,e),a:e})}
+(async()=>{T=await(await fetch('/tempos.json')).json();window.TOTAL=T.total;A=T.cenas.map(x=>x.inicio);
+ const w=(i,s,n=0)=>{const k=T.cenas[i].palavras.filter(p=>p.t.toLowerCase().replace(/[^\p{L}\d-]/gu,'').startsWith(s))[n];if(!k)throw Error('palavra '+s);return k.a};
+ W={nao1:w(0,'não'),assunto:w(0,'assunto'),rsa1:w(0,'rsa'),cripto:w(1,'cripto'),cadeado:w(1,'cadeado'),site:w(1,'site'),banco:w(1,'banco'),atual:w(1,'atualiza'),
+  dois:w(2,'dois'),primos:w(2,'primos'),multi:w(2,'multiplic'),publica:w(2,'pública'),todo:w(2,'todo'),
+  primos2:w(3,'primos'),levaria:w(3,'levaria'),eterno:w(3,'eternidade'),privada:w(3,'privada'),
+  dia:w(4,'dia'),acelerar:w(4,'acelerar'),empresas:w(4,'empresas'),
+  fomos:w(5,'fomos'),para:w(5,'para'),rsa6:w(5,'rsa'),curva:w(5,'curva'),risco:w(5,'risco'),
+  resp:w(6,'respondeu'),tem:w(6,'tem'),garantiu:w(6,'garantiu'),nao7:w(6,'não'),
+  prova:w(7,'prova'),governo:w(7,'governo'),
+  voce:w(8,'você'),mantenha:w(8,'mantenha'),empresas9:w(8,'empresas'),cloud9:w(8,'cloudflare'),antecipou:w(8,'antecipou'),
+  nome:w(9,'nome'),cripto10:w(9,'cripto'),pos:w(9,'pós'),fim10:T.cenas[9].palavras.at(-1).b};
+ await Promise.all([300,400,500,600].map(x=>document.fonts.load(x+' 40px Outfit','Açã')));drawFrame(0);window.ready=true})();
+</script>

@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "id": "tryvinsoft",
+  "nome": "tryvinsoft",
+  "descricao": "Escuro quente com papel e um único coral; chevrons empilhados.",
+  "origem": "Guia rápido da marca.png, pasta Identidade Visual do Drive enviada pelo usuário em 2026-12-07",
+  "cores": {"fundo": "#16121C", "texto": "#FAF7F2", "destaque": "#FF7A50", "apoio": "#F2552C"},
+  "fontes": {"familia": "Outfit (600 títulos, 300 destaques, 400 textos)", "licenca": "SIL OFL 1.1, fonte/OFL-Outfit.txt", "arquivo": "projetos/tryvin-da-gaveta-ao-ar/fonte/Outfit-SemiBold.ttf"},
+  "voz_da_marca": "Direta e próxima: a gente conversa, a gente constrói",
+  "evitar": ["distorcer o logo ou trocar suas cores", "coral #F2552C em texto sobre fundo escuro; usar #FF7A50", "prometer prazo, preço ou métrica"]
+}

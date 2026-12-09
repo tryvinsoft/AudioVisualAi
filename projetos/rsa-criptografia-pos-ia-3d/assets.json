@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "project_id": "rsa-criptografia-pos-ia-3d",
+  "assets": [
+    {
+      "id": "visual-r1",
+      "kind": "video",
+      "path": "media/visual-r1.mp4",
+      "sha256": "5a00ebff5c5fc25c241b1ae09740d9e14d1a6fba69158a98b73c925d4cf07093",
+      "source": "Three.js no Chrome (WebGL), fonte/cena.html e fonte/render.mjs",
+      "license": "Original do estúdio; marca tryvinsoft fornecida pelo usuário; mascote e objetos 3D originais; citações em texto, sem logos ou capturas de terceiros"
+    },
+    {
+      "id": "musica-r1",
+      "kind": "audio",
+      "path": "media/musica-r1.wav",
+      "sha256": "125ef22b2b8110a5ebfb402c795bd351b174eb33c016b3df4b5139e90252c55f",
+      "source": "Síntese original, fonte/audio.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "voz-1-r1",
+      "kind": "audio",
+      "path": "media/voz-1-r1.wav",
+      "sha256": "40c2ca45fd4d0239dcebc14c520d24e3dd845f098ae789847d2a1816bdbe3980",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-2-r1",
+      "kind": "audio",
+      "path": "media/voz-2-r1.wav",
+      "sha256": "3eac8cbdebe497d239229195ef40bbcbe7c649efd2844651f288d4be5a5c4cb3",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-3-r1",
+      "kind": "audio",
+      "path": "media/voz-3-r1.wav",
+      "sha256": "c960491453e488ab1dc9c057cd87f6a049c91ca026e1486ef2ce35d6ed9710fd",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-4-r1",
+      "kind": "audio",
+      "path": "media/voz-4-r1.wav",
+      "sha256": "fe648646c2b39f84785a4ae954cbaea7c2a8573070de003cf973e79bf7f898a4",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-5-r1",
+      "kind": "audio",
+      "path": "media/voz-5-r1.wav",
+      "sha256": "06cc686b9bd4c56059fecd60f118c2f4b57aedc4e3b70b4250ebb8441248ba91",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-6-r1",
+      "kind": "audio",
+      "path": "media/voz-6-r1.wav",
+      "sha256": "0aae9eadb01a079b2c160855d57ddb02323763d805de64663b0a21038a735501",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-7-r1",
+      "kind": "audio",
+      "path": "media/voz-7-r1.wav",
+      "sha256": "747e277b8bd79e3c84f7cc0aa505d1f59b8c36453c76b870861486fe6d8015ce",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-8-r1",
+      "kind": "audio",
+      "path": "media/voz-8-r1.wav",
+      "sha256": "215dbcc0bb2aa4fbb77c3289459d2b6a0aa9909d57403f2c34c614445ff10700",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-9-r1",
+      "kind": "audio",
+      "path": "media/voz-9-r1.wav",
+      "sha256": "9494c3cfb9b8ec3f3540b36352215d182307e7cc218036511d958d2c5b5b6d49",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "voz-10-r1",
+      "kind": "audio",
+      "path": "media/voz-10-r1.wav",
+      "sha256": "15d207f2a3b42c0f8adbda58b90e076f2a61c5dc7b6bbb1ad0f2fcdf72702486",
+      "source": "fish, modelo s3-pro, voz 2f96b87e7bc14a85a6a26a8bdcc045af",
+      "license": "Termos da conta fish e da voz; confirmar antes de publicar"
+    },
+    {
+      "id": "clique-r1",
+      "kind": "audio",
+      "path": "media/clique-r1.wav",
+      "sha256": "7d2199bc8b62883acb6920669fb2d5a7ec6f115b24b56b51fbcbe2e2c45c8a8d",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "corte-r1",
+      "kind": "audio",
+      "path": "media/corte-r1.wav",
+      "sha256": "fbe414bcc6ea3211286f105318854c551a580a9f44711188d58927f385efcf4f",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "ideia-r1",
+      "kind": "audio",
+      "path": "media/ideia-r1.wav",
+      "sha256": "ec148b0d9e30d297551411af84624e8dad2f6c15292f16595302bc95e1b5d524",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "impacto-r1",
+      "kind": "audio",
+      "path": "media/impacto-r1.wav",
+      "sha256": "8d24d70a31360a60cf41132cd1204e755937ffc237edc20b0bb492433f53daec",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "tecla-r1",
+      "kind": "audio",
+      "path": "media/tecla-r1.wav",
+      "sha256": "8f75e55e09b9bb0206b4a889461b9d8c6c989bdd03ae900a484690a81f8deb11",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    },
+    {
+      "id": "whoosh-r1",
+      "kind": "audio",
+      "path": "media/whoosh-r1.wav",
+      "sha256": "dd4bc5c4408cfa6534db7578058de07af3f47aec363bbebd2267cb37eb7670bb",
+      "source": "Síntese original, core/studio/sfx.py",
+      "license": "Original do estúdio"
+    }
+  ]
+}

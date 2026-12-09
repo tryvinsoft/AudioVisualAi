@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "rsa-criptografia-pos-ia-3d",
+  "title": "RSA e a criptografia pós-IA (3D)",
+  "created_at": "2026-12-09T20:47:27+00:00",
+  "updated_at": "2026-12-09T21:03:03+00:00",
+  "revision": 2,
+  "stage": "export",
+  "history": [
+    {
+      "at": "2026-12-09T20:59:12+00:00",
+      "agent": "claude",
+      "stage": "approval",
+      "summary": "Prévia 3D r1 de 66,1s (Three.js, mascote Cadeado) com a voz Eduardo da versão 2D; QC técnico passou (pico -1,4 dB), sem audição humana.",
+      "next_action": "Usuário aprovar as cenas 3D; depois exportar em 1080×1920 (render --final)."
+    },
+    {
+      "at": "2026-12-09T21:03:03+00:00",
+      "agent": "claude",
+      "stage": "export",
+      "summary": "Aprovada pelo usuário (\"As duas\", 21:01 UTC) e exportada em 1080×1920, 66,1s, H.264/AAC; QC técnico passou (-13,5 LUFS, pico -1,4 dBFS), sem audição humana. Versão leve em exportacoes/.",
+      "next_action": "Nada pendente. Publicação exige autorização própria; a licença comercial da voz Eduardo na Fish não foi confirmada."
+    }
+  ],
+  "next_action": "Nada pendente. Publicação exige autorização própria; a licença comercial da voz Eduardo na Fish não foi confirmada."
+}
